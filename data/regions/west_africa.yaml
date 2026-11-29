@@ -7118,6 +7118,23 @@
 # 描き方：在地の主な国家は独自の色、支配のゆるい辺境は uncertain（斜線）。1400 年ごろからは多くの所で 1453 年の状態に合わせた。
 
 - id: pre1453_wa_001
+  name: "モシ・グルマの地"
+  until: 1452
+  select:
+    pieces: [122-Koualou, BFA-Gnagna, BFA-Gourma, BFA-Komonjdjari, BFA-Kompienga, BFA-Seno, BFA-Tapoa, BFA-Yagha, NER-Say, NER-Torodi]
+  timeline:
+    - from: 1000
+      owner: null
+      note: "モシ人などの農耕民の地"
+      source: "https://en.wikipedia.org/wiki/Mossi_Kingdoms"
+    - from: 1300
+      owner: "gurma"
+      certainty: "uncertain"
+      cause: "モシ諸王国・グルマが成立する（成立の年代は11世紀から15世紀まで説が分かれる）"
+      note: "14世紀にモシがトンブクトゥ・ワラタを襲ったと伝わる"
+      source: "https://en.wikipedia.org/wiki/Mossi_Kingdoms"
+
+- id: pre1453_wa_002
   name: "1000–1452年の所属なしの地（BFA・MLI・NER・SEN）"
   until: 1452
   select:
@@ -7127,7 +7144,7 @@
       owner: null
       note: "遊牧民・農耕民の地（国家の支配は及ばない）"
 
-- id: pre1453_wa_002
+- id: pre1453_wa_003
   name: "モシ・グルマの地"
   until: 1452
   select:
@@ -7139,23 +7156,6 @@
       source: "https://en.wikipedia.org/wiki/Mossi_Kingdoms"
     - from: 1300
       owner: "mossi"
-      certainty: "uncertain"
-      cause: "モシ諸王国・グルマが成立する（成立の年代は11世紀から15世紀まで説が分かれる）"
-      note: "14世紀にモシがトンブクトゥ・ワラタを襲ったと伝わる"
-      source: "https://en.wikipedia.org/wiki/Mossi_Kingdoms"
-
-- id: pre1453_wa_003
-  name: "モシ・グルマの地"
-  until: 1452
-  select:
-    pieces: [BFA-Gnagna, BFA-Gourma, BFA-Komonjdjari, BFA-Kompienga, BFA-Seno, BFA-Tapoa, BFA-Yagha, NER-Say, NER-Torodi]
-  timeline:
-    - from: 1000
-      owner: null
-      note: "モシ人などの農耕民の地"
-      source: "https://en.wikipedia.org/wiki/Mossi_Kingdoms"
-    - from: 1300
-      owner: "gurma"
       certainty: "uncertain"
       cause: "モシ諸王国・グルマが成立する（成立の年代は11世紀から15世紀まで説が分かれる）"
       note: "14世紀にモシがトンブクトゥ・ワラタを襲ったと伝わる"
@@ -7367,6 +7367,10 @@
       owner: "tuareg"
       certainty: "uncertain"
       note: "トゥアレグなどベルベル系の遊牧民の諸連合の地。隊商の町タドメッカ（エスーク）があった"
+      source: "https://ja.wikipedia.org/wiki/トゥアレグ"
+    - from: 1400
+      owner: "tuareg"
+      certainty: "uncertain"
       source: "https://ja.wikipedia.org/wiki/トゥアレグ"
 
 - id: pre1453_wa_016
@@ -7596,8 +7600,12 @@
     - from: 1000
       owner: "tuareg"
       certainty: "uncertain"
-      label: "トンブクトゥ（トゥアレグのアキル）"
       note: "トゥアレグなどベルベル系の遊牧民の諸連合の地。隊商の町タドメッカ（エスーク）があった"
+      source: "https://ja.wikipedia.org/wiki/トゥアレグ"
+    - from: 1400
+      owner: "tuareg"
+      certainty: "uncertain"
+      label: "トンブクトゥ（トゥアレグのアキル）"
       source: "https://ja.wikipedia.org/wiki/トゥアレグ"
 
 - id: pre1453_wa_026
@@ -7766,7 +7774,11 @@
   timeline:
     - from: 1000
       owner: "tuareg"
+      certainty: "uncertain"
       note: "トゥアレグなどベルベル系の遊牧民の諸連合の地。隊商の町タドメッカ（エスーク）があった"
+      source: "https://ja.wikipedia.org/wiki/トゥアレグ"
+    - from: 1400
+      owner: "tuareg"
       source: "https://ja.wikipedia.org/wiki/トゥアレグ"
 
 - id: pre1453_wa_033
