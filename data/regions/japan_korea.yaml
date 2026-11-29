@@ -1,4 +1,4 @@
-# G3 日本・朝鮮（JPN KOR PRK、サハリン・千島）の地域と所属の変遷（1648–2025）
+# G3・Z3・M8 日本・朝鮮（JPN KOR PRK、サハリン・千島）の地域と所属の変遷（1000–2025）
 # 日本のピースは都道府県単位。北海道の和人地（渡島・檜山）、奄美群島・トカラ列島（鹿児島県）、小笠原諸島（東京都）は別のピース（2026-11-21 の分割）。大東諸島や先島諸島（沖縄県）は分けられないので note で示す。
 # サハリン・千島の4ピースは data/regions/north_east.yaml の sakhalin（adm1 全体）とも重なるが、こちらのほうが小さいので優先される。
 
@@ -10,6 +10,10 @@
     iso_all: [JPN]
     exclude: [JPN-Hokkaido, JPN-Okinawa_Prefecture]
   timeline:
+    - from: 1000
+      owner: japan
+      note: 平安時代の中ごろ。天皇と朝廷が国司を通じて諸国を治め、藤原道長が摂関政治の全盛を築いた。東北の北部（陸奥の奥六郡より北）や北海道は朝廷の支配の外で、蝦夷（えみし）と呼ばれた人々の地だった（別の地域で描く）
+      source: "https://ja.wikipedia.org/wiki/平安時代"
     - from: 1453
       owner: japan
       note: 室町幕府（足利将軍家）のもと、守護大名が各国を治めた。将軍は8代足利義政。関東では鎌倉公方（古河公方）と関東管領上杉氏が争う享徳の乱（1454–82）が始まった
@@ -50,6 +54,11 @@
   select:
     pieces: [JPN-Hokkaido]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 擦文文化の人々の土地。13世紀ごろからアイヌ文化が形づくられた。北の沿岸にはオホーツク文化の人々もいた。本州の和人とは交易で結ばれ、鎌倉時代には津軽の安藤（安東）氏が「蝦夷管領」として交易と蝦夷の統制を担った
+      source: "https://ja.wikipedia.org/wiki/擦文文化"
     - from: 1453
       owner: null
       certainty: uncertain
@@ -117,6 +126,36 @@
   select:
     pieces: [JPN-Okinawa_Prefecture]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 貝塚時代の終わり。12世紀ごろから農耕が広がり、各地の按司（豪族）がグスク（城）を築いて争うグスク時代となった。宮古・八重山（先島諸島）も独自の首長の地
+      source: "https://ja.wikipedia.org/wiki/グスク時代"
+    - from: 1322
+      owner: ryukyu
+      certainty: uncertain
+      cause: 沖縄島の按司たちが北山・中山・南山の3つの小王国にまとまる（三山時代。年は伝承で、英祖王統の玉城王のころとされる）
+      note: 北山（今帰仁）・中山（浦添、のち首里）・南山（島尻大里）が並び立ったが、ピースは沖縄県全体で1つなので分けられず、三山を1つの「琉球（三山）」として斜線で描く
+      source: "https://ja.wikipedia.org/wiki/三山時代"
+    - from: 1372
+      owner: ryukyu
+      overlord: ming
+      certainty: uncertain
+      cause: 中山王察度が明の洪武帝の招きに応じて朝貢し、冊封を受ける（南山は1380年、北山は1383年に朝貢）
+      source: "https://ja.wikipedia.org/wiki/察度"
+    - from: 1416
+      owner: ryukyu
+      overlord: ming
+      certainty: uncertain
+      cause: 中山の尚巴志が北山王攀安知の今帰仁城を落とす
+      note: 南山はなお残った
+      source: "https://ja.wikipedia.org/wiki/北山王国"
+    - from: 1429
+      owner: ryukyu
+      overlord: ming
+      cause: 尚巴志が南山を滅ぼして三山を統一する（琉球王国の成立、第一尚氏）
+      note: 首里を都とした。宮古・八重山は15世紀には王府に朝貢していたが、支配が固まるのは1500年のオヤケアカハチの乱の鎮圧から（ピースが分けられないので沖縄本島と同じに塗る）
+      source: "https://ja.wikipedia.org/wiki/尚巴志王"
     - from: 1453
       owner: ryukyu
       overlord: ming
@@ -187,6 +226,18 @@
   select:
     pieces: [JPN-Hokkaido_Wajinchi]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 擦文文化・アイヌ文化の人々の土地。14世紀には津軽海峡を渡った和人（渡党）が渡島半島の南端に住み始めた
+      source: "https://ja.wikipedia.org/wiki/渡党"
+    - from: 1443
+      owner: japan
+      certainty: uncertain
+      label: 道南の館（安東氏）
+      cause: 津軽の十三湊の安東（安藤）盛季が南部氏に敗れて蝦夷地に逃れる
+      note: 年は1432年とも（要確認）。渡島半島の南端に和人の豪族が館（道南十二館）を築き、安東氏が代官を置いて治めた
+      source: "https://ja.wikipedia.org/wiki/道南十二館"
     - from: 1453
       owner: japan
       certainty: uncertain
@@ -277,6 +328,18 @@
   select:
     pieces: [JPN-Amami_Islands]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 島々の按司（豪族）の地。喜界島の城久遺跡は、9–12世紀の大宰府の南方の拠点とされる。のち琉球と九州の両方と交わった
+      source: "https://ja.wikipedia.org/wiki/奄美群島"
+    - from: 1447
+      owner: ryukyu
+      overlord: ming
+      certainty: uncertain
+      cause: 奄美大島が琉球王国に朝貢し始める（年は「ごろ」）
+      note: 島々の按司の抵抗が続いた
+      source: "https://ja.wikipedia.org/wiki/奄美群島"
     - from: 1453
       owner: ryukyu
       overlord: ming
@@ -340,6 +403,9 @@
   select:
     pieces: [JPN-Ogasawara_Islands]
   timeline:
+    - from: 1000
+      owner: null
+      note: 無人島
     - from: 1453
       owner: null
       note: 無人島（「ぶにんじま」）。1675年に江戸幕府の調査船が渡ったが、住む人はいなかった。1830年にハワイから欧米人とハワイ人が移り住み、1827年にイギリス、1853年にアメリカのペリーが領有を唱えた
@@ -375,6 +441,32 @@
   select:
     pieces: [RUS-Sakhalin_Oblast]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: ニヴフ人・ウイルタ人・アイヌ人（骨嵬）などの土地
+      source: "https://ja.wikipedia.org/wiki/樺太"
+    - from: 1308
+      owner: yuan
+      certainty: nominal
+      cause: 元の数度の遠征（1264–）の後、樺太のアイヌ（骨嵬）が元に降り、毛皮の朝貢を約束する
+      note: 元は下流アムールの東征元帥府などを通じて朝貢を受けただけで、島に役所は置かなかった
+      source: "https://ja.wikipedia.org/wiki/元の樺太侵攻"
+    - from: 1368
+      owner: null
+      certainty: uncertain
+      cause: 元が中国を追われ、下流アムールの支配がゆるむ
+      source: "https://ja.wikipedia.org/wiki/樺太"
+    - from: 1411
+      owner: ming
+      certainty: nominal
+      cause: 明の永楽帝が下流アムールに奴児干都司を置き（1409–11）、樺太の住民からも朝貢を受ける
+      source: "https://ja.wikipedia.org/wiki/奴児干都司"
+    - from: 1435
+      owner: null
+      certainty: uncertain
+      cause: 宣徳帝の死後、明が奴児干都司を引き上げる（年は「ごろ」）
+      source: "https://ja.wikipedia.org/wiki/奴児干都司"
     - from: 1453
       owner: null
       certainty: uncertain
@@ -426,6 +518,32 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: ニヴフ人・ウイルタ人・アイヌ人（骨嵬）などの土地
+      source: "https://ja.wikipedia.org/wiki/樺太"
+    - from: 1308
+      owner: yuan
+      certainty: nominal
+      cause: 元の数度の遠征（1264–）の後、樺太のアイヌ（骨嵬）が元に降り、毛皮の朝貢を約束する
+      note: 元は下流アムールの東征元帥府などを通じて朝貢を受けただけで、島に役所は置かなかった
+      source: "https://ja.wikipedia.org/wiki/元の樺太侵攻"
+    - from: 1368
+      owner: null
+      certainty: uncertain
+      cause: 元が中国を追われ、下流アムールの支配がゆるむ
+      source: "https://ja.wikipedia.org/wiki/樺太"
+    - from: 1411
+      owner: ming
+      certainty: nominal
+      cause: 明の永楽帝が下流アムールに奴児干都司を置き（1409–11）、樺太の住民からも朝貢を受ける
+      source: "https://ja.wikipedia.org/wiki/奴児干都司"
+    - from: 1435
+      owner: null
+      certainty: uncertain
+      cause: 宣徳帝の死後、明が奴児干都司を引き上げる（年は「ごろ」）
+      source: "https://ja.wikipedia.org/wiki/奴児干都司"
     - from: 1453
       owner: null
       certainty: uncertain
@@ -483,6 +601,10 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_North_Kurils]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 千島アイヌの祖先の人々の土地
     - from: 1453
       owner: null
       certainty: uncertain
@@ -524,6 +646,10 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South_Kurils]
   timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 擦文文化・オホーツク文化、のちアイヌの人々の土地
     - from: 1453
       owner: null
       certainty: uncertain
@@ -574,6 +700,57 @@
   select:
     iso_all: [KOR, PRK]
   timeline:
+    - from: 1000
+      owner: goryeo
+      overlord: liao
+      note: 高麗（918–）。993年の遼（契丹）の第1次侵入の後、徐熙の交渉で鴨緑江下流の江東六州を得て、遼の冊封を受けた（994–）。都は開京（開城）
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1010
+      owner: goryeo
+      cause: 遼の第2次侵入（康兆の政変を口実に。1010–11）で、遼との冊封関係が途絶える
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1020
+      owner: goryeo
+      overlord: liao
+      cause: 遼と和約して再び冊封を受ける（1018–19年の第3次侵入を、姜邯賛が亀州の戦いで破った後）
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1116
+      owner: goryeo
+      cause: 金の興起で遼が衰え、高麗は遼の年号の使用をやめる
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1126
+      owner: goryeo
+      overlord: jin
+      cause: 金に臣従する（事大）
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1216
+      owner: goryeo
+      cause: 金がモンゴルに追われて衰え、高麗は金の年号の使用をやめる（年は要確認）
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1259
+      owner: goryeo
+      overlord: mongol_empire
+      cause: 太子倎（のちの元宗）をモンゴルに送って降伏する（前年に崔氏政権が倒れた）
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1260
+      owner: goryeo
+      overlord: yuan
+      cause: フビライが大ハーンとなり、元宗を高麗王に立てる
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1356
+      owner: goryeo
+      cause: 恭愍王の反元改革。元の年号の使用をやめ、親元派の奇氏一族を除く
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1370
+      owner: goryeo
+      overlord: ming
+      cause: 明の洪武の年号を使い、明の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1392
+      owner: joseon
+      overlord: ming
+      cause: 李成桂（太祖）が即位し、朝鮮王朝を開く
+      source: "https://ja.wikipedia.org/wiki/李氏朝鮮"
     - from: 1453
       owner: joseon
       overlord: ming
@@ -787,6 +964,9 @@
   select:
     pieces: [127-Senkakus]
   timeline:
+    - from: 1000
+      owner: null
+      note: 無人島
     - from: 1453
       owner: null
       note: 無人島。琉球と中国の間の航路の目印として知られていた
@@ -816,6 +996,9 @@
   select:
     pieces: [123-Liancourt_Rocks]
   timeline:
+    - from: 1000
+      owner: null
+      note: 無人の岩礁
     - from: 1453
       owner: null
       note: 無人の岩礁。日本では松島（のち竹島）、朝鮮では于山島などと呼ばれた（比定には説が分かれる）
@@ -838,3 +1021,753 @@
       cause: 韓国が警備隊を常駐させる
       source: "https://ja.wikipedia.org/wiki/竹島_(島根県)"
   note: 日本と韓国が領有を争っている（韓国名は独島）。地図は実効支配で塗る。
+
+# ======================================================================
+# M8：1000–1452 だけの地域（until: 1452）。1453 年以降は上の地域の記述が効く
+# ======================================================================
+
+- id: pre1453_kr_northwest
+  name: 朝鮮西北部（平安道）
+  until: 1452
+  select:
+    pieces: [PRK-North_Pyongan, PRK-South_Pyongan, PRK-Pyongyang, PRK-Nampo]
+  timeline:
+    - from: 1000
+      owner: goryeo
+      overlord: liao
+      note: 高麗の北界（西北の辺境）。西京（平壌）を中心に、994年に遼から得た鴨緑江下流の江東六州までを治めた。遼は鴨緑江の河口の保州（義州）を1117年まで持った
+    - from: 1010
+      owner: goryeo
+      cause: 遼の第2次侵入（康兆の政変を口実に。1010–11）で、遼との冊封関係が途絶える
+    - from: 1020
+      owner: goryeo
+      overlord: liao
+      cause: 遼と和約して再び冊封を受ける（1018–19年の第3次侵入を、姜邯賛が亀州の戦いで破った後）
+    - from: 1116
+      owner: goryeo
+      cause: 金の興起で遼が衰え、高麗は遼の年号の使用をやめる
+    - from: 1126
+      owner: goryeo
+      overlord: jin
+      cause: 金に臣従する（事大）
+    - from: 1216
+      owner: goryeo
+      cause: 金がモンゴルに追われて衰え、高麗は金の年号の使用をやめる（年は要確認）
+    - from: 1232
+      owner: goryeo
+      certainty: uncertain
+      cause: 1231年からモンゴル軍が北界にたびたび侵入し、高麗の朝廷は江華島に移る
+      note: 北界の城の人々は山城や島に逃れ、モンゴルの支配と高麗の支配が入りまじった
+    - from: 1259
+      owner: goryeo
+      overlord: mongol_empire
+      certainty: uncertain
+      cause: 太子倎（のちの元宗）をモンゴルに送って降伏する（前年に崔氏政権が倒れた）
+    - from: 1260
+      owner: goryeo
+      overlord: yuan
+      certainty: uncertain
+      cause: フビライが大ハーンとなり、元宗を高麗王に立てる
+    - from: 1270
+      owner: yuan
+      label: 東寧府（元の直轄）
+      cause: 崔坦らが西京（平壌）以北の地を挙げてモンゴルに降り（1269）、元が東寧府を置く
+      source: "https://ja.wikipedia.org/wiki/東寧府"
+    - from: 1290
+      owner: goryeo
+      overlord: yuan
+      cause: 元が東寧府を廃して高麗に返す
+    - from: 1356
+      owner: goryeo
+      cause: 恭愍王の反元改革。元の年号の使用をやめ、親元派の奇氏一族を除く
+    - from: 1370
+      owner: goryeo
+      overlord: ming
+      cause: 明の洪武の年号を使い、明の冊封を受ける
+    - from: 1392
+      owner: joseon
+      overlord: ming
+      cause: 李成桂（太祖）が即位し、朝鮮王朝を開く
+
+- id: pre1453_kr_jeju
+  name: 済州島（耽羅）
+  until: 1452
+  select:
+    pieces: [KOR-Jeju]
+  timeline:
+    - from: 1000
+      owner: tamna
+      overlord: goryeo
+      note: 耽羅国。星主が治め、高麗に朝貢して従った
+      source: "https://ja.wikipedia.org/wiki/耽羅"
+    - from: 1105
+      owner: goryeo
+      overlord: liao
+      cause: 高麗が耽羅を郡とし、直接治める（耽羅郡）
+    - from: 1116
+      owner: goryeo
+      cause: 金の興起で遼が衰え、高麗は遼の年号の使用をやめる
+    - from: 1126
+      owner: goryeo
+      overlord: jin
+      cause: 金に臣従する（事大）
+    - from: 1216
+      owner: goryeo
+      cause: 金がモンゴルに追われて衰え、高麗は金の年号の使用をやめる（年は要確認）
+    - from: 1259
+      owner: goryeo
+      overlord: mongol_empire
+      cause: 太子倎（のちの元宗）をモンゴルに送って降伏する（前年に崔氏政権が倒れた）
+    - from: 1260
+      owner: goryeo
+      overlord: yuan
+      cause: フビライが大ハーンとなり、元宗を高麗王に立てる
+    - from: 1271
+      owner: sambyeolcho
+      cause: 珍島を落とされた三別抄が済州島に移り、抵抗を続ける
+      source: "https://ja.wikipedia.org/wiki/三別抄"
+    - from: 1273
+      owner: yuan
+      label: 耽羅（元の耽羅総管府）
+      cause: 高麗・モンゴルの連合軍が三別抄を滅ぼし、元が耽羅総管府を置いて直轄する
+      note: 元は島に馬の牧場を開き、モンゴル人の牧子（牧胡）を置いた
+      source: "https://ja.wikipedia.org/wiki/耽羅総管府"
+    - from: 1294
+      owner: goryeo
+      overlord: yuan
+      cause: 元が耽羅を高麗に返す
+      note: その後も元の牧場が残り、牧胡が力を持った（1300年に再び元の管轄とされた時期がある。要確認）
+    - from: 1356
+      owner: goryeo
+      certainty: uncertain
+      cause: 恭愍王の反元改革。元の年号の使用をやめ、親元派の奇氏一族を除く
+      note: 反元改革の後も、元の牧胡が反乱を繰り返した
+    - from: 1370
+      owner: goryeo
+      overlord: ming
+      certainty: uncertain
+      cause: 明の洪武の年号を使い、明の冊封を受ける
+    - from: 1374
+      owner: goryeo
+      overlord: ming
+      cause: 崔瑩が牧胡の乱を平定する
+    - from: 1392
+      owner: joseon
+      overlord: ming
+      cause: 李成桂（太祖）が即位し、朝鮮王朝を開く
+
+- id: pre1453_kr_south_hamgyong
+  name: 朝鮮東北部の南（咸鏡南道）
+  until: 1452
+  select:
+    pieces: [PRK-South_Hamgyong]
+  timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 女真の諸部族の地（東女真）。高麗の東北の境は定州（定平）の千里長城で、それより北の咸興平野と蓋馬高原は女真の地。女真は高麗にも遼にも朝貢した。1107–09年に尹瓘が咸興平野に東北九城を築いたが、女真に返した
+      source: "https://ja.wikipedia.org/wiki/東北九城"
+    - from: 1115
+      owner: jin
+      cause: 完顔部の阿骨打が金を建て、曷懶甸（咸興付近）の女真もその支配に入る
+      note: 金はここに曷懶路を置いた
+      source: "https://ja.wikipedia.org/wiki/金_(王朝)"
+    - from: 1216
+      owner: dongxia
+      certainty: uncertain
+      cause: 金の将軍蒲鮮万奴が自立して東夏を建て、東北部の女真を従える
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1233
+      owner: mongol_empire
+      certainty: uncertain
+      cause: モンゴルが東夏を滅ぼす
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1258
+      owner: mongol_empire
+      label: 双城総管府
+      cause: 高麗の東北面の趙暉らがモンゴルに降り、モンゴルが和州（永興）に双城総管府を置く（12月）
+      note: 鉄嶺より北の高麗の東北面と、その北の女真の地をあわせて治めた
+      source: "https://ja.wikipedia.org/wiki/双城総管府"
+    - from: 1260
+      owner: yuan
+      label: 双城総管府
+      cause: フビライの即位（元）
+      source: "https://ja.wikipedia.org/wiki/双城総管府"
+    - from: 1356
+      owner: goryeo
+      certainty: uncertain
+      cause: 恭愍王が双城総管府を攻め落とし、和州・咸州などの地を取り戻す（双城の李子春・李成桂の父子が高麗に味方した）
+      note: 高原部（蓋馬高原）にはなお女真が住んだ
+    - from: 1370
+      owner: goryeo
+      overlord: ming
+      certainty: uncertain
+      cause: 明の洪武の年号を使い、明の冊封を受ける
+    - from: 1392
+      owner: joseon
+      overlord: ming
+      cause: 李成桂（太祖）が即位し、朝鮮王朝を開く
+      note: 東北面は李成桂の一族の本拠だった
+
+- id: pre1453_kr_north_hamgyong
+  name: 朝鮮東北部の北（咸鏡北道）
+  until: 1452
+  select:
+    pieces: [PRK-North_Hamgyong]
+  timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 女真の諸部族の地（東女真）
+      source: "https://ja.wikipedia.org/wiki/女真"
+    - from: 1115
+      owner: jin
+      cause: 阿骨打が金を建て、この地の女真もその支配に入る
+      note: 金はここに曷懶路・恤品路を置いた
+      source: "https://ja.wikipedia.org/wiki/金_(王朝)"
+    - from: 1216
+      owner: dongxia
+      cause: 金の将軍蒲鮮万奴が自立して東夏を建て、豆満江の流域を本拠とする
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1233
+      owner: mongol_empire
+      certainty: uncertain
+      cause: モンゴルが東夏を滅ぼす
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1260
+      owner: yuan
+      certainty: uncertain
+      cause: フビライの即位（元）
+      note: 元は開元路・合蘭府水達達路などを通じて女真を治めた
+      source: "https://ja.wikipedia.org/wiki/開元路"
+    - from: 1368
+      owner: null
+      certainty: uncertain
+      cause: 元が中国を追われ、東北部の女真への支配がゆるむ
+      note: オドリ（斡朶里）・ウリャンハ（兀良哈）などの女真が住み、高麗・朝鮮と明が服属を争った。明は1405年に猛哥帖木児（のちの清の祖先）を建州左衛の長とした
+      source: "https://ja.wikipedia.org/wiki/建州女真"
+    - from: 1392
+      owner: joseon
+      overlord: ming
+      certainty: uncertain
+      cause: 朝鮮王朝が東北面の吉州・鏡城まで治め、太祖は豆満江の近くに慶源府を置く（1398）
+      note: 慶源府は女真に攻められて1410年に南に下げられた
+    - from: 1434
+      owner: joseon
+      overlord: ming
+      cause: 世宗が金宗瑞に命じて豆満江の流域に六鎮を置き始める（会寧・寧北、1434。1449年に完成）
+
+- id: pre1453_kr_ryanggang
+  name: 白頭山の周辺（両江道）
+  until: 1452
+  select:
+    pieces: [PRK-Ryanggang]
+  timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 女真の諸部族の地
+      source: "https://ja.wikipedia.org/wiki/女真"
+    - from: 1115
+      owner: jin
+      certainty: uncertain
+      cause: 阿骨打が金を建てる
+      source: "https://ja.wikipedia.org/wiki/金_(王朝)"
+    - from: 1216
+      owner: dongxia
+      certainty: uncertain
+      cause: 蒲鮮万奴が東夏を建てる
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1233
+      owner: mongol_empire
+      certainty: uncertain
+      cause: モンゴルが東夏を滅ぼす
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1260
+      owner: yuan
+      certainty: uncertain
+      cause: フビライの即位（元）
+    - from: 1368
+      owner: null
+      certainty: uncertain
+      cause: 元が中国を追われる
+      note: 女真の諸部族の地
+    - from: 1434
+      owner: joseon
+      overlord: ming
+      certainty: uncertain
+      cause: 世宗が豆満江・鴨緑江の上流に進出する（六鎮・四郡）
+    - from: 1443
+      owner: joseon
+      overlord: ming
+      cause: 四郡（閭延・慈城・茂昌・虞芮）がそろう
+      note: 鴨緑江上流の四郡は女真の侵入で守りきれず、1455–59年に廃された（廃四郡。地図では1453年以降も朝鮮のまま）
+
+- id: pre1453_kr_jagang
+  name: 鴨緑江の上流（慈江道）
+  until: 1452
+  select:
+    pieces: [PRK-Jagang]
+  timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 女真の諸部族の地（西女真）
+      source: "https://ja.wikipedia.org/wiki/女真"
+    - from: 1115
+      owner: jin
+      certainty: uncertain
+      cause: 阿骨打が金を建てる
+      source: "https://ja.wikipedia.org/wiki/金_(王朝)"
+    - from: 1216
+      owner: null
+      certainty: uncertain
+      cause: 金の衰え。契丹の遺民（大遼収国）やモンゴル軍が遼東から高麗に侵入する（1216–19）
+      source: "https://ja.wikipedia.org/wiki/江東城の戦い"
+    - from: 1233
+      owner: mongol_empire
+      certainty: uncertain
+      cause: モンゴルが遼東をおさえる
+      source: "https://ja.wikipedia.org/wiki/東夏"
+    - from: 1260
+      owner: yuan
+      certainty: uncertain
+      cause: フビライの即位（元）
+    - from: 1368
+      owner: null
+      certainty: uncertain
+      cause: 元が中国を追われる
+      note: 女真の諸部族の地。建州女真の李満住らが住んだ
+    - from: 1416
+      owner: joseon
+      overlord: ming
+      certainty: uncertain
+      cause: 朝鮮が鴨緑江の上流に閭延郡を置く
+    - from: 1443
+      owner: joseon
+      overlord: ming
+      cause: 世宗が婆猪江の女真を討ち（1433・37）、四郡（閭延・慈城・茂昌・虞芮）がそろう
+
+- id: pre1453_jp_aomori
+  name: 津軽・糠部（青森県）
+  until: 1452
+  select:
+    pieces: [JPN-Aomori]
+  timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: 本州の北端は郡が置かれず、朝廷の支配の外にある蝦夷（えみし）の地だった
+      source: "https://ja.wikipedia.org/wiki/蝦夷"
+    - from: 1100
+      owner: oshu_fujiwara
+      overlord: japan
+      cause: 奥州藤原氏の清衡が支配を北に広げ、津軽・糠部などに郡が置かれる（年は「12世紀の初め」で、要確認）
+      source: "https://ja.wikipedia.org/wiki/奥州藤原氏"
+    - from: 1189
+      owner: japan
+      cause: 源頼朝が奥州藤原氏を滅ぼす（奥州合戦）
+      note: その後、鎌倉幕府の御家人の安藤（安東）氏が津軽の十三湊を拠点に蝦夷管領として北方の交易を担った
+      source: "https://ja.wikipedia.org/wiki/奥州合戦"
+
+- id: pre1453_jp_iwate
+  name: 奥六郡（岩手県）
+  until: 1452
+  select:
+    pieces: [JPN-Iwate]
+  timeline:
+    - from: 1000
+      owner: japan
+      certainty: uncertain
+      label: 奥六郡（俘囚長の安倍氏）
+      note: 胆沢・江刺・和賀・稗貫・紫波・岩手の奥六郡は、朝廷に従った蝦夷（俘囚）の長の安倍氏が治めた。北部と沿岸（糠部・閉伊）は郡の外
+      source: "https://ja.wikipedia.org/wiki/奥六郡"
+    - from: 1051
+      owner: japan
+      certainty: uncertain
+      label: 奥六郡（安倍氏）
+      cause: 安倍頼時（頼良）が国司と争い、前九年の役が始まる（1051–62）
+      source: "https://ja.wikipedia.org/wiki/前九年の役"
+    - from: 1062
+      owner: japan
+      certainty: uncertain
+      label: 清原氏（奥六郡・出羽）
+      cause: 源頼義が出羽の清原武則の助けを得て安倍貞任を滅ぼす（前九年の役の終わり）
+      note: 清原氏が奥六郡も治めた
+      source: "https://ja.wikipedia.org/wiki/前九年の役"
+    - from: 1087
+      owner: oshu_fujiwara
+      overlord: japan
+      cause: 後三年の役（1083–87）で藤原清衡が源義家とともに清原家衡を滅ぼし、奥六郡と出羽の山北三郡を受け継ぐ
+      source: "https://ja.wikipedia.org/wiki/奥州藤原氏"
+    - from: 1189
+      owner: japan
+      cause: 源頼朝が奥州藤原氏を滅ぼす（奥州合戦）
+      source: "https://ja.wikipedia.org/wiki/奥州合戦"
+
+- id: pre1453_jp_akita
+  name: 出羽の北部（秋田県）
+  until: 1452
+  select:
+    pieces: [JPN-Akita]
+  timeline:
+    - from: 1062
+      owner: japan
+      certainty: uncertain
+      label: 清原氏（出羽・奥六郡）
+      cause: 前九年の役で源頼義を助けた出羽の清原武則が鎮守府将軍となり、奥六郡も治める
+      source: "https://ja.wikipedia.org/wiki/清原氏"
+    - from: 1087
+      owner: oshu_fujiwara
+      overlord: japan
+      cause: 後三年の役（1083–87）の後、藤原清衡が出羽の山北三郡を受け継ぐ
+      source: "https://ja.wikipedia.org/wiki/奥州藤原氏"
+    - from: 1189
+      owner: japan
+      cause: 源頼朝が奥州藤原氏を滅ぼす（奥州合戦）
+      source: "https://ja.wikipedia.org/wiki/奥州合戦"
+
+- id: pre1453_jp_tohoku_south
+  name: 陸奥の南部と出羽の南部（宮城・山形・福島県）
+  until: 1452
+  select:
+    pieces: [JPN-Miyagi, JPN-Yamagata, JPN-Fukushima]
+  timeline:
+    - from: 1100
+      owner: oshu_fujiwara
+      overlord: japan
+      cause: 藤原清衡が平泉に本拠を移し、陸奥・出羽の全体に支配を広げる（年は「ごろ」）
+      note: 清衡は中尊寺の供養願文（1126）で、白河の関から外ヶ浜（津軽）までを治めたとした。国府（多賀城）には朝廷の国司も来た
+      source: "https://ja.wikipedia.org/wiki/奥州藤原氏"
+    - from: 1189
+      owner: japan
+      cause: 源頼朝が奥州藤原氏を滅ぼす（奥州合戦）
+      source: "https://ja.wikipedia.org/wiki/奥州合戦"
+
+- id: pre1453_jp_kanto_south
+  name: 南関東（相模・武蔵・房総）
+  until: 1452
+  select:
+    pieces: [JPN-Kanagawa, JPN-Tokyo, JPN-Saitama, JPN-Chiba]
+  timeline:
+    - from: 1180
+      owner: kamakura_yoritomo
+      cause: 源頼朝が伊豆で挙兵し（8月）、石橋山で敗れた後、房総で兵を集めて鎌倉に入る（10月）
+      source: "https://ja.wikipedia.org/wiki/源頼朝"
+    - from: 1185
+      owner: japan
+      cause: 平氏が壇ノ浦で滅び、頼朝が守護・地頭を置く権利を得る（鎌倉幕府）
+      source: "https://ja.wikipedia.org/wiki/鎌倉幕府"
+
+- id: pre1453_jp_ibaraki
+  name: 常陸（茨城県）
+  until: 1452
+  select:
+    pieces: [JPN-Ibaraki]
+  timeline:
+    - from: 1180
+      owner: kamakura_yoritomo
+      certainty: uncertain
+      cause: 源頼朝が金砂城の戦いで常陸の佐竹氏を破る（11月）
+      source: "https://ja.wikipedia.org/wiki/金砂城の戦い"
+    - from: 1181
+      owner: kamakura_yoritomo
+      source: "https://ja.wikipedia.org/wiki/治承・寿永の乱"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡と鎌倉幕府の成立
+      source: "https://ja.wikipedia.org/wiki/鎌倉幕府"
+
+- id: pre1453_jp_kanto_north
+  name: 上野・下野（群馬・栃木県）
+  until: 1452
+  select:
+    pieces: [JPN-Gunma, JPN-Tochigi]
+  timeline:
+    - from: 1181
+      owner: kamakura_yoritomo
+      cause: 上野・下野の武士の多くが源頼朝に従う（源義仲は信濃に退く）
+      note: 下野の藤姓足利氏は1183年の野木宮合戦で滅んだ
+      source: "https://ja.wikipedia.org/wiki/治承・寿永の乱"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡と鎌倉幕府の成立
+      source: "https://ja.wikipedia.org/wiki/鎌倉幕府"
+
+- id: pre1453_jp_kai_suruga
+  name: 甲斐・駿河・伊豆・遠江（山梨・静岡県）
+  until: 1452
+  select:
+    pieces: [JPN-Yamanashi, JPN-Shizuoka]
+  timeline:
+    - from: 1180
+      owner: kamakura_yoritomo
+      certainty: uncertain
+      cause: 甲斐源氏の武田信義らが挙兵し、富士川の戦い（10月）で平維盛の軍を退ける
+      note: 甲斐・駿河・遠江は甲斐源氏が治め、頼朝と同盟した（斜線）。伊豆は頼朝の挙兵の地
+      source: "https://ja.wikipedia.org/wiki/富士川の戦い"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡と鎌倉幕府の成立
+      source: "https://ja.wikipedia.org/wiki/鎌倉幕府"
+
+- id: pre1453_jp_nagano
+  name: 信濃（長野県）
+  until: 1452
+  select:
+    pieces: [JPN-Nagano]
+  timeline:
+    - from: 1180
+      owner: kiso_yoshinaka
+      certainty: uncertain
+      cause: 源義仲（木曾義仲）が信濃の木曾で挙兵する（9月）
+      source: "https://ja.wikipedia.org/wiki/源義仲"
+    - from: 1181
+      owner: kiso_yoshinaka
+      cause: 横田河原の戦いで越後の城長茂を破る（6月）
+      source: "https://ja.wikipedia.org/wiki/横田河原の戦い"
+    - from: 1184
+      owner: kamakura_yoritomo
+      cause: 源範頼・義経の軍が源義仲を討つ（粟津の戦い、1月）
+      source: "https://ja.wikipedia.org/wiki/粟津の戦い"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡と鎌倉幕府の成立
+      source: "https://ja.wikipedia.org/wiki/鎌倉幕府"
+
+- id: pre1453_jp_niigata
+  name: 越後（新潟県）
+  until: 1452
+  select:
+    pieces: [JPN-Niigata]
+  timeline:
+    - from: 1181
+      owner: kiso_yoshinaka
+      certainty: uncertain
+      cause: 源義仲が横田河原の戦いで越後の城長茂を破る（6月）
+      source: "https://ja.wikipedia.org/wiki/横田河原の戦い"
+    - from: 1183
+      owner: kiso_yoshinaka
+      source: "https://ja.wikipedia.org/wiki/源義仲"
+    - from: 1184
+      owner: kamakura_yoritomo
+      cause: 源義仲の滅亡（粟津の戦い）
+      source: "https://ja.wikipedia.org/wiki/粟津の戦い"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡と鎌倉幕府の成立
+      source: "https://ja.wikipedia.org/wiki/鎌倉幕府"
+
+- id: pre1453_jp_hokuriku
+  name: 北陸（越中・加賀・能登・越前）
+  until: 1452
+  select:
+    pieces: [JPN-Toyama, JPN-Ishikawa_Prefecture, JPN-Fukui_Prefecture]
+  timeline:
+    - from: 1183
+      owner: kiso_yoshinaka
+      cause: 源義仲が倶利伽羅峠の戦い（5月）で平維盛の大軍を破り、7月に京都に入る
+      note: 京都に入った義仲は後白河法皇と対立し、11月に法住寺殿を襲った
+      source: "https://ja.wikipedia.org/wiki/倶利伽羅峠の戦い"
+    - from: 1184
+      owner: japan
+      cause: 源義仲が源範頼・義経の軍に討たれる（粟津の戦い、1月）
+      source: "https://ja.wikipedia.org/wiki/粟津の戦い"
+
+- id: pre1453_jp_hyogo
+  name: 摂津の西部・播磨・但馬（兵庫県）
+  until: 1452
+  select:
+    pieces: [JPN-Hyogo_Prefecture]
+  timeline:
+    - from: 1183
+      owner: taira_clan
+      certainty: uncertain
+      cause: 都を落ちた平氏が西国で勢いを盛り返し、室山の戦い（11月）で源行家を破る
+      note: 平氏は1184年1月に福原（神戸）に戻り、一ノ谷に陣を構えた
+      source: "https://ja.wikipedia.org/wiki/室山の戦い"
+    - from: 1184
+      owner: japan
+      cause: 源義経が一ノ谷の戦い（2月）で平氏を破る
+      source: "https://ja.wikipedia.org/wiki/一ノ谷の戦い"
+
+- id: pre1453_jp_okayama_hiroshima
+  name: 山陽の中部（備前・備中・備後・安芸）
+  until: 1452
+  select:
+    pieces: [JPN-Okayama_Prefecture, JPN-Hiroshima]
+  timeline:
+    - from: 1183
+      owner: taira_clan
+      cause: 平氏が安徳天皇を連れて都を落ち（7月）、水島の戦い（閏10月）で源義仲の軍を破る
+      source: "https://ja.wikipedia.org/wiki/水島の戦い"
+    - from: 1184
+      owner: japan
+      certainty: uncertain
+      cause: 源範頼の軍が山陽道を西へ進み、藤戸の戦い（12月）で平氏を破る
+      note: 瀬戸内海はなお平氏の水軍がおさえた
+      source: "https://ja.wikipedia.org/wiki/藤戸の戦い"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡
+      source: "https://ja.wikipedia.org/wiki/壇ノ浦の戦い"
+
+- id: pre1453_jp_shikoku
+  name: 四国の北部（讃岐・阿波・伊予）
+  until: 1452
+  select:
+    pieces: [JPN-Kagawa_Prefecture, JPN-Tokushima_Prefecture, JPN-Ehime_Prefecture]
+  timeline:
+    - from: 1183
+      owner: taira_clan
+      cause: 都を落ちた平氏が讃岐の屋島に内裏を置く
+      source: "https://ja.wikipedia.org/wiki/屋島の戦い"
+    - from: 1185
+      owner: japan
+      cause: 源義経が屋島の戦い（2月）で平氏を破り、壇ノ浦の戦い（3月）で平氏が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/屋島の戦い"
+
+- id: pre1453_jp_kochi
+  name: 土佐（高知県）
+  until: 1452
+  select:
+    pieces: [JPN-Kochi_Prefecture]
+  timeline:
+    - from: 1183
+      owner: taira_clan
+      certainty: uncertain
+      cause: 平氏が四国をおさえる（土佐の源希義は1182年に平氏方に討たれた）
+      source: "https://ja.wikipedia.org/wiki/源希義"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡
+      source: "https://ja.wikipedia.org/wiki/壇ノ浦の戦い"
+
+- id: pre1453_jp_yamaguchi
+  name: 周防・長門（山口県）
+  until: 1452
+  select:
+    pieces: [JPN-Yamaguchi]
+  timeline:
+    - from: 1183
+      owner: taira_clan
+      certainty: uncertain
+      cause: 都を落ちた平氏が瀬戸内海の西をおさえる
+      source: "https://ja.wikipedia.org/wiki/平氏政権"
+    - from: 1184
+      owner: taira_clan
+      cause: 平知盛が長門の彦島に拠る
+      source: "https://ja.wikipedia.org/wiki/彦島"
+    - from: 1185
+      owner: japan
+      cause: 壇ノ浦の戦い（3月）で平氏が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/壇ノ浦の戦い"
+    - from: 1352
+      owner: southern_court
+      certainty: uncertain
+      cause: 周防の大内弘世が足利直冬方・南朝方として周防・長門を従える
+      note: 年は要確認
+      source: "https://ja.wikipedia.org/wiki/大内弘世"
+    - from: 1363
+      owner: japan
+      cause: 大内弘世が幕府に降り、周防・長門の守護となる
+      source: "https://ja.wikipedia.org/wiki/大内弘世"
+
+- id: pre1453_jp_sanin
+  name: 山陰（因幡・伯耆・出雲・石見）
+  until: 1452
+  select:
+    pieces: [JPN-Tottori_Prefecture, JPN-Shimane]
+  timeline:
+    - from: 1352
+      owner: southern_court
+      certainty: uncertain
+      cause: 伯耆の山名時氏が足利直冬を奉じて南朝方となる（1353・55年に京都を一時占める）
+      note: 年は要確認
+      source: "https://ja.wikipedia.org/wiki/山名時氏"
+    - from: 1363
+      owner: japan
+      cause: 山名時氏が幕府に降る
+      source: "https://ja.wikipedia.org/wiki/山名時氏"
+
+- id: pre1453_jp_fukuoka
+  name: 筑前・筑後・豊前（福岡県）
+  until: 1452
+  select:
+    pieces: [JPN-Fukuoka_Prefecture]
+  timeline:
+    - from: 1184
+      owner: taira_clan
+      certainty: uncertain
+      cause: 平氏方の原田種直・山鹿秀遠らが筑前をおさえる
+      note: 平氏は1183年秋に九州の緒方惟栄らに大宰府を追われたが、北九州の平氏方の武士は1185年まで抵抗した
+      source: "https://ja.wikipedia.org/wiki/原田種直"
+    - from: 1185
+      owner: japan
+      cause: 平氏の滅亡
+      source: "https://ja.wikipedia.org/wiki/壇ノ浦の戦い"
+    - from: 1361
+      owner: southern_court
+      cause: 懐良親王の征西府が、筑後川の戦い（1359）の勝利の後、大宰府を占める（8月）
+      source: "https://ja.wikipedia.org/wiki/懐良親王"
+    - from: 1372
+      owner: japan
+      cause: 九州探題今川了俊が大宰府を奪い返す（8月）
+      source: "https://ja.wikipedia.org/wiki/今川貞世"
+
+- id: pre1453_jp_saga_nagasaki
+  name: 肥前（佐賀・長崎県）
+  until: 1452
+  select:
+    pieces: [JPN-Saga_Prefecture, JPN-Nagasaki_Prefecture]
+  timeline:
+    - from: 1361
+      owner: southern_court
+      cause: 懐良親王の征西府が大宰府を占め、九州の大部分が南朝に従う
+      source: "https://ja.wikipedia.org/wiki/懐良親王"
+    - from: 1372
+      owner: japan
+      cause: 九州探題今川了俊が大宰府を奪い返す
+      source: "https://ja.wikipedia.org/wiki/今川貞世"
+
+- id: pre1453_jp_kumamoto
+  name: 肥後（熊本県）
+  until: 1452
+  select:
+    pieces: [JPN-Kumamoto]
+  timeline:
+    - from: 1348
+      owner: southern_court
+      certainty: uncertain
+      cause: 懐良親王が肥後の菊池氏に迎えられ、隈府（菊池）に入る（年は1347年とも）
+      source: "https://ja.wikipedia.org/wiki/懐良親王"
+    - from: 1361
+      owner: southern_court
+      cause: 征西府が大宰府を占め、九州の大部分が南朝に従う
+      source: "https://ja.wikipedia.org/wiki/懐良親王"
+    - from: 1372
+      owner: southern_court
+      certainty: uncertain
+      cause: 今川了俊に大宰府を奪われ、征西府は菊池に退く
+      source: "https://ja.wikipedia.org/wiki/今川貞世"
+    - from: 1391
+      owner: japan
+      cause: 今川了俊が菊池氏を降し、肥後八代の征西将軍良成親王の拠点も落ちる（年は要確認）
+      source: "https://ja.wikipedia.org/wiki/今川貞世"
+
+- id: pre1453_jp_nara
+  name: 大和（奈良県。吉野・賀名生）
+  until: 1452
+  select:
+    pieces: [JPN-Nara_Prefecture]
+  timeline:
+    - from: 1336
+      owner: southern_court
+      certainty: uncertain
+      cause: 後醍醐天皇が京都を脱け出し、吉野に朝廷を開く（12月。南北朝の分裂）
+      note: 奈良盆地は興福寺の勢力が強く、北朝にも従った。南朝の本拠は南部の吉野・賀名生（斜線）
+      source: "https://ja.wikipedia.org/wiki/南朝_(日本)"
+    - from: 1392
+      owner: japan
+      cause: 南朝の後亀山天皇が京都に戻り、南北朝が合一する（閏10月）
+      source: "https://ja.wikipedia.org/wiki/明徳の和約"

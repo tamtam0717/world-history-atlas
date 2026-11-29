@@ -1,11 +1,18 @@
-# G3 日本・朝鮮（JPN KOR PRK、サハリン・千島）の政体（1648–2025）
-# 他の担当が参照する ID：japan・joseon・north_korea・south_korea・ryukyu
+# G3・Z3・M8 日本・朝鮮（JPN KOR PRK、サハリン・千島）の政体（1000–2025）
+# 他の担当が参照する ID：japan・joseon・north_korea・south_korea・ryukyu・goryeo（高麗）・dongxia（東夏）
 
 - id: japan
   name: 日本
   home_iso: [JPN]   # 本国（内地）。台湾・朝鮮・樺太・占領地は含めない
   names:
-    - {to: 1466, name: 日本（室町幕府）, short: 日本, kind: 武家政権（足利将軍家の室町幕府と守護大名）}
+    - {to: 1085, name: 日本（平安時代・摂関政治）, short: 日本, kind: 天皇と朝廷の国家（藤原氏が摂政・関白として実権を握る）}
+    - {from: 1086, to: 1166, name: 日本（院政）, short: 日本, kind: 上皇（院）が実権を握る朝廷}
+    - {from: 1167, to: 1182, name: 日本（平氏政権）, short: 日本, kind: 平清盛の一門が朝廷の実権を握る}
+    - {from: 1183, to: 1184, name: 日本（朝廷・後白河法皇）, short: 日本, kind: 朝廷（源氏と平氏が争う治承・寿永の内乱）}
+    - {from: 1185, to: 1332, name: 日本（鎌倉幕府）, short: 日本, kind: 武家政権（鎌倉幕府）と朝廷。1203年からは執権北条氏が実権を握る}
+    - {from: 1333, to: 1335, name: 日本（建武の新政）, short: 日本, kind: 後醍醐天皇の親政}
+    - {from: 1336, to: 1391, name: 日本（北朝・室町幕府）, short: 日本, kind: 武家政権（足利氏の室町幕府）と北朝。吉野の南朝と争う}
+    - {from: 1392, to: 1466, name: 日本（室町幕府）, short: 日本, kind: 武家政権（足利将軍家の室町幕府と守護大名）}
     - {from: 1467, to: 1572, name: 日本（戦国時代）, short: 日本, kind: 室町幕府の権威が失われ、戦国大名が各地を治める}
     - {from: 1573, to: 1599, name: 日本（織豊政権）, short: 日本, kind: 武家政権（織田信長・豊臣秀吉。1590年に全国統一）}
     - {from: 1600, to: 1602, name: 日本（徳川家康の政権）, short: 日本, kind: 武家政権（関ヶ原の戦いの後、徳川家康が実権を握る。将軍就任は1603年）}
@@ -17,6 +24,86 @@
   color: "#d97a9a"
   kind: 国
   rulers:
+    # ---- 1000–1452：実権を握った人（摂関・院・平清盛・鎌倉殿・執権・将軍）を先に、天皇を後に並べる（カードの先頭に実権者が出る） ----
+    - {name: 藤原道長, title: 内覧・左大臣（1016–17年は摂政）, from: 1000, to: 1017, note: 4人の娘を天皇の后とし、天皇の外祖父として権力を握った（摂関政治の全盛）。内覧には995年から。1017年に摂政を子の頼通に譲った後も1027年の死まで実権を持った, source: "https://ja.wikipedia.org/wiki/藤原道長"}
+    - {name: 藤原頼通, title: 摂政・関白, from: 1017, to: 1067, note: 道長の子。約50年にわたって摂政・関白をつとめ、宇治に平等院鳳凰堂を建てた（1053）, source: "https://ja.wikipedia.org/wiki/藤原頼通"}
+    - {name: 後三条天皇, title: 天皇（親政）, from: 1068, to: 1072, note: 藤原氏を外戚としない天皇として親政を行い、記録荘園券契所を置いて荘園を整理した（延久の荘園整理令、1069）, source: "https://ja.wikipedia.org/wiki/後三条天皇"}
+    - {name: 白河天皇（白河上皇）, title: 天皇（1073–86）、上皇として院政（1086–1129）, from: 1073, to: 1129, note: 1086年に堀河天皇に位を譲り、上皇（院）として政治を行った（院政の始まり）。「賀茂川の水、双六の賽、山法師、是ぞ我が心にかなわぬもの」, source: "https://ja.wikipedia.org/wiki/白河天皇"}
+    - {name: 藤原教通, title: 関白, from: 1068, to: 1075, note: 頼通の弟。実権は後三条天皇・白河天皇にあった, source: "https://ja.wikipedia.org/wiki/藤原教通"}
+    - {name: 藤原師実, title: 関白・摂政, from: 1075, to: 1094, note: 頼通の子。白河天皇・上皇のもとで摂関をつとめた, source: "https://ja.wikipedia.org/wiki/藤原師実"}
+    - {name: 鳥羽天皇（鳥羽上皇）, title: 天皇（1107–23）、上皇として院政（1129–56）, from: 1107, to: 1156, note: 白河上皇の死後に院政を行った。死の直後に保元の乱が起こった, source: "https://ja.wikipedia.org/wiki/鳥羽天皇"}
+    - {name: 平清盛, title: 平氏の棟梁（1167年に太政大臣）, from: 1167, to: 1181, note: 保元・平治の乱で勝ち、武士で初めて太政大臣となった。娘の徳子を高倉天皇の后とし、日宋貿易（大輪田泊）で富を得た。1179年に後白河法皇を幽閉して政治の実権を握った（治承三年の政変）。1180年に福原へ都を移したが半年で戻し、1181年に病死した, source: "https://ja.wikipedia.org/wiki/平清盛"}
+    - {name: 後白河天皇（後白河法皇）, title: 天皇（1155–58）、上皇・法皇として院政（1158–92）, from: 1155, to: 1192, note: 1179–81年は平清盛に幽閉されて院政を止められた。源平の争いのなかで源義仲・源義経・源頼朝を互いに争わせた, source: "https://ja.wikipedia.org/wiki/後白河天皇"}
+    - {name: 源頼朝, title: 鎌倉殿（1192年から征夷大将軍）, from: 1185, to: 1199, note: 1180年に伊豆で挙兵し、鎌倉を本拠に東国を固めた（1180–84年は別の政体「源頼朝の政権」で描く）。1185年に平氏を滅ぼし、守護・地頭を置く権利を朝廷に認めさせた。1189年に奥州藤原氏を滅ぼした, source: "https://ja.wikipedia.org/wiki/源頼朝"}
+    - {name: 源頼家, title: 鎌倉殿（1202年から2代将軍）, from: 1199, to: 1203, note: 独裁を抑えるため、有力御家人13人の合議制がとられた。1203年に北条時政に伊豆の修禅寺に幽閉され、翌年殺された, source: "https://ja.wikipedia.org/wiki/源頼家"}
+    - {name: 北条時政, title: 鎌倉幕府初代執権, from: 1203, to: 1205, note: 頼朝の妻政子の父。頼家を退けて実朝を立て、政所の長官（執権）となった, source: "https://ja.wikipedia.org/wiki/北条時政"}
+    - {name: 北条義時, title: 鎌倉幕府2代執権, from: 1205, to: 1224, note: 1213年に和田義盛を滅ぼして侍所の長官も兼ねた。1219年の実朝の暗殺の後は、姉の北条政子（尼将軍）とともに幕府を率い、1221年の承久の乱で後鳥羽上皇を破った, source: "https://ja.wikipedia.org/wiki/北条義時"}
+    - {name: 北条泰時, title: 鎌倉幕府3代執権, from: 1224, to: 1242, note: 連署・評定衆を置いて合議の政治を整え、1232年に御成敗式目（貞永式目）を定めた, source: "https://ja.wikipedia.org/wiki/北条泰時"}
+    - {name: 北条経時, title: 鎌倉幕府4代執権, from: 1242, to: 1246, source: "https://ja.wikipedia.org/wiki/北条経時"}
+    - {name: 北条時頼, title: 鎌倉幕府5代執権, from: 1246, to: 1256, note: 宝治合戦（1247）で三浦氏を滅ぼし、引付衆を置いた。執権を退いた後も得宗（北条氏の本家の当主）として1263年まで実権を持った, source: "https://ja.wikipedia.org/wiki/北条時頼"}
+    - {name: 北条長時, title: 鎌倉幕府6代執権, from: 1256, to: 1264, note: 実権は得宗の時頼にあった, source: "https://ja.wikipedia.org/wiki/北条長時"}
+    - {name: 北条政村, title: 鎌倉幕府7代執権, from: 1264, to: 1268, source: "https://ja.wikipedia.org/wiki/北条政村"}
+    - {name: 北条時宗, title: 鎌倉幕府8代執権, from: 1268, to: 1284, note: フビライの国書を退け、文永の役（1274）・弘安の役（1281）で元軍を退けた, source: "https://ja.wikipedia.org/wiki/北条時宗"}
+    - {name: 北条貞時, title: 鎌倉幕府9代執権, from: 1284, to: 1301, note: 霜月騒動（1285）で安達泰盛を滅ぼし、得宗専制を強めた。永仁の徳政令（1297）。執権を退いた後も得宗として1311年まで実権を持った, source: "https://ja.wikipedia.org/wiki/北条貞時"}
+    - {name: 北条師時, title: 鎌倉幕府10代執権, from: 1301, to: 1311, source: "https://ja.wikipedia.org/wiki/北条師時"}
+    - {name: 北条宗宣, title: 鎌倉幕府11代執権, from: 1311, to: 1312, source: "https://ja.wikipedia.org/wiki/北条宗宣"}
+    - {name: 北条熙時, title: 鎌倉幕府12代執権, from: 1312, to: 1315, source: "https://ja.wikipedia.org/wiki/北条熙時"}
+    - {name: 北条基時, title: 鎌倉幕府13代執権, from: 1315, to: 1316, source: "https://ja.wikipedia.org/wiki/北条基時"}
+    - {name: 北条高時, title: 鎌倉幕府14代執権, from: 1316, to: 1326, note: 内管領長崎氏が政治を握った。執権を退いた後も得宗として、1333年に鎌倉の東勝寺で一族とともに自害するまで北条氏を率いた, source: "https://ja.wikipedia.org/wiki/北条高時"}
+    - {name: 北条貞顕, title: 鎌倉幕府15代執権, from: 1326, to: 1326, note: 在職10日で辞した, source: "https://ja.wikipedia.org/wiki/金沢貞顕"}
+    - {name: 北条守時, title: 鎌倉幕府16代（最後の）執権, from: 1326, to: 1333, note: 1333年、新田義貞の鎌倉攻めで戦死, source: "https://ja.wikipedia.org/wiki/北条守時"}
+    - {name: 後鳥羽天皇（後鳥羽上皇）, title: 天皇（1183–98）、上皇として院政（1198–1221）, from: 1183, to: 1221, note: 1183年に平氏が安徳天皇を連れて西へ逃れた後、三種の神器のないまま即位した。上皇として幕府と対立し、1221年に北条義時の追討を命じたが敗れ、隠岐に流された（承久の乱）, source: "https://ja.wikipedia.org/wiki/後鳥羽天皇"}
+    - {name: 源実朝, title: 鎌倉幕府3代将軍, from: 1203, to: 1219, note: 実権は執権北条氏にあった。歌人として『金槐和歌集』を残した。1219年に甥の公暁に鶴岡八幡宮で暗殺され、源氏の将軍は3代で絶えた, source: "https://ja.wikipedia.org/wiki/源実朝"}
+    - {name: 九条頼経, title: 鎌倉幕府4代将軍（摂家将軍）, from: 1226, to: 1244, note: 1219年に2歳で鎌倉に迎えられ、1226年に将軍となった。1219–25年は北条政子が「尼将軍」として幕府を率いた, source: "https://ja.wikipedia.org/wiki/藤原頼経"}
+    - {name: 九条頼嗣, title: 鎌倉幕府5代将軍（摂家将軍）, from: 1244, to: 1252, source: "https://ja.wikipedia.org/wiki/藤原頼嗣"}
+    - {name: 宗尊親王, title: 鎌倉幕府6代将軍（皇族将軍）, from: 1252, to: 1266, note: 後嵯峨天皇の皇子。最初の皇族将軍, source: "https://ja.wikipedia.org/wiki/宗尊親王"}
+    - {name: 惟康親王, title: 鎌倉幕府7代将軍, from: 1266, to: 1289, source: "https://ja.wikipedia.org/wiki/惟康親王"}
+    - {name: 久明親王, title: 鎌倉幕府8代将軍, from: 1289, to: 1308, source: "https://ja.wikipedia.org/wiki/久明親王"}
+    - {name: 守邦親王, title: 鎌倉幕府9代（最後の）将軍, from: 1308, to: 1333, source: "https://ja.wikipedia.org/wiki/守邦親王"}
+    - {name: 後醍醐天皇, title: 天皇（建武の新政）, from: 1333, to: 1336, note: 鎌倉幕府を倒して天皇中心の政治を始めたが（建武の新政）、恩賞の不公平などで武士の不満を招き、1336年に足利尊氏に京都を追われて吉野に移った（1336年からは南朝の天皇として描く）, source: "https://ja.wikipedia.org/wiki/後醍醐天皇"}
+    - {name: 足利尊氏, title: 室町幕府初代将軍（将軍就任は1338年）, from: 1336, to: 1358, note: 1336年に京都をおさえて光明天皇を立て（北朝）、建武式目を定めた。1350–52年には弟の直義と争った（観応の擾乱）, source: "https://ja.wikipedia.org/wiki/足利尊氏"}
+    - {name: 足利義詮, title: 室町幕府2代将軍, from: 1358, to: 1367, source: "https://ja.wikipedia.org/wiki/足利義詮"}
+    - {name: 足利義満, title: 室町幕府3代将軍（1368–94）、のち太政大臣・北山殿, from: 1368, to: 1408, note: 京都の室町に花の御所を建て、1392年に南北朝を合一した。将軍を義持に譲った後も実権を持ち、北山に金閣を建てた（北山文化）。明から「日本国王」に封じられ、勘合貿易を始めた（1404）, source: "https://ja.wikipedia.org/wiki/足利義満"}
+    - {name: 足利義持, title: 室町幕府4代将軍（1394–1423）、のち室町殿, from: 1394, to: 1428, note: 実権を握ったのは義満の死（1408）の後。明への臣従を嫌って勘合貿易を中断した（1411）。将軍を義量に譲った後も、義量の死（1425）後の将軍の空位の間も幕府を率いた, source: "https://ja.wikipedia.org/wiki/足利義持"}
+    - {name: 足利義量, title: 室町幕府5代将軍, from: 1423, to: 1425, note: 実権は父の義持にあった。19歳で死去, source: "https://ja.wikipedia.org/wiki/足利義量"}
+    - {name: 足利義教, title: 室町幕府6代将軍, from: 1429, to: 1441, note: くじ引きで将軍に選ばれた。勘合貿易を再開し（1432）、永享の乱（1438–39）で鎌倉公方足利持氏を滅ぼすなど専制的な政治を行ったが、1441年に赤松満祐に殺された（嘉吉の乱）, source: "https://ja.wikipedia.org/wiki/足利義教"}
+    - {name: 足利義勝, title: 室町幕府7代将軍, from: 1442, to: 1443, note: 9歳で将軍となり、翌年死去。その後、弟の義政が将軍となる1449年まで、管領（畠山持国・細川勝元）が政治をとった, source: "https://ja.wikipedia.org/wiki/足利義勝"}
+    # 天皇（1000–1452。後三条・白河・鳥羽・後白河・後鳥羽・後醍醐は上の実権者の項目に含めた。1336–92年は北朝の天皇。南朝の天皇は southern_court）
+    - {name: 一条天皇, title: 天皇, from: 986, to: 1011, note: 后の定子（藤原道隆の娘）に清少納言、彰子（道長の娘）に紫式部が仕えた, source: "https://ja.wikipedia.org/wiki/一条天皇"}
+    - {name: 三条天皇, title: 天皇, from: 1011, to: 1016, source: "https://ja.wikipedia.org/wiki/三条天皇"}
+    - {name: 後一条天皇, title: 天皇, from: 1016, to: 1036, note: 道長の孫。即位のとき9歳で、道長が摂政となった, source: "https://ja.wikipedia.org/wiki/後一条天皇"}
+    - {name: 後朱雀天皇, title: 天皇, from: 1036, to: 1045, source: "https://ja.wikipedia.org/wiki/後朱雀天皇"}
+    - {name: 後冷泉天皇, title: 天皇, from: 1045, to: 1068, source: "https://ja.wikipedia.org/wiki/後冷泉天皇"}
+    - {name: 堀河天皇, title: 天皇, from: 1087, to: 1107, note: 父の白河上皇が院政を行った, source: "https://ja.wikipedia.org/wiki/堀河天皇"}
+    - {name: 崇徳天皇, title: 天皇, from: 1123, to: 1142, note: 1156年の保元の乱で後白河天皇に敗れ、讃岐に流された, source: "https://ja.wikipedia.org/wiki/崇徳天皇"}
+    - {name: 近衛天皇, title: 天皇, from: 1142, to: 1155, source: "https://ja.wikipedia.org/wiki/近衛天皇"}
+    - {name: 二条天皇, title: 天皇, from: 1158, to: 1165, source: "https://ja.wikipedia.org/wiki/二条天皇"}
+    - {name: 六条天皇, title: 天皇, from: 1165, to: 1168, source: "https://ja.wikipedia.org/wiki/六条天皇"}
+    - {name: 高倉天皇, title: 天皇, from: 1168, to: 1180, note: 后は平清盛の娘の徳子（建礼門院）, source: "https://ja.wikipedia.org/wiki/高倉天皇"}
+    - {name: 安徳天皇, title: 天皇, from: 1180, to: 1182, note: 平清盛の孫。1183年に平氏とともに都を離れた（1183–85年は平氏の側に書く）, source: "https://ja.wikipedia.org/wiki/安徳天皇"}
+    - {name: 土御門天皇, title: 天皇, from: 1198, to: 1210, source: "https://ja.wikipedia.org/wiki/土御門天皇"}
+    - {name: 順徳天皇, title: 天皇, from: 1210, to: 1221, note: 承久の乱の後、佐渡に流された, source: "https://ja.wikipedia.org/wiki/順徳天皇"}
+    - {name: 仲恭天皇, title: 天皇, from: 1221, to: 1221, note: 承久の乱の後、在位約80日で廃された, source: "https://ja.wikipedia.org/wiki/仲恭天皇"}
+    - {name: 後堀河天皇, title: 天皇, from: 1221, to: 1232, source: "https://ja.wikipedia.org/wiki/後堀河天皇"}
+    - {name: 四条天皇, title: 天皇, from: 1232, to: 1242, source: "https://ja.wikipedia.org/wiki/四条天皇"}
+    - {name: 後嵯峨天皇, title: 天皇（1242–46）、のち上皇として院政, from: 1242, to: 1246, note: 退位後の院政（1246–72）の後、皇統は後深草天皇の持明院統と亀山天皇の大覚寺統に分かれて争った（両統迭立）, source: "https://ja.wikipedia.org/wiki/後嵯峨天皇"}
+    - {name: 後深草天皇, title: 天皇, from: 1246, to: 1260, note: 持明院統（のちの北朝）の祖, source: "https://ja.wikipedia.org/wiki/後深草天皇"}
+    - {name: 亀山天皇, title: 天皇, from: 1260, to: 1274, note: 大覚寺統（のちの南朝）の祖, source: "https://ja.wikipedia.org/wiki/亀山天皇"}
+    - {name: 後宇多天皇, title: 天皇, from: 1274, to: 1287, source: "https://ja.wikipedia.org/wiki/後宇多天皇"}
+    - {name: 伏見天皇, title: 天皇, from: 1287, to: 1298, source: "https://ja.wikipedia.org/wiki/伏見天皇"}
+    - {name: 後伏見天皇, title: 天皇, from: 1298, to: 1301, source: "https://ja.wikipedia.org/wiki/後伏見天皇"}
+    - {name: 後二条天皇, title: 天皇, from: 1301, to: 1308, source: "https://ja.wikipedia.org/wiki/後二条天皇"}
+    - {name: 花園天皇, title: 天皇, from: 1308, to: 1318, source: "https://ja.wikipedia.org/wiki/花園天皇"}
+    - {name: 後醍醐天皇, title: 天皇, from: 1318, to: 1332, note: 1324年の正中の変、1331年の元弘の変で倒幕を企て、1332年に隠岐に流された。幕府は1331年に光厳天皇を立てた, source: "https://ja.wikipedia.org/wiki/後醍醐天皇"}
+    - {name: 光厳天皇, title: 天皇（北朝）, from: 1331, to: 1333, note: 幕府が立てた天皇。1333年に後醍醐天皇が京都に戻ると廃された。1336年からは院政を行った, source: "https://ja.wikipedia.org/wiki/光厳天皇"}
+    - {name: 光明天皇, title: 天皇（北朝）, from: 1336, to: 1348, note: 足利尊氏が立てた, source: "https://ja.wikipedia.org/wiki/光明天皇"}
+    - {name: 崇光天皇, title: 天皇（北朝）, from: 1348, to: 1351, source: "https://ja.wikipedia.org/wiki/崇光天皇"}
+    - {name: 後光厳天皇, title: 天皇（北朝）, from: 1352, to: 1371, source: "https://ja.wikipedia.org/wiki/後光厳天皇"}
+    - {name: 後円融天皇, title: 天皇（北朝）, from: 1371, to: 1382, source: "https://ja.wikipedia.org/wiki/後円融天皇"}
+    - {name: 後小松天皇, title: 天皇（1392年までは北朝）, from: 1382, to: 1412, note: 1392年に南朝の後亀山天皇から神器を受け、南北朝が合一した, source: "https://ja.wikipedia.org/wiki/後小松天皇"}
+    - {name: 称光天皇, title: 天皇, from: 1412, to: 1428, source: "https://ja.wikipedia.org/wiki/称光天皇"}
+    - {name: 後花園天皇, title: 天皇, from: 1428, to: 1464, source: "https://ja.wikipedia.org/wiki/後花園天皇"}
+    # ---- 1449–：将軍 ----
     - {name: 足利義政, title: 室町幕府8代将軍, from: 1449, to: 1473, note: 将軍の後継ぎ争いが応仁の乱の一因となった。退いた後に東山に銀閣（慈照寺）を建てた（東山文化）, source: "https://ja.wikipedia.org/wiki/足利義政"}
     - {name: 足利義尚, title: 室町幕府9代将軍, from: 1473, to: 1489, note: 近江の六角氏を攻める陣中で死去, source: "https://ja.wikipedia.org/wiki/足利義尚"}
     - {name: 足利義材（義稙）, title: 室町幕府10代将軍, from: 1490, to: 1493, note: 1493年の明応の政変で細川政元に廃された。1508–21年に再び将軍, source: "https://ja.wikipedia.org/wiki/足利義稙"}
@@ -50,6 +137,27 @@
     - {name: 明仁（平成の天皇。現在の上皇）, title: 天皇, from: 1989, to: 2019, note: 2019年に退位, source: "https://ja.wikipedia.org/wiki/明仁"}
     - {name: 徳仁, title: 天皇, from: 2019, to: 2025, source: "https://ja.wikipedia.org/wiki/徳仁"}
   periods:
+    - from: 1000
+      to: 1085
+      text: 平安時代の中ごろ。藤原道長・頼通の父子が娘を天皇の后とし、摂政・関白として朝廷の実権を握った（摂関政治）。地方の政治は国司（受領）に任され、各地に荘園が広がり、武士が力をつけた。かな文字による国風文化が栄え（『源氏物語』『枕草子』）、浄土教が広まった。
+    - from: 1086
+      to: 1179
+      text: 白河上皇が院政を始め（1086）、上皇（院）が政治の実権を握った。院や大寺社の争いに武士が使われ、保元の乱（1156）・平治の乱（1159）を経て平清盛が台頭し、武士として初めて太政大臣となった（1167）。清盛は日宋貿易を進めた。東北では奥州藤原氏が平泉を中心に栄えた。
+    - from: 1180
+      to: 1189
+      text: 平氏の独裁に反発して源頼朝・源義仲らが挙兵し、源平の争乱（治承・寿永の内乱）が全国に広がった。1185年に壇ノ浦の戦いで平氏は滅び、頼朝は守護・地頭を置く権利を得て、1189年に奥州藤原氏も滅ぼした。
+    - from: 1190
+      to: 1273
+      text: 鎌倉幕府は御家人との御恩と奉公の関係で成り立った。源氏の将軍が3代で絶えると、執権北条氏が実権を握った（執権政治）。1221年の承久の乱で後鳥羽上皇を破って朝廷に対する優位を確立し、1232年に御成敗式目を定めた。法然・親鸞・日蓮・道元らの鎌倉新仏教が生まれた。
+    - from: 1274
+      to: 1332
+      text: 元（フビライ）の2度の襲来（元寇、1274・1281）を、御家人の奮戦と暴風雨で退けた。しかし恩賞が十分でなく、分割相続で御家人が困窮し、永仁の徳政令（1297）も効果がなかった。北条氏の得宗による専制に不満が強まり、悪党が各地で活動した。
+    - from: 1333
+      to: 1391
+      text: 後醍醐天皇が足利尊氏・新田義貞らの力で鎌倉幕府を倒し、建武の新政を始めたが（1333）、尊氏が背いて京都に北朝を立て、後醍醐天皇は吉野に移った（南朝）。約60年にわたり南北朝が争い、守護が国ごとの支配を強めて守護大名となった。
+    - from: 1392
+      to: 1452
+      text: 3代将軍足利義満が南北朝を合一し（1392）、室町幕府の全盛を築いた。義満は明から「日本国王」に封じられて勘合貿易を始めた（1404）。15世紀には惣村が自治を強め、正長の土一揆（1428）などの一揆が起こった。6代将軍義教は専制を強めたが、嘉吉の乱（1441）で殺され、幕府の力は衰えた。
     - from: 1453
       to: 1466
       text: 室町幕府（足利将軍家）のもとで守護大名が各国を治めたが、将軍の力は弱まり、守護大名の家督争いや土一揆が相次いだ。明とは勘合貿易を行った。
@@ -93,6 +201,10 @@
       to: 2025
       text: バブル経済の崩壊後、長い経済の停滞と少子高齢化に直面した。
   note: >-
+    1000–1452年は、実権を握った人（摂政・関白、院政の上皇、平清盛、鎌倉殿、執権、将軍）を先に、天皇を後に並べた。
+    源平の争乱（1180–84）では源頼朝・源義仲・都落ちした平氏を別の政体で描き、1185年から日本（鎌倉幕府）にまとめる。奥州藤原氏（1087–1189）も別の政体（日本の帯）。
+    南北朝時代（1336–92）は、日本を北朝・室町幕府とし、南朝を別の政体（southern_court）で本拠と九州などに描く。
+    足利義満・義教が明から「日本国王」に封じられたこと（1402–、1432–）は、国内では将軍の外交上の称号にすぎなかったので、明の宗主権の帯はつけない。
     室町時代の元首は将軍とした。1573–1600年は将軍がいないので、実権を握った織田信長・豊臣秀吉（天下人）を書いた。
     1467–1589年（戦国時代）は国をひとつの「日本」として斜線（uncertain）で描き、大名の領国は分けない。
     江戸時代の地図上の元首は将軍とした（天皇と朝廷は京都にあり、将軍を任命する形式をとった）。
@@ -117,10 +229,25 @@
 
 - id: ryukyu
   name: 琉球王国
+  names:
+    - {to: 1428, name: 琉球の三山（中山・北山・南山）, short: 琉球（三山）, kind: 3つの小王国（按司の連合）が並び立つ}
   short: 琉球
   color: "#4fb3a9"
   kind: 王国
   rulers:
+    # ---- 1000–1452（三山時代の中山王を先に。北山・南山の王は明の記録による） ----
+    - {name: 察度, title: 中山王, from: 1350, to: 1395, note: 1372年に明の洪武帝の招きに応じて朝貢し、琉球で最初に明と冊封関係を結んだ。それ以前の舜天・英祖などの王統は伝承, source: "https://ja.wikipedia.org/wiki/察度"}
+    - {name: 武寧, title: 中山王, from: 1396, to: 1405, note: 1404年に明の冊封使が来た。1406年に尚思紹・尚巴志父子に滅ぼされた, source: "https://ja.wikipedia.org/wiki/武寧"}
+    - {name: 尚思紹, title: 中山王（第一尚氏）, from: 1406, to: 1421, note: 子の尚巴志が武寧を倒して父を王に立てた, source: "https://ja.wikipedia.org/wiki/尚思紹王"}
+    - {name: 尚巴志, title: 中山王（1429年から琉球国王、第一尚氏）, from: 1422, to: 1439, note: 1416年に北山を、1429年に南山を滅ぼして三山を統一し、首里を都とした, source: "https://ja.wikipedia.org/wiki/尚巴志王"}
+    - {name: 尚忠, title: 琉球国王（第一尚氏）, from: 1440, to: 1444, source: "https://ja.wikipedia.org/wiki/尚忠王"}
+    - {name: 尚思達, title: 琉球国王（第一尚氏）, from: 1445, to: 1449, source: "https://ja.wikipedia.org/wiki/尚思達王"}
+    - {name: 承察度, title: 南山王, from: 1380, to: 1396, note: 1380年に明に朝貢した。在位の年は明への朝貢の記録によるもので、要確認, source: "https://ja.wikipedia.org/wiki/南山王"}
+    - {name: 汪応祖, title: 南山王, from: 1403, to: 1413, note: 在位の年は要確認, source: "https://ja.wikipedia.org/wiki/汪応祖"}
+    - {name: 他魯毎, title: 南山王（最後の王）, from: 1415, to: 1429, note: 1429年に尚巴志に滅ぼされた。在位の年は要確認, source: "https://ja.wikipedia.org/wiki/他魯毎"}
+    - {name: 怕尼芝, title: 北山王, from: 1383, to: 1395, note: 1383年に明に朝貢した。在位の年は要確認, source: "https://ja.wikipedia.org/wiki/怕尼芝"}
+    - {name: 攀安知, title: 北山王（最後の王）, from: 1401, to: 1416, note: 1416年に尚巴志に今帰仁城を落とされて滅んだ。在位の年は要確認, source: "https://ja.wikipedia.org/wiki/攀安知"}
+    # ---- 1450– ----
     - {name: 尚金福王, title: 琉球国王（第一尚氏）, from: 1450, to: 1453, note: 死後に王位をめぐる志魯・布里の乱が起こり、首里城が焼けた, source: "https://ja.wikipedia.org/wiki/尚金福王"}
     - {name: 尚泰久王, title: 琉球国王（第一尚氏）, from: 1454, to: 1460, note: 1458年に護佐丸・阿麻和利の乱。首里城正殿に「万国津梁の鐘」を掛けた, source: "https://ja.wikipedia.org/wiki/尚泰久王"}
     - {name: 尚徳王, title: 琉球国王（第一尚氏）, from: 1461, to: 1469, note: 1466年に喜界島を征服。死後のクーデターで第一尚氏は滅んだ, source: "https://ja.wikipedia.org/wiki/尚徳王"}
@@ -144,6 +271,12 @@
     - {name: 尚育王, title: 琉球国王, from: 1835, to: 1847, source: "https://ja.wikipedia.org/wiki/尚育王"}
     - {name: 尚泰王, title: 琉球国王（1872年から琉球藩王）, from: 1848, to: 1879, note: 1879年の琉球処分で東京に移された, source: "https://ja.wikipedia.org/wiki/尚泰王"}
   periods:
+    - from: 1322
+      to: 1428
+      text: 沖縄島では12世紀ごろから按司（地方の豪族）がグスク（城）を築いて争い、14世紀には北山（今帰仁）・中山（浦添、のち首里）・南山（島尻大里）の3つの小王国にまとまった（三山時代）。1372年の中山王察度を最初に、三山はそれぞれ明に朝貢した。
+    - from: 1429
+      to: 1452
+      text: 中山王尚巴志が北山（1416）・南山（1429）を滅ぼして三山を統一し、首里を都とする琉球王国（第一尚氏）をつくった。明の冊封を受け、明の海禁のもとで日本・朝鮮・中国・東南アジアを結ぶ中継貿易で栄えた。
     - from: 1453
       to: 1469
       text: 1429年に尚巴志が三山（北山・中山・南山）を統一してできた琉球王国（第一尚氏）。明の冊封を受けて朝貢し、日本・朝鮮・中国・東南アジアを結ぶ中継貿易で栄えた。
@@ -176,6 +309,11 @@
   color: "#b3d3a2"
   kind: 王国
   rulers:
+    - {name: 太祖（李成桂）, title: 朝鮮国王, from: 1392, to: 1398, note: 高麗の武将として倭寇・紅巾軍を破って名を上げ、威化島回軍（1388）で実権を握り、1392年に即位した。国号を朝鮮と定め（1393）、漢城（漢陽）に都を移した（1394）, source: "https://ja.wikipedia.org/wiki/李成桂"}
+    - {name: 定宗, title: 朝鮮国王, from: 1398, to: 1400, note: 王子たちの争い（王子の乱）の中で即位し、弟の芳遠（太宗）に譲った, source: "https://ja.wikipedia.org/wiki/定宗_(朝鮮王)"}
+    - {name: 太宗, title: 朝鮮国王, from: 1400, to: 1418, note: 私兵を廃して王権を強め、1403年に銅活字をつくらせた（鋳字所）。明から朝鮮国王に封じられた（1401）。退位後も1422年まで実権を持ち、1419年の対馬攻撃（己亥東征、応永の外寇）を指揮した, source: "https://ja.wikipedia.org/wiki/太宗_(朝鮮王)"}
+    - {name: 世宗, title: 朝鮮国王, from: 1418, to: 1450, note: 集賢殿に学者を集め、訓民正音（ハングル）を定めた（1443年に作り、1446年に公布）。北方の女真を退けて四郡・六鎮を置き、鴨緑江・豆満江までを領土とした。測雨器などの科学技術も発達した, source: "https://ja.wikipedia.org/wiki/世宗_(朝鮮王)"}
+    - {name: 文宗, title: 朝鮮国王, from: 1450, to: 1452, source: "https://ja.wikipedia.org/wiki/文宗_(朝鮮王)"}
     - {name: 端宗, title: 朝鮮国王, from: 1452, to: 1455, note: 12歳で即位。1453年に叔父の首陽大君（のちの世祖）が重臣を殺して実権を握り（癸酉靖難）、1455年に譲位させられた, source: "https://ja.wikipedia.org/wiki/端宗_(朝鮮王)"}
     - {name: 世祖, title: 朝鮮国王, from: 1455, to: 1468, note: 王権を強め、法典『経国大典』の編纂を始めた, source: "https://ja.wikipedia.org/wiki/世祖_(朝鮮王)"}
     - {name: 睿宗, title: 朝鮮国王, from: 1468, to: 1469, source: "https://ja.wikipedia.org/wiki/睿宗_(朝鮮王)"}
@@ -199,6 +337,9 @@
     - {name: 高宗, title: 朝鮮国王（1897年から大韓帝国皇帝）, from: 1863, to: 1907, note: 即位当初は父の興宣大院君が実権（–1873）。のち王妃閔氏の一族が力を持った。1907年のハーグ密使事件で退位させられた, source: "https://ja.wikipedia.org/wiki/高宗_(朝鮮王)"}
     - {name: 純宗, title: 大韓帝国皇帝, from: 1907, to: 1910, note: 1910年の韓国併合で退位, source: "https://ja.wikipedia.org/wiki/純宗_(朝鮮王)"}
   periods:
+    - from: 1392
+      to: 1452
+      text: 李成桂が建てた王朝で、都は漢城（ソウル）。明の冊封を受けて朝貢し、朱子学を国の学問として仏教を抑えた（崇儒抑仏）。太宗・世宗のもとで王権と制度を整え、世宗は訓民正音（ハングル）を定め、北方の女真を退けて鴨緑江・豆満江までを領土とした。日本とは倭寇を抑えるため対馬の宗氏を通じた通交の仕組みをつくった。
     - from: 1453
       to: 1591
       text: 明の冊封を受け、両班（文班・武班）の官僚が科挙で選ばれて国を治めた。朱子学を国の学問とし、1485年に法典『経国大典』を施行した。16世紀には官僚の派閥争い（士禍、のち東人・西人の党争）が続き、倭寇や北方の女真の侵入に悩まされた。
@@ -276,3 +417,188 @@
       to: 2025
       text: 1987年の民主化宣言で大統領の直接選挙が実現した。1988年のソウルオリンピック、1991年の南北の国連同時加盟を経て、先進国の一つとなった。
   source: "https://ja.wikipedia.org/wiki/大韓民国"
+
+# ======================================================================
+# M8：1000–1452 の政体（日本・朝鮮・琉球）
+# 他の担当の政体を参照する：liao（遼）・jin（金）・mongol_empire（モンゴル帝国）・yuan（元）・ming（明）
+# ======================================================================
+
+- id: oshu_fujiwara
+  name: 奥州藤原氏（平泉の政権）
+  short: 奥州藤原氏
+  color: "#d8b64e"
+  kind: 地方政権（朝廷の陸奥・出羽の支配を任された）
+  rulers:
+    - {name: 藤原清衡, title: 奥州藤原氏初代（陸奥・出羽押領使）, from: 1087, to: 1128, note: 後三年の役（1083–87）で源義家の助けを得て清原氏の内紛に勝ち、奥六郡と出羽を受け継いだ。1100年ごろ平泉に本拠を移し、中尊寺を建てた（金色堂、1124）, source: "https://ja.wikipedia.org/wiki/藤原清衡"}
+    - {name: 藤原基衡, title: 奥州藤原氏2代, from: 1128, to: 1157, note: 毛越寺を建てた, source: "https://ja.wikipedia.org/wiki/藤原基衡"}
+    - {name: 藤原秀衡, title: 奥州藤原氏3代（1170年に鎮守府将軍、1181年に陸奥守）, from: 1157, to: 1187, note: 平泉の全盛期。源義経をかくまった, source: "https://ja.wikipedia.org/wiki/藤原秀衡"}
+    - {name: 藤原泰衡, title: 奥州藤原氏4代, from: 1187, to: 1189, note: 頼朝の圧力で義経を討ったが（1189）、頼朝の大軍に攻められて滅んだ（奥州合戦）, source: "https://ja.wikipedia.org/wiki/藤原泰衡"}
+  periods:
+    - from: 1087
+      to: 1189
+      text: 清衡・基衡・秀衡・泰衡の4代、約100年にわたって平泉を本拠に陸奥・出羽（東北地方）を治めた。金や馬の産出で富み、中尊寺金色堂など京都に劣らない仏教文化を築いた。朝廷には貢納を続け、源平の争乱では中立を保ったが、1189年に源頼朝に滅ぼされた。
+  note: 朝廷の官職（押領使・鎮守府将軍・陸奥守）を受けて東北を治めた地方政権。独自の色に、日本（朝廷）の帯をつけて描く。前九年の役の安倍氏・後三年の役の清原氏は、日本の色に副ラベル（斜線）で描く
+  source: "https://ja.wikipedia.org/wiki/奥州藤原氏"
+
+- id: kamakura_yoritomo
+  name: 源頼朝の政権（鎌倉殿）
+  short: 源頼朝
+  color: "#8fa6d6"
+  kind: 武家の政権（東国。のちの鎌倉幕府）
+  rulers:
+    - {name: 源頼朝, title: 鎌倉殿, from: 1180, to: 1184, note: 1180年8月に伊豆で挙兵し、石橋山で敗れたが房総で兵を集めて鎌倉に入り、富士川の戦いで平氏を退けた。侍所（1180）・公文所・問注所（1184）を置いた。1183年の寿永二年十月宣旨で東国の支配を朝廷に認められた, source: "https://ja.wikipedia.org/wiki/源頼朝"}
+  periods:
+    - from: 1180
+      to: 1184
+      text: 源頼朝が鎌倉を本拠に南関東の武士を従え、東国に独自の政権をつくった。1183年に朝廷から東海道・東山道の支配を認められ、弟の範頼・義経を西に送って源義仲（1184）・平氏を討たせた。1185年の平氏の滅亡から、日本の政権（鎌倉幕府）として描く。
+  note: 1180–84年の源平の争乱で、源頼朝の勢力を朝廷（日本）と別の色で描くための政体。1185年からは日本（鎌倉幕府）に含める。甲斐源氏（武田信義ら）の甲斐・駿河も斜線で含めた
+  source: "https://ja.wikipedia.org/wiki/治承・寿永の乱"
+
+- id: kiso_yoshinaka
+  name: 源義仲（木曾義仲）の勢力
+  short: 源義仲
+  color: "#b7c46a"
+  kind: 武士の勢力（信濃・北陸）
+  rulers:
+    - {name: 源義仲（木曾義仲）, title: 源氏の武将（1184年に征夷大将軍）, from: 1180, to: 1184, note: 1180年に信濃の木曾で挙兵し、横田河原の戦い（1181）で越後の城氏を破って北陸を進み、倶利伽羅峠の戦い（1183）で平氏の大軍を破って京都に入った。後白河法皇と対立して法住寺殿を襲ったが、1184年1月に源範頼・義経の軍に敗れて近江の粟津で戦死した, source: "https://ja.wikipedia.org/wiki/源義仲"}
+  source: "https://ja.wikipedia.org/wiki/源義仲"
+
+- id: taira_clan
+  name: 平氏（平家）
+  short: 平氏
+  color: "#e0705a"
+  kind: 安徳天皇を奉じる平氏一門の勢力（西国）
+  rulers:
+    - {name: 平宗盛, title: 平氏の棟梁（清盛の三男）, from: 1183, to: 1185, note: 1181年に清盛の跡を継いだ。1185年の壇ノ浦の戦いで捕らえられ、処刑された, source: "https://ja.wikipedia.org/wiki/平宗盛"}
+    - {name: 安徳天皇, title: 天皇（平氏とともに西国へ）, from: 1183, to: 1185, note: 三種の神器とともに平氏に伴われて西に逃れ、1185年に壇ノ浦で入水した, source: "https://ja.wikipedia.org/wiki/安徳天皇"}
+  periods:
+    - from: 1183
+      to: 1185
+      text: 1183年7月に源義仲に追われて都を落ち、安徳天皇と三種の神器を伴って西国に逃れた。讃岐の屋島や長門の彦島を拠点に瀬戸内海をおさえたが、一ノ谷（1184）・屋島（1185）で源義経に敗れ、壇ノ浦の戦い（1185年3月）で滅んだ。
+  note: 1180–82年の平氏政権は日本（朝廷）として描き、都を落ちた1183年から別の色で描く
+  source: "https://ja.wikipedia.org/wiki/平氏政権"
+
+- id: southern_court
+  name: 南朝（吉野朝廷）
+  short: 南朝
+  color: "#a58fd0"
+  kind: 朝廷（吉野・賀名生）
+  rulers:
+    - {name: 後醍醐天皇, title: 天皇（南朝）, from: 1336, to: 1339, note: 1336年12月に京都を脱け出し、吉野で朝廷を開いた, source: "https://ja.wikipedia.org/wiki/後醍醐天皇"}
+    - {name: 後村上天皇, title: 天皇（南朝）, from: 1339, to: 1368, note: 北畠親房（『神皇正統記』）らに支えられた。1348年に高師直に吉野を焼かれ、賀名生に移った, source: "https://ja.wikipedia.org/wiki/後村上天皇"}
+    - {name: 長慶天皇, title: 天皇（南朝）, from: 1368, to: 1383, source: "https://ja.wikipedia.org/wiki/長慶天皇"}
+    - {name: 後亀山天皇, title: 天皇（南朝）, from: 1383, to: 1392, note: 1392年、足利義満の仲介で京都に戻り、神器を北朝の後小松天皇に渡した（南北朝の合一）, source: "https://ja.wikipedia.org/wiki/後亀山天皇"}
+    - {name: 懐良親王, title: 征西将軍（九州の南朝）, from: 1348, to: 1383, note: 後醍醐天皇の皇子。肥後の菊池氏に支えられ、1361年に大宰府を占めて征西府を置いた。明の洪武帝から「日本国王良懐」として遇された。1372年に今川了俊に大宰府を奪われた, source: "https://ja.wikipedia.org/wiki/懐良親王"}
+  periods:
+    - from: 1336
+      to: 1392
+      text: 足利尊氏に京都を追われた後醍醐天皇が吉野で開いた朝廷。楠木正成・新田義貞は早くに戦死したが、北畠親房らが各地の武士を集めて抵抗し、観応の擾乱（1350–52）の間には京都を一時取り戻した。九州では懐良親王の征西府が1361–72年に大宰府をおさえた。1392年に北朝と合一した。
+  note: >-
+    南北朝時代（1336–92）は、日本（北朝・室町幕府）と南朝を別の色で描く。南朝の色は、本拠の大和（奈良県。吉野・賀名生）、
+    征西府の九州（肥後の菊池 1348–、大宰府を占めた1361–71年の筑前・肥前）、南朝方だった山名氏（山陰）・大内氏（周防・長門）の1352–62年。
+    いずれも斜線（uncertain）は戦いで支配が揺れた時期。河内（楠木氏）・伊勢南部（北畠氏）・紀伊などの南朝方の地域は、ピースが粗いので塗っていない（日本の色のまま）
+  source: "https://ja.wikipedia.org/wiki/南朝_(日本)"
+
+- id: goryeo
+  name: 高麗
+  names:
+    - {to: 1169, name: 高麗, kind: 王国（文臣の貴族による政治）}
+    - {from: 1170, to: 1269, name: 高麗（武臣政権）, kind: 王国（武臣が実権を握る。1196–1258年は崔氏政権）}
+    - {from: 1270, to: 1355, name: 高麗（元の駙馬国）, kind: 王国（国王が元の皇女と結婚し、元に従う）}
+    - {from: 1356, name: 高麗, kind: 王国}
+  short: 高麗
+  color: "#7fbfb0"
+  kind: 王国
+  rulers:
+    - {name: 穆宗, title: 高麗国王（7代）, from: 997, to: 1009, note: 康兆の政変で廃され、殺された。これが遼の第2次侵入（1010）の口実となった, source: "https://ja.wikipedia.org/wiki/穆宗_(高麗王)"}
+    - {name: 顕宗, title: 高麗国王（8代）, from: 1009, to: 1031, note: 遼（契丹）の第2次・第3次侵入を受け、一時は開京を捨てて羅州まで逃れたが、1019年に姜邯賛が亀州で遼軍を破った。初雕大蔵経の彫造を始めた, source: "https://ja.wikipedia.org/wiki/顕宗_(高麗王)"}
+    - {name: 徳宗, title: 高麗国王（9代）, from: 1031, to: 1034, note: 遼・女真に備えて千里長城の築造を始めた（1033–44）, source: "https://ja.wikipedia.org/wiki/徳宗_(高麗王)"}
+    - {name: 靖宗, title: 高麗国王（10代）, from: 1034, to: 1046, source: "https://ja.wikipedia.org/wiki/靖宗_(高麗王)"}
+    - {name: 文宗, title: 高麗国王（11代）, from: 1046, to: 1083, note: 制度を整え、高麗の最盛期とされる。1071年に宋との国交を再開した, source: "https://ja.wikipedia.org/wiki/文宗_(高麗王)"}
+    - {name: 順宗, title: 高麗国王（12代）, from: 1083, to: 1083, source: "https://ja.wikipedia.org/wiki/順宗_(高麗王)"}
+    - {name: 宣宗, title: 高麗国王（13代）, from: 1083, to: 1094, source: "https://ja.wikipedia.org/wiki/宣宗_(高麗王)"}
+    - {name: 献宗, title: 高麗国王（14代）, from: 1094, to: 1095, source: "https://ja.wikipedia.org/wiki/献宗_(高麗王)"}
+    - {name: 粛宗, title: 高麗国王（15代）, from: 1095, to: 1105, note: 1105年に耽羅（済州島）を郡とした, source: "https://ja.wikipedia.org/wiki/粛宗_(高麗王)"}
+    - {name: 睿宗, title: 高麗国王（16代）, from: 1105, to: 1122, note: 尹瓘に女真を討たせ、東北九城を築いた（1107–09）, source: "https://ja.wikipedia.org/wiki/睿宗_(高麗王)"}
+    - {name: 仁宗, title: 高麗国王（17代）, from: 1122, to: 1146, note: 外戚の李資謙の乱（1126）、妙清の乱（1135）。金に臣従した。金富軾に『三国史記』を編ませた（1145）, source: "https://ja.wikipedia.org/wiki/仁宗_(高麗王)"}
+    - {name: 毅宗, title: 高麗国王（18代）, from: 1146, to: 1170, note: 1170年の武臣の反乱（庚寅の乱）で廃された, source: "https://ja.wikipedia.org/wiki/毅宗_(高麗王)"}
+    - {name: 崔忠献, title: 武臣政権の執政（教定別監）, from: 1196, to: 1219, note: 李義旼を倒して実権を握り、以後4代60年余り崔氏の政権が続いた（崔瑀・崔沆・崔竩）。王を2人廃した, source: "https://ja.wikipedia.org/wiki/崔忠献"}
+    - {name: 崔瑀（崔怡）, title: 武臣政権の執政, from: 1219, to: 1249, note: 1232年にモンゴルに抵抗するため都を江華島に移した。私兵の三別抄をつくった, source: "https://ja.wikipedia.org/wiki/崔怡"}
+    - {name: 崔沆, title: 武臣政権の執政, from: 1249, to: 1257, source: "https://ja.wikipedia.org/wiki/崔沆"}
+    - {name: 崔竩, title: 武臣政権の執政, from: 1257, to: 1258, note: 1258年に殺され、崔氏政権が終わった, source: "https://ja.wikipedia.org/wiki/崔竩"}
+    - {name: 明宗, title: 高麗国王（19代）, from: 1170, to: 1197, note: 武臣に立てられた王。実権は鄭仲夫・慶大升・李義旼・崔忠献ら武臣にあった, source: "https://ja.wikipedia.org/wiki/明宗_(高麗王)"}
+    - {name: 神宗, title: 高麗国王（20代）, from: 1197, to: 1204, note: 1198年に崔忠献の家の奴婢の万積が反乱を企てた, source: "https://ja.wikipedia.org/wiki/神宗_(高麗王)"}
+    - {name: 熙宗, title: 高麗国王（21代）, from: 1204, to: 1211, source: "https://ja.wikipedia.org/wiki/熙宗_(高麗王)"}
+    - {name: 康宗, title: 高麗国王（22代）, from: 1211, to: 1213, source: "https://ja.wikipedia.org/wiki/康宗_(高麗王)"}
+    - {name: 高宗, title: 高麗国王（23代）, from: 1213, to: 1259, note: 在位中にモンゴルの侵入が6回にわたって続いた（1231–59）。江華島で再雕大蔵経（八万大蔵経）を彫らせた（1236–51）, source: "https://ja.wikipedia.org/wiki/高宗_(高麗王)"}
+    - {name: 元宗, title: 高麗国王（24代）, from: 1259, to: 1274, note: 太子としてモンゴルに降り、フビライに支えられて即位した。1270年に開京に戻り、武臣政権を終わらせた, source: "https://ja.wikipedia.org/wiki/元宗_(高麗王)"}
+    - {name: 忠烈王, title: 高麗国王（25代）, from: 1274, to: 1308, note: フビライの娘と結婚した最初の王（駙馬）。日本遠征（元寇）に兵と船を出させられた。1298年に一時退位, source: "https://ja.wikipedia.org/wiki/忠烈王"}
+    - {name: 忠宣王, title: 高麗国王（26代）, from: 1308, to: 1313, note: 1298年にも半年在位。元の大都に住んだまま国を治めた, source: "https://ja.wikipedia.org/wiki/忠宣王"}
+    - {name: 忠粛王, title: 高麗国王（27代）, from: 1313, to: 1339, note: 1330–32年は子の忠恵王が王位についた, source: "https://ja.wikipedia.org/wiki/忠粛王"}
+    - {name: 忠恵王, title: 高麗国王（28代）, from: 1339, to: 1344, note: 1330–32年にも在位。元に捕らえられて流された, source: "https://ja.wikipedia.org/wiki/忠恵王"}
+    - {name: 忠穆王, title: 高麗国王（29代）, from: 1344, to: 1348, source: "https://ja.wikipedia.org/wiki/忠穆王"}
+    - {name: 忠定王, title: 高麗国王（30代）, from: 1349, to: 1351, source: "https://ja.wikipedia.org/wiki/忠定王"}
+    - {name: 恭愍王, title: 高麗国王（31代）, from: 1351, to: 1374, note: 元が衰えると親元派の奇氏一族を除き、双城総管府を取り戻した（1356、反元改革）。紅巾軍の侵入（1359・61）を退け、明に従った。1374年に殺された, source: "https://ja.wikipedia.org/wiki/恭愍王"}
+    - {name: 禑王, title: 高麗国王（32代）, from: 1374, to: 1388, note: 明の遼東を攻めさせたが、李成桂が威化島から引き返して（1388）廃された, source: "https://ja.wikipedia.org/wiki/禑王"}
+    - {name: 昌王, title: 高麗国王（33代）, from: 1388, to: 1389, source: "https://ja.wikipedia.org/wiki/昌王"}
+    - {name: 恭譲王, title: 高麗国王（34代、最後の王）, from: 1389, to: 1392, note: 李成桂らに立てられ、1392年に廃された, source: "https://ja.wikipedia.org/wiki/恭譲王"}
+  periods:
+    - from: 1000
+      to: 1169
+      text: 王建が建てた王朝（918–）で、都は開京（開城）。科挙で選ばれた文臣の貴族（門閥貴族）が政治を行い、仏教を厚く保護した。遼（契丹）の侵入を3度受けたが退け（1019 亀州の戦い）、遼、のち金に臣従しながら宋とも交わった。高麗青磁や大蔵経の彫造など、貴族文化が栄えた。
+    - from: 1170
+      to: 1258
+      text: 1170年に武臣が反乱を起こして文臣を殺し（庚寅の乱）、武臣政権となった。1196年からは崔忠献の一族が実権を握った（崔氏政権）。1231年からモンゴルが繰り返し侵入し、崔氏政権は都を江華島に移して抵抗した。国土は荒れたが、八万大蔵経を彫って仏の力で国を守ろうとした。
+    - from: 1259
+      to: 1355
+      text: 1259年にモンゴルに降伏し、1270年に開京に戻ると、最後まで抵抗した三別抄は珍島・済州島で戦って1273年に滅んだ。国王は元の皇女と結婚する駙馬国となり、元の日本遠征（1274・1281）に兵と船を出させられた。元は東北部に双城総管府、西北部に東寧府（1270–90）、済州島に耽羅総管府を置いた。
+    - from: 1356
+      to: 1392
+      text: 恭愍王が元の衰えに乗じて反元改革を行い、双城総管府の地を取り戻した。紅巾軍や倭寇の侵入に苦しみ、その撃退で名を上げた李成桂が、威化島回軍（1388）で実権を握って、1392年に朝鮮王朝を開いた。
+  note: >-
+    地図では、遼（994–1009・1020–1115）・金（1126–1215）・モンゴル帝国（1259）・元（1260–1355）・明（1370–）の宗主権の帯をつける。
+    遼との戦争（1010–19）、金の衰えから元に降るまで（1216–58）、反元改革から明に従うまで（1356–69）は帯なし。宋との朝貢関係（–994、1071–）は帯にしない。
+    1377–78年に北元の年号を使った時期も、帯は明のまま（要確認）。年はいずれも冊封・年号の使用の始まりと終わりで決めた
+  source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: tamna
+  name: 耽羅国
+  short: 耽羅
+  color: "#e2c48a"
+  kind: 島の王国（星主が治める）
+  rulers:
+    - {name: 歴代の星主, title: 耽羅の君主（星主・王子）, from: 1000, to: 1104, note: 高麗から星主・王子の称号を与えられた在地の首長。1105年に高麗の郡となった後も、星主の称号は朝鮮時代の初め（1404）まで残った, source: "https://ja.wikipedia.org/wiki/耽羅"}
+  periods:
+    - from: 1000
+      to: 1104
+      text: 済州島の王国で、高麗に朝貢して従った。1105年に高麗の耽羅郡となった。
+  source: "https://ja.wikipedia.org/wiki/耽羅"
+
+- id: sambyeolcho
+  name: 三別抄の政権
+  short: 三別抄
+  color: "#c98450"
+  kind: 反乱政権（モンゴルに抵抗した高麗の軍）
+  rulers:
+    - {name: 王温（承化侯）, title: 三別抄が立てた高麗国王, from: 1270, to: 1271, note: 1271年に珍島が落ちたとき殺された, source: "https://ja.wikipedia.org/wiki/三別抄"}
+    - {name: 金通精, title: 三別抄の指導者, from: 1271, to: 1273, note: 珍島の陥落後、済州島に移って抵抗を続けた。1271年には日本に救援を求める牒状を送った（高麗牒状）, source: "https://ja.wikipedia.org/wiki/金通精"}
+  periods:
+    - from: 1270
+      to: 1273
+      text: 崔氏政権の私兵から生まれた軍。高麗王朝がモンゴルに降って開京に戻ると、これに反対して珍島（1270）、のち済州島（1271）を拠点に抵抗したが、1273年に高麗とモンゴルの連合軍に滅ぼされた。
+  note: 1270年の本拠の珍島（全羅南道のピースの一部）は塗れないので、地図では1271–72年の済州島だけを三別抄の色にする
+  source: "https://ja.wikipedia.org/wiki/三別抄"
+
+- id: dongxia
+  name: 東夏（東真国）
+  short: 東夏
+  color: "#a6b98e"
+  kind: 王国（金の遺臣が建てた女真の国）
+  rulers:
+    - {name: 蒲鮮万奴, title: 天王（皇帝）, from: 1215, to: 1233, note: 金の遼東宣撫使。金の衰えに乗じて自立し、はじめ遼東、のち豆満江流域から沿海州（南京＝延吉の近く）に移った。1233年にモンゴルに滅ぼされた, source: "https://ja.wikipedia.org/wiki/蒲鮮万奴"}
+  periods:
+    - from: 1215
+      to: 1233
+      text: 金の将軍の蒲鮮万奴が建てた国。モンゴルと金の間で揺れ動き、朝鮮半島の東北部から沿海州にかけての女真を従えたが、1233年にオゴデイの子グユクの軍に滅ぼされた。
+  note: M8（朝鮮東北部）で定義した。中国東北部・沿海州の範囲は M7 の担当
+  source: "https://ja.wikipedia.org/wiki/東夏"
