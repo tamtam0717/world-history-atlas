@@ -3451,3 +3451,2039 @@
     - {from: 1496, owner: venice, cause: ナポリ王フェルディナンド2世が、フランスと戦う援軍の担保としてプーリアの港をヴェネツィアに渡す, source: 'https://en.wikipedia.org/wiki/Brindisi'}
     - {from: 1509, owner: aragon, cause: カンブレー同盟戦争の中で、ヴェネツィアがプーリアの港をスペインに返す}
     - {from: 1516, owner: spain, cause: フェルナンド2世の死。孫のカルロス1世（のちの皇帝カール5世）がスペインとともに継ぐ}
+
+# ================================================================ 1000–1452（担当 M3）
+# until: 1452（1453 年以降は外側の地域の記述が効く）。tools ではなく scratchpad の生成スクリプトで作った区分け。
+# 封建国家は「王国の外枠（overlord）＋大諸侯」：低地諸国は帝国（hre）の枠とフランス王（france）の帯、イタリアは 1250 年まで帝国の枠。
+
+- id: m3_water
+  name: 湖・内海（干拓前の水域）
+  until: 1452
+  select:
+    pieces: [NLD-Almere, NLD-Dronten, NLD-Haarlemmermeer, NLD-Hollands_Kroon, NLD-Lelystad, NLD-Noordoostpolder, NLD-Purmerend, NLD-Zeewolde, NLD-Zuidplas]
+  timeline:
+    - {from: 1000, owner: water, cause: 干拓前の湖・湿地（ゾイデル海は12–13世紀の高潮で広がった）}
+
+- id: m3_holland
+  name: ホラント伯領
+  until: 1452
+  select:
+    pieces: [NLD-Alblasserdam, NLD-Albrandswaard, NLD-Alkmaar, NLD-Alphen_aan_den_Rijn, NLD-Altena, NLD-Barendrecht, NLD-Bergen_NH, NLD-Beverwijk, NLD-Bloemendaal, NLD-Bodegraven_Reeuwijk, NLD-Brielle, NLD-Capelle_aan_den_IJssel, NLD-Castricum, NLD-Delft, NLD-Dijk_en_Waard, NLD-Dordrecht, NLD-Geertruidenberg, NLD-Goeree_Overflakkee, NLD-Gorinchem, NLD-Gouda, NLD-Haarlem, NLD-Hardinxveld_Giessendam, NLD-Heemskerk, NLD-Heemstede, NLD-Heiloo, NLD-Hellevoetsluis, NLD-Hendrik_Ido_Ambacht, NLD-Hillegom, NLD-Hoeksche_Waard, NLD-Kaag_en_Braassem, NLD-Katwijk, NLD-Krimpen_aan_den_IJssel, NLD-Krimpenerwaard, NLD-Lansingerland, NLD-Leiden, NLD-Leiderdorp, NLD-Leidschendam_Voorburg, NLD-Lisse, NLD-Maassluis, NLD-Midden_Delfland, NLD-Molenlanden, NLD-Nieuwkoop, NLD-Nissewaard, NLD-Noordwijk, NLD-Oegstgeest, NLD-Papendrecht, NLD-Pijnacker_Nootdorp, NLD-Ridderkerk, NLD-Rijswijk, NLD-Rotterdam, NLD-Schiedam, NLD-Sliedrecht, NLD-Teylingen, NLD-Uitgeest, NLD-Urk, NLD-Velsen, NLD-Vlaardingen, NLD-Voorschoten, NLD-Waddinxveen, NLD-Wassenaar, NLD-Westland, NLD-Westvoorne, NLD-Wormerland, NLD-Zaanstad, NLD-Zandvoort, NLD-Zoetermeer, NLD-Zoeterwoude, NLD-Zwijndrecht, NLD-s_Gravenhage]
+  timeline:
+    - {from: 1000, owner: holland, overlord: hre, cause: 西フリースラント伯（のちのホラント伯）ディルク3世, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ヤコバ（ジャクリーヌ）がホラント・ゼーラント・エノーをブルゴーニュ公フィリップ（善良公）に譲る（1428年デルフトの和約）, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_zeeland
+  name: ゼーラント
+  until: 1452
+  select:
+    pieces: [NLD-Borsele, NLD-Goes, NLD-Kapelle, NLD-Middelburg, NLD-Noord_Beveland, NLD-Reimerswaal, NLD-Schouwen_Duiveland, NLD-Tholen, NLD-Veere, NLD-Vlissingen]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, certainty: uncertain, cause: ゼーラントの島々（帝国領。フランドル伯とホラント伯が争う）, source: "https://ja.wikipedia.org/wiki/ゼーラント州"}
+    - {from: 1012, owner: flanders, overlord: hre, certainty: uncertain, cause: 皇帝ハインリヒ2世がワルヘレンなどをフランドル伯ボードゥアン4世に封じる, source: "https://ja.wikipedia.org/wiki/フランドル伯"}
+    - {from: 1167, owner: holland, overlord: hre, certainty: uncertain, cause: フランドル伯とホラント伯の共同統治（ゼーラントの西部はフランドル伯の封土としてホラント伯が治める）, source: "https://ja.wikipedia.org/wiki/ゼーラント州"}
+    - {from: 1323, owner: holland, overlord: hre, cause: パリ条約でフランドル伯がゼーラントの宗主権を放棄, source: "https://ja.wikipedia.org/wiki/ゼーラント州"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ヤコバがホラント・ゼーラントをブルゴーニュ公に譲る, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_west_frisia
+  name: 西フリースラント
+  until: 1452
+  select:
+    pieces: [NLD-Den_Helder, NLD-Drechterland, NLD-Enkhuizen, NLD-Hoorn, NLD-Koggenland, NLD-Medemblik, NLD-Opmeer, NLD-Schagen, NLD-Stede_Broec, NLD-Texel]
+  timeline:
+    - {from: 1000, owner: frisia, overlord: hre, certainty: uncertain, cause: 西フリース人の自由な農民共同体。ホラント伯の支配に抵抗, source: "https://ja.wikipedia.org/wiki/西フリースラント"}
+    - {from: 1289, owner: holland, overlord: hre, cause: ホラント伯フロリス5世が西フリースラントを征服（1282–89）, source: "https://ja.wikipedia.org/wiki/フロリス5世_(ホラント伯)"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ホラントとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_waterland
+  name: ワーテルラント
+  until: 1452
+  select:
+    pieces: [NLD-Edam_Volendam, NLD-Landsmeer, NLD-Oostzaan, NLD-Waterland]
+  timeline:
+    - {from: 1000, owner: holland, overlord: hre, certainty: uncertain, cause: ホラント伯と西フリース人の境の湿地, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 1289, owner: holland, overlord: hre, cause: 西フリースラントの征服で境が定まる, source: "https://ja.wikipedia.org/wiki/フロリス5世_(ホラント伯)"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ホラントとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_gooi
+  name: ホーイラント
+  until: 1452
+  select:
+    pieces: [NLD-Blaricum, NLD-Gooise_Meren, NLD-Hilversum, NLD-Huizen, NLD-Laren, NLD-Wijdemeren]
+  timeline:
+    - {from: 1000, owner: utrecht_bishopric, overlord: hre, cause: ユトレヒト司教の封土, source: "https://ja.wikipedia.org/wiki/ユトレヒト司教領"}
+    - {from: 1280, owner: holland, overlord: hre, cause: ホラント伯フロリス5世がホーイラントを得る, source: "https://ja.wikipedia.org/wiki/フロリス5世_(ホラント伯)"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ホラントとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_amstel
+  name: アムステルラント
+  until: 1452
+  select:
+    pieces: [NLD-Aalsmeer, NLD-Amstelveen, NLD-Amsterdam, NLD-Diemen, NLD-Ouder_Amstel, NLD-Uithoorn]
+  timeline:
+    - {from: 1000, owner: utrecht_bishopric, overlord: hre, cause: アムステル家（ユトレヒト司教の家臣）の領地, source: "https://ja.wikipedia.org/wiki/ユトレヒト司教領"}
+    - {from: 1296, owner: holland, overlord: hre, cause: フロリス5世の暗殺後、アムステル家の領地がホラント伯領に（1317年に確定）, source: "https://ja.wikipedia.org/wiki/アムステルダムの歴史"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ホラントとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_utrecht
+  name: ユトレヒト司教領（ネーダースティヒト）
+  until: 1452
+  select:
+    pieces: [NLD-Amersfoort, NLD-Baarn, NLD-Bunnik, NLD-Bunschoten, NLD-De_Bilt, NLD-De_Ronde_Venen, NLD-Eemnes, NLD-Houten, NLD-IJsselstein, NLD-Leusden, NLD-Lopik, NLD-Montfoort, NLD-Nieuwegein, NLD-Oudewater, NLD-Renswoude, NLD-Rhenen, NLD-Soest, NLD-Stichtse_Vecht, NLD-Utrecht, NLD-Utrechtse_Heuvelrug, NLD-Veenendaal, NLD-Vijfheerenlanden, NLD-Wijk_bij_Duurstede, NLD-Woerden, NLD-Woudenberg, NLD-Zeist]
+  timeline:
+    - {from: 1000, owner: utrecht_bishopric, overlord: hre, cause: ユトレヒト司教の世俗の領地（1024年・1026年に伯の権限を得る）, source: "https://ja.wikipedia.org/wiki/ユトレヒト司教領"}
+
+- id: m3_overijssel
+  name: オーフェルスティヒト（オーファーアイセル）
+  until: 1452
+  select:
+    pieces: [NLD-Almelo, NLD-Borne, NLD-Dalfsen, NLD-Deventer, NLD-Dinkelland, NLD-Enschede, NLD-Haaksbergen, NLD-Hardenberg, NLD-Hellendoorn, NLD-Hengelo_O, NLD-Hof_van_Twente, NLD-Kampen, NLD-Losser, NLD-Oldenzaal, NLD-Olst_Wijhe, NLD-Ommen, NLD-Raalte, NLD-Rijssen_Holten, NLD-Staphorst, NLD-Steenwijkerland, NLD-Tubbergen, NLD-Twenterand, NLD-Wierden, NLD-Zwartewaterland, NLD-Zwolle]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1046, owner: utrecht_bishopric, overlord: hre, cause: 皇帝ハインリヒ3世がハマラント・ドレンテの伯権をユトレヒト司教に与える, source: "https://ja.wikipedia.org/wiki/ユトレヒト司教領"}
+
+- id: m3_drenthe
+  name: ドレンテ
+  until: 1452
+  select:
+    pieces: [NLD-Aa_en_Hunze, NLD-Assen, NLD-Borger_Odoorn, NLD-Coevorden, NLD-De_Wolden, NLD-Emmen, NLD-Hoogeveen, NLD-Meppel, NLD-Midden_Drenthe, NLD-Noordenveld, NLD-Tynaarlo, NLD-Westerveld]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1046, owner: utrecht_bishopric, overlord: hre, cause: 皇帝ハインリヒ3世がドレンテの伯権をユトレヒト司教に与える, source: "https://ja.wikipedia.org/wiki/ドレンテ州"}
+
+- id: m3_groningen_city
+  name: フローニンゲン市
+  until: 1452
+  select:
+    pieces: [NLD-Groningen]
+  timeline:
+    - {from: 1000, owner: frisia, overlord: hre, certainty: uncertain, cause: フリース人の地の市場町, source: "https://ja.wikipedia.org/wiki/フローニンゲン"}
+    - {from: 1040, owner: utrecht_bishopric, overlord: hre, cause: 皇帝ハインリヒ3世がフローニンゲンをユトレヒト司教に与える, source: "https://ja.wikipedia.org/wiki/フローニンゲン"}
+    - {from: 1251, owner: groningen, overlord: hre, cause: 市が司教から事実上独立し、周辺のオメランデンに力を広げる, source: "https://ja.wikipedia.org/wiki/フローニンゲン"}
+
+- id: m3_ommelanden
+  name: オメランデン
+  until: 1452
+  select:
+    pieces: [NLD-Eemsdelta, NLD-Het_Hogeland, NLD-Midden_Groningen, NLD-Oldambt, NLD-Pekela, NLD-Stadskanaal, NLD-Veendam, NLD-Westerkwartier, NLD-Westerwolde]
+  timeline:
+    - {from: 1000, owner: frisia, overlord: hre, cause: 「フリースラントの自由」。領主を持たない農民の地方共同体, source: "https://ja.wikipedia.org/wiki/フリースラント州"}
+    - {from: 1400, owner: groningen, overlord: hre, cause: フローニンゲン市がオメランデンを支配下に置く, source: "https://ja.wikipedia.org/wiki/フローニンゲン州"}
+
+- id: m3_friesland
+  name: フリースラント
+  until: 1452
+  select:
+    pieces: [NLD-Achtkarspelen, NLD-Ameland, NLD-Dantumadiel, NLD-De_Fryske_Marren, NLD-Harlingen, NLD-Heerenveen, NLD-Leeuwarden, NLD-Noardeast_Fryslan, NLD-Ooststellingwerf, NLD-Opsterland, NLD-Schiermonnikoog, NLD-Smallingerland, NLD-Sudwest_Fryslan, NLD-Terschelling, NLD-Tytsjerksteradiel, NLD-Vlieland, NLD-Waadhoeke, NLD-Weststellingwerf]
+  timeline:
+    - {from: 1000, owner: frisia, overlord: hre, cause: ヴェスターラウウェルス・フリースラント。11世紀には帝国の伯（ブルーノ家）が治めた, source: "https://ja.wikipedia.org/wiki/フリースラント州"}
+    - {from: 1101, owner: frisia, overlord: hre, cause: 伯の支配が崩れ、「フリースラントの自由」（農民の地方共同体）の時代に, source: "https://ja.wikipedia.org/wiki/フリースラント州"}
+
+- id: m3_guelders
+  name: ヘルレ伯領（ゲルデルン）
+  until: 1452
+  select:
+    pieces: [NLD-Apeldoorn, NLD-Arnhem, NLD-Barneveld, NLD-Beesel, NLD-Bergen_L, NLD-Brummen, NLD-Buren, NLD-Culemborg, NLD-Doesburg, NLD-Duiven, NLD-Ede, NLD-Elburg, NLD-Epe, NLD-Ermelo, NLD-Harderwijk, NLD-Hattem, NLD-Heerde, NLD-Horst_aan_de_Maas, NLD-Kerkrade, NLD-Landgraaf, NLD-Lingewaard, NLD-Maasdriel, NLD-Maasgouw, NLD-Mook_en_Middelaar, NLD-Neder_Betuwe, NLD-Nederweert, NLD-Nijkerk, NLD-Nunspeet, NLD-Oldebroek, NLD-Overbetuwe, NLD-Peel_en_Maas, NLD-Putten, NLD-Renkum, NLD-Rheden, NLD-Roerdalen, NLD-Roermond, NLD-Rozendaal, NLD-Scherpenzeel, NLD-Tiel, NLD-Venlo, NLD-Venray, NLD-Voorst, NLD-Wageningen, NLD-Weert, NLD-West_Betuwe, NLD-Westervoort, NLD-Zaltbommel, NLD-Zevenaar]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1096, owner: guelders, overlord: hre, cause: ヴァッセンベルク家のゲラルトがヘルレ伯を名のる, source: "https://ja.wikipedia.org/wiki/ゲルデルン公国"}
+    - {from: 1339, owner: guelders, overlord: hre, cause: 皇帝ルートヴィヒ4世がヘルレを公国に昇格させる, source: "https://ja.wikipedia.org/wiki/ゲルデルン公国"}
+
+- id: m3_zutphen
+  name: ズトフェン伯領
+  until: 1452
+  select:
+    pieces: [NLD-Aalten, NLD-Berkelland, NLD-Bronckhorst, NLD-Doetinchem, NLD-Lochem, NLD-Montferland, NLD-Oost_Gelre, NLD-Oude_IJsselstreek, NLD-Winterswijk, NLD-Zutphen]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1138, owner: guelders, overlord: hre, cause: 結婚によりズトフェン伯領がヘルレ伯領と結びつく, source: "https://ja.wikipedia.org/wiki/ゲルデルン公国"}
+
+- id: m3_nijmegen
+  name: ネイメーヘン（帝国の王宮）
+  until: 1452
+  select:
+    pieces: [NLD-Berg_en_Dal, NLD-Beuningen, NLD-Druten, NLD-Heumen, NLD-Nijmegen, NLD-West_Maas_en_Waal, NLD-Wijchen]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 帝国の王宮（ファルクホフ）と帝国直属の地, source: "https://ja.wikipedia.org/wiki/ナイメーヘン"}
+    - {from: 1247, owner: guelders, overlord: hre, cause: ローマ王ヴィルヘルム（ホラント伯）がネイメーヘンをヘルレ伯に質入れする, source: "https://ja.wikipedia.org/wiki/ゲルデルン公国"}
+
+- id: m3_north_brabant
+  name: 北ブラバント（タクサンドリア）
+  until: 1452
+  select:
+    pieces: [NLD-Alphen_Chaam, NLD-Asten, NLD-Baarle_Nassau, NLD-Bergeijk, NLD-Bergen_op_Zoom, NLD-Bernheze, NLD-Best, NLD-Bladel, NLD-Boekel, NLD-Boxtel, NLD-Breda, NLD-Cranendonck, NLD-Deurne, NLD-Dongen, NLD-Drimmelen, NLD-Eersel, NLD-Eindhoven, NLD-Etten_Leur, NLD-Geldrop_Mierlo, NLD-Gemert_Bakel, NLD-Gilze_en_Rijen, NLD-Goirle, NLD-Halderberge, NLD-Heeze_Leende, NLD-Helmond, NLD-Hilvarenbeek, NLD-Laarbeek, NLD-Land_van_Cuijk, NLD-Loon_op_Zand, NLD-Maashorst, NLD-Meierijstad, NLD-Moerdijk, NLD-Nuenen_Gerwen_en_Nederwetten, NLD-Oirschot, NLD-Oisterwijk, NLD-Oosterhout, NLD-Oss, NLD-Reusel_De_Mierden, NLD-Roosendaal, NLD-Rucphen, NLD-Sint_Michielsgestel, NLD-Someren, NLD-Son_en_Breugel, NLD-Steenbergen, NLD-Tilburg, NLD-Valkenswaard, NLD-Veldhoven, NLD-Vught, NLD-Waalre, NLD-Waalwijk, NLD-Woensdrecht, NLD-Zundert, NLD-s_Hertogenbosch]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1106, owner: brabant, overlord: hre, certainty: uncertain, cause: ルーヴァン伯（のちのブラバント公）の勢力が北へ広がる, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1185, owner: brabant, overlord: hre, cause: ブラバント公がスヘルトーヘンボスを建設する, source: "https://ja.wikipedia.org/wiki/スヘルトーヘンボス"}
+    - {from: 1406, owner: brabant, overlord: hre, cause: ブルゴーニュ家の分家アントワーヌがブラバント公となる, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1430, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がブラバントを継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_heusden
+  name: ヘースデン
+  until: 1452
+  select:
+    pieces: [NLD-Heusden]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1106, owner: brabant, overlord: hre, certainty: uncertain, cause: ブラバントとホラントの境のヘースデン領主の地, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1357, owner: holland, overlord: hre, cause: ヘースデンがホラント伯領に入る, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ホラントとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_zeeland_flanders_crown
+  name: スライス（王領フランドル）
+  until: 1452
+  select:
+    pieces: [NLD-Sluis]
+  timeline:
+    - {from: 1000, owner: flanders, overlord: france, cause: フランドル伯ボードゥアン4世。フランス王の封臣（王領フランドル）, source: "https://ja.wikipedia.org/wiki/フランドル伯"}
+    - {from: 1300, owner: france, certainty: occupied, cause: フランス王フィリップ4世がフランドルを占領（1297–1302）, source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1302, owner: flanders, overlord: france, cause: 金拍車の戦い（コルトレイクの戦い）でフランドルの都市民兵がフランス騎士軍を破る, source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1384, owner: burgundy, overlord: france, cause: フランドル伯ルイ・ド・マールの死。娘婿のブルゴーニュ公フィリップ（豪胆公）が継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+    - {from: 1435, owner: burgundy, cause: アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される, source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m3_zeeland_flanders_imp
+  name: フィーア・アンバハテン（帝国フランドル）
+  until: 1452
+  select:
+    pieces: [NLD-Hulst, NLD-Terneuzen]
+  timeline:
+    - {from: 1000, owner: flanders, overlord: hre, cause: 帝国フランドル（スヘルデ川の東。フランドル伯が皇帝から受けた封土）, source: "https://ja.wikipedia.org/wiki/フランドル伯"}
+    - {from: 1384, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（豪胆公）がフランドル伯を継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_overmaas
+  name: オーファーマース（リンブルフ・ファルケンブルフ）
+  until: 1452
+  select:
+    pieces: [NLD-Beek, NLD-Beekdaelen, NLD-Brunssum, NLD-Eijsden_Margraten, NLD-Gulpen_Wittem, NLD-Heerlen, NLD-Meerssen, NLD-Simpelveld, NLD-Stein, NLD-Vaals, NLD-Valkenburg_aan_de_Geul, NLD-Voerendaal]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1065, owner: limburg_duchy, overlord: hre, cause: リンブルフ伯（のち公）がヘルトーヘンラート（ローデ）などを治める, source: "https://ja.wikipedia.org/wiki/リンブルフ公国"}
+    - {from: 1288, owner: brabant, overlord: hre, cause: ヴォリンゲンの戦い。リンブルフ公国がブラバント公の領地に（ファルケンブルフは1364年）, source: "https://ja.wikipedia.org/wiki/ヴォリンゲンの戦い"}
+    - {from: 1430, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がブラバント・リンブルフを継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_maastricht
+  name: マーストリヒト
+  until: 1452
+  select:
+    pieces: [NLD-Maastricht]
+  timeline:
+    - {from: 1000, owner: liege, overlord: hre, certainty: uncertain, cause: リエージュ司教と帝国（下ロートリンゲン公）の町, source: "https://ja.wikipedia.org/wiki/マーストリヒト"}
+    - {from: 1204, owner: brabant, overlord: hre, certainty: uncertain, cause: ブラバント公とリエージュ司教の共同統治（1284年の「アウデ・カールト」で確定）, source: "https://ja.wikipedia.org/wiki/マーストリヒト"}
+    - {from: 1430, owner: burgundy, overlord: hre, certainty: uncertain, cause: ブラバントの権利がブルゴーニュ公に移る（リエージュ司教との共同統治は続く）, source: "https://ja.wikipedia.org/wiki/マーストリヒト"}
+
+- id: m3_sittard
+  name: シッタルト・エヒト
+  until: 1452
+  select:
+    pieces: [NLD-Echt_Susteren, NLD-Sittard_Geleen]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1423, owner: julich_berg, overlord: hre, cause: ユーリヒ公領・ベルク公領の統合。シッタルトはユーリヒ公領の一部, source: "https://ja.wikipedia.org/wiki/ユーリヒ公国"}
+
+- id: m3_gennep
+  name: ヘネップ
+  until: 1452
+  select:
+    pieces: [NLD-Gennep]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1441, owner: julich_cleves, overlord: hre, cause: ヘネップがクレーフェ公の支配下に（要確認）, source: "https://ja.wikipedia.org/wiki/クレーフェ公国"}
+
+- id: m3_horn
+  name: ホルン伯領
+  until: 1452
+  select:
+    pieces: [NLD-Leudal]
+  timeline:
+    - {from: 1000, owner: liege, overlord: hre, cause: ホルン伯領（リエージュ司教の封土）}
+
+- id: m3_flanders_crown
+  name: 王領フランドル
+  until: 1452
+  select:
+    pieces: [BEL-Audenarde, BEL-Bruges, BEL-Courtrai, BEL-Dixmude, BEL-Eeklo, BEL-Furnes, BEL-Gand, BEL-Mouscron, BEL-Ostende, BEL-Roulers, BEL-Tielt, BEL-Ypres]
+  timeline:
+    - {from: 1000, owner: flanders, overlord: france, cause: フランドル伯ボードゥアン4世。フランス王の封臣（王領フランドル）, source: "https://ja.wikipedia.org/wiki/フランドル伯"}
+    - {from: 1300, owner: france, certainty: occupied, cause: フランス王フィリップ4世がフランドルを占領（1297–1302）, source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1302, owner: flanders, overlord: france, cause: 金拍車の戦い（コルトレイクの戦い）でフランドルの都市民兵がフランス騎士軍を破る, source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1384, owner: burgundy, overlord: france, cause: フランドル伯ルイ・ド・マールの死。娘婿のブルゴーニュ公フィリップ（豪胆公）が継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+    - {from: 1435, owner: burgundy, cause: アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される, source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m3_flanders_imp
+  name: 帝国フランドル（アールスト・ワースラント）
+  until: 1452
+  select:
+    pieces: [BEL-Alost, BEL-Saint_Nicolas, BEL-Termonde]
+  timeline:
+    - {from: 1000, owner: flanders, overlord: hre, cause: 帝国フランドル（スヘルデ川の東。フランドル伯が皇帝から受けた封土）, source: "https://ja.wikipedia.org/wiki/フランドル伯"}
+    - {from: 1384, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（豪胆公）がフランドル伯を継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_tournai
+  name: トゥルネー
+  until: 1452
+  select:
+    pieces: [BEL-Tournai]
+  timeline:
+    - {from: 1000, owner: flanders, overlord: france, certainty: uncertain, cause: トゥルネー司教の町（フランドル伯の勢力圏）, source: "https://ja.wikipedia.org/wiki/トゥルネー"}
+    - {from: 1188, owner: france, cause: フランス王フィリップ2世がトゥルネーを王の直轄に, source: "https://ja.wikipedia.org/wiki/トゥルネー"}
+
+- id: m3_brabant_core
+  name: ブラバント（ルーヴァン・ブリュッセル）
+  until: 1452
+  select:
+    pieces: [BEL-Bruxelles_Capitale, BEL-Hal_Vilvorde, BEL-Louvain, BEL-Nivelles]
+  timeline:
+    - {from: 1000, owner: brabant, overlord: hre, cause: ルーヴァン伯ランベール1世（ブリュッセルを含む）, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1406, owner: brabant, overlord: hre, cause: ブルゴーニュ家の分家アントワーヌがブラバント公となる, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1430, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がブラバントを継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_antwerp
+  name: アントウェルペン
+  until: 1452
+  select:
+    pieces: [BEL-Anvers]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: アントウェルペン辺境伯領（下ロートリンゲン公が保持）, source: "https://ja.wikipedia.org/wiki/アントウェルペン"}
+    - {from: 1106, owner: brabant, overlord: hre, cause: ルーヴァン伯ゴドフロワ1世がアントウェルペン辺境伯となる, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1357, owner: flanders, overlord: hre, cause: アト条約。ブラバント継承戦争に勝ったフランドル伯ルイ・ド・マールがアントウェルペンを得る, source: "https://ja.wikipedia.org/wiki/ルイ2世_(フランドル伯)"}
+    - {from: 1384, owner: burgundy, overlord: hre, cause: フランドルとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+    - {from: 1406, owner: brabant, overlord: hre, cause: ブラバントに戻る（ブルゴーニュ家の分家アントワーヌがブラバント公）, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1430, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がブラバントを継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_turnhout
+  name: カンピーネ（トゥルンハウト）
+  until: 1452
+  select:
+    pieces: [BEL-Turnhout]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: 下ロートリンゲン公の名目的な支配のもとの小さな伯領・帝国教会領, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 1106, owner: brabant, overlord: hre, cause: ルーヴァン伯ゴドフロワ1世が下ロートリンゲン公に任じられ、アントウェルペン辺境伯領を得る, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1406, owner: brabant, overlord: hre, cause: ブルゴーニュ家の分家アントワーヌがブラバント公となる, source: "https://ja.wikipedia.org/wiki/ブラバント公国"}
+    - {from: 1430, owner: burgundy, overlord: hre, cause: ブラバント公フィリップ（サン＝ポル伯）の死。ブルゴーニュ公フィリップ（善良公）がブラバント・リンブルフを継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_mechelen
+  name: メヘレン
+  until: 1452
+  select:
+    pieces: [BEL-Malines]
+  timeline:
+    - {from: 1000, owner: liege, overlord: hre, cause: リエージュ司教の領地（ベルトハウト家が治める）, source: "https://ja.wikipedia.org/wiki/メヘレン"}
+    - {from: 1333, owner: brabant, overlord: hre, cause: リエージュ司教がメヘレンをブラバント公に売る, source: "https://ja.wikipedia.org/wiki/メヘレン"}
+    - {from: 1357, owner: flanders, overlord: hre, cause: アト条約でフランドル伯ルイ・ド・マールが得る, source: "https://ja.wikipedia.org/wiki/ルイ2世_(フランドル伯)"}
+    - {from: 1384, owner: burgundy, overlord: hre, cause: フランドルとともにブルゴーニュ公の領地に, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_hainaut
+  name: エノー伯領
+  until: 1452
+  select:
+    pieces: [BEL-Ath, BEL-Charleroi, BEL-Mons, BEL-Soignies, BEL-Thuin]
+  timeline:
+    - {from: 1000, owner: hainaut, overlord: hre, cause: エノー（ヘネガウ）伯（モンス）, source: "https://ja.wikipedia.org/wiki/エノー伯"}
+    - {from: 1433, owner: burgundy, overlord: hre, cause: ヤコバがエノーをブルゴーニュ公フィリップ（善良公）に譲る, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_namur
+  name: ナミュール伯領
+  until: 1452
+  select:
+    pieces: [BEL-Namur]
+  timeline:
+    - {from: 1000, owner: namur, overlord: hre, cause: ナミュール伯, source: "https://ja.wikipedia.org/wiki/ナミュール伯"}
+    - {from: 1429, owner: burgundy, overlord: hre, cause: ナミュール伯ジャン3世の死。1421年に伯領を買ったブルゴーニュ公フィリップ（善良公）が継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_liege
+  name: リエージュ司教領
+  until: 1452
+  select:
+    pieces: [BEL-Dinant, BEL-Huy, BEL-Liege, BEL-Philippeville, BEL-Tongres, BEL-Waremme]
+  timeline:
+    - {from: 1000, owner: liege, overlord: hre, cause: 司教ノートゲル（972–1008）のもとで司教が世俗の支配権を得る（帝国教会政策）, source: "https://ja.wikipedia.org/wiki/リエージュ司教領"}
+
+- id: m3_loon
+  name: ローン伯領
+  until: 1452
+  select:
+    pieces: [BEL-Hasselt, BEL-Maaseik]
+  timeline:
+    - {from: 1000, owner: loon, overlord: hre, cause: ローン伯（ボルフローン）, source: "https://ja.wikipedia.org/wiki/ローン伯領"}
+    - {from: 1366, owner: liege, overlord: hre, cause: ローン伯家の断絶。リエージュ司教領に併合, source: "https://ja.wikipedia.org/wiki/ローン伯領"}
+
+- id: m3_limburg
+  name: リンブルフ公国（ヴェルヴィエ）
+  until: 1452
+  select:
+    pieces: [BEL-Verviers]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: ヴェルヴィエ周辺（リエージュ司教のフランシモン、リンブルフの地）, source: "https://ja.wikipedia.org/wiki/リンブルフ公国"}
+    - {from: 1065, owner: limburg_duchy, overlord: hre, cause: ヴァレラン（ワレラン）がリンブルフ城を築く（伯、1101年から公）, source: "https://ja.wikipedia.org/wiki/リンブルフ公国"}
+    - {from: 1288, owner: brabant, overlord: hre, cause: ヴォリンゲンの戦い。リンブルフ公国がブラバント公の領地に, source: "https://ja.wikipedia.org/wiki/ヴォリンゲンの戦い"}
+    - {from: 1430, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がブラバント・リンブルフを継ぐ, source: "https://ja.wikipedia.org/wiki/ブルゴーニュ領ネーデルラント"}
+
+- id: m3_luxembourg
+  name: ルクセンブルク
+  until: 1452
+  select:
+    pieces: [BEL-Arlon, BEL-Bastogne, BEL-Marche_en_Famenne, BEL-Neufchateau, LUX-Canton_Capellen, LUX-Canton_Clervaux, LUX-Canton_Diekirch, LUX-Canton_Echternach, LUX-Canton_Esch_sur_Alzette, LUX-Canton_Grevenmacher, LUX-Canton_Luxembourg, LUX-Canton_Mersch, LUX-Canton_Redange, LUX-Canton_Remich, LUX-Canton_Vianden, LUX-Canton_Wiltz]
+  timeline:
+    - {from: 1000, owner: luxembourg, overlord: hre, cause: ルクセンブルク伯（ジークフリート家）, source: "https://ja.wikipedia.org/wiki/ルクセンブルク伯"}
+    - {from: 1443, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がルクセンブルクを攻略する, source: "https://ja.wikipedia.org/wiki/ルクセンブルク公国"}
+
+- id: m3_chiny
+  name: シニー伯領（ヴィルトン）
+  until: 1452
+  select:
+    pieces: [BEL-Virton]
+  timeline:
+    - {from: 1000, owner: other_hre, overlord: hre, cause: シニー伯領, source: "https://ja.wikipedia.org/wiki/ルクセンブルク公国"}
+    - {from: 1364, owner: luxembourg, overlord: hre, cause: シニー伯領がルクセンブルク公に売られる, source: "https://ja.wikipedia.org/wiki/ルクセンブルク公国"}
+    - {from: 1443, owner: burgundy, overlord: hre, cause: ブルゴーニュ公フィリップ（善良公）がルクセンブルクを攻略する, source: "https://ja.wikipedia.org/wiki/ルクセンブルク公国"}
+
+- id: m3_ch_vaud_savoy
+  name: ヴォー（サヴォイア家の地）
+  until: 1452
+  select:
+    pieces: [CHE-Broye_Vully, CHE-Gros_de_Vaud, CHE-Jura_North_Vaudois, CHE-La_Broye, CHE-Morges, CHE-Nyon]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1260, owner: savoy, overlord: hre, cause: サヴォイア伯ピエール2世（「小シャルルマーニュ」）がヴォー地方を支配下に置く, source: "https://ja.wikipedia.org/wiki/ヴォー州"}
+
+- id: m3_ch_romont
+  name: ロモン（グラーヌ・ヴヴェーズ）
+  until: 1452
+  select:
+    pieces: [CHE-La_Glane, CHE-La_Veveyse]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1240, owner: savoy, overlord: hre, cause: サヴォイア家のピエールがロモンを得る, source: "https://ja.wikipedia.org/wiki/ロモン"}
+    - {from: 1452, owner: savoy, overlord: hre, certainty: indirect, cause: フリブールとともにサヴォイア公の保護下に, source: "https://ja.wikipedia.org/wiki/フリブール州"}
+
+- id: m3_ch_lausanne
+  name: ローザンヌ司教領
+  until: 1452
+  select:
+    pieces: [CHE-Lausanne, CHE-Lavaux_Oron, CHE-Ouest_lausannois]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ローザンヌ司教の領地（1011年にヴォー伯の権限を得た）, source: "https://ja.wikipedia.org/wiki/ローザンヌ"}
+
+- id: m3_ch_aigle
+  name: エーグル（シャブレ）
+  until: 1452
+  select:
+    pieces: [CHE-Aigle]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: savoy, overlord: hre, cause: サヴォイア伯（ウンベルト1世）がシャブレを得る, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_ch_gruyere
+  name: グリュイエール伯領
+  until: 1452
+  select:
+    pieces: [CHE-La_Gruyere, CHE-Pays_d_Enhaut, CHE-Saanen]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1244, owner: savoy, overlord: hre, certainty: indirect, cause: グリュイエール伯がサヴォイア家の封臣となる, source: "https://ja.wikipedia.org/wiki/グリュイエール"}
+
+- id: m3_ch_fribourg
+  name: フリブール
+  until: 1452
+  select:
+    pieces: [CHE-La_Sarine, CHE-Sense]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1157, owner: zahringen, overlord: hre, cause: ツェーリンゲン家のベルトルト4世がフリブール（フライブルク）を建設, source: "https://ja.wikipedia.org/wiki/フリブール"}
+    - {from: 1218, owner: kyburg, overlord: hre, cause: ツェーリンゲン家の断絶。キーブルク伯家が継ぐ, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1452, owner: savoy, overlord: hre, certainty: indirect, cause: 旧チューリヒ戦争の後、フリブールがサヴォイア公の保護下に入る, source: "https://ja.wikipedia.org/wiki/フリブール州"}
+
+- id: m3_ch_murten
+  name: ムルテン（モラ）
+  until: 1452
+  select:
+    pieces: [CHE-Lac]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1157, owner: zahringen, overlord: hre, cause: ツェーリンゲン家の町, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: 帝国都市, source: "https://ja.wikipedia.org/wiki/ムルテン"}
+    - {from: 1255, owner: savoy, overlord: hre, cause: サヴォイア家のピエールの保護下に, source: "https://ja.wikipedia.org/wiki/ムルテン"}
+
+- id: m3_ch_neuchatel
+  name: ヌーシャテル伯領
+  until: 1452
+  select:
+    pieces: [CHE-Boudry, CHE-La_Chaux_de_Fonds, CHE-Le_Locle, CHE-Neuchatel, CHE-Val_de_Ruz, CHE-Val_de_Travers]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: neuchatel, overlord: hre, cause: ヌーシャテル伯（1011年にルドルフ3世が城を築く）, source: "https://ja.wikipedia.org/wiki/ヌーシャテル"}
+
+- id: m3_ch_geneva
+  name: ジュネーヴ
+  until: 1452
+  select:
+    pieces: [CHE-Geneve]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: geneva, overlord: hre, cause: ジュネーヴ司教（ジュヌヴォワ伯と争う。1124年セセルの和約で司教が町の領主に）, source: "https://ja.wikipedia.org/wiki/ジュネーヴの歴史"}
+
+- id: m3_ch_valais_upper
+  name: 上ヴァレー（シオン司教領）
+  until: 1452
+  select:
+    pieces: [CHE-Brig, CHE-Goms, CHE-Herens, CHE-Leuk, CHE-Raron, CHE-Sierre, CHE-Sion, CHE-Visp, CHE-West_Raron]
+  timeline:
+    - {from: 1000, owner: valais, overlord: burgundy_kingdom, cause: 999年、ルドルフ3世がシオン司教にヴァレー伯の権限を与える, source: "https://ja.wikipedia.org/wiki/ヴァレー州"}
+    - {from: 1033, owner: valais, overlord: hre, cause: ブルグント王国が帝国の一部に, source: "https://ja.wikipedia.org/wiki/ヴァレー州"}
+
+- id: m3_ch_valais_lower
+  name: 下ヴァレー（サン＝モーリス）
+  until: 1452
+  select:
+    pieces: [CHE-Conthey, CHE-Entremont, CHE-Martigny, CHE-Monthey, CHE-Saint_Maurice]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: savoy, overlord: hre, cause: サヴォイア伯がサン＝モーリス修道院と下ヴァレーを得る, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_ch_basel_bishopric
+  name: バーゼル司教領（ジュラ）
+  until: 1452
+  select:
+    pieces: [CHE-Arlesheim, CHE-Biel, CHE-Courtelary, CHE-Delemont, CHE-La_Neuveville, CHE-Laufen, CHE-Les_Franches_Montagnes, CHE-Moutier, CHE-Porrentruy]
+  timeline:
+    - {from: 1000, owner: basel_bishopric, overlord: burgundy_kingdom, cause: 999年、ルドルフ3世がムーティエ＝グランヴァル修道院をバーゼル司教に与える, source: "https://ja.wikipedia.org/wiki/バーゼル司教領"}
+    - {from: 1006, owner: basel_bishopric, overlord: hre, cause: バーゼル司教がドイツ王ハインリヒ2世に従う, source: "https://ja.wikipedia.org/wiki/バーゼル司教領"}
+
+- id: m3_ch_basel_city
+  name: バーゼル市
+  until: 1452
+  select:
+    pieces: [CHE-Basel, CHE-Bettingen, CHE-Riehen]
+  timeline:
+    - {from: 1000, owner: basel_bishopric, overlord: burgundy_kingdom, cause: バーゼル司教の町（ブルグント王国）, source: "https://ja.wikipedia.org/wiki/バーゼル"}
+    - {from: 1006, owner: basel_bishopric, overlord: hre, cause: バーゼルがドイツ王国（シュヴァーベン）に移る, source: "https://ja.wikipedia.org/wiki/バーゼル"}
+    - {from: 1392, owner: other_hre, overlord: hre, cause: 市が司教から小バーゼルを買い取り、事実上の自由都市に, source: "https://ja.wikipedia.org/wiki/バーゼル"}
+
+- id: m3_ch_basel_land
+  name: リースタール・ジッサハ
+  until: 1452
+  select:
+    pieces: [CHE-Liestal, CHE-Sissach, CHE-Waldenburg]
+  timeline:
+    - {from: 1000, owner: basel_bishopric, overlord: burgundy_kingdom, cause: バーゼル司教とフローブルク伯の地, source: "https://ja.wikipedia.org/wiki/バーゼル司教領"}
+    - {from: 1006, owner: basel_bishopric, overlord: hre, cause: ドイツ王国に移る, source: "https://ja.wikipedia.org/wiki/バーゼル司教領"}
+    - {from: 1400, owner: other_hre, overlord: hre, cause: バーゼル市がリースタール・ヴァルデンブルクなどを司教から買う, source: "https://ja.wikipedia.org/wiki/バーゼル＝ラント準州"}
+
+- id: m3_ch_bern_city
+  name: ベルン
+  until: 1452
+  select:
+    pieces: [CHE-Bern, CHE-Konolfingen, CHE-Laupen, CHE-Seftigen]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家がブルグントの代官（レクトル）に, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1191, owner: zahringen, overlord: hre, cause: ベルトルト5世がベルンを建設, source: "https://ja.wikipedia.org/wiki/ベルン"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶。ベルンは帝国都市に, source: "https://ja.wikipedia.org/wiki/ベルン"}
+    - {from: 1353, owner: switzerland, overlord: hre, cause: ベルンが盟約者団と同盟を結ぶ（8邦の時代）, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_bern_burgdorf
+  name: ブルクドルフ・トゥーン
+  until: 1452
+  select:
+    pieces: [CHE-Burgdorf, CHE-Thun]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, cause: ツェーリンゲン家の地（ブルクドルフ・トゥーン）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: kyburg, overlord: hre, cause: ツェーリンゲン家の断絶。キーブルク伯家が継ぐ, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1384, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_bern_emmental
+  name: エメンタール・オーバーアールガウ（1399–1432年にベルンへ）
+  until: 1452
+  select:
+    pieces: [CHE-Aarwangen, CHE-Fraubrunnen, CHE-Signau, CHE-Trachselwald, CHE-Wangen]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, cause: ツェーリンゲン家の地（ブルクドルフ・トゥーン）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: kyburg, overlord: hre, cause: ツェーリンゲン家の断絶。キーブルク伯家が継ぐ, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1408, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_oberhasli
+  name: オーバーハスリ
+  until: 1452
+  select:
+    pieces: [CHE-Oberhasli]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家のブルグント代官領, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1334, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_interlaken
+  name: インターラーケン・オーバージンメンタール
+  until: 1452
+  select:
+    pieces: [CHE-Interlaken, CHE-Obersimmental]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家のブルグント代官領, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1386, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_frutigen
+  name: フルティゲン・ニーダージンメンタール
+  until: 1452
+  select:
+    pieces: [CHE-Frutigen, CHE-Niedersimmental]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家のブルグント代官領, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1400, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_seeland
+  name: ゼーラント（アールベルク・ニダウ・ビューレン・エアラッハ）
+  until: 1452
+  select:
+    pieces: [CHE-Aarberg, CHE-Buren, CHE-Erlach, CHE-Nidau]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家のブルグント代官領, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1388, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_schwarzenburg
+  name: シュヴァルツェンブルク
+  until: 1452
+  select:
+    pieces: [CHE-Schwarzenburg]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家のブルグント代官領, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1423, owner: switzerland, overlord: hre, cause: ベルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_solothurn
+  name: ゾロトゥルン
+  until: 1452
+  select:
+    pieces: [CHE-Bucheggberg, CHE-Dorneck, CHE-Gau, CHE-Gosgen, CHE-Lebern, CHE-Olten, CHE-Solothurn, CHE-Thal, CHE-Thierstein, CHE-Wasseramt]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国（アルル王国）。国王ルドルフ3世, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1033, owner: other_hre, overlord: hre, cause: ルドルフ3世の死（1032）。ブルグント王国は皇帝コンラート2世が継ぎ、帝国の一部に, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1127, owner: zahringen, overlord: hre, certainty: uncertain, cause: ツェーリンゲン家のブルグント代官領, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: 帝国都市ゾロトゥルン, source: "https://ja.wikipedia.org/wiki/ゾロトゥルン"}
+    - {from: 1393, owner: switzerland, overlord: hre, certainty: indirect, cause: ゼンパッハ協約に加わる（盟約者団の同盟都市。正式な加盟は1481年）, source: "https://ja.wikipedia.org/wiki/ゾロトゥルン州"}
+
+- id: m3_ch_zurich_city
+  name: チューリヒ
+  until: 1452
+  select:
+    pieces: [CHE-Zurich]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: zahringen, overlord: hre, cause: ツェーリンゲン家がチューリヒの帝国代官に, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1218, owner: other_hre, overlord: hre, cause: ツェーリンゲン家の断絶。チューリヒは帝国都市に, source: "https://ja.wikipedia.org/wiki/チューリヒ"}
+    - {from: 1351, owner: switzerland, overlord: hre, cause: チューリヒが盟約者団に加わる, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_zurich_lake
+  name: チューリヒ湖岸
+  until: 1452
+  select:
+    pieces: [CHE-Horgen, CHE-Meilen]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1400, owner: switzerland, overlord: hre, cause: チューリヒが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_zurich_knonau
+  name: クノーナウ（アッフォルテルン）
+  until: 1452
+  select:
+    pieces: [CHE-Affoltern]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1406, owner: switzerland, overlord: hre, cause: チューリヒが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_zurich_gruningen
+  name: グリューニンゲン
+  until: 1452
+  select:
+    pieces: [CHE-Hinwil, CHE-Uster]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1408, owner: switzerland, overlord: hre, cause: チューリヒが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_zurich_regensberg
+  name: レーゲンスベルク・ビューラハ
+  until: 1452
+  select:
+    pieces: [CHE-Bulach, CHE-Dielsdorf]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1409, owner: switzerland, overlord: hre, cause: チューリヒが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_kyburg
+  name: キーブルク伯領
+  until: 1452
+  select:
+    pieces: [CHE-Andelfingen, CHE-Pfaffikon]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1424, owner: switzerland, overlord: hre, cause: チューリヒが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+    - {from: 1442, owner: habsburg, overlord: hre, cause: 旧チューリヒ戦争。チューリヒがオーストリアと同盟し、キーブルクを渡す, source: "https://ja.wikipedia.org/wiki/旧チューリヒ戦争"}
+    - {from: 1452, owner: switzerland, overlord: hre, cause: キーブルクがチューリヒに戻る, source: "https://ja.wikipedia.org/wiki/旧チューリヒ戦争"}
+
+- id: m3_ch_winterthur
+  name: ヴィンタートゥール
+  until: 1452
+  select:
+    pieces: [CHE-Winterthur]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+
+- id: m3_ch_aargau
+  name: アールガウ
+  until: 1452
+  select:
+    pieces: [CHE-Aarau, CHE-Baden, CHE-Bremgarten, CHE-Brugg, CHE-Dietikon, CHE-Kulm, CHE-Lenzburg, CHE-Muri, CHE-Zofingen, CHE-Zurzach]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: habsburg, overlord: hre, cause: ハプスブルク家の本拠（ハプスブルク城）とレンツブルク伯の地, source: "https://ja.wikipedia.org/wiki/ハプスブルク城"}
+    - {from: 1415, owner: switzerland, overlord: hre, cause: 皇帝ジギスムントの求めで盟約者団がアールガウを征服（共同支配地バーデンなど）, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_fricktal
+  name: フリックタール
+  until: 1452
+  select:
+    pieces: [CHE-Laufenburg, CHE-Rheinfelden]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: habsburg, overlord: hre, cause: ハプスブルク家（ラウフェンブルク系）の地, source: "https://ja.wikipedia.org/wiki/フリックタール"}
+
+- id: m3_ch_thurgau
+  name: トゥールガウ
+  until: 1452
+  select:
+    pieces: [CHE-Arbon, CHE-Bischofszell, CHE-Bodensee, CHE-Diessenhofen, CHE-Frauenfeld, CHE-Kreuzlingen, CHE-Munchwilen, CHE-Sarganserland, CHE-Steckborn, CHE-Weinfelden]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+
+- id: m3_ch_schaffhausen
+  name: シャフハウゼン
+  until: 1452
+  select:
+    pieces: [CHE-Oberklettgau, CHE-Reiat, CHE-Schaffhausen, CHE-Schaffhausen_2, CHE-Schleitheim, CHE-Stein, CHE-Unterklettgau]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1330, owner: habsburg, overlord: hre, cause: シャフハウゼンがオーストリア公に質入れされる, source: "https://ja.wikipedia.org/wiki/シャフハウゼン"}
+    - {from: 1415, owner: other_hre, overlord: hre, cause: コンスタンツ公会議でフリードリヒ4世が追放され、帝国都市に戻る, source: "https://ja.wikipedia.org/wiki/シャフハウゼン"}
+
+- id: m3_ch_uri
+  name: ウーリ
+  until: 1452
+  select:
+    pieces: [CHE-Uri]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1231, owner: other_hre, overlord: hre, cause: ハインリヒ（7世）がウーリに帝国直属の特許状を与える, source: "https://ja.wikipedia.org/wiki/ウーリ州"}
+    - {from: 1291, owner: switzerland, overlord: hre, cause: 8月1日、ウーリ・シュヴィーツ・ウンターヴァルデンが永久同盟を結ぶ（スイス盟約者団の始まり）, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_schwyz
+  name: シュヴィーツ・ウンターヴァルデン
+  until: 1452
+  select:
+    pieces: [CHE-Nidwalden, CHE-Obwalden, CHE-Schwyz]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1291, owner: switzerland, overlord: hre, cause: 8月1日、ウーリ・シュヴィーツ・ウンターヴァルデンが永久同盟を結ぶ（スイス盟約者団の始まり）, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_gersau
+  name: ゲルザウ
+  until: 1452
+  select:
+    pieces: [CHE-Gersau]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1332, owner: switzerland, overlord: hre, cause: ゲルザウが盟約者団と結ぶ（1390年に自由を買い取る）, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_einsiedeln
+  name: アインジーデルン
+  until: 1452
+  select:
+    pieces: [CHE-Einsiedeln]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1394, owner: switzerland, overlord: hre, cause: シュヴィーツがアインジーデルン修道院の代官となる, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_kussnacht
+  name: キュスナハト
+  until: 1452
+  select:
+    pieces: [CHE-Kussnacht]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1402, owner: switzerland, overlord: hre, cause: シュヴィーツが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_march
+  name: マルヒ
+  until: 1452
+  select:
+    pieces: [CHE-March]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1405, owner: switzerland, overlord: hre, cause: シュヴィーツが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_hofe
+  name: ヘーフェ
+  until: 1452
+  select:
+    pieces: [CHE-Hofe]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1440, owner: switzerland, overlord: hre, cause: 旧チューリヒ戦争でシュヴィーツが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_gaster
+  name: ガスター・ウツナッハ
+  until: 1452
+  select:
+    pieces: [CHE-See_Gaster]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1438, owner: switzerland, overlord: hre, cause: シュヴィーツとグラールスの共同支配地に, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_lucerne
+  name: ルツェルン
+  until: 1452
+  select:
+    pieces: [CHE-Luzern]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1291, owner: habsburg, overlord: hre, cause: ムルバッハ修道院がルツェルンをハプスブルク家に売る, source: "https://ja.wikipedia.org/wiki/ルツェルン"}
+    - {from: 1332, owner: switzerland, overlord: hre, cause: ルツェルンが盟約者団に加わる, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_lucerne_entlebuch
+  name: エントレブーフ・ホーホドルフ
+  until: 1452
+  select:
+    pieces: [CHE-Entlebuch, CHE-Hochdorf]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1386, owner: switzerland, overlord: hre, cause: ゼンパッハの戦い（1386）の後、ルツェルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_lucerne_sursee
+  name: ズールゼー・ヴィリザウ
+  until: 1452
+  select:
+    pieces: [CHE-Sursee, CHE-Willisau]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1407, owner: switzerland, overlord: hre, cause: ルツェルンが獲得, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_zug
+  name: ツーク
+  until: 1452
+  select:
+    pieces: [CHE-Zug]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: kyburg, overlord: hre, cause: キーブルク伯家の支配, source: "https://en.wikipedia.org/wiki/House_of_Kyburg"}
+    - {from: 1273, owner: habsburg, overlord: hre, cause: ハプスブルク家のルドルフがツークを買う, source: "https://ja.wikipedia.org/wiki/ツーク州"}
+    - {from: 1352, owner: switzerland, overlord: hre, cause: ツークが盟約者団に加わる, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_glarus
+  name: グラールス
+  until: 1452
+  select:
+    pieces: [CHE-Glarus]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+    - {from: 1352, owner: switzerland, overlord: hre, cause: グラールスが盟約者団に加わる（1388年ネーフェルスの戦いでオーストリアを破る）, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ch_st_gallen
+  name: ザンクト・ガレン修道院領
+  until: 1452
+  select:
+    pieces: [CHE-Rorschach, CHE-Sankt_Gallen, CHE-Wil]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: ザンクト・ガレン修道院領, source: "https://ja.wikipedia.org/wiki/ザンクト・ガレン修道院"}
+    - {from: 1451, owner: switzerland, overlord: hre, certainty: indirect, cause: 修道院が盟約者団の4邦と同盟を結ぶ（同盟邦）, source: "https://ja.wikipedia.org/wiki/ザンクト・ガレン修道院"}
+
+- id: m3_ch_appenzell
+  name: アッペンツェル
+  until: 1452
+  select:
+    pieces: [CHE-Appenzell_Ausserrhoden, CHE-Appenzell_Innerrhoden]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: ザンクト・ガレン修道院領, source: "https://ja.wikipedia.org/wiki/アッペンツェル"}
+    - {from: 1411, owner: switzerland, overlord: hre, certainty: indirect, cause: アッペンツェル戦争（1401–29）で修道院から自立し、盟約者団の同盟邦に, source: "https://ja.wikipedia.org/wiki/アッペンツェル戦争"}
+
+- id: m3_ch_toggenburg
+  name: トッゲンブルク・ヴェルデンベルク
+  until: 1452
+  select:
+    pieces: [CHE-Toggenburg, CHE-Werdenberg]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: トッゲンブルク伯・ヴェルデンベルク伯の領地, source: "https://ja.wikipedia.org/wiki/トッゲンブルク"}
+
+- id: m3_ch_rheintal
+  name: ラインタール
+  until: 1452
+  select:
+    pieces: [CHE-Rheintal]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: 叙任権闘争の和解。シュヴァーベンの分割（チューリヒの帝国代官職はツェーリンゲン家へ）, source: "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {from: 1264, owner: habsburg, overlord: hre, cause: キーブルク伯家の断絶。ハプスブルク伯ルドルフ（のちのドイツ王）が遺領を継ぐ, source: "https://ja.wikipedia.org/wiki/ルドルフ1世_(神聖ローマ皇帝)"}
+
+- id: m3_liechtenstein
+  name: ファドゥーツ・シェレンベルク
+  until: 1452
+  select:
+    pieces: [LIE-Balzers, LIE-Eschen, LIE-Gamprin, LIE-Mauren, LIE-Planken, LIE-Ruggell, LIE-Schaan, LIE-Schellenberg, LIE-Triesen, LIE-Triesenberg, LIE-Vaduz]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: シュヴァーベン大公領（アレマニエン）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: クールラエティアの伯（モンフォール家・ヴェルデンベルク家）の地, source: "https://ja.wikipedia.org/wiki/リヒテンシュタインの歴史"}
+    - {from: 1342, owner: liechtenstein, overlord: hre, cause: ヴェルデンベルク伯家の分割でファドゥーツ伯領ができる, source: "https://ja.wikipedia.org/wiki/リヒテンシュタインの歴史"}
+
+- id: m3_gr_gotteshaus
+  name: 神の家同盟（クール・エンガディン）
+  until: 1452
+  select:
+    pieces: [CHE-Albula, CHE-Imboden, CHE-Inn, CHE-Maloja, CHE-Plessur]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: クールラエティア（シュヴァーベン大公領の一部）, source: "https://ja.wikipedia.org/wiki/グラウビュンデン州"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: クール司教と諸侯の地, source: "https://ja.wikipedia.org/wiki/クール司教"}
+    - {from: 1367, owner: graubunden, overlord: hre, cause: 神の家同盟（クール司教領の住民の同盟）, source: "https://ja.wikipedia.org/wiki/グラウビュンデン州"}
+
+- id: m3_gr_grey
+  name: 灰色同盟
+  until: 1452
+  select:
+    pieces: [CHE-Hinterrhein, CHE-Moesa, CHE-Surselva]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: クールラエティア（シュヴァーベン大公領の一部）, source: "https://ja.wikipedia.org/wiki/グラウビュンデン州"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: クール司教と諸侯の地, source: "https://ja.wikipedia.org/wiki/クール司教"}
+    - {from: 1395, owner: graubunden, overlord: hre, cause: 灰色同盟（上部同盟）, source: "https://ja.wikipedia.org/wiki/グラウビュンデン州"}
+
+- id: m3_gr_ten
+  name: 十裁判区同盟
+  until: 1452
+  select:
+    pieces: [CHE-Landquart, CHE-Prattigau_Davos]
+  timeline:
+    - {from: 1000, owner: swabia, overlord: hre, cause: クールラエティア（シュヴァーベン大公領の一部）, source: "https://ja.wikipedia.org/wiki/グラウビュンデン州"}
+    - {from: 1098, owner: other_hre, overlord: hre, cause: クール司教と諸侯の地, source: "https://ja.wikipedia.org/wiki/クール司教"}
+    - {from: 1436, owner: graubunden, overlord: hre, cause: 十裁判区同盟, source: "https://ja.wikipedia.org/wiki/グラウビュンデン州"}
+
+- id: m3_ti_leventina
+  name: レヴェンティーナ
+  until: 1452
+  select:
+    pieces: [CHE-Leventina]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（コモ司教・ミラノ大聖堂参事会の地）, source: "https://ja.wikipedia.org/wiki/ティチーノ州"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。北イタリアの諸都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家がコモとその領地を支配下に置く, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1403, owner: switzerland, overlord: hre, cause: ウーリがレヴェンティーナを得る, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+    - {from: 1422, owner: milan, cause: アルベードの戦いでミラノ軍が盟約者団を破る, source: "https://ja.wikipedia.org/wiki/アルベードの戦い"}
+    - {from: 1440, owner: switzerland, overlord: hre, cause: ウーリがレヴェンティーナを取り戻す, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+
+- id: m3_ti_bellinzona
+  name: ベッリンツォーナ・ブレニオ・リヴィエラ
+  until: 1452
+  select:
+    pieces: [CHE-Bellinzona, CHE-Blenio, CHE-Riviera]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（コモ司教・ミラノ大聖堂参事会の地）, source: "https://ja.wikipedia.org/wiki/ティチーノ州"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1419, owner: switzerland, overlord: hre, cause: ウーリとオプヴァルデンがベッリンツォーナを買う, source: "https://ja.wikipedia.org/wiki/旧スイス連邦"}
+    - {from: 1422, owner: milan, cause: アルベードの戦い, source: "https://ja.wikipedia.org/wiki/アルベードの戦い"}
+
+- id: m3_ti_south
+  name: ルガーノ・ロカルノ・メンドリジオ
+  until: 1452
+  select:
+    pieces: [CHE-Locarno, CHE-Lugano, CHE-Mendrisio, CHE-Vallemaggia]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（コモ司教・ミラノ大聖堂参事会の地）, source: "https://ja.wikipedia.org/wiki/ティチーノ州"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家がコモを支配下に置く, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_gr_poschiavo
+  name: ポスキアーヴォ
+  until: 1452
+  select:
+    pieces: [CHE-Bernina]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（コモ司教・ミラノ大聖堂参事会の地）, source: "https://ja.wikipedia.org/wiki/ティチーノ州"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1350, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1408, owner: graubunden, overlord: hre, cause: ポスキアーヴォが神の家同盟に加わる, source: "https://ja.wikipedia.org/wiki/ポスキアーヴォ"}
+
+- id: m3_it_aosta
+  name: アオスタ
+  until: 1452
+  select:
+    pieces: [ITA-Aosta]
+  timeline:
+    - {from: 1000, owner: burgundy_kingdom, cause: ブルグント王国, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+    - {from: 1032, owner: savoy, overlord: hre, cause: サヴォイア伯ウンベルト1世（白い手）がアオスタを得る, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+    - {from: 1250, owner: savoy, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_it_torino
+  name: トリノ
+  until: 1452
+  select:
+    pieces: [ITA-Torino]
+  timeline:
+    - {from: 1000, owner: march_turin, overlord: hre, cause: トリノ辺境伯（アルドゥイン家）ウルリコ・マンフレーディ2世, source: "https://ja.wikipedia.org/wiki/トリノ辺境伯"}
+    - {from: 1092, owner: savoy, overlord: hre, certainty: uncertain, cause: 女辺境伯アデライデの死（1091）。スーザ谷はサヴォイア家、トリノの町は司教と市民の自治, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+    - {from: 1250, owner: savoy, certainty: uncertain, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+    - {from: 1280, owner: savoy, cause: サヴォイア伯がトリノを確保する（1294年からアカイア家の分家がピエモンテを治める）, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_it_cuneo
+  name: クーネオ・サルッツォ
+  until: 1452
+  select:
+    pieces: [ITA-Cuneo]
+  timeline:
+    - {from: 1000, owner: march_turin, overlord: hre, cause: トリノ辺境伯領, source: "https://ja.wikipedia.org/wiki/トリノ辺境伯"}
+    - {from: 1092, owner: italian_lords, overlord: hre, certainty: uncertain, cause: アデライデの死。アレラーモ家（デル・ヴァスト家）などに分かれる, source: "https://ja.wikipedia.org/wiki/サルッツォ侯国"}
+    - {from: 1142, owner: saluzzo, overlord: hre, cause: サルッツォ侯国（アレラーモ家）, source: "https://en.wikipedia.org/wiki/Marquisate_of_Saluzzo"}
+    - {from: 1250, owner: saluzzo, cause: 皇帝フリードリヒ2世の死（13–14世紀にはアンジュー家もクーネオ・アルバを支配）, source: "https://en.wikipedia.org/wiki/Marquisate_of_Saluzzo"}
+    - {from: 1382, owner: savoy, certainty: uncertain, cause: クーネオがサヴォイア伯に帰順。サルッツォ侯はサヴォイア家と争う, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_it_biella
+  name: ビエッラ
+  until: 1452
+  select:
+    pieces: [ITA-Biella]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1379, owner: savoy, cause: ビエッラがサヴォイア伯に帰順, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_it_vercelli
+  name: ヴェルチェッリ
+  until: 1452
+  select:
+    pieces: [ITA-Vercelli]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1427, owner: savoy, cause: フェッラーラの和約。ミラノがヴェルチェッリをサヴォイア公に譲る, source: "https://ja.wikipedia.org/wiki/サヴォイア家"}
+
+- id: m3_it_novara
+  name: ノヴァーラ・オッソラ
+  until: 1452
+  select:
+    pieces: [ITA-Novara, ITA-Verbano_Cusio_Ossola]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1332, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_montferrat
+  name: モンフェッラート
+  until: 1452
+  select:
+    pieces: [ITA-Alessandria]
+  timeline:
+    - {from: 1000, owner: montferrat, overlord: hre, cause: モンフェッラート辺境伯（アレラーモ家）。アレッサンドリア（1168年建設）はロンバルディア同盟の都市, source: "https://ja.wikipedia.org/wiki/モンフェッラート侯国"}
+    - {from: 1250, owner: montferrat, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/モンフェッラート侯国"}
+    - {from: 1306, owner: montferrat, cause: アレラーモ家の断絶。ビザンツ皇帝の子テオドーロ（パレオロゴ家）が継ぐ, source: "https://ja.wikipedia.org/wiki/モンフェッラート侯国"}
+
+- id: m3_it_asti
+  name: アスティ
+  until: 1452
+  select:
+    pieces: [ITA-Asti]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1095, owner: italian_lords, overlord: hre, cause: アスティのコムーネ（商人・金融業で栄える）, source: "https://ja.wikipedia.org/wiki/アスティ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1342, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1387, owner: france, cause: ジャン・ガレアッツォの娘ヴァレンティーナがオルレアン公ルイと結婚し、アスティを持参金とする, source: "https://ja.wikipedia.org/wiki/アスティ"}
+
+- id: m3_it_genova
+  name: ジェノヴァ
+  until: 1452
+  select:
+    pieces: [ITA-Genova]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: オベルテンギ家の辺境伯領, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1099, owner: genoa, overlord: hre, cause: コンパーニャ（市民の誓約団体）が成立。第1回十字軍に船団を送る, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1250, owner: genoa, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1353, owner: milan, cause: ヴェネツィアとの戦いに敗れ、ジョヴァンニ・ヴィスコンティを領主に迎える, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1356, owner: genoa, cause: ヴィスコンティ家の支配から離れ、ボッカネグラが総督に戻る, source: "https://ja.wikipedia.org/wiki/シモン・ボッカネグラ"}
+    - {from: 1396, owner: france, cause: フランス王シャルル6世を領主に迎える（総督ブシコー）, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1409, owner: genoa, cause: 市民がフランスの総督を追う, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1421, owner: milan, cause: ミラノ公フィリッポ・マリーア・ヴィスコンティの支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1436, owner: genoa, cause: ミラノの支配から離れる, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+
+- id: m3_it_savona
+  name: サヴォーナ
+  until: 1452
+  select:
+    pieces: [ITA-Savona]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1251, owner: genoa, cause: サヴォーナがジェノヴァに服する, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1353, owner: milan, cause: ジェノヴァとともにヴィスコンティ家の支配下に, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1356, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1396, owner: france, cause: ジェノヴァとともにフランス王の支配下に, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1409, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1421, owner: milan, cause: ジェノヴァとともにミラノ公の支配下に, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1436, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+
+- id: m3_it_imperia
+  name: 西リヴィエラ（ヴェンティミーリア）
+  until: 1452
+  select:
+    pieces: [ITA-Imperia]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1222, owner: genoa, overlord: hre, cause: ヴェンティミーリア伯領がジェノヴァに服する, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1250, owner: genoa, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1353, owner: milan, cause: ジェノヴァとともにヴィスコンティ家の支配下に, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1356, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1396, owner: france, cause: ジェノヴァとともにフランス王の支配下に, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1409, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1421, owner: milan, cause: ジェノヴァとともにミラノ公の支配下に, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1436, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+
+- id: m3_it_la_spezia
+  name: ラ・スペツィア
+  until: 1452
+  select:
+    pieces: [ITA-La_Spezia]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1256, owner: genoa, cause: ジェノヴァがレーリチ・ラ・スペツィアの湾を押さえる, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1353, owner: milan, cause: ジェノヴァとともにヴィスコンティ家の支配下に, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1356, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1396, owner: france, cause: ジェノヴァとともにフランス王の支配下に, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1409, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+    - {from: 1421, owner: milan, cause: ジェノヴァとともにミラノ公の支配下に, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1436, owner: genoa, source: "https://ja.wikipedia.org/wiki/ジェノヴァ共和国"}
+
+- id: m3_it_milano
+  name: ミラノ
+  until: 1452
+  select:
+    pieces: [ITA-Lecco, ITA-Milano, ITA-Monza_e_della_Brianza, ITA-Varese]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1097, owner: milan, overlord: hre, cause: ミラノのコムーネ（執政官の記録）, source: "https://ja.wikipedia.org/wiki/ミラノ"}
+    - {from: 1162, owner: hre, certainty: occupied, cause: 皇帝フリードリヒ1世（赤髭王）がミラノを破壊する, source: "https://ja.wikipedia.org/wiki/フリードリヒ1世_(神聖ローマ皇帝)"}
+    - {from: 1167, owner: milan, overlord: hre, cause: ロンバルディア同盟が結ばれ、ミラノが再建される（1176年レニャーノの戦い、1183年コンスタンツの和約）, source: "https://ja.wikipedia.org/wiki/ロンバルディア同盟"}
+    - {from: 1250, owner: milan, cause: 皇帝フリードリヒ2世の死（デッラ・トッレ家、1277年からヴィスコンティ家が実権）, source: "https://ja.wikipedia.org/wiki/ミラノ"}
+    - {from: 1447, owner: milan, cause: フィリッポ・マリーア・ヴィスコンティの死。アンブロジアーナ共和国, source: "https://ja.wikipedia.org/wiki/アンブロジアーナ共和国"}
+    - {from: 1450, owner: milan, cause: フランチェスコ・スフォルツァがミラノ公に, source: "https://ja.wikipedia.org/wiki/フランチェスコ・スフォルツァ"}
+
+- id: m3_it_como
+  name: コモ
+  until: 1452
+  select:
+    pieces: [ITA-Como]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1402, owner: italian_lords, certainty: uncertain, cause: ジャン・ガレアッツォ・ヴィスコンティの死。ミラノの領土が分裂し、傭兵隊長・諸侯が都市を奪う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1416, owner: milan, cause: フィリッポ・マリーア・ヴィスコンティがコモを取り戻す, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_sondrio
+  name: ヴァルテッリーナ
+  until: 1452
+  select:
+    pieces: [ITA-Sondrio]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家がコモとヴァルテッリーナを支配下に置く, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_lodi
+  name: ローディ
+  until: 1452
+  select:
+    pieces: [ITA-Lodi]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1335, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1402, owner: italian_lords, certainty: uncertain, cause: ジャン・ガレアッツォ・ヴィスコンティの死。ミラノの領土が分裂し、傭兵隊長・諸侯が都市を奪う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1416, owner: milan, cause: フィリッポ・マリーア・ヴィスコンティがローディを取り戻す, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_pavia
+  name: パヴィア
+  until: 1452
+  select:
+    pieces: [ITA-Pavia]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1359, owner: milan, cause: ガレアッツォ2世・ヴィスコンティがパヴィアを攻略（ヴィスコンティ家の第2の都）, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_cremona
+  name: クレモナ
+  until: 1452
+  select:
+    pieces: [ITA-Cremona]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1334, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1402, owner: italian_lords, certainty: uncertain, cause: ジャン・ガレアッツォ・ヴィスコンティの死。ミラノの領土が分裂し、傭兵隊長・諸侯が都市を奪う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1420, owner: milan, cause: カブリーノ・フォンドゥーロがクレモナをミラノに返す, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_bergamo
+  name: ベルガモ
+  until: 1452
+  select:
+    pieces: [ITA-Bergamo]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1332, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1402, owner: italian_lords, certainty: uncertain, cause: ジャン・ガレアッツォ・ヴィスコンティの死。ミラノの領土が分裂し、傭兵隊長・諸侯が都市を奪う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1419, owner: milan, cause: フィリッポ・マリーア・ヴィスコンティが取り戻す, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1428, owner: venice, cause: フェッラーラの和約。ベルガモがヴェネツィア領に, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_brescia
+  name: ブレシア
+  until: 1452
+  select:
+    pieces: [ITA-Brescia]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1332, owner: scaliger, cause: ヴェローナのスカラ家の支配, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1337, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1402, owner: italian_lords, certainty: uncertain, cause: ジャン・ガレアッツォ・ヴィスコンティの死。ミラノの領土が分裂し、傭兵隊長・諸侯が都市を奪う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1421, owner: milan, cause: パンドルフォ・マラテスタがブレシアをミラノに返す, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1426, owner: venice, cause: ヴェネツィアがブレシアを攻略（1428年フェッラーラの和約で確定）, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_mantova
+  name: マントヴァ
+  until: 1452
+  select:
+    pieces: [ITA-Mantova]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: カノッサ家（のちトスカーナ辺境伯）の所領, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: 女伯マティルデの死（1115）。都市が自立する, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1328, owner: mantua, cause: ゴンザーガ家がボナコルシ家を倒してマントヴァの領主に, source: "https://ja.wikipedia.org/wiki/ゴンザーガ家"}
+
+- id: m3_it_piacenza
+  name: ピアチェンツァ
+  until: 1452
+  select:
+    pieces: [ITA-Piacenza]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1336, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1402, owner: italian_lords, certainty: uncertain, cause: ジャン・ガレアッツォ・ヴィスコンティの死。ミラノの領土が分裂し、傭兵隊長・諸侯が都市を奪う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1418, owner: milan, cause: フィリッポ・マリーア・ヴィスコンティが取り戻す, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_parma
+  name: パルマ
+  until: 1452
+  select:
+    pieces: [ITA-Parma]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1335, owner: scaliger, cause: スカラ家の支配, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1341, owner: italian_lords, cause: コッレッジョ家がパルマを奪い返す, source: "https://ja.wikipedia.org/wiki/パルマ"}
+    - {from: 1346, owner: milan, cause: ヴィスコンティ家の支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1409, owner: modena, cause: エステ家のニッコロ3世がパルマを得る, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1420, owner: milan, cause: ミラノに返される, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+
+- id: m3_it_reggio
+  name: レッジョ・エミリア
+  until: 1452
+  select:
+    pieces: [ITA-Reggio_nell_Emilia]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: カノッサ家（のちトスカーナ辺境伯）の所領, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1077, owner: march_tuscany, overlord: hre, cause: カノッサの屈辱（1077年1月、カノッサ城）, source: "https://ja.wikipedia.org/wiki/カノッサの屈辱"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: 女伯マティルデの死（1115）。都市が自立する, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1289, owner: modena, cause: エステ家のオビッツォ2世がレッジョの領主に, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1306, owner: italian_lords, cause: エステ家の支配が崩れる, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1371, owner: milan, cause: ベルナボ・ヴィスコンティがゴンザーガ家からレッジョを買う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1409, owner: modena, cause: エステ家のニッコロ3世がレッジョを得る, source: "https://ja.wikipedia.org/wiki/エステ家"}
+
+- id: m3_it_modena
+  name: モデナ
+  until: 1452
+  select:
+    pieces: [ITA-Modena]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: カノッサ家（のちトスカーナ辺境伯）の所領, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: 女伯マティルデの死（1115）。都市が自立する, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1288, owner: modena, cause: エステ家のオビッツォ2世がモデナの領主に, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1306, owner: italian_lords, cause: エステ家の支配が崩れる, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1336, owner: modena, cause: エステ家がモデナを取り戻す, source: "https://ja.wikipedia.org/wiki/エステ家"}
+
+- id: m3_it_ferrara
+  name: フェッラーラ
+  until: 1452
+  select:
+    pieces: [ITA-Ferrara]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: カノッサ家（のちトスカーナ辺境伯）の所領, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: 女伯マティルデの死（1115）。都市が自立する, source: "https://ja.wikipedia.org/wiki/マティルデ・ディ・カノッサ"}
+    - {from: 1240, owner: modena, overlord: hre, cause: エステ家のアッツォ7世がフェッラーラの領主に, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1250, owner: modena, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1278, owner: modena, overlord: papal_states, cause: ハプスブルク家のルドルフ1世がロマーニャを教皇に認め、エステ家は教皇の代理（封臣）に, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 1309, owner: papal_states, cause: フェッラーラ戦争。教皇がヴェネツィアを破り、フェッラーラを直接治める, source: "https://en.wikipedia.org/wiki/War_of_Ferrara"}
+    - {from: 1317, owner: modena, overlord: papal_states, cause: 市民がエステ家を呼び戻す（1329年に教皇の代理として認められる）, source: "https://ja.wikipedia.org/wiki/エステ家"}
+
+- id: m3_it_rovigo
+  name: ポレージネ（ロヴィーゴ）
+  until: 1452
+  select:
+    pieces: [ITA-Rovigo]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1240, owner: modena, overlord: hre, cause: エステ家の領地, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1250, owner: modena, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/エステ家"}
+    - {from: 1395, owner: venice, cause: エステ家のニッコロ3世がポレージネをヴェネツィアに質入れする, source: "https://ja.wikipedia.org/wiki/ロヴィーゴ"}
+    - {from: 1438, owner: modena, cause: ポレージネがエステ家に返される, source: "https://ja.wikipedia.org/wiki/ロヴィーゴ"}
+
+- id: m3_it_bologna
+  name: ボローニャ
+  until: 1452
+  select:
+    pieces: [ITA-Bologna]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: ボローニャのコムーネ（ボローニャ大学）, source: "https://ja.wikipedia.org/wiki/ボローニャ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1278, owner: papal_states, certainty: indirect, cause: ルドルフ1世がロマーニャを教皇に認める（市の自治は続く）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 1350, owner: milan, cause: ジョヴァンニ・ヴィスコンティがボローニャを買う, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1360, owner: papal_states, certainty: indirect, cause: 枢機卿アルボルノスがボローニャを教皇のもとに取り戻す, source: "https://ja.wikipedia.org/wiki/ジル・デ・アルボルノス"}
+    - {from: 1402, owner: milan, cause: ジャン・ガレアッツォ・ヴィスコンティがボローニャを攻略（翌年返還）, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1403, owner: papal_states, certainty: indirect, cause: 教皇に返される（ベンティヴォーリオ家が市政を握る）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+
+- id: m3_it_romagna
+  name: ロマーニャ（ラヴェンナ・フォルリ・リミニ）
+  until: 1452
+  select:
+    pieces: [ITA-Forli_Cesena, ITA-Ravenna, ITA-Rimini]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: ラヴェンナ大司教の領地（旧ラヴェンナ総督府。教皇は寄進を根拠に領有を主張）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1278, owner: papal_states, certainty: indirect, cause: ルドルフ1世がロマーニャを教皇領と認める。実際はポレンタ家（ラヴェンナ）・オルデラッフィ家（フォルリ）・マラテスタ家（リミニ）が教皇代理として治める, source: "https://ja.wikipedia.org/wiki/教皇領"}
+
+- id: m3_it_venezia
+  name: ヴェネツィア
+  until: 1452
+  select:
+    pieces: [ITA-Venezia]
+  timeline:
+    - {from: 1000, owner: venice, cause: ヴェネツィア（ドージェ、ピエトロ2世・オルセオロ。名目上はビザンツ帝国に属する）, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_verona
+  name: ヴェローナ
+  until: 1452
+  select:
+    pieces: [ITA-Verona]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: ヴェローナ辺境伯領（ケルンテン大公が兼ねる）, source: "https://ja.wikipedia.org/wiki/ヴェローナ辺境伯"}
+    - {from: 1136, owner: italian_lords, overlord: hre, cause: ヴェローナのコムーネ（1164年ヴェローナ同盟）, source: "https://ja.wikipedia.org/wiki/ヴェローナ"}
+    - {from: 1236, owner: ezzelino, overlord: hre, cause: エッツェリーノ3世・ダ・ロマーノ（皇帝派）の支配, source: "https://ja.wikipedia.org/wiki/エッツェリーノ3世・ダ・ロマーノ"}
+    - {from: 1260, owner: scaliger, cause: エッツェリーノの死（1259）。スカラ家のマスティーノ1世が実権を握る, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1387, owner: milan, cause: ジャン・ガレアッツォ・ヴィスコンティがスカラ家を滅ぼす, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1405, owner: venice, cause: ヴェネツィアがヴェローナを得る, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_vicenza
+  name: ヴィチェンツァ
+  until: 1452
+  select:
+    pieces: [ITA-Vicenza]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1236, owner: ezzelino, overlord: hre, cause: エッツェリーノ3世・ダ・ロマーノの支配, source: "https://ja.wikipedia.org/wiki/エッツェリーノ3世・ダ・ロマーノ"}
+    - {from: 1260, owner: padua, cause: エッツェリーノの死（1259）。パドヴァがヴィチェンツァを支配下に置く, source: "https://ja.wikipedia.org/wiki/パドヴァ"}
+    - {from: 1311, owner: scaliger, cause: カングランデ1世・デッラ・スカラの支配, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1387, owner: milan, cause: ジャン・ガレアッツォ・ヴィスコンティの支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1404, owner: venice, cause: ヴィチェンツァがヴェネツィアに服する, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_padova
+  name: パドヴァ
+  until: 1452
+  select:
+    pieces: [ITA-Padova]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1237, owner: ezzelino, overlord: hre, cause: エッツェリーノ3世・ダ・ロマーノがパドヴァを占領, source: "https://ja.wikipedia.org/wiki/エッツェリーノ3世・ダ・ロマーノ"}
+    - {from: 1256, owner: padua, cause: 教皇派の十字軍がパドヴァを解放。コムーネが復活（1318年からカッラーラ家）, source: "https://ja.wikipedia.org/wiki/パドヴァ"}
+    - {from: 1328, owner: scaliger, cause: カングランデ1世がパドヴァを得る, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1338, owner: padua, cause: カッラーラ家がパドヴァを取り戻す, source: "https://en.wikipedia.org/wiki/House_of_Carrara"}
+    - {from: 1388, owner: milan, cause: ジャン・ガレアッツォ・ヴィスコンティがパドヴァを攻略, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1390, owner: padua, cause: フランチェスコ・ノヴェッロ・ダ・カッラーラがパドヴァを取り戻す, source: "https://en.wikipedia.org/wiki/House_of_Carrara"}
+    - {from: 1405, owner: venice, cause: ヴェネツィアがパドヴァを攻略し、カッラーラ家を滅ぼす, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_treviso
+  name: トレヴィーゾ
+  until: 1452
+  select:
+    pieces: [ITA-Treviso]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1100, owner: italian_lords, overlord: hre, cause: 都市が自治を始める（コムーネ）, source: "https://ja.wikipedia.org/wiki/コムーネ"}
+    - {from: 1239, owner: ezzelino, overlord: hre, cause: エッツェリーノの弟アルベリーコの支配, source: "https://ja.wikipedia.org/wiki/エッツェリーノ3世・ダ・ロマーノ"}
+    - {from: 1260, owner: italian_lords, cause: ダ・ロマーノ家の滅亡。コムーネ（1283年からダ・カミーノ家）, source: "https://ja.wikipedia.org/wiki/トレヴィーゾ"}
+    - {from: 1329, owner: scaliger, cause: スカラ家の支配, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1339, owner: venice, cause: ヴェネツィアがトレヴィーゾを得る（最初の本土領）, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+    - {from: 1381, owner: habsburg, cause: キオッジャ戦争の後、ヴェネツィアがトレヴィーゾをオーストリア公に譲る, source: "https://ja.wikipedia.org/wiki/キオッジャの戦い"}
+    - {from: 1384, owner: padua, cause: カッラーラ家がオーストリアから買う, source: "https://en.wikipedia.org/wiki/House_of_Carrara"}
+    - {from: 1388, owner: venice, cause: ヴェネツィアに戻る, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_belluno
+  name: ベッルーノ・フェルトレ
+  until: 1452
+  select:
+    pieces: [ITA-Belluno]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: イタリア王国（皇帝オットー3世）の司教・伯の地, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 1322, owner: scaliger, cause: スカラ家の支配, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1337, owner: italian_lords, cause: スカラ家の支配が崩れる（ルクセンブルク家・カッラーラ家などが争う）, source: "https://ja.wikipedia.org/wiki/ベッルーノ"}
+    - {from: 1388, owner: milan, cause: ジャン・ガレアッツォ・ヴィスコンティの支配, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1404, owner: venice, cause: ヴェネツィアに服する, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_udine
+  name: フリウリ
+  until: 1452
+  select:
+    pieces: [ITA-Udine]
+  timeline:
+    - {from: 1000, owner: aquileia, overlord: hre, certainty: uncertain, cause: フリウリ（ヴェローナ辺境伯領の一部。アクイレイア総大司教の所領が多い）, source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
+    - {from: 1077, owner: aquileia, overlord: hre, cause: 皇帝ハインリヒ4世がフリウリ伯領をアクイレイア総大司教に与える（カノッサの屈辱の後）, source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
+    - {from: 1420, owner: venice, cause: ヴェネツィアがフリウリを征服し、総大司教の世俗の支配が終わる, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: m3_it_pordenone
+  name: ポルデノーネ
+  until: 1452
+  select:
+    pieces: [ITA-Pordenone]
+  timeline:
+    - {from: 1000, owner: aquileia, overlord: hre, certainty: uncertain, cause: フリウリ西部, source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
+    - {from: 1077, owner: aquileia, overlord: hre, cause: 皇帝ハインリヒ4世がフリウリ伯領をアクイレイア総大司教に与える（カノッサの屈辱の後）, source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
+    - {from: 1420, owner: habsburg, overlord: hre, cause: ヴェネツィアがフリウリを征服。ポルデノーネの町はオーストリア公の飛び地として残る（地図ではこの区画全体をオーストリア領とする）, source: "https://ja.wikipedia.org/wiki/ポルデノーネ"}
+
+- id: m3_it_gorizia
+  name: ゴリツィア
+  until: 1452
+  select:
+    pieces: [ITA-Gorizia]
+  timeline:
+    - {from: 1000, owner: aquileia, overlord: hre, certainty: uncertain, cause: アクイレイア総大司教の所領, source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
+    - {from: 1125, owner: gorizia, overlord: hre, cause: ゴリツィア伯（アクイレイア総大司教の代官から自立）, source: "https://ja.wikipedia.org/wiki/ゴリツィア伯"}
+
+- id: m3_it_trieste
+  name: トリエステ
+  until: 1452
+  select:
+    pieces: [ITA-Trieste]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: トリエステ司教の町（のちコムーネ）, source: "https://ja.wikipedia.org/wiki/トリエステ"}
+    - {from: 1382, owner: habsburg, overlord: hre, cause: トリエステがオーストリア公レオポルト3世の保護下に入る, source: "https://ja.wikipedia.org/wiki/トリエステ"}
+
+- id: m3_it_trento
+  name: トレント司教領
+  until: 1452
+  select:
+    pieces: [ITA-Trento]
+  timeline:
+    - {from: 1000, owner: trent, overlord: hre, certainty: uncertain, cause: トレント司教, source: "https://ja.wikipedia.org/wiki/トレント司教領"}
+    - {from: 1027, owner: trent, overlord: hre, cause: 皇帝コンラート2世がトレント伯領を司教に与える, source: "https://ja.wikipedia.org/wiki/トレント司教領"}
+
+- id: m3_it_bolzano
+  name: 南ティロル
+  until: 1452
+  select:
+    pieces: [ITA-Bolzano]
+  timeline:
+    - {from: 1000, owner: trent, overlord: hre, certainty: uncertain, cause: トレント司教・ブリクセン司教の地, source: "https://ja.wikipedia.org/wiki/トレント司教領"}
+    - {from: 1027, owner: trent, overlord: hre, cause: 皇帝コンラート2世がトレント司教にボルツァーノ周辺を、ブリクセン司教に北部を与える, source: "https://ja.wikipedia.org/wiki/トレント司教領"}
+    - {from: 1271, owner: tyrol, overlord: hre, cause: ティロル伯マインハルト2世が司教領を押さえ、ティロル伯領が固まる, source: "https://ja.wikipedia.org/wiki/チロル伯"}
+    - {from: 1363, owner: habsburg, overlord: hre, cause: マルガレーテ・マウルタッシュがティロルをハプスブルク家に譲る, source: "https://ja.wikipedia.org/wiki/マルガレーテ_(チロル女伯)"}
+
+- id: m3_it_firenze
+  name: フィレンツェ
+  until: 1452
+  select:
+    pieces: [ITA-Firenze]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1115, owner: florence, overlord: hre, cause: 女伯マティルデの死。フィレンツェのコムーネ, source: "https://ja.wikipedia.org/wiki/フィレンツェ共和国"}
+    - {from: 1250, owner: florence, cause: 皇帝フリードリヒ2世の死（教皇派と皇帝派の争い）, source: "https://ja.wikipedia.org/wiki/フィレンツェ共和国"}
+
+- id: m3_it_pisa
+  name: ピサ
+  until: 1452
+  select:
+    pieces: [ITA-Pisa]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1081, owner: pisa_republic, overlord: hre, cause: 皇帝ハインリヒ4世がピサの自治を認める, source: "https://ja.wikipedia.org/wiki/ピサ共和国"}
+    - {from: 1250, owner: pisa_republic, cause: 皇帝フリードリヒ2世の死（ピサは皇帝派。1284年メロリアの海戦でジェノヴァに敗れる）, source: "https://ja.wikipedia.org/wiki/ピサ共和国"}
+    - {from: 1399, owner: milan, cause: ピサがジャン・ガレアッツォ・ヴィスコンティに売られる, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1405, owner: pisa_republic, cause: ガブリエーレ・マリーア・ヴィスコンティがピサをフィレンツェに売り、市民が抵抗する, source: "https://ja.wikipedia.org/wiki/ピサ共和国"}
+    - {from: 1406, owner: florence, cause: フィレンツェがピサを攻略, source: "https://ja.wikipedia.org/wiki/フィレンツェ共和国"}
+
+- id: m3_it_livorno
+  name: リヴォルノ
+  until: 1452
+  select:
+    pieces: [ITA-Livorno]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1081, owner: pisa_republic, overlord: hre, cause: ピサの港, source: "https://ja.wikipedia.org/wiki/ピサ共和国"}
+    - {from: 1250, owner: pisa_republic, cause: 皇帝フリードリヒ2世の死, source: "https://ja.wikipedia.org/wiki/ピサ共和国"}
+    - {from: 1399, owner: milan, cause: ピサとともにヴィスコンティ家へ, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1405, owner: genoa, cause: フランス支配下のジェノヴァがリヴォルノを得る, source: "https://ja.wikipedia.org/wiki/リヴォルノ"}
+    - {from: 1421, owner: florence, cause: フィレンツェがジェノヴァからリヴォルノを買う, source: "https://ja.wikipedia.org/wiki/リヴォルノ"}
+
+- id: m3_it_lucca
+  name: ルッカ
+  until: 1452
+  select:
+    pieces: [ITA-Lucca]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1115, owner: lucca, overlord: hre, cause: ルッカのコムーネ（辺境伯領の旧都）, source: "https://ja.wikipedia.org/wiki/ルッカ共和国"}
+    - {from: 1250, owner: lucca, cause: 皇帝フリードリヒ2世の死（1316–28年はカストルッチョ・カストラカーニの支配）, source: "https://ja.wikipedia.org/wiki/ルッカ共和国"}
+    - {from: 1335, owner: scaliger, cause: スカラ家の支配, source: "https://ja.wikipedia.org/wiki/スカラ家"}
+    - {from: 1341, owner: florence, cause: スカラ家がルッカをフィレンツェに売る, source: "https://ja.wikipedia.org/wiki/ルッカ共和国"}
+    - {from: 1342, owner: pisa_republic, cause: ピサがルッカを奪う, source: "https://ja.wikipedia.org/wiki/ルッカ共和国"}
+    - {from: 1369, owner: lucca, cause: 皇帝カール4世がルッカの独立を認める, source: "https://ja.wikipedia.org/wiki/ルッカ共和国"}
+
+- id: m3_it_tuscan_minor
+  name: ピストイア・プラート
+  until: 1452
+  select:
+    pieces: [ITA-Pistoia, ITA-Prato]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: 女伯マティルデの死。都市が自立する, source: "https://ja.wikipedia.org/wiki/ピストイア"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1351, owner: florence, cause: フィレンツェがピストイアを支配下に置き、プラートをナポリ王から買う, source: "https://ja.wikipedia.org/wiki/フィレンツェ共和国"}
+
+- id: m3_it_arezzo
+  name: アレッツォ
+  until: 1452
+  select:
+    pieces: [ITA-Arezzo]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: アレッツォのコムーネ（司教と市民）, source: "https://ja.wikipedia.org/wiki/アレッツォ"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1384, owner: florence, cause: フィレンツェがアレッツォを買う, source: "https://ja.wikipedia.org/wiki/フィレンツェ共和国"}
+
+- id: m3_it_massa
+  name: ルニジャーナ（マッサ・カッラーラ）
+  until: 1452
+  select:
+    pieces: [ITA-Massa_Carrara]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: マラスピーナ家の辺境伯領, source: "https://en.wikipedia.org/wiki/Malaspina"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+
+- id: m3_it_siena
+  name: シエナ
+  until: 1452
+  select:
+    pieces: [ITA-Siena]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1125, owner: siena, overlord: hre, cause: シエナのコムーネ（執政官）, source: "https://ja.wikipedia.org/wiki/シエナ共和国"}
+    - {from: 1250, owner: siena, cause: 皇帝フリードリヒ2世の死（1260年モンタペルティの戦いでフィレンツェを破る）, source: "https://ja.wikipedia.org/wiki/シエナ共和国"}
+    - {from: 1399, owner: milan, cause: シエナがジャン・ガレアッツォ・ヴィスコンティに服する, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1404, owner: siena, cause: ヴィスコンティ家の支配から離れる, source: "https://ja.wikipedia.org/wiki/シエナ共和国"}
+
+- id: m3_it_grosseto
+  name: マレンマ（グロッセート）
+  until: 1452
+  select:
+    pieces: [ITA-Grosseto]
+  timeline:
+    - {from: 1000, owner: march_tuscany, overlord: hre, cause: トスカーナ辺境伯領（辺境伯ウーゴ、1027年からカノッサ家）, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 1116, owner: italian_lords, overlord: hre, cause: アルドブランデスキ伯家の地, source: "https://ja.wikipedia.org/wiki/グロッセート"}
+    - {from: 1250, owner: italian_lords, cause: 皇帝フリードリヒ2世の死。帝国の支配が崩れ、北・中部イタリアの都市は事実上独立する, source: "https://ja.wikipedia.org/wiki/フリードリヒ2世_(神聖ローマ皇帝)"}
+    - {from: 1336, owner: siena, cause: シエナがグロッセートを支配下に置く, source: "https://ja.wikipedia.org/wiki/シエナ共和国"}
+    - {from: 1399, owner: milan, cause: シエナとともにヴィスコンティ家へ, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1404, owner: siena, source: "https://ja.wikipedia.org/wiki/シエナ共和国"}
+
+- id: m3_it_marche_north
+  name: ウルビーノ・ペーザロ
+  until: 1452
+  select:
+    pieces: [ITA-Pesaro_e_Urbino]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: ペンタポリス（教皇は寄進を根拠に領有を主張）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 1198, owner: papal_states, certainty: indirect, cause: 教皇インノケンティウス3世がマルケを教皇領に回復する, source: "https://ja.wikipedia.org/wiki/インノケンティウス3世_(ローマ教皇)"}
+    - {from: 1234, owner: urbino, overlord: papal_states, cause: モンテフェルトロ家がウルビーノ伯となる（教皇の封臣）, source: "https://ja.wikipedia.org/wiki/モンテフェルトロ家"}
+
+- id: m3_it_ancona
+  name: アンコーナ
+  until: 1452
+  select:
+    pieces: [ITA-Ancona]
+  timeline:
+    - {from: 1000, owner: italian_lords, overlord: hre, cause: アンコーナ辺境伯領（アンコーナは海洋都市）, source: "https://ja.wikipedia.org/wiki/アンコーナ"}
+    - {from: 1198, owner: papal_states, certainty: indirect, cause: 教皇インノケンティウス3世がアンコーナ辺境伯領を教皇領に回復する（都市の自治は続く）, source: "https://ja.wikipedia.org/wiki/インノケンティウス3世_(ローマ教皇)"}
+
+- id: m3_it_marche_south
+  name: マルケ南部（マチェラータ・フェルモ・アスコリ）
+  until: 1452
+  select:
+    pieces: [ITA-Ascoli_Piceno, ITA-Fermo, ITA-Macerata]
+  timeline:
+    - {from: 1000, owner: spoleto, overlord: hre, cause: スポレート公・カメリーノ辺境伯の地, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 1198, owner: papal_states, certainty: indirect, cause: 教皇インノケンティウス3世がマルケを教皇領に回復する, source: "https://ja.wikipedia.org/wiki/インノケンティウス3世_(ローマ教皇)"}
+    - {from: 1353, owner: papal_states, cause: 枢機卿アルボルノスが教皇の支配を立て直す（エギディウス法典、1357）, source: "https://ja.wikipedia.org/wiki/ジル・デ・アルボルノス"}
+    - {from: 1433, owner: sforza_march, overlord: papal_states, cause: 傭兵隊長フランチェスコ・スフォルツァがマルケを奪い、教皇から代理として認められる, source: "https://ja.wikipedia.org/wiki/フランチェスコ・スフォルツァ"}
+    - {from: 1447, owner: papal_states, cause: スフォルツァがマルケを失う, source: "https://ja.wikipedia.org/wiki/フランチェスコ・スフォルツァ"}
+
+- id: m3_it_perugia
+  name: ペルージャ・スポレート
+  until: 1452
+  select:
+    pieces: [ITA-Perugia]
+  timeline:
+    - {from: 1000, owner: spoleto, overlord: hre, cause: スポレート公国（ペルージャは教皇領との境の都市）, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 1198, owner: papal_states, certainty: indirect, cause: 教皇インノケンティウス3世がスポレート公国を教皇領に回復する（ペルージャのコムーネは自治）, source: "https://ja.wikipedia.org/wiki/インノケンティウス3世_(ローマ教皇)"}
+    - {from: 1400, owner: milan, cause: ペルージャがジャン・ガレアッツォ・ヴィスコンティに服する, source: "https://ja.wikipedia.org/wiki/ヴィスコンティ家"}
+    - {from: 1403, owner: papal_states, certainty: indirect, cause: 教皇に戻る（1416–24年は傭兵隊長ブラッチョ・ダ・モントーネの支配）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+
+- id: m3_it_terni
+  name: テルニ・リエーティ
+  until: 1452
+  select:
+    pieces: [ITA-Rieti, ITA-Terni]
+  timeline:
+    - {from: 1000, owner: spoleto, overlord: hre, cause: スポレート公国, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 1198, owner: papal_states, cause: 教皇インノケンティウス3世がスポレート公国を教皇領に回復する, source: "https://ja.wikipedia.org/wiki/インノケンティウス3世_(ローマ教皇)"}
+
+- id: m3_it_lazio
+  name: ローマ・ラツィオ
+  until: 1452
+  select:
+    pieces: [ITA-Frosinone, ITA-Latina, ITA-Roma, ITA-Viterbo, VAT-Vatican_City]
+  timeline:
+    - {from: 1000, owner: papal_states, cause: 聖ペテロの世襲領（ローマ周辺。ローマ貴族が教皇の選出を左右した）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+
+- id: m3_san_marino
+  name: サンマリノ
+  until: 1452
+  select:
+    pieces: [SMR-Acquaviva, SMR-Borgo_Maggiore, SMR-Chiesanuova, SMR-Citta_di_San_Marino, SMR-Domagnano, SMR-Faetano, SMR-Fiorentino, SMR-Montegiardino, SMR-Serravalle]
+  timeline:
+    - {from: 1000, owner: san_marino, cause: ティターノ山の自治共同体, source: "https://ja.wikipedia.org/wiki/サンマリノの歴史"}
+
+- id: m3_it_abruzzo_n
+  name: アブルッツォ北部（ラクイラ・テーラモ）
+  until: 1452
+  select:
+    pieces: [ITA-L_Aquila, ITA-Teramo]
+  timeline:
+    - {from: 1000, owner: spoleto, overlord: hre, cause: スポレート公国（イタリア王国）, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 1140, owner: sicily_kingdom, cause: ルッジェーロ2世の子らがアブルッツォを征服, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_abruzzo_s
+  name: アブルッツォ南部（キエーティ・ペスカーラ）
+  until: 1452
+  select:
+    pieces: [ITA-Chieti, ITA-Pescara]
+  timeline:
+    - {from: 1000, owner: spoleto, overlord: hre, cause: スポレート公国（イタリア王国）, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 1076, owner: norman_apulia, certainty: uncertain, cause: ノルマン人のロリテッロ伯ロベールがキエーティを征服, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1140, owner: sicily_kingdom, cause: ルッジェーロ2世の王国に組み込まれる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_benevento
+  name: ベネヴェント・アヴェッリーノ
+  until: 1452
+  select:
+    pieces: [ITA-Avellino, ITA-Benevento]
+  timeline:
+    - {from: 1000, owner: benevento, cause: ベネヴェント侯国（ランゴバルド人）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 1078, owner: norman_apulia, cause: ノルマン人が周辺を征服（ベネヴェントの町は1051年から教皇領の飛び地）, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_molise
+  name: モリーゼ
+  until: 1452
+  select:
+    pieces: [ITA-Campobasso, ITA-Isernia]
+  timeline:
+    - {from: 1000, owner: benevento, cause: ベネヴェント侯国・カープア侯国の伯領, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 1060, owner: norman_apulia, certainty: uncertain, cause: ノルマン人のモリーゼ伯（ボイアーノ）, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_capua
+  name: カープア（テッラ・ディ・ラヴォーロ）
+  until: 1452
+  select:
+    pieces: [ITA-Caserta]
+  timeline:
+    - {from: 1000, owner: capua, cause: カープア侯国（ランゴバルド人。1030年にノルマン人のライヌルフがアヴェルサ伯に）, source: "https://ja.wikipedia.org/wiki/カプア公国"}
+    - {from: 1058, owner: capua, cause: アヴェルサ伯リッカルドがカープアを奪う（ノルマン人のカープア侯国）, source: "https://ja.wikipedia.org/wiki/カプア公国"}
+    - {from: 1135, owner: sicily_kingdom, cause: ルッジェーロ2世がカープア侯ロベルト2世を追う, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_napoli
+  name: ナポリ
+  until: 1452
+  select:
+    pieces: [ITA-Napoli]
+  timeline:
+    - {from: 1000, owner: naples_duchy, cause: ナポリ公国（名目上はビザンツ帝国に属する）, source: "https://ja.wikipedia.org/wiki/ナポリ公国"}
+    - {from: 1137, owner: sicily_kingdom, cause: ナポリ公セルジョ7世がルッジェーロ2世に服する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_salerno
+  name: サレルノ・アマルフィ
+  until: 1452
+  select:
+    pieces: [ITA-Salerno]
+  timeline:
+    - {from: 1000, owner: salerno, cause: サレルノ侯国（ランゴバルド人。アマルフィは海洋都市の公国）, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+    - {from: 1076, owner: norman_apulia, cause: ロベール・ギスカールがサレルノを攻略（アマルフィは1073年）, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_potenza
+  name: バジリカータ西部（ポテンツァ・メルフィ）
+  until: 1452
+  select:
+    pieces: [ITA-Potenza]
+  timeline:
+    - {from: 1000, owner: salerno, cause: サレルノ侯国（ルカニア）, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+    - {from: 1042, owner: norman_apulia, cause: ノルマン人がメルフィを本拠にアプーリア伯領を建てる, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_foggia
+  name: カピタナータ（フォッジャ）
+  until: 1452
+  select:
+    pieces: [ITA-Foggia]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカテパノ領（アプーリア・カラブリア）, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1055, owner: norman_apulia, cause: ノルマン人がカピタナータを征服, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_matera
+  name: マテーラ
+  until: 1452
+  select:
+    pieces: [ITA-Matera]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカテパノ領（アプーリア・カラブリア）, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1064, owner: norman_apulia, cause: ノルマン人がマテーラを征服, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_taranto
+  name: ターラント
+  until: 1452
+  select:
+    pieces: [ITA-Taranto]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカテパノ領（アプーリア・カラブリア）, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1063, owner: norman_apulia, cause: ノルマン人がターラントを征服, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_salento
+  name: サレント（レッチェ・オートラント）
+  until: 1452
+  select:
+    pieces: [ITA-Lecce]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカテパノ領（アプーリア・カラブリア）, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1068, owner: norman_apulia, cause: ノルマン人がオートラントを征服, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_bari
+  name: バーリ・ブリンディジ
+  until: 1452
+  select:
+    pieces: [ITA-Bari, ITA-Barletta_Andria_Trani, ITA-Brindisi]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカテパノ領（アプーリア・カラブリア）, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1071, owner: norman_apulia, cause: ロベール・ギスカールがバーリを攻略。ビザンツ帝国が南イタリアを失う, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_calabria
+  name: カラブリア
+  until: 1452
+  select:
+    pieces: [ITA-Catanzaro, ITA-Cosenza, ITA-Crotone, ITA-Vibo_Valentia]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカテパノ領（アプーリア・カラブリア）, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1060, owner: norman_apulia, cause: ロベール・ギスカールと弟ロジェールがカラブリアを征服, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷。シチリア島がアラゴン王に移り、アンジュー家の王国は半島部（ナポリ王国）に, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+
+- id: m3_it_reggio_cal
+  name: レッジョ・ディ・カラブリア
+  until: 1452
+  select:
+    pieces: [ITA-Reggio_di_Calabria]
+  timeline:
+    - {from: 1000, owner: byzantine, cause: ビザンツ帝国のカラブリア, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+    - {from: 1060, owner: norman_apulia, cause: ロベール・ギスカールと弟ロジェールがレッジョを攻略, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1128, owner: county_sicily, cause: ルッジェーロ2世がアプーリア公となる, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: naples, cause: シチリアの晩祷, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1283, owner: aragon, cause: 晩祷戦争。アラゴン軍がレッジョと南カラブリアを占める, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1296, owner: trinacria, cause: シチリア王フェデリーコ3世の支配, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1302, owner: naples, cause: カルタベッロッタの和約でナポリ王国に返される, source: "https://ja.wikipedia.org/wiki/カルタベッロッタの和約"}
+
+- id: m3_sicily_messina
+  name: メッシーナ
+  until: 1452
+  select:
+    pieces: [ITA-Messina]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1061, owner: county_sicily, cause: ロジェール（ロベール・ギスカールの弟）がメッシーナを攻略。シチリア征服の始まり, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_sicily_catania
+  name: カターニア
+  until: 1452
+  select:
+    pieces: [ITA-Catania]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1071, owner: county_sicily, cause: ノルマン人がカターニアを攻略, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_sicily_palermo
+  name: パレルモ
+  until: 1452
+  select:
+    pieces: [ITA-Palermo]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1072, owner: county_sicily, cause: ロベール・ギスカールとロジェールがパレルモを攻略（1月）, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_sicily_trapani
+  name: トラーパニ
+  until: 1452
+  select:
+    pieces: [ITA-Trapani]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1077, owner: county_sicily, cause: ノルマン人がトラーパニを攻略, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_sicily_syracuse
+  name: シラクーザ
+  until: 1452
+  select:
+    pieces: [ITA-Siracusa]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1086, owner: county_sicily, cause: ノルマン人がシラクーザを攻略, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_sicily_inland
+  name: シチリア内陸（アグリジェント・エンナ・カルタニッセッタ）
+  until: 1452
+  select:
+    pieces: [ITA-Agrigento, ITA-Caltanissetta, ITA-Enna]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1087, owner: county_sicily, cause: ノルマン人がアグリジェント・カストロジョヴァンニ（エンナ）を攻略, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_sicily_noto
+  name: ラグーザ・ノート
+  until: 1452
+  select:
+    pieces: [ITA-Ragusa]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1091, owner: county_sicily, cause: ノートが降伏し、ノルマン人のシチリア征服が完了, source: "https://ja.wikipedia.org/wiki/ノルマン人による南イタリア征服"}
+    - {from: 1130, owner: sicily_kingdom, cause: ルッジェーロ2世がシチリア王に（パレルモで戴冠）, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷。シチリアの住民がアンジュー家に反乱し、アラゴン王ペドロ3世を王に迎える, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷"}
+    - {from: 1296, owner: trinacria, cause: アラゴン王家の分家のフェデリーコ3世がシチリア王に（1302年カルタベッロッタの和約）, source: "https://ja.wikipedia.org/wiki/シチリアの晩祷戦争"}
+    - {from: 1409, owner: aragon, cause: シチリア王マルティーノ1世の死。シチリアはアラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+
+- id: m3_malta
+  name: マルタ
+  until: 1452
+  select:
+    pieces: [MLT-Attard, MLT-Balzan, MLT-Bir_ebbu_a, MLT-Birgu, MLT-Birkirkara, MLT-Bormla, MLT-Dingli, MLT-Fgura, MLT-Floriana, MLT-Fontana, MLT-G_arg_ur, MLT-G_axaq, MLT-G_ira, MLT-Ghajnsielem, MLT-Gharb, MLT-Ghasri, MLT-Gudja, MLT-Iklin, MLT-Kalkara, MLT-Ker_em, MLT-Kirkop, MLT-Lija, MLT-Luqa, MLT-M_arr, MLT-Marsa, MLT-Marsaskala, MLT-Marsaxlokk, MLT-Mdina, MLT-Mellie_a, MLT-Mosta, MLT-Mqabba, MLT-Msida, MLT-Mtarfa, MLT-Munxar, MLT-Nadur, MLT-Naxxar, MLT-Paola, MLT-Pembroke, MLT-Pieta, MLT-Qala, MLT-Qormi, MLT-Qrendi, MLT-Rabat_Gozo, MLT-Rabat_Malta, MLT-Safi, MLT-Saint_John, MLT-Saint_Julian_s, MLT-Saint_Lawerence, MLT-Saint_Lucia_s, MLT-Saint_Paul_s_Bay, MLT-Sannat, MLT-Santa_Venera, MLT-Si_iewi, MLT-Sliema, MLT-Swieqi, MLT-Ta_Xbiex, MLT-Tarxien, MLT-Valletta, MLT-Xag_ra, MLT-Xewkija, MLT-Xg_ajra, MLT-abbar, MLT-amrun, MLT-ebbu_Gozo, MLT-ebbu_Malta, MLT-ejtun, MLT-urrieq]
+  timeline:
+    - {from: 1000, owner: sicily_emirate, overlord: fatimid, cause: シチリア首長国（カルブ朝。ファーティマ朝に名目上従う）, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1044, owner: sicily_emirate, certainty: uncertain, cause: カルブ朝の支配が崩れ、地方の首長が分立する, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+    - {from: 1091, owner: county_sicily, certainty: uncertain, cause: シチリア伯ロジェール1世がマルタに貢納を約束させる, source: "https://ja.wikipedia.org/wiki/マルタの歴史"}
+    - {from: 1127, owner: county_sicily, cause: ルッジェーロ2世がマルタを征服, source: "https://ja.wikipedia.org/wiki/マルタの歴史"}
+    - {from: 1130, owner: sicily_kingdom, cause: シチリア王国の一部, source: "https://ja.wikipedia.org/wiki/シチリア王国"}
+    - {from: 1282, owner: aragon, cause: シチリアの晩祷の後、アラゴン王の支配下に, source: "https://ja.wikipedia.org/wiki/マルタの歴史"}
+    - {from: 1296, owner: trinacria, cause: シチリア王フェデリーコ3世の支配, source: "https://ja.wikipedia.org/wiki/マルタの歴史"}
+    - {from: 1409, owner: aragon, cause: アラゴン王に直接属する, source: "https://ja.wikipedia.org/wiki/マルタの歴史"}
+
+- id: m3_sard_cagliari
+  name: カリャリ
+  until: 1452
+  select:
+    pieces: [ITA-Cagliari, ITA-Sud_Sardegna]
+  timeline:
+    - {from: 1000, owner: sardinian_judicates, cause: カリャリのジュディカート（判事国）, label: カリャリ判事国, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 1258, owner: pisa_republic, cause: カリャリ判事国の滅亡。ピサとその貴族が分ける, source: "https://ja.wikipedia.org/wiki/ピサ共和国"}
+    - {from: 1324, owner: aragon, cause: アラゴン王子アルフォンソがピサの領地を征服（1326年カリャリ城を得る。サルデーニャ王国）, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}
+
+- id: m3_sard_arborea
+  name: アルボレア
+  until: 1452
+  select:
+    pieces: [ITA-Oristano]
+  timeline:
+    - {from: 1000, owner: arborea, cause: アルボレアのジュディカート（判事国）, source: "https://en.wikipedia.org/wiki/Judicate_of_Arborea"}
+    - {from: 1410, owner: aragon, cause: サンルーリの戦い（1409）。アラゴンがオリスターノを得る（1420年に残りを買い取る）, source: "https://en.wikipedia.org/wiki/Battle_of_Sanluri"}
+
+- id: m3_sard_torres
+  name: トッレス（ログドーロ）
+  until: 1452
+  select:
+    pieces: [ITA-Sassari]
+  timeline:
+    - {from: 1000, owner: sardinian_judicates, cause: トッレス（ログドーロ）のジュディカート, label: トッレス判事国, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 1259, owner: genoa, certainty: uncertain, cause: トッレス判事国の滅亡。ジェノヴァのドーリア家・サッサリのコムーネが分ける, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 1323, owner: aragon, cause: サッサリがアラゴン王に服する, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}
+    - {from: 1365, owner: arborea, certainty: uncertain, cause: アルボレアの判事マリアーノ4世・エレオノーラがアラゴンと戦い、島の大部分を押さえる, source: "https://en.wikipedia.org/wiki/Judicate_of_Arborea"}
+    - {from: 1420, owner: aragon, cause: アラゴン王がアルボレアの権利を買い取る, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}
+
+- id: m3_sard_gallura
+  name: ガッルーラ・ヌーオロ
+  until: 1452
+  select:
+    pieces: [ITA-Nuoro]
+  timeline:
+    - {from: 1000, owner: sardinian_judicates, cause: ガッルーラのジュディカート, label: ガッルーラ判事国, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 1288, owner: pisa_republic, cause: ガッルーラ判事国の滅亡。ピサの領地に, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 1324, owner: aragon, cause: アラゴン王がピサの領地を征服, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}
+    - {from: 1365, owner: arborea, certainty: uncertain, cause: アルボレアの判事マリアーノ4世がアラゴンと戦う, source: "https://en.wikipedia.org/wiki/Judicate_of_Arborea"}
+    - {from: 1420, owner: aragon, cause: アラゴン王がアルボレアの権利を買い取る, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}

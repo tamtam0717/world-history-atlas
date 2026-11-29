@@ -406,6 +406,7 @@
 
 - id: silesia_cz
   name: オーストリア領シュレジエン（トロッパウ・テッシェン）
+  names: [{to: 1452, name: "オパヴァ（トロッパウ）地方"}]
   select:
     pieces: [CZE-Opava, CZE-Bruntal, CZE-Jesenik, CZE-Karvina, CZE-Frydek_Mistek]
   timeline:
@@ -485,7 +486,7 @@
 
 - id: upper_hungary
   name: 上部ハンガリー（現スロヴァキア）
-  names: [{from: 1918, name: "スロヴァキア"}]
+  names: [{to: 1452, name: "上部ハンガリー（現スロヴァキア）"}, {from: 1918, name: "スロヴァキア"}]
   select:
     iso: [SVK]
   timeline:
@@ -618,6 +619,7 @@
 
 - id: hungary_hu
   name: 王領ハンガリー
+  names: [{to: 1452, name: "ハンガリー"}]
   select:
     iso: [HUN]
   timeline:
@@ -916,7 +918,7 @@
              SVN-Komen, SVN-Cerkno]
   timeline:
     # ---- 1000–1452 ----
-    - {from: 1000, owner: "carinthia", overlord: "hre", note: "フリウリはヴェローナ辺境伯領の一部で、ケルンテン公の下にあった"}
+    - {from: 1000, owner: "aquileia", overlord: "hre", certainty: "uncertain", note: "フリウリ東部。ヴェローナ辺境伯領（ケルンテン公の下）の一部で、アクイレイア総大司教の所領が多い（1001年にゴリツィアの城と村が総大司教に寄進される）"}
     - {from: 1077, owner: "aquileia", overlord: "hre", cause: "皇帝ハインリヒ4世がフリウリ公領をアクイレイア総大司教ジガルトに与え、総大司教が聖界諸侯となる", source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
     - {from: 1125, owner: "gorizia", overlord: "hre", cause: "アクイレイア総大司教の代官だったマインハルト家がゴリツィア（ゲルツ）伯を名のり、伯領を築く（年はおおよそ）", source: "https://en.wikipedia.org/wiki/County_of_Gorizia"}
     # ---- 1453–1647 ----
@@ -955,6 +957,7 @@
 
 - id: venetian_istria_si
   name: ヴェネツィア領イストリア（コペル・ピラン）
+  names: [{to: 1452, name: "イストリア北部（コペル・イゾラ・ピラン）"}]
   select:
     pieces: [SVN-Koper_Capodistria, SVN-Izola_Isola, SVN-Piran_Pirano, SVN-Ankaran_Ancarano]
   timeline:
@@ -1035,7 +1038,7 @@
 
 - id: croatia_hr
   name: クロアチア・スラヴォニア王国（ザグレブ周辺）
-  names: [{from: 1918, name: "クロアチア（ザグレブ周辺）"}]
+  names: [{to: 1452, name: "クロアチア"}, {from: 1918, name: "クロアチア（ザグレブ周辺）"}]
   select:
     iso: [HRV]
   timeline:
@@ -1286,6 +1289,7 @@
 
 - id: austrian_istria_hr
   name: オーストリア領イストリア（パジン伯領）・カスタヴ
+  names: [{to: 1452, name: "パジン伯領・カスタヴ"}]
   select:
     pieces: [HRV-Grad_Pazin, HRV-Op_ina_Cerovlje, HRV-Op_ina_Gra_i_e, HRV-Op_ina_Pi_an, HRV-Op_ina_Kr_an,
              HRV-Op_ina_Sveti_Petar_u_umi, HRV-Op_ina_Tinjan, HRV-Op_ina_Lupoglav, HRV-Op_ina_minj,
@@ -1332,7 +1336,7 @@
 
 - id: venetian_istria_hr
   name: ヴェネツィア領イストリア
-  names: [{from: 1918, name: "イストリア（クロアチア側）"}]
+  names: [{to: 1452, name: "イストリア（内陸・南部）"}, {from: 1918, name: "イストリア（クロアチア側）"}]
   select:
     adm1: ["HRV/Istria"]
     exclude_regions: [austrian_istria_hr]
@@ -1373,7 +1377,7 @@
 
 - id: venetian_dalmatia_hr
   name: ヴェネツィア領ダルマチア（沿岸・島々）
-  names: [{from: 1918, name: "ダルマチア（沿岸・島々）"}]
+  names: [{to: 1452, name: "ダルマチアの沿岸（ニン・ビオグラード・パグなど）"}, {from: 1918, name: "ダルマチア（沿岸・島々）"}]
   select:
     pieces: [HRV-Otok_Krk, HRV-Op_ina_Malinska_Duba_nica, HRV-Op_ina_Omi_alj, HRV-Otok_Cres, HRV-Otok_Losinj,
              HRV-Grad_Rab, HRV-Op_ina_Lopar, HRV-Grad_Novalja,
@@ -1435,6 +1439,7 @@
 
 - id: dalmatia_new_hr
   name: ダルマチア内陸（新領土）
+  names: [{to: 1452, name: "ダルマチア内陸（クロアチア本土）"}]
   select:
     pieces: [HRV-Grad_Benkovac, HRV-Grad_Obrovac, HRV-Op_ina_Jasenice, HRV-Op_ina_Zemunik_Donji,
              HRV-Op_ina_Poli_nik, HRV-Op_ina_kabrnja, HRV-Op_ina_Galovac, HRV-Op_ina_Pola_a,
@@ -1489,6 +1494,7 @@
 
 - id: dalmatia_newest_hr
   name: イモツキ・ヴルゴラツ（最新領土）
+  names: [{to: 1452, name: "イモツキ・ヴルゴラツ"}]
   select:
     pieces: [HRV-Grad_Imotski, HRV-Op_ina_Podbablje, HRV-Op_ina_Prolo_ac, HRV-Op_ina_Lokvi_i_i,
              HRV-Op_ina_Runovi_i, HRV-Op_ina_Zmijavci, HRV-Op_ina_Lovre, HRV-Op_ina_Cista_Provo,
@@ -1531,6 +1537,7 @@
 
 - id: ragusa_hr
   name: ラグーザ（ドゥブロヴニク）
+  names: [{to: 1452, name: "ラグーザ（ドゥブロヴニク）"}]
   select:
     pieces: [HRV-Grad_Dubrovnik, HRV-Op_ina_upa_dubrova_ka, HRV-Op_ina_Dubrova_ko_primorje, HRV-Op_ina_Konavle,
              HRV-Op_ina_Ston, HRV-Op_ina_Janjina, HRV-Op_ina_Orebi, HRV-Op_ina_Trpanj,
@@ -2134,6 +2141,7 @@
 - id: kufstein_1505
   name: "クーフシュタイン・キッツビュール・ラッテンベルク（1505年までバイエルン）"
   until: 1647
+  names: [{to: 1452, name: "クーフシュタイン・キッツビュール・ラッテンベルク"}]
   select:
     pieces: [AUT-Kufstein, AUT-Kitzbuhel]
   timeline:
@@ -2201,6 +2209,7 @@
 - id: ptuj_salzburg
   name: "プトゥイ（ペッタウ。1555年までザルツブルク大司教領）"
   until: 1647
+  names: [{to: 1452, name: "プトゥイ（ペッタウ）"}]
   select:
     pieces: [SVN-Ptuj, SVN-Hajdina, SVN-Markovci, SVN-Dornava, SVN-Kidricevo, SVN-Videm, SVN-Destrnik, SVN-Goriunica]
   timeline:
@@ -2212,11 +2221,12 @@
 - id: tolmin_1509
   name: "トルミン・コバリード・ボヴェツ（1509年までヴェネツィア領）"
   until: 1647
+  names: [{to: 1452, name: "トルミン・コバリード・ボヴェツ"}]
   select:
     pieces: [SVN-Tolmin, SVN-Kobarid, SVN-Bovec]
   timeline:
     # ---- 1000–1452 ----
-    - {from: 1000, owner: "carinthia", overlord: "hre"}
+    - {from: 1000, owner: "aquileia", overlord: "hre", certainty: "uncertain", note: "アクイレイア総大司教の所領"}
     - {from: 1077, owner: "aquileia", overlord: "hre", cause: "皇帝ハインリヒ4世がフリウリ公領をアクイレイア総大司教に与える", source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
     - {from: 1420, owner: "venice", cause: "ヴェネツィアがアクイレイア総大司教領（フリウリ）を征服", source: "https://en.wikipedia.org/wiki/Patriarchate_of_Aquileia_(state)"}
     - {from: 1453, owner: "venice", note: "1420年にアクイレイア総大司教領からヴェネツィア領に"}
@@ -2262,6 +2272,7 @@
 - id: zadar_hinterland_1537
   name: "ザダルの後背地（ゼムニク・ナディン周辺。1537年までヴェネツィア領）"
   until: 1647
+  names: [{to: 1452, name: "ザダルの後背地（ゼムニク・ナディン周辺）"}]
   select:
     pieces: [HRV-Op_ina_Poli_nik, HRV-Op_ina_Zemunik_Donji, HRV-Op_ina_Galovac, HRV-Op_ina_Jasenice]
   timeline:
@@ -2279,6 +2290,7 @@
 - id: vrana_1537
   name: "ヴラナ周辺（シュカブルニャ・ポラチャ。1537年までヴェネツィア領）"
   until: 1647
+  names: [{to: 1452, name: "ヴラナ周辺（シュカブルニャ・ポラチャ）"}]
   select:
     pieces: [HRV-Op_ina_kabrnja, HRV-Op_ina_Pola_a]
   timeline:
@@ -2296,6 +2308,7 @@
 - id: makarska_neretva
   name: "マカルスカ沿岸・ネレトヴァ下流（1482年からオスマン領）"
   until: 1647
+  names: [{to: 1452, name: "マカルスカ沿岸・ネレトヴァ下流"}]
   select:
     pieces: [HRV-Grad_Makarska, HRV-Op_ina_Ba_ka_Voda, HRV-Op_ina_Brela, HRV-Op_ina_Tu_epi, HRV-Op_ina_Podgora, HRV-Op_ina_Gradac, HRV-Grad_Opuzen, HRV-Grad_Metkovi, HRV-Grad_Plo_e, HRV-Op_ina_Kula_Norinska, HRV-Op_ina_Slivno, HRV-Op_ina_Za_ablje, HRV-Op_ina_Pojezerje, HRV-Op_ina_Zadvarje, HRV-Op_ina_estanovac]
   timeline:
@@ -2310,6 +2323,7 @@
 - id: krk_1480
   name: "クルク島（1480年までフランコパン家）"
   until: 1647
+  names: [{to: 1452, name: "クルク島"}]
   select:
     pieces: [HRV-Otok_Krk, HRV-Op_ina_Malinska_Duba_nica, HRV-Op_ina_Omi_alj]
   timeline:

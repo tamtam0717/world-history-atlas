@@ -1,4 +1,5 @@
 # 宗教の分布：東アジア（中国・台湾・日本・朝鮮・モンゴル）とシベリア・極東（1648–2025）
+# 1000–1452 は 2026-11-29 に M14 が追加（各地域の timeline の先頭の 1000 年からの項目と、末尾の until: 1452 の地域）。1453 年以後の値は変えていない。
 # 形式は docs/religion-format.md（「東アジア」の節に塗り分けの方針）。main = 住民の多数派、minor = 2〜3割以上の少数派。
 # 東アジアの宗教は重層的なので、中国の漢人は chinese_folk（儒・仏・道の民間信仰）、日本の和人は shinbutsu（神道・仏教）、
 # 朝鮮は confucian（儒教）で塗る。言語（data/language/east_asia.yaml）と切り替えの年をそろえている。
@@ -9,6 +10,17 @@
   select:
     iso: [CHN]
   timeline:
+    - from: 1000
+      main: chinese_folk
+      note: 北宋の時代。科挙で選ばれた官僚（士大夫）が儒教の教養を担い、民衆は祖先祭祀・仏教・道教と民間の神々をあわせて信仰した。11 世紀に周敦頤・程顥・程頤が宋学を始め、南宋の朱熹（朱子、1130–1200）が朱子学として大成した。仏教では禅宗と浄土信仰が広まった。
+      source: "https://ja.wikipedia.org/wiki/朱子学"
+    - from: 1271
+      main: chinese_folk
+      note: 元の時代。モンゴルの宮廷はチベット仏教（パクパ）を保護し、イスラーム・キリスト教（ネストリウス派）・道教（全真教）も認めた。泉州・広州などの港にはムスリムの商人が住んだ。1313 年に科挙が再開され、朱子学が試験の基準になった。
+      source: "https://ja.wikipedia.org/wiki/元_(王朝)"
+    - from: 1368
+      main: chinese_folk
+      note: 明の成立（1368）。洪武帝は朱子学を正統の学問とし、仏教・道教の寺観を国の管理の下に置いた。永楽帝は『四書大全』『性理大全』を編ませた。
     - from: 1453
       main: chinese_folk
       note: 明の時代。朱子学が科挙の正統の学問で、民衆は祖先祭祀・仏教・道教と民間の神々を合わせて信仰した。16 世紀には王守仁（王陽明）の陽明学が広まり、儒・仏・道の三教を一つとみる考え（三教合一）が流行した。
@@ -41,6 +53,17 @@
     adm1: ["CHN/Tibet Autonomous Region"]
     pieces: [CHN-Yushu, CHN-Guoluo, CHN-Huangnan, CHN-Hainanzhou, CHN-Haibei, CHN-Ganzi, CHN-Aba, CHN-Gannan, CHN-Diqing]
   timeline:
+    - from: 1000
+      main: tibetan_buddhism
+      note: 吐蕃の崩壊（9 世紀半ば）の後の分裂の時代。10 世紀末から西チベット（グゲ）と東チベットで仏教が再び盛んになり（後伝期）、インドの僧アティーシャ（1042 年に入蔵）が教えを広めた。カダム派・サキャ派（1073）・カギュ派が生まれた。ボン教も続いた。
+      source: "https://ja.wikipedia.org/wiki/チベット仏教"
+    - from: 1247
+      main: tibetan_buddhism
+      note: サキャ派のサキャ・パンディタがモンゴルのコデンと会見し（1247）、チベットはモンゴルに服属した。甥のパクパはフビライの帝師となり、元の保護の下でサキャ派がチベットを治めた。
+    - from: 1354
+      main: tibetan_buddhism
+      note: パクモドゥパ政権がサキャ派に代わってチベットを治めた（1354）。ツォンカパ（1357–1419）がゲルク派を開き、ガンデン寺（1409）・デプン寺（1416）・セラ寺（1419）を建てた。
+      source: "https://ja.wikipedia.org/wiki/ツォンカパ"
     - from: 1453
       main: tibetan_buddhism
       note: ツォンカパ（1357–1419）が開いたゲルク派が広がり、カギュ派・サキャ派と競った。1578 年、ゲルク派のソナム・ギャツォがアルタン＝ハンから「ダライ・ラマ」の称号を受けた。1642 年、グシ・ハン（ホシュート部）がダライ・ラマ5世にチベットの政権を与えた。
@@ -83,6 +106,9 @@
   select:
     pieces: [CHN-Haixi, CHN-Geermu]
   timeline:
+    - from: 1000
+      main: tibetan_buddhism
+      note: 吐谷渾の故地。チベット人の牧地
     - from: 1453
       main: tibetan_buddhism
     - from: 1648
@@ -97,6 +123,18 @@
   select:
     pieces: [CHN-Xining, CHN-Haidong]
   timeline:
+    - from: 1000
+      main: tibetan_buddhism
+      minor: chinese_folk
+      note: 唃廝囉（ギェルセー）が青唐城（西寧）を都に建てたチベット人の王国（1032 年ごろ–1104）。仏教を保護した。
+    - from: 1104
+      main: chinese_folk
+      minor: tibetan_buddhism
+      note: 北宋が青唐を取って西寧州とした（1104）。のち金・西夏、ついでモンゴルの支配に移った。
+    - from: 1380
+      main: chinese_folk
+      minor: sunni
+      note: 明が西寧衛を置き（1373）、漢人の兵や移民が入った。元の時代に移り住んだムスリム（回回）も多い。
     - from: 1453
       main: chinese_folk
       minor: sunni
@@ -110,6 +148,18 @@
   select:
     pieces: [CHN-Linxia]
   timeline:
+    - from: 1000
+      main: tibetan_buddhism
+      minor: chinese_folk
+      note: 河州はチベット人と漢人の境の地。北宋・西夏・金が争った。
+    - from: 1280
+      main: chinese_folk
+      minor: sunni
+      note: 元の時代、中央アジアから移ったムスリムの軍人や職人（回回）が河州に住みついた。のちの回族・東郷族のもとになった。
+    - from: 1400
+      main: sunni
+      minor: chinese_folk
+      note: 明の時代、河州はムスリム（回族）の多い町になった（比率は要確認）。
     - from: 1453
       main: sunni
       minor: chinese_folk
@@ -123,6 +173,19 @@
   select:
     adm1: ["CHN/Ningxia Ningxia Hui Autonomous Region"]
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: chinese_folk
+      note: タングート（党項）の李継遷・李徳明が霊州（1002）と興州（銀川）を拠点とし、李元昊が大夏（西夏、1038）を建てた。西夏は仏教を国の教えとして保護し、西夏文字で大蔵経を訳した（地図の「仏教（大乗）」は西夏の仏教）。
+      source: "https://ja.wikipedia.org/wiki/西夏"
+    - from: 1227
+      main: chinese_folk
+      minor: mahayana
+      note: チンギス＝ハンの遠征で西夏が滅び（1227）、タングート人は大きな被害を受けた。
+    - from: 1290
+      main: chinese_folk
+      minor: sunni
+      note: 元の安西王アーナンダ（イスラームに改宗）の配下などムスリムの兵が住みつき、のちの寧夏の回族のもとになった。
     - from: 1453
       main: chinese_folk
       minor: sunni
@@ -138,6 +201,8 @@
   select:
     pieces: [CHN-Kashi, CHN-Hetian, CHN-Akesu, CHN-Kezileisu, CHN-Tulufan, CHN-Hami, CHN-Bayinguoleng]
   timeline:
+    - from: 1000
+      main: sunni
     - from: 1453
       main: sunni
       note: モグーリスタン（東チャガタイ＝ハン国）のトゥグルク＝ティムール（14 世紀）の改宗以後、タリム盆地のオアシスのテュルク系住民はムスリムになった。16 世紀にはヤルカンド＝ハン国（1514–）の下でナクシュバンディー教団のホージャ家が力をもった。
@@ -162,6 +227,13 @@
   select:
     pieces: [CHN-Hami]
   timeline:
+    - from: 1000
+      main: mahayana
+      note: ハミ（伊州）は天山ウイグル王国（西ウイグル）の東部で、仏教が盛ん。
+    - from: 1380
+      main: mahayana
+      minor: sunni
+      note: チャガタイ家の子孫の王族が治め、ムスリムも増えた。明は 1406 年に哈密衛を置いた。
     - from: 1453
       main: mahayana
       minor: sunni
@@ -184,6 +256,17 @@
     pieces: [CHN-Tulufan]
   until: 1647
   timeline:
+    - from: 1000
+      main: mahayana
+      note: 天山ウイグル王国（高昌ウイグル）の都の高昌（カラ・ホージャ）。ウイグル人は 9 世紀後半にこの地に移り、マニ教から仏教に移った。ネストリウス派のキリスト教徒もいた。ベゼクリク石窟。
+      source: "https://ja.wikipedia.org/wiki/天山ウイグル王国"
+    - from: 1209
+      main: mahayana
+      note: ウイグル王（イディクト）がチンギス＝ハンに帰順した（1209）。ウイグル人は書記や官僚としてモンゴル帝国を支え、ウイグル文字はモンゴル文字のもとになった。
+    - from: 1390
+      main: mahayana
+      minor: sunni
+      note: モグーリスタンのヒズル＝ホージャ＝ハンのトゥルファン遠征（1390 年代）でイスラーム化が始まった。1414 年に明の陳誠が訪れたときも、仏寺はまだ多かった。
     - from: 1453
       main: sunni
       minor: mahayana
@@ -213,6 +296,8 @@
   select:
     pieces: [CHN-Yili, CHN-Tacheng, CHN-Aletai, CHN-Boertala]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -234,6 +319,14 @@
   select:
     pieces: [CHN-Yili]
   timeline:
+    - from: 1000
+      main: other
+      minor: sunni
+      note: カルルクなどトルコ系の遊牧民の地。カラ＝ハン朝の下でイスラームが広まり始めた。12 世紀には西遼（カラ＝キタイ）が治めた。
+    - from: 1353
+      main: sunni
+      minor: other
+      note: イリ・アルマリクはチャガタイ＝ハン国の東部（モグーリスタン）の中心。トゥグルク＝ティムール＝ハンが改宗し（1353 年ごろ）、遊牧民の改宗が進んだ（年は目安）。
     - from: 1453
       main: sunni
       minor: other
@@ -261,6 +354,8 @@
   select:
     pieces: [CHN-Tacheng]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -288,6 +383,9 @@
   select:
     pieces: [CHN-Aletai]
   timeline:
+    - from: 1000
+      main: other
+      note: ナイマン部（12 世紀）などの遊牧民の地。ナイマンの王族にはネストリウス派のキリスト教徒が多かった。
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -314,6 +412,8 @@
   select:
     pieces: [CHN-Boertala]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -337,6 +437,13 @@
   select:
     pieces: [CHN-Wulumuqi, CHN-Changji]
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: other
+      note: ビシュバリク（北庭）は天山ウイグル王国の夏の都。
+    - from: 1380
+      main: other
+      note: ウイグル人の町が衰え、モンゴル系の遊牧民の地になった（年は目安）。
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -356,6 +463,8 @@
   select:
     pieces: [CHN-Shihezi, CHN-Kelamayi]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -376,6 +485,13 @@
   select:
     adm1: ["CHN/Inner Mongolia Autonomous Region"]
   timeline:
+    - from: 1000
+      main: other
+      note: 遼（契丹）・西夏の北の草原。陰山の北にはオングト部（ネストリウス派のキリスト教徒が多い）が住んだ。
+    - from: 1260
+      main: other
+      minor: tibetan_buddhism
+      note: 元の時代、モンゴルの宮廷や貴族はチベット仏教を保護した。
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -450,6 +566,12 @@
     pieces: [CHN-Tongliao, CHN-Xingan, CHN-Hulunbeier]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
+      note: 室韋（モンゴル系）の諸部族の地。遼は辺境の城を置いた。
+    - from: 1260
+      main: other
+      minor: tibetan_buddhism
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -484,6 +606,18 @@
   select:
     pieces: [CHN-Chengde, CHN-Chaoyang, CHN-Fuxin]
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: chinese_folk
+      note: 遼の中京道。漢人・奚人・契丹人が住んだ。朝陽の北塔など遼の仏塔が残る。
+    - from: 1125
+      main: chinese_folk
+      minor: mahayana
+      note: 金・元の時代。漢人の農民が多い（年は目安）。
+    - from: 1403
+      main: other
+      minor: tibetan_buddhism
+      note: 明が大寧都司を長城の内側へ移し（1403）、モンゴルのウリャンハイ三衛の牧地になった。
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -506,6 +640,9 @@
   select:
     pieces: [CHN-Changchun, CHN-Jilin, CHN-Siping, CHN-Liaoyuan, CHN-Tonghua, CHN-Baishan]
   timeline:
+    - from: 1000
+      main: other
+      note: 女真人の地。完顔部の阿骨打が金を建てた（1115）。女真人のシャーマニズム。
     - from: 1453
       main: other
     - from: 1648
@@ -521,6 +658,9 @@
   select:
     pieces: [CHN-Baicheng, CHN-Songyuan]
   timeline:
+    - from: 1000
+      main: other
+      note: 遼の長春州・泰州。契丹人と女真人の地
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -542,6 +682,8 @@
   select:
     pieces: [CHN-Yanbian]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -561,6 +703,8 @@
   select:
     adm1: ["CHN/Heilongjiang Province"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -574,6 +718,9 @@
   select:
     pieces: [CHN-Haerbin]
   timeline:
+    - from: 1000
+      main: other
+      note: 金の上京会寧府（阿城）の近く。
     - from: 1453
       main: other
     - from: 1648
@@ -591,6 +738,8 @@
   select:
     pieces: [CHN-Daxinganling, CHN-Heihe]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -605,6 +754,15 @@
   select:
     pieces: [CHN-Xishuangbanna]
   timeline:
+    - from: 1000
+      main: other
+      note: タイ・ルー人の地。1180 年にパヤー・チェンが景洪を中心にシップソーンパンナーを建てたと伝えられる。
+    - from: 1300
+      main: theravada
+      minor: other
+      note: ランナーやビルマから上座部仏教が広まった（年は目安）。
+    - from: 1400
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -620,6 +778,15 @@
   select:
     pieces: [CHN-Dehong]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1350
+      main: other
+      minor: theravada
+      note: シャン人（タイ・マオ）の麓川（モンマオ）の勢力（14 世紀）。明は麓川を攻めた（1441–49）。
+    - from: 1420
+      main: theravada
+      minor: other
     - from: 1453
       main: theravada
     - from: 1648
@@ -634,6 +801,11 @@
   select:
     pieces: [CHN-Panzhihua]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1382
+      main: chinese_folk
+      minor: other
     - from: 1453
       main: chinese_folk
       minor: other
@@ -649,6 +821,8 @@
   select:
     pieces: [CHN-Liangshan, CHN-Nujiang]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: chinese_folk
@@ -662,6 +836,8 @@
   select:
     pieces: [CHN-Qiandongnan]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: chinese_folk
@@ -677,6 +853,8 @@
   select:
     iso: [TWN]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: 台湾原住民（オーストロネシア系）の祖先祭祀・アニミズム。北部ではスペインがサン・サルバドル城（基隆、1626–42）を拠点に布教した。
@@ -689,6 +867,8 @@
   select:
     pieces: [TWN-Penghu, TWN-Kinmen, TWN-Matsu_Islands]
   timeline:
+    - from: 1000
+      main: chinese_folk
     - from: 1453
       main: chinese_folk
     - from: 1648
@@ -699,6 +879,8 @@
   select:
     pieces: [TWN-Tainan, TWN-Kaohsiung]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: シラヤ族などの台湾原住民（オーストロネシア系）の祖先祭祀・アニミズム。
@@ -792,6 +974,17 @@
   select:
     iso: [JPN]
   timeline:
+    - from: 1000
+      main: shinbutsu
+      note: 平安時代。仏教と神々の信仰がとけあい（神仏習合・本地垂迹説）、藤原道長の時代に浄土信仰が貴族に広まった。1052 年から末法に入ると考えられ、平等院鳳凰堂（1053）が建てられた。
+      source: "https://ja.wikipedia.org/wiki/神仏習合"
+    - from: 1175
+      main: shinbutsu
+      note: 法然が浄土宗を開き（1175）、親鸞（浄土真宗）・栄西（臨済宗）・道元（曹洞宗）・日蓮（日蓮宗）・一遍（時宗）が続いた（鎌倉新仏教）。度会氏の伊勢神道も生まれた。
+      source: "https://ja.wikipedia.org/wiki/鎌倉仏教"
+    - from: 1336
+      main: shinbutsu
+      note: 室町幕府は臨済宗を保護し、五山・十刹の制度を整えた。浄土真宗・日蓮宗は町衆や農民に広まった。
     - from: 1453
       main: shinbutsu
       note: 室町・戦国時代。神仏習合のもとで、浄土真宗（本願寺の蓮如が北陸・近畿に広める）・日蓮宗・禅宗が民衆や武士に広まった。一向一揆（加賀は 1488–1580 年に門徒が支配）や法華一揆が起こり、織田信長は延暦寺を焼き（1571）、石山本願寺と戦った（1570–80）。
@@ -818,6 +1011,8 @@
     pieces: [JPN-Nagasaki_Prefecture]
   until: 1647
   timeline:
+    - from: 1000
+      main: shinbutsu
     - from: 1453
       main: shinbutsu
     - from: 1570
@@ -834,6 +1029,9 @@
   select:
     pieces: [JPN-Hokkaido]
   timeline:
+    - from: 1000
+      main: other
+      note: 擦文文化の人々（アイヌの祖先）と、北東部の海岸のオホーツク文化の人々（13 世紀ごろまで）の地。13 世紀ごろからアイヌ文化が成立した。
     - from: 1453
       main: other
       minor: shinbutsu
@@ -855,6 +1053,9 @@
   select:
     pieces: [JPN-Okinawa_Prefecture]
   timeline:
+    - from: 1000
+      main: other
+      note: グスク時代（12 世紀ごろから）。祖先と御嶽（うたき）の神々をまつる信仰。尚巴志が三山を統一した（1429）。
     - from: 1453
       main: other
     - from: 1648
@@ -871,6 +1072,8 @@
   select:
     pieces: [JPN-Amami_Islands]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: shinbutsu
@@ -891,6 +1094,14 @@
   select:
     iso: [KOR, PRK]
   timeline:
+    - from: 1000
+      main: mahayana
+      note: 高麗（918–1392）は仏教を国の教えとし、燃灯会・八関会を行った。『高麗版大蔵経』（初雕 1011–87 年、再雕 1236–51 年）。科挙（958）を通じて儒教も官僚の教養になった。
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 1392
+      main: mahayana
+      minor: confucian
+      note: 朝鮮王朝の成立（1392）。太祖・太宗は仏教を抑え（崇儒抑仏）、朱子学を国の教えとした。
     - from: 1453
       main: mahayana
       minor: confucian
@@ -969,6 +1180,14 @@
   select:
     iso: [MNG]
   timeline:
+    - from: 1000
+      main: other
+      note: ケレイト・ナイマン・メルキト・タタル・モンゴルなどの諸部族。天（テングリ）と祖霊をまつるシャーマニズム。ケレイト部は 1007 年ごろネストリウス派のキリスト教に改宗したと伝えられる。
+      source: "https://ja.wikipedia.org/wiki/ケレイト"
+    - from: 1260
+      main: other
+      minor: tibetan_buddhism
+      note: フビライはサキャ派のパクパを帝師とし、モンゴルの宮廷や貴族にチベット仏教が広まった。カラコルムには仏寺・モスク・教会が並んだ（ルブルクの記録、1254）。
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -1000,6 +1219,11 @@
     pieces: [MNG-Khovd, MNG-Uvs]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
+    - from: 1260
+      main: other
+      minor: tibetan_buddhism
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -1012,6 +1236,11 @@
   select:
     pieces: [MNG-Bayan_Olgii]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1260
+      main: other
+      minor: tibetan_buddhism
     - from: 1453
       main: other
       minor: tibetan_buddhism
@@ -1032,6 +1261,13 @@
   select:
     pieces: [RUS-Tyumen_Oblast]
   timeline:
+    - from: 1000
+      main: other
+      note: ウゴル系（マンシ・ハンティ）とトルコ系の諸部族の地。
+    - from: 1394
+      main: sunni
+      minor: other
+      note: ジョチ＝ウルスの東部のシビル（チンギ＝トゥラ、のちのチュメニ）のタタール人。伝えでは 1394 年にブハラから宣教者が来てイスラームを広めた（年は目安）。
     - from: 1453
       main: sunni
       note: "シビル＝ハン国（チュメニ、のちイスケル）のタタール人。北の森にはハンティ人・マンシ人。"
@@ -1056,6 +1292,12 @@
   select:
     pieces: [RUS-Omsk_Oblast, RUS-Novosibirsk_Oblast]
   timeline:
+    - from: 1000
+      main: other
+      note: キメク・キプチャクなどトルコ系の遊牧民の地。
+    - from: 1394
+      main: sunni
+      minor: other
     - from: 1453
       main: sunni
       note: "シビル＝ハン国の南の草原。タタール人・カザフ人などの遊牧地。"
@@ -1070,6 +1312,8 @@
   select:
     pieces: [RUS-Tomsk_Oblast, RUS-Krasnoyarsk_Krai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1610
@@ -1088,6 +1332,8 @@
   select:
     pieces: [RUS-Kemerovo_Oblast, RUS-Altai_Krai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1101,6 +1347,8 @@
   select:
     pieces: [RUS-Altai_Republic]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1116,6 +1364,8 @@
   select:
     pieces: [RUS-Khakassia]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1129,6 +1379,8 @@
   select:
     pieces: [RUS-Tuva]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1150,6 +1402,8 @@
   select:
     pieces: [RUS-Irkutsk_Oblast]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1163,6 +1417,8 @@
   select:
     pieces: [RUS-Buryatia]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1181,6 +1437,8 @@
   select:
     pieces: [RUS-Zabaykalsky_Krai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1197,6 +1455,8 @@
   select:
     pieces: [RUS-Sakha_Republic]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: "ロシア人のヤクーツク（1632）。"
@@ -1214,6 +1474,8 @@
   select:
     pieces: [RUS-Amur_Oblast, RUS-Primorsky_Krai, RUS-Khabarovsk_Krai, RUS-Jewish_Autonomous_Oblast]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1228,6 +1490,8 @@
   select:
     pieces: [RUS-Magadan_Oblast]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1245,6 +1509,8 @@
   select:
     pieces: [RUS-Chukotka_Autonomous_Okrug]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1259,6 +1525,8 @@
   select:
     pieces: [RUS-Kamchatka_Krai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1273,6 +1541,8 @@
   select:
     pieces: [RUS-Yamalo_Nenets_Autonomous_Okrug]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1287,6 +1557,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1301,6 +1573,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1318,6 +1592,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_North_Kurils]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1337,6 +1613,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South_Kurils]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1361,8 +1639,246 @@
   select:
     pieces: [127-Senkakus, 123-Liancourt_Rocks, 125-Paracel_Is, 128-Spratly_Is]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
       main: other
       note: 定住する住民のいない島々（漁民の季節の滞在や、20世紀の守備隊・気象観測所の人員だけ）。尖閣諸島には1900–40年ごろかつお節工場があった。
+
+# ---- 1000–1452 年だけの区分け（until: 1452。1453 年以後は上の地域の記述が効く。M14、2026-11-29）----
+
+- id: rel_kashgar_pre
+  name: カシュガル・クズルス（1000–1452）
+  select:
+    pieces: [CHN-Kashi, CHN-Kezileisu]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: sunni
+      note: カラ＝ハン朝のサトゥク＝ボグラ＝ハンがイスラームに改宗し（10 世紀半ば）、カシュガルはトルコ人のイスラーム化の中心になった。マフムード＝カシュガリーが『トルコ語辞典』を著した（1070 年代）。
+      source: "https://ja.wikipedia.org/wiki/カラハン朝"
+
+- id: rel_khotan_pre
+  name: ホータン（1000–1452）
+  select:
+    pieces: [CHN-Hetian]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      note: ホータン（于闐）王国。大乗仏教の中心で、敦煌とも深く結びついた。
+    - from: 1006
+      main: sunni
+      minor: mahayana
+      note: カラ＝ハン朝がホータンを征服した（1006 年ごろ）。
+    - from: 1100
+      main: sunni
+
+- id: rel_kucha_pre
+  name: クチャ・カラシャール（アクス・バインゴリン、1000–1452）
+  select:
+    pieces: [CHN-Akesu, CHN-Bayinguoleng]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      note: クチャ（亀茲）・カラシャール（焉耆）は天山ウイグル王国の西部で、仏教（キジル石窟など）が栄えた。
+    - from: 1350
+      main: mahayana
+      minor: sunni
+      note: モグーリスタンのトゥグルク＝ティムール＝ハンがイスラームに改宗した（1353 年ごろ）。
+    - from: 1400
+      main: sunni
+      minor: mahayana
+      note: ヒズル＝ホージャ＝ハン（1389–99 年ごろ）がクチャ・トゥルファンに「聖戦」を行い、イスラーム化を進めた（年は目安）。
+
+- id: rel_liao_core_pre
+  name: 遼の上京・中京の地（赤峰、1000–1452）
+  select:
+    pieces: [CHN-Chifeng]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: other
+      note: 遼（契丹）の上京臨潢府（巴林左旗）と中京大定府（寧城）の地。遼の皇帝は仏教を厚く保護し、各地に仏塔（慶州白塔など）を建てた。契丹人のシャーマニズムも続いた。
+      source: "https://ja.wikipedia.org/wiki/遼"
+    - from: 1234
+      main: other
+      minor: tibetan_buddhism
+      note: 金の滅亡（1234）の後、モンゴルの牧地になった。元の時代、モンゴルの貴族にチベット仏教が広まった。
+
+- id: rel_tongliao_xingan_pre
+  name: シラ＝ムレン流域（通遼・興安、1000–1452）
+  select:
+    pieces: [CHN-Tongliao, CHN-Xingan]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: other
+      note: 契丹（遼）の本拠のシラ＝ムレン流域。
+    - from: 1234
+      main: other
+      minor: tibetan_buddhism
+
+- id: rel_xixia_steppe_pre
+  name: 西夏の北の領域（オルドス・烏海・アラシャン・河套、1000–1452）
+  select:
+    pieces: [CHN-Eerduosi, CHN-Wuhai, CHN-Alashan, CHN-Bayannaoer]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: other
+      note: 西夏（タングート）の領域。オルドス南部の夏州（統万城）はタングートの李氏の本拠。黒水城（カラ・ホト）。
+    - from: 1227
+      main: other
+      note: 西夏の滅亡の後、モンゴルの牧地になった。
+    - from: 1260
+      main: other
+      minor: tibetan_buddhism
+
+- id: rel_hexi_pre
+  name: 河西回廊（武威・張掖・酒泉・嘉峪関・金昌、1000–1452）
+  select:
+    pieces: [CHN-Wuwei, CHN-Jinchang, CHN-Zhangye, CHN-Jiuquan, CHN-Jiayuguan]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: chinese_folk
+      note: 甘州（張掖）のウイグル人（甘州ウイグル）、涼州（武威）のチベット人、沙州（敦煌）の帰義軍（漢人）の地で、いずれも仏教が盛ん（敦煌の莫高窟）。
+    - from: 1036
+      main: mahayana
+      minor: chinese_folk
+      note: 西夏が河西を征服した（1028–36）。
+    - from: 1227
+      main: chinese_folk
+      minor: mahayana
+      note: 西夏の滅亡（1227）の後、元が治めた。
+    - from: 1372
+      main: chinese_folk
+      note: 明が河西に衛所を置いた（嘉峪関 1372）。
+
+- id: rel_dali_pre
+  name: 大理国の中心（大理・昆明・楚雄・玉渓・曲靖・保山、1000–1452）
+  select:
+    pieces: [CHN-Dali, CHN-Kunming, CHN-Chuxiong, CHN-Yuxi, CHN-Qujing, CHN-Baoshan]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: other
+      note: 大理国（937–1253）。ペー人（白族）の段氏の王国で、密教系の仏教（阿吒力教）が栄え、「妙香国」と呼ばれた。崇聖寺の三塔。フビライの遠征で滅び（1253）、元の雲南行省（1274）が置かれた。
+      source: "https://ja.wikipedia.org/wiki/大理国"
+    - from: 1382
+      main: chinese_folk
+      minor: mahayana
+      note: 明の雲南平定（1381–82）。沐英の軍の屯田で漢人の移住が進んだ。
+
+- id: rel_yunnan_south_pre
+  name: 大理国の周辺（紅河・普洱・臨滄・文山・昭通・麗江、1000–1452）
+  select:
+    pieces: [CHN-Honghe, CHN-Simao, CHN-Lincang, CHN-Wenshan, CHN-Zhaotong, CHN-Lijiang]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: mahayana
+      note: イ族・ハニ族・タイ族・ナシ族などの地で、精霊の信仰が中心（ナシ族のトンパ教）。
+    - from: 1382
+      main: other
+      minor: chinese_folk
+      note: 明の時代も土司（在地の首長）が治めた。
+
+- id: rel_guizhou_pre
+  name: 貴州（貴陽・安順・六盤水・畢節・黔南・黔西南・銅仁、1000–1452）
+  select:
+    pieces: [CHN-Guiyang, CHN-Anshun, CHN-Liupanshui, CHN-Bijie, CHN-Qiannan, CHN-Qianxinan, CHN-Tongren]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: chinese_folk
+      note: 羅殿国・自杞国などイ族・プイ族の首長の地。宋は羈縻州を置いた。
+    - from: 1413
+      main: chinese_folk
+      minor: other
+      note: 明が貴州布政使司を置き（1413）、衛所の漢人が入った。
+
+- id: rel_wajinchi_pre
+  name: 渡島半島（和人地、1000–1452）
+  select:
+    pieces: [JPN-Hokkaido_Wajinchi]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      note: 擦文文化の人々の地。
+    - from: 1350
+      main: other
+      minor: shinbutsu
+      note: 渡党と呼ばれた和人が渡島半島に住み、14〜15 世紀に安東氏の下で道南十二館が築かれた（年は目安）。
+    - from: 1430
+      main: shinbutsu
+      minor: other
+
+- id: rel_aomori_pre
+  name: 津軽・下北（青森、1000–1452）
+  select:
+    pieces: [JPN-Aomori]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: shinbutsu
+      minor: other
+      note: 蝦夷（えみし）の地とされた。前九年合戦（1051–62）・後三年合戦（1083–87）の後、奥州藤原氏が平泉を本拠に東北を治めた。
+    - from: 1189
+      main: shinbutsu
+      note: 源頼朝が奥州藤原氏を滅ぼした（1189）。
+
+- id: rel_ogasawara_pre
+  name: 小笠原諸島（1000–1452）
+  select:
+    pieces: [JPN-Ogasawara_Islands]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: none
+      note: 無人島（人が住みはじめたのは 1830 年）。
+
+- id: rel_korea_northeast_pre
+  name: 朝鮮の北部（咸鏡北道・両江道・慈江道、1000–1452）
+  select:
+    pieces: [PRK-North_Hamgyong, PRK-Ryanggang, PRK-Jagang]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      note: 女真人の地（高麗の北の境の外）。尹瓘が東北に九城を築いた（1107–09）が、まもなく返した。
+    - from: 1440
+      main: mahayana
+      minor: confucian
+      note: 世宗が豆満江流域に六鎮（1434–49）、鴨緑江上流に四郡（1443 年までに）を置き、南部から朝鮮人を移住させた。
+      source: "https://ja.wikipedia.org/wiki/四郡六鎮"
+
+- id: rel_south_hamgyong_pre
+  name: 咸鏡南道（咸興平野、1000–1452）
+  select:
+    pieces: [PRK-South_Hamgyong]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: mahayana
+      note: 女真人と高麗人の境の地。高麗は千里長城（1033–44）を築いた。元は和州に双城総管府を置いた（1258–1356）。
+    - from: 1356
+      main: mahayana
+      minor: other
+      note: 恭愍王が双城総管府を取り戻した（1356）。李成桂の一族はこの地の出身。
+    - from: 1392
+      main: mahayana
+      minor: confucian

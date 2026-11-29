@@ -2016,3 +2016,991 @@
     - {from: 1949, owner: west_germany, cause: ドイツ連邦共和国（西ドイツ）の成立, source: "https://ja.wikipedia.org/wiki/西ドイツ"}
     - {from: 1990, owner: germany, cause: ドイツ統一（東ドイツが西ドイツに加わる）, source: "https://ja.wikipedia.org/wiki/ドイツ再統一"}
   note: 1944年末には、アーヘン市とその周辺（ピースの大部分）がアメリカ軍に占領されていた。1943年以前は、含まれる地域（julich_left）の記述が効く。
+
+# ================================================================ 1000–1452（担当 M2）
+# until: 1452 の地域。1453年以降は上の地域の記述が効く。ピースのまとまりは中世の地方（docs/agent-brief-1000-1452.md）。
+
+- id: pre1453_schleswig_s
+  name: "シュレースヴィヒ南部"
+  until: 1452
+  select:
+    pieces: [DEU-Flensburg_Kreisfreie_Stadt, DEU-Flensburg_Kreisfreie_Stadt_2, DEU-Schleswig_Flensburg, DEU-Schleswig_Flensburg_2, DEU-Rendsburg_Eckernforde_2]
+  timeline:
+    - {"from": 1000, "owner": "denmark", "note": "983年からデンマーク領（ハイタブ）。アイダー川とシュライ川の間は1025年ごろまで帝国が辺境伯領として主張した"}
+    - {"from": 1232, "owner": "denmark", "label": "シュレースヴィヒ公領", "cause": "アーベル（のちの王）がシュレースヴィヒ公となり、王家の分家の公領が生まれる", "source": "https://ja.wikipedia.org/wiki/シュレースヴィヒ公国"}
+    - {"from": 1386, "owner": "holstein_schauenburg", "cause": "ニーボー条約でホルシュタイン伯ゲルハルト6世がシュレースヴィヒ公に封じられる（アーベル家は1375年に断絶）", "source": "https://de.wikipedia.org/wiki/Herzogtum_Schleswig"}
+
+- id: pre1453_nordfriesland
+  name: "北フリースラント"
+  until: 1452
+  select:
+    pieces: [DEU-Nordfriesland]
+  timeline:
+    - {"from": 1000, "owner": "denmark", "note": "983年からデンマーク領（ハイタブ）。アイダー川とシュライ川の間は1025年ごろまで帝国が辺境伯領として主張した"}
+    - {"from": 1232, "owner": "denmark", "label": "シュレースヴィヒ公領", "cause": "アーベル（のちの王）がシュレースヴィヒ公となり、王家の分家の公領が生まれる", "source": "https://ja.wikipedia.org/wiki/シュレースヴィヒ公国"}
+    - {"from": 1386, "owner": "holstein_schauenburg", "cause": "ニーボー条約でホルシュタイン伯ゲルハルト6世がシュレースヴィヒ公に封じられる（アーベル家は1375年に断絶）", "source": "https://de.wikipedia.org/wiki/Herzogtum_Schleswig"}
+
+- id: pre1453_holstein
+  name: "ホルシュタイン"
+  until: 1452
+  select:
+    pieces: [DEU-Steinburg, DEU-Steinburg_2, DEU-Rendsburg_Eckernforde, DEU-Neumunster_Kreisfreie_Stadt, DEU-Kiel_Kreisfreie_Stadt, DEU-Kiel_Kreisfreie_Stadt_2, DEU-Segeberg, DEU-Stormarn]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "note": "ザクセン人のホルシュタイン・シュトルマルン・ディトマルシェン（ノルトアルビンギア）。東の境はスラヴ人との境界（リメス・サクソニアエ）"}
+    - {"from": 1111, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "ザクセン公ロタールがシャウエンブルク家のアドルフ1世をホルシュタイン・シュトルマルン伯とする", "source": "https://de.wikipedia.org/wiki/Grafschaft_Holstein"}
+    - {"from": 1201, "owner": "denmark", "label": "ホルシュタイン（デンマーク王の支配）", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1225, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "デンマーク王の捕囚（1223）ののち、アドルフ4世がホルシュタインを回復（1227年ボルンヘーヴェドの戦いで確定）", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+
+- id: pre1453_pinneberg
+  name: "ピンネベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Pinneberg, DEU-Pinneberg_2]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "note": "ザクセン人のホルシュタイン・シュトルマルン・ディトマルシェン（ノルトアルビンギア）。東の境はスラヴ人との境界（リメス・サクソニアエ）"}
+    - {"from": 1111, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "ザクセン公ロタールがシャウエンブルク家のアドルフ1世をホルシュタイン・シュトルマルン伯とする", "source": "https://de.wikipedia.org/wiki/Grafschaft_Holstein"}
+    - {"from": 1201, "owner": "denmark", "label": "ホルシュタイン（デンマーク王の支配）", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1225, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "デンマーク王の捕囚（1223）ののち、アドルフ4世がホルシュタインを回復（1227年ボルンヘーヴェドの戦いで確定）", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+    - {"from": 1290, "owner": "schaumburg", "overlord": "hre", "cause": "シャウエンブルク家の分割で、ピンネベルクはシャウムブルク系の領地に", "source": "https://de.wikipedia.org/wiki/Herrschaft_Pinneberg"}
+
+- id: pre1453_wagria
+  name: "ヴァグリア（東ホルシュタイン）"
+  until: 1452
+  select:
+    pieces: [DEU-Plon, DEU-Ostholstein, DEU-Ostholstein_2]
+  timeline:
+    - {"from": 1000, "owner": "obodrites", "note": "スラヴ人のヴァグリア人（オボトリート族連合の一部）"}
+    - {"from": 1143, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "ヴァグリアの征服（1139）。ホルシュタイン伯アドルフ2世がヴァグリアを得て、リューベックを建設", "source": "https://de.wikipedia.org/wiki/Wagrien"}
+    - {"from": 1201, "owner": "denmark", "label": "ホルシュタイン（デンマーク王の支配）", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1225, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "アドルフ4世がホルシュタインを回復", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+
+- id: pre1453_lubeck_c
+  name: "リューベック"
+  until: 1452
+  select:
+    pieces: [DEU-Lubeck_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "obodrites", "note": "スラヴ人の城砦集落リュービツェ（オボトリートの侯ハインリヒの都）"}
+    - {"from": 1143, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "ホルシュタイン伯アドルフ2世がリューベックを建設", "source": "https://ja.wikipedia.org/wiki/リューベック"}
+    - {"from": 1159, "owner": "saxony_duchy", "overlord": "hre", "cause": "ハインリヒ獅子公がリューベックを再建（バルト海交易の拠点に）", "source": "https://ja.wikipedia.org/wiki/リューベック"}
+    - {"from": 1181, "owner": "lubeck", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚後、皇帝フリードリヒ1世がリューベックを得て都市特権を与える（1188）", "note": "1192–1201年はホルシュタイン伯が支配した"}
+    - {"from": 1201, "owner": "denmark", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1226, "owner": "lubeck", "overlord": "hre", "cause": "皇帝フリードリヒ2世の特許状で帝国自由都市に", "source": "https://ja.wikipedia.org/wiki/リューベック"}
+
+- id: pre1453_lauenburg
+  name: "ラウエンブルク（ラッツェブルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Herzogtum_Lauenburg]
+  timeline:
+    - {"from": 1000, "owner": "obodrites", "note": "スラヴ人のポラーブ人（オボトリート族連合の一部）"}
+    - {"from": 1143, "owner": "saxony_duchy", "overlord": "hre", "cause": "ザクセン公の家臣バーデヴィデのハインリヒがラッツェブルク伯に（ポラーブ人の地の征服）"}
+    - {"from": 1180, "owner": "saxe_wittenberg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ザクセン公位はアスカーニエン家のベルンハルトへ", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1201, "owner": "denmark", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1227, "owner": "saxe_wittenberg", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う。ザクセン公アルブレヒト1世がラウエンブルクを回復", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+    - {"from": 1260, "owner": "saxe_lauenburg", "overlord": "hre", "cause": "ザクセン公国の分割（ラウエンブルク系とヴィッテンベルク系。正式には1296年）", "source": "https://ja.wikipedia.org/wiki/ザクセン＝ラウエンブルク公国"}
+
+- id: pre1453_dithmarschen_m
+  name: "ディトマルシェン"
+  until: 1452
+  select:
+    pieces: [DEU-Dithmarschen, DEU-Dithmarschen_2]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "note": "シュターデ伯の支配"}
+    - {"from": 1144, "owner": "bremen_archbishopric", "overlord": "hre", "cause": "シュターデ伯家の断絶でブレーメン大司教のものに（ハインリヒ獅子公と争う）"}
+    - {"from": 1201, "owner": "denmark", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1227, "owner": "dithmarschen", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う。ディトマルシェンは名目上ブレーメン大司教に属する自由農民の共同体となる", "source": "https://ja.wikipedia.org/wiki/ディトマルシェン"}
+
+- id: pre1453_hamburg_m
+  name: "ハンブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Hamburg, DEU-Hamburg_2]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "note": "ハンブルク＝ブレーメン大司教座の町（大司教は主にブレーメンにいた）"}
+    - {"from": 1111, "owner": "holstein_schauenburg", "overlord": "hre", "cause": "ホルシュタイン伯の町に"}
+    - {"from": 1189, "owner": "hamburg", "overlord": "hre", "cause": "皇帝フリードリヒ1世の特許状（伝承）で新市街に関税・航行の特権", "source": "https://ja.wikipedia.org/wiki/ハンブルク", "note": "ホルシュタイン伯の宗主権は名目的に残った"}
+    - {"from": 1201, "owner": "denmark", "cause": "デンマーク王ヴァルデマー2世がエルベ川以北を征服（1214年に皇帝フリードリヒ2世が譲る）", "source": "https://ja.wikipedia.org/wiki/ヴァルデマー2世"}
+    - {"from": 1225, "owner": "hamburg", "overlord": "hre", "cause": "デンマーク王の支配が終わる"}
+
+- id: pre1453_mecklenburg_w
+  name: "西メクレンブルク（ヴィスマール）"
+  until: 1452
+  select:
+    pieces: [DEU-Nordwestmecklenburg]
+  timeline:
+    - {"from": 1000, "owner": "obodrites"}
+    - {"from": 1160, "owner": "saxony_duchy", "overlord": "hre", "cause": "ハインリヒ獅子公がオボトリートを征服（侯ニクロトの戦死）", "source": "https://de.wikipedia.org/wiki/Niklot"}
+    - {"from": 1167, "owner": "mecklenburg", "overlord": "hre", "cause": "ニクロトの子プリビスラフがザクセン公の封臣としてメクレンブルクを回復", "source": "https://ja.wikipedia.org/wiki/メクレンブルク"}
+    - {"from": 1202, "owner": "mecklenburg", "overlord": "denmark", "cause": "デンマーク王ヴァルデマー2世に臣従"}
+    - {"from": 1227, "owner": "mecklenburg", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+
+- id: pre1453_schwerin_c
+  name: "シュヴェリーン伯領"
+  until: 1452
+  select:
+    pieces: [DEU-Schwerin_Kreisfreie_Stadt, DEU-Ludwigslust_Parchim]
+  note: "郡の東部（パルヒム）はメクレンブルク家の領地（パルヒム＝リヒェンベルク、のちヴェルレ）だったが、郡が粗いので伯領に含める"
+  timeline:
+    - {"from": 1000, "owner": "obodrites"}
+    - {"from": 1160, "owner": "saxony_duchy", "overlord": "hre", "cause": "ハインリヒ獅子公がオボトリートを征服（侯ニクロトの戦死）", "source": "https://de.wikipedia.org/wiki/Niklot"}
+    - {"from": 1167, "owner": "schwerin", "overlord": "hre", "cause": "ハインリヒ獅子公がグンツェリン・フォン・ハーゲンをシュヴェリーン伯とする", "source": "https://de.wikipedia.org/wiki/Grafschaft_Schwerin"}
+    - {"from": 1202, "owner": "schwerin", "overlord": "denmark", "cause": "デンマーク王ヴァルデマー2世に臣従"}
+    - {"from": 1227, "owner": "schwerin", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い", "note": "シュヴェリーン伯ハインリヒ1世が1223年にデンマーク王を捕らえた"}
+    - {"from": 1358, "owner": "mecklenburg", "overlord": "hre", "cause": "メクレンブルク公アルブレヒト2世がシュヴェリーン伯領を買う", "source": "https://de.wikipedia.org/wiki/Grafschaft_Schwerin"}
+
+- id: pre1453_rostock_c
+  name: "ロストク"
+  until: 1452
+  select:
+    pieces: [DEU-Rostock_Kreisfreie_Stadt, DEU-Rostock_Kreisfreie_Stadt_2]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain", "note": "キーシン人・ツィルツィパン人（リュティチ族連合）"}
+    - {"from": 1093, "owner": "obodrites", "cause": "オボトリートの侯ハインリヒがキーシン人・ツィルツィパン人を従える", "source": "https://de.wikipedia.org/wiki/Heinrich_(Abodriten)"}
+    - {"from": 1160, "owner": "saxony_duchy", "overlord": "hre", "cause": "ハインリヒ獅子公がオボトリートを征服（侯ニクロトの戦死）", "source": "https://de.wikipedia.org/wiki/Niklot"}
+    - {"from": 1167, "owner": "mecklenburg", "overlord": "hre", "cause": "ニクロトの子プリビスラフがザクセン公の封臣としてメクレンブルクを回復"}
+    - {"from": 1202, "owner": "mecklenburg", "overlord": "denmark", "cause": "デンマーク王ヴァルデマー2世に臣従"}
+    - {"from": 1227, "owner": "mecklenburg", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+    - {"from": 1229, "owner": "mecklenburg", "overlord": "hre", "label": "ロストク侯領", "cause": "メクレンブルク家の分割でロストク侯領（ボルヴィン3世の系統）が分かれる", "source": "https://de.wikipedia.org/wiki/Herrschaft_Rostock"}
+    - {"from": 1301, "owner": "mecklenburg", "overlord": "denmark", "label": "ロストク（デンマーク王の宗主権）", "cause": "ロストク侯家が弱まり、デンマーク王エーリク6世の宗主権下に"}
+    - {"from": 1323, "owner": "mecklenburg", "overlord": "hre", "cause": "メクレンブルクのハインリヒ2世（獅子侯）がロストクを得る"}
+
+- id: pre1453_werle_m
+  name: "ギュストロー（ヴェルレ）"
+  until: 1452
+  select:
+    pieces: [DEU-Landkreis_Rostock]
+  note: "郡の北西部（バート・ドーベラン）はロストク侯領・メクレンブルク領"
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain", "note": "キーシン人・ツィルツィパン人（リュティチ族連合）"}
+    - {"from": 1093, "owner": "obodrites", "cause": "オボトリートの侯ハインリヒがキーシン人・ツィルツィパン人を従える", "source": "https://de.wikipedia.org/wiki/Heinrich_(Abodriten)"}
+    - {"from": 1160, "owner": "saxony_duchy", "overlord": "hre", "cause": "ハインリヒ獅子公がオボトリートを征服（侯ニクロトの戦死）", "source": "https://de.wikipedia.org/wiki/Niklot"}
+    - {"from": 1167, "owner": "mecklenburg", "overlord": "hre", "cause": "ニクロトの子プリビスラフがザクセン公の封臣としてメクレンブルクを回復"}
+    - {"from": 1202, "owner": "mecklenburg", "overlord": "denmark", "cause": "デンマーク王ヴァルデマー2世に臣従"}
+    - {"from": 1227, "owner": "mecklenburg", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+    - {"from": 1229, "owner": "werle", "overlord": "hre", "cause": "メクレンブルク家の分割でヴェルレ侯領が分かれる", "source": "https://de.wikipedia.org/wiki/Herrschaft_Werle"}
+    - {"from": 1436, "owner": "mecklenburg", "overlord": "hre", "cause": "ヴェルレ侯家の断絶でメクレンブルク公のものに"}
+
+- id: pre1453_stargard_m
+  name: "シュタルガルト・ヴァーレン"
+  until: 1452
+  select:
+    pieces: [DEU-Mecklenburgische_Seenplatte]
+  note: "郡の西部（ヴァーレン・マルヒン）はヴェルレ侯領だったが、郡が粗いのでシュタルガルトに含める"
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain", "note": "レダリア人・トレンゼ人（リュティチ族連合。神殿レトラ）"}
+    - {"from": 1128, "owner": "pomerania", "cause": "ポンメルン公ヴァルティスワフ1世がリュティチ族の地を征服"}
+    - {"from": 1181, "owner": "pomerania", "overlord": "hre", "cause": "皇帝フリードリヒ1世がポンメルン公を帝国諸侯とする"}
+    - {"from": 1185, "owner": "pomerania", "overlord": "denmark", "cause": "ボギスワフ1世がデンマーク王に臣従"}
+    - {"from": 1227, "owner": "pomerania", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+    - {"from": 1236, "owner": "brandenburg", "overlord": "hre", "cause": "クレメン条約でポンメルン公がシュタルガルト地方をブランデンブルクに譲る", "source": "https://de.wikipedia.org/wiki/Vertrag_von_Kremmen"}
+    - {"from": 1304, "owner": "mecklenburg", "overlord": "hre", "cause": "ブランデンブルクから持参金としてシュタルガルト地方を得る（1292、1304年確定）", "source": "https://de.wikipedia.org/wiki/Herrschaft_Stargard"}
+    - {"from": 1352, "owner": "mecklenburg_stargard", "overlord": "hre", "cause": "メクレンブルク家の分割でメクレンブルク＝シュタルガルト公国が分かれる", "source": "https://de.wikipedia.org/wiki/Mecklenburg-Stargard"}
+
+- id: pre1453_rugen_m
+  name: "リューゲン侯領（リューゲン島・シュトラールズント）"
+  until: 1452
+  select:
+    pieces: [DEU-Vorpommern_Rugen, DEU-Vorpommern_Rugen_2]
+  timeline:
+    - {"from": 1000, "owner": "rugen", "note": "スラヴ人のラーニ人（アルコナの神殿）。本土側（バルト・シュトラールズント）はのちにリューゲン侯が得た"}
+    - {"from": 1168, "owner": "rugen", "overlord": "denmark", "cause": "デンマーク王ヴァルデマー1世と大司教アブサロンがアルコナを攻略、ラーニ人をキリスト教化し臣従させる", "source": "https://de.wikipedia.org/wiki/Fürstentum_Rügen"}
+    - {"from": 1325, "owner": "pomerania", "overlord": "hre", "cause": "リューゲン侯家の断絶でポンメルン＝ヴォルガスト公が継ぐ", "source": "https://de.wikipedia.org/wiki/Fürstentum_Rügen"}
+
+- id: pre1453_vorpommern_m
+  name: "西ポンメルン（ヴォルガスト・アンクラム）"
+  until: 1452
+  select:
+    pieces: [DEU-Vorpommern_Greifswald, DEU-Vorpommern_Greifswald_2]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain", "note": "ウクラニ人など（リュティチ族連合）"}
+    - {"from": 1121, "owner": "pomerania", "overlord": "poland", "cause": "ポンメルン公ヴァルティスワフ1世がポーランド王ボレスワフ3世に臣従し、オーダー川の西に進出", "source": "https://ja.wikipedia.org/wiki/ヴァルティスワフ1世"}
+    - {"from": 1138, "owner": "pomerania", "cause": "ポーランド王ボレスワフ3世の死でポーランドの宗主権がゆるむ（1164年からザクセン公ハインリヒ獅子公の宗主権）"}
+    - {"from": 1181, "owner": "pomerania", "overlord": "hre", "cause": "皇帝フリードリヒ1世がボギスワフ1世を帝国諸侯とする", "source": "https://ja.wikipedia.org/wiki/ボギスワフ1世"}
+    - {"from": 1185, "owner": "pomerania", "overlord": "denmark", "cause": "ボギスワフ1世がデンマーク王クヌーズ6世に臣従"}
+    - {"from": 1227, "owner": "pomerania", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+
+- id: pre1453_altmark_m
+  name: "アルトマルク"
+  until: 1452
+  select:
+    pieces: [DEU-Altmarkkreis_Salzwedel, DEU-Stendal]
+  timeline:
+    - {"from": 1000, "owner": "brandenburg", "overlord": "hre", "note": "北辺境伯領（ノルトマルク）。983年のスラヴ人の大反乱でエルベ川の東を失い、エルベ川の西（アルトマルク）だけが残った"}
+
+- id: pre1453_prignitz_m
+  name: "プリグニッツ"
+  until: 1452
+  select:
+    pieces: [DEU-Prignitz]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain"}
+    - {"from": 1147, "owner": "brandenburg", "overlord": "hre", "cause": "ヴェンド十字軍。プリグニッツがドイツ人の領主（ガンス家など）とアルブレヒト熊公に征服される", "source": "https://ja.wikipedia.org/wiki/ヴェンド十字軍"}
+
+- id: pre1453_ruppin_m
+  name: "ルピーン・グリーン"
+  until: 1452
+  select:
+    pieces: [DEU-Ostprignitz_Ruppin, DEU-Oberhavel]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain"}
+    - {"from": 1200, "owner": "brandenburg", "overlord": "hre", "cause": "12世紀末–13世紀初めにブランデンブルク辺境伯とその封臣（ルピーン伯）が進出", "note": "ルピーン伯領（アルンシュタイン家）はブランデンブルクの封"}
+
+- id: pre1453_havelland_m
+  name: "ハーフェルラント・ツァウヒェ"
+  until: 1452
+  select:
+    pieces: [DEU-Havelland, DEU-Brandenburg_an_der_Havel_Kreisfreie_Stadt, DEU-Potsdam_Kreisfreie_Stadt, DEU-Potsdam_Mittelmark]
+  timeline:
+    - {"from": 1000, "owner": "hevelli", "note": "983年のスラヴ人の大反乱で帝国の支配を離れる。ブランデンブルク（ブレンナボル）が中心"}
+    - {"from": 1150, "owner": "brandenburg", "overlord": "hre", "cause": "ヘヴェル族の侯プリビスラフ＝ハインリヒの死（1150）でアルブレヒト熊公が継ぐ。1157年にヤクサから奪回し、ブランデンブルク辺境伯領を開く", "source": "https://ja.wikipedia.org/wiki/アルブレヒト熊公"}
+
+- id: pre1453_teltow_m
+  name: "テルトウ・ベルリン"
+  until: 1452
+  select:
+    pieces: [DEU-Teltow_Flaming, DEU-Berlin]
+  note: "郡の南部（ユーターボク）は1157年からマクデブルク大司教領"
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain", "note": "シュプレー人の地（12世紀半ばにケーペニックのヤクサ）"}
+    - {"from": 1230, "owner": "brandenburg", "overlord": "hre", "cause": "ブランデンブルク辺境伯ヨハン1世・オットー3世がテルトウ・バルニムを得る（テルトウ戦争 1239–45 でマイセン・マクデブルクを退ける）。ベルリンとケルンの建設", "source": "https://ja.wikipedia.org/wiki/ベルリンの歴史"}
+
+- id: pre1453_barnim_m
+  name: "バルニム"
+  until: 1452
+  select:
+    pieces: [DEU-Barnim]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain"}
+    - {"from": 1181, "owner": "pomerania", "overlord": "hre", "cause": "ポンメルン公がバルニムに進出（要確認）"}
+    - {"from": 1185, "owner": "pomerania", "overlord": "denmark"}
+    - {"from": 1227, "owner": "pomerania", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う"}
+    - {"from": 1230, "owner": "brandenburg", "overlord": "hre", "cause": "ブランデンブルク辺境伯がポンメルン公からバルニムを得る", "source": "https://de.wikipedia.org/wiki/Barnim_(Landschaft)"}
+
+- id: pre1453_uckermark_m
+  name: "ウッカーマルク"
+  until: 1452
+  select:
+    pieces: [DEU-Uckermark]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain", "note": "ウクラニ人（リュティチ族連合）"}
+    - {"from": 1121, "owner": "pomerania", "overlord": "poland", "cause": "ポンメルン公ヴァルティスワフ1世がポーランド王に臣従し、オーダー川の西に進出", "source": "https://ja.wikipedia.org/wiki/ヴァルティスワフ1世"}
+    - {"from": 1138, "owner": "pomerania", "cause": "ポーランド王ボレスワフ3世の死でポーランドの宗主権がゆるむ（1164年からザクセン公ハインリヒ獅子公の宗主権）"}
+    - {"from": 1181, "owner": "pomerania", "overlord": "hre", "cause": "皇帝フリードリヒ1世がボギスワフ1世を帝国諸侯とする", "source": "https://ja.wikipedia.org/wiki/ボギスワフ1世"}
+    - {"from": 1185, "owner": "pomerania", "overlord": "denmark", "cause": "ボギスワフ1世がデンマーク王クヌーズ6世に臣従"}
+    - {"from": 1227, "owner": "pomerania", "overlord": "hre", "cause": "ボルンヘーヴェドの戦い（1227）でデンマーク王ヴァルデマー2世が敗れ、エルベ川以北の支配を失う", "source": "https://ja.wikipedia.org/wiki/ボルンヘーヴェドの戦い"}
+    - {"from": 1250, "owner": "brandenburg", "overlord": "hre", "cause": "ランディン条約でポンメルン公がウッカーマルクをブランデンブルクに譲る", "source": "https://de.wikipedia.org/wiki/Vertrag_von_Landin"}
+
+- id: pre1453_lebus_m
+  name: "レブス"
+  until: 1452
+  select:
+    pieces: [DEU-Markisch_Oderland, DEU-Frankfurt_Oder_Kreisfreie_Stadt, DEU-Oder_Spree]
+  note: "郡の南部（ベースコウ・シュトルコウ）は下ラウジッツの一部"
+  timeline:
+    - {"from": 1000, "owner": "poland", "note": "ポーランド（ピャスト朝）のルブシュ城区。1138年以降はシロンスク公など分立したピャスト家の諸公の領地"}
+    - {"from": 1250, "owner": "brandenburg", "overlord": "hre", "cause": "ブランデンブルク辺境伯とマクデブルク大司教がレブス地方を得る（1249/50）", "source": "https://de.wikipedia.org/wiki/Land_Lebus"}
+
+- id: pre1453_lower_lusatia_m
+  name: "下ラウジッツ"
+  until: 1452
+  select:
+    pieces: [DEU-Dahme_Spreewald, DEU-Oberspreewald_Lausitz, DEU-Spree_Neie]
+  timeline:
+    - {"from": 1000, "owner": "lusatia_march", "overlord": "hre", "note": "ザクセン東辺境伯領（ラウジッツ辺境伯領）。辺境伯ゲロ2世"}
+    - {"from": 1002, "owner": "poland", "cause": "ポーランドのボレスワフ1世がラウジッツとミルツェン地方を占領（1018年バウツェンの和約で確認）", "source": "https://ja.wikipedia.org/wiki/バウツェンの和約"}
+    - {"from": 1031, "owner": "lusatia_march", "overlord": "hre", "cause": "皇帝コンラート2世がラウジッツを取り戻す"}
+    - {"from": 1136, "owner": "saxony", "overlord": "hre", "cause": "ヴェッティン家のマイセン辺境伯コンラートがラウジッツ辺境伯を兼ねる", "source": "https://de.wikipedia.org/wiki/Markgrafschaft_Lausitz"}
+    - {"from": 1304, "owner": "brandenburg", "overlord": "hre", "cause": "ヴェッティン家が下ラウジッツをブランデンブルク辺境伯に売る（1303/04）"}
+    - {"from": 1368, "owner": "bohemia", "overlord": "hre", "cause": "皇帝カール4世がヴィッテルスバッハ家から買い、ボヘミア王冠領とする（1367/68）", "source": "https://de.wikipedia.org/wiki/Niederlausitz"}
+    - {"from": 1448, "owner": "brandenburg", "overlord": "hre", "certainty": "uncertain", "label": "下ラウジッツ（ブランデンブルクへの質）", "cause": "ブランデンブルク選帝侯フリードリヒ2世が下ラウジッツを質に取る", "source": "https://de.wikipedia.org/wiki/Niederlausitz"}
+
+- id: pre1453_cottbus_m
+  name: "コトブス"
+  until: 1452
+  select:
+    pieces: [DEU-Cottbus_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "lusatia_march", "overlord": "hre", "note": "ザクセン東辺境伯領（ラウジッツ辺境伯領）。辺境伯ゲロ2世"}
+    - {"from": 1002, "owner": "poland", "cause": "ポーランドのボレスワフ1世がラウジッツとミルツェン地方を占領（1018年バウツェンの和約で確認）", "source": "https://ja.wikipedia.org/wiki/バウツェンの和約"}
+    - {"from": 1031, "owner": "lusatia_march", "overlord": "hre", "cause": "皇帝コンラート2世がラウジッツを取り戻す"}
+    - {"from": 1136, "owner": "saxony", "overlord": "hre", "cause": "ヴェッティン家のマイセン辺境伯コンラートがラウジッツ辺境伯を兼ねる", "source": "https://de.wikipedia.org/wiki/Markgrafschaft_Lausitz"}
+    - {"from": 1304, "owner": "brandenburg", "overlord": "hre", "cause": "ヴェッティン家が下ラウジッツをブランデンブルク辺境伯に売る（1303/04）"}
+    - {"from": 1368, "owner": "bohemia", "overlord": "hre", "cause": "皇帝カール4世がヴィッテルスバッハ家から買い、ボヘミア王冠領とする（1367/68）", "source": "https://de.wikipedia.org/wiki/Niederlausitz"}
+    - {"from": 1445, "owner": "brandenburg", "overlord": "hre", "cause": "ブランデンブルク選帝侯フリードリヒ2世がコトブスを買う（1462年のグーベン条約で確定）", "source": "https://de.wikipedia.org/wiki/Herrschaft_Cottbus"}
+
+- id: pre1453_elbe_elster_m
+  name: "ヘルツベルク・リーベンヴェルダ"
+  until: 1452
+  select:
+    pieces: [DEU-Elbe_Elster]
+  timeline:
+    - {"from": 1000, "owner": "lusatia_march", "overlord": "hre", "note": "ザクセン東辺境伯領（ラウジッツ辺境伯領）。辺境伯ゲロ2世"}
+    - {"from": 1002, "owner": "poland", "cause": "ポーランドのボレスワフ1世がラウジッツとミルツェン地方を占領（1018年バウツェンの和約で確認）", "source": "https://ja.wikipedia.org/wiki/バウツェンの和約"}
+    - {"from": 1031, "owner": "lusatia_march", "overlord": "hre", "cause": "皇帝コンラート2世がラウジッツを取り戻す"}
+    - {"from": 1136, "owner": "saxony", "overlord": "hre", "cause": "ヴェッティン家のマイセン辺境伯コンラートがラウジッツ辺境伯を兼ねる", "source": "https://de.wikipedia.org/wiki/Markgrafschaft_Lausitz"}
+    - {"from": 1290, "owner": "saxe_wittenberg", "overlord": "hre", "cause": "ザクセン＝ヴィッテンベルク公がヘルツベルクなどエルベ川・シュヴァルツェ・エルスター川の地方を得る（13世紀末。要確認）"}
+    - {"from": 1423, "owner": "saxony", "overlord": "hre", "cause": "アスカーニエン家の断絶（1422）。マイセン辺境伯フリードリヒ（好戦公）がザクセン選帝侯位とヴィッテンベルク公領を得る", "source": "https://ja.wikipedia.org/wiki/フリードリヒ1世_(ザクセン選帝侯)"}
+
+- id: pre1453_magdeburg_c
+  name: "マクデブルク・ハレ"
+  until: 1452
+  select:
+    pieces: [DEU-Magdeburg_Kreisfreie_Stadt, DEU-Halle_Saale_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "magdeburg", "overlord": "hre", "note": "マクデブルク大司教座（968年設置）の町。周りはザクセン大公領（1180年まで）"}
+
+- id: pre1453_borde_m
+  name: "マクデブルク・ベルデ"
+  until: 1452
+  select:
+    pieces: [DEU-Borde, DEU-Salzlandkreis]
+  note: "郡の南部（ベルンブルク・アシャースレーベン）はアンハルト領・ハルバーシュタット司教領"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "magdeburg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。マクデブルク大司教ヴィヒマンが領邦を固める", "source": "https://ja.wikipedia.org/wiki/マクデブルク大司教領"}
+
+- id: pre1453_jerichow_m
+  name: "イェリコウ"
+  until: 1452
+  select:
+    pieces: [DEU-Jerichower_Land]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain"}
+    - {"from": 1150, "owner": "magdeburg", "overlord": "hre", "cause": "マクデブルク大司教がエルベ川の東（ブルク・イェリコウ）を取り戻す（12世紀前半。要確認）"}
+
+- id: pre1453_harz_m
+  name: "ハルバーシュタット・クヴェードリンブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Harz]
+  note: "クヴェードリンブルク帝国修道院、ヴェルニゲローデ伯領を含む"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "halberstadt", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_mansfeld_m
+  name: "マンスフェルト"
+  until: 1452
+  select:
+    pieces: [DEU-Mansfeld_Sudharz]
+  note: "西部（ザンガーハウゼン）はテューリンゲン方伯領"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "mansfeld", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_anhalt_m
+  name: "アンハルト"
+  until: 1452
+  select:
+    pieces: [DEU-Anhalt_Bitterfeld, DEU-Dessau_Rolau_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "saxe_wittenberg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。アスカーニエン家のベルンハルトがザクセン公に", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1212, "owner": "anhalt", "overlord": "hre", "cause": "ベルンハルトの死で、長子ハインリヒ1世がアンハルトを、次子アルブレヒトがザクセン公位を継ぐ", "source": "https://ja.wikipedia.org/wiki/アンハルト"}
+
+- id: pre1453_wittenberg_m
+  name: "ヴィッテンベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Wittenberg]
+  timeline:
+    - {"from": 1000, "owner": "lutici", "certainty": "uncertain"}
+    - {"from": 1157, "owner": "brandenburg", "overlord": "hre", "cause": "アルブレヒト熊公がフレーミングを征服し、フランドル人などを植民させる", "source": "https://ja.wikipedia.org/wiki/アルブレヒト熊公"}
+    - {"from": 1180, "owner": "saxe_wittenberg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。アスカーニエン家のベルンハルトがザクセン公に", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1423, "owner": "saxony", "overlord": "hre", "cause": "アスカーニエン家の断絶（1422）。マイセン辺境伯フリードリヒ（好戦公）がザクセン選帝侯位を得る", "source": "https://ja.wikipedia.org/wiki/フリードリヒ1世_(ザクセン選帝侯)"}
+
+- id: pre1453_merseburg_m
+  name: "メルゼブルク・クヴェーアフルト"
+  until: 1452
+  select:
+    pieces: [DEU-Saalekreis]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "メルゼブルク司教領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "note": "メルゼブルク司教領・クヴェーアフルト領主領など"}
+    - {"from": 1423, "owner": "saxony", "overlord": "hre", "cause": "ヴェッティン家がザクセン選帝侯となり、メルゼブルク司教領を保護下に置く（要確認）"}
+
+- id: pre1453_naumburg_m
+  name: "ナウムブルク・ツァイツ・ヴァイセンフェルス"
+  until: 1452
+  select:
+    pieces: [DEU-Burgenlandkreis]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre", "note": "マイセン辺境伯エッケハルト1世の本拠（ナウムブルク）。ナウムブルク司教領（1028年にツァイツから移る）を含む"}
+
+- id: pre1453_meissen_m
+  name: "マイセン・ライプツィヒ"
+  until: 1452
+  select:
+    pieces: [DEU-Meien, DEU-Dresden_Kreisfreie_Stadt, DEU-Mittelsachsen, DEU-Leipzig, DEU-Leipzig_Kreisfreie_Stadt, DEU-Nordsachsen]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre", "note": "マイセン辺境伯領（エッケハルト家→ヴァイマル家→ブルーノ家→1089年からヴェッティン家）"}
+
+- id: pre1453_pirna_m
+  name: "ピルナ（エルベ渓谷）"
+  until: 1452
+  select:
+    pieces: [DEU-Sachsische_Schweiz_Osterzgebirge]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre"}
+    - {"from": 1298, "owner": "bohemia", "overlord": "hre", "cause": "ピルナなどエルベ渓谷上流がボヘミア王のものに（要確認）"}
+    - {"from": 1405, "owner": "saxony", "overlord": "hre", "cause": "マイセン辺境伯がドーナ家との争い（ドーナ・フェーデ）の中でピルナなどを取り戻す（ケーニヒシュタインは1459年のエーガー条約で確定）", "source": "https://de.wikipedia.org/wiki/Dohnaische_Fehde"}
+
+- id: pre1453_erzgebirge_m
+  name: "エルツ山地"
+  until: 1452
+  select:
+    pieces: [DEU-Erzgebirgskreis]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre", "certainty": "uncertain", "note": "国境の森（ミリクィディ）。人がほとんど住んでいなかった"}
+    - {"from": 1170, "owner": "saxony", "overlord": "hre", "cause": "開墾と植民が進み、フライベルクで銀が見つかる（1168）", "source": "https://de.wikipedia.org/wiki/Erzgebirge"}
+
+- id: pre1453_pleissenland_m
+  name: "アルテンブルク・ツヴィッカウ"
+  until: 1452
+  select:
+    pieces: [DEU-Altenburger_Land, DEU-Zwickau]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre"}
+    - {"from": 1158, "owner": "imperial_domain", "overlord": "hre", "label": "プライセン地方（帝国領）", "cause": "皇帝フリードリヒ1世がアルテンブルク・ツヴィッカウ・ケムニッツの周りを帝国直轄領（プライセン地方）とする", "source": "https://de.wikipedia.org/wiki/Pleißenland"}
+    - {"from": 1243, "owner": "saxony", "overlord": "hre", "cause": "皇帝フリードリヒ2世の娘の持参金として、プライセン地方がマイセン辺境伯に質入れされる", "source": "https://de.wikipedia.org/wiki/Pleißenland"}
+
+- id: pre1453_chemnitz_m
+  name: "ケムニッツ"
+  until: 1452
+  select:
+    pieces: [DEU-Chemnitz_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre", "certainty": "uncertain"}
+    - {"from": 1158, "owner": "imperial_domain", "overlord": "hre", "label": "プライセン地方（帝国領）", "cause": "皇帝フリードリヒ1世がアルテンブルク・ツヴィッカウ・ケムニッツの周りを帝国直轄領（プライセン地方）とする", "source": "https://de.wikipedia.org/wiki/Pleißenland"}
+    - {"from": 1308, "owner": "saxony", "overlord": "hre", "cause": "ケムニッツがマイセン辺境伯のものに（帝国都市の地位を失う）"}
+
+- id: pre1453_vogtland_m
+  name: "フォークトラント（プラウエン）"
+  until: 1452
+  select:
+    pieces: [DEU-Vogtlandkreis]
+  timeline:
+    - {"from": 1000, "owner": "imperial_domain", "overlord": "hre", "certainty": "uncertain", "note": "国境の森。帝国の王領"}
+    - {"from": 1122, "owner": "reuss", "overlord": "hre", "cause": "ヴァイダのフォークト（帝国の代官）が支配を始める（フォークトラントの名の起こり）", "source": "https://de.wikipedia.org/wiki/Vögte_von_Weida"}
+    - {"from": 1357, "owner": "saxony", "overlord": "hre", "cause": "フォークトラント戦争（1354–57）でヴェッティン家がフォークトの領地の大部分を得る（プラウエンは1466年）", "source": "https://de.wikipedia.org/wiki/Vogtländischer_Krieg"}
+
+- id: pre1453_upper_lusatia_m
+  name: "上ラウジッツ（ミルツェン地方）"
+  until: 1452
+  select:
+    pieces: [DEU-Bautzen, DEU-Gorlitz]
+  timeline:
+    - {"from": 1000, "owner": "saxony", "overlord": "hre", "note": "ミルツェン人の地。マイセン辺境伯の支配下"}
+    - {"from": 1002, "owner": "poland", "cause": "ポーランドのボレスワフ1世がラウジッツとミルツェン地方を占領（1018年バウツェンの和約で確認）", "source": "https://ja.wikipedia.org/wiki/バウツェンの和約"}
+    - {"from": 1031, "owner": "saxony", "overlord": "hre", "cause": "皇帝コンラート2世がラウジッツ・ミルツェン地方を取り戻す"}
+    - {"from": 1076, "owner": "bohemia", "overlord": "hre", "cause": "皇帝ハインリヒ4世がミルツェン地方をボヘミア公ヴラチスラフ2世に与える", "source": "https://de.wikipedia.org/wiki/Oberlausitz"}
+    - {"from": 1253, "owner": "brandenburg", "overlord": "hre", "cause": "上ラウジッツがブランデンブルク辺境伯（アスカーニエン家）のものに（ボヘミア王女の持参金）", "source": "https://de.wikipedia.org/wiki/Oberlausitz"}
+    - {"from": 1319, "owner": "bohemia", "overlord": "hre", "cause": "ブランデンブルクのアスカーニエン家の断絶。ボヘミア王ヨハンが上ラウジッツを得る（ゲルリッツは1329年）", "source": "https://de.wikipedia.org/wiki/Oberlausitz"}
+
+- id: pre1453_thuringia_w
+  name: "西テューリンゲン（ヴァルトブルク・ゴータ）"
+  until: 1452
+  select:
+    pieces: [DEU-Eisenach_Kreisfreie_Stadt, DEU-Wartburgkreis, DEU-Gotha, DEU-Unstrut_Hainich_Kreis, DEU-Sommerda]
+  note: "帝国都市ミュールハウゼン、エアフルトの領地（ゼンマーダ）を含む"
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "テューリンゲン", "note": "テューリンゲン地方の諸伯（ルートヴィヒ家・ヴァイマル伯・シュヴァルツブルク伯など）"}
+    - {"from": 1131, "owner": "thuringia", "overlord": "hre", "cause": "ルートヴィヒ家のルートヴィヒ1世がテューリンゲン方伯となる", "source": "https://ja.wikipedia.org/wiki/テューリンゲン方伯"}
+    - {"from": 1247, "owner": "saxony", "overlord": "hre", "cause": "ルートヴィヒ家の断絶。テューリンゲン継承戦争（–1264）でマイセン辺境伯ハインリヒ（貴顕公）が得る", "source": "https://ja.wikipedia.org/wiki/テューリンゲン継承戦争"}
+    - {"from": 1265, "owner": "thuringia", "overlord": "hre", "cause": "ハインリヒ貴顕公が子アルブレヒト（堕落公）にテューリンゲンを分ける"}
+    - {"from": 1307, "owner": "saxony", "overlord": "hre", "cause": "フリードリヒ1世（噛まれ頬公）がテューリンゲンとマイセンを合わせる（ルッカの戦いで国王軍を破る）", "source": "https://de.wikipedia.org/wiki/Schlacht_bei_Lucka"}
+    - {"from": 1382, "owner": "thuringia", "overlord": "hre", "cause": "ケムニッツの分割（ヴェッティン家の兄弟の分割）でバルタザールがテューリンゲンを得る", "source": "https://de.wikipedia.org/wiki/Chemnitzer_Teilung"}
+    - {"from": 1440, "owner": "saxony", "overlord": "hre", "cause": "テューリンゲン方伯フリードリヒ（平和公）が死に、ザクセン選帝侯フリードリヒ2世と弟ヴィルヘルム3世が継ぐ"}
+    - {"from": 1445, "owner": "thuringia", "overlord": "hre", "cause": "アルテンブルクの分割でヴィルヘルム3世がテューリンゲンを得る（ザクセン兄弟戦争 1446–51 へ）", "source": "https://de.wikipedia.org/wiki/Altenburger_Teilung"}
+
+- id: pre1453_thuringia_c
+  name: "ヴァイマル・イェーナ"
+  until: 1452
+  select:
+    pieces: [DEU-Weimar_Kreisfreie_Stadt, DEU-Weimarer_Land, DEU-Jena_Kreisfreie_Stadt, DEU-Saale_Holzland_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "テューリンゲン", "note": "テューリンゲン地方の諸伯（ルートヴィヒ家・ヴァイマル伯・シュヴァルツブルク伯など）"}
+    - {"from": 1131, "owner": "other_hre", "overlord": "hre", "label": "ヴァイマル＝オルラミュンデ伯領など", "note": "ヴァイマル＝オルラミュンデ伯、ローベデブルク家などの領地"}
+    - {"from": 1346, "owner": "saxony", "overlord": "hre", "cause": "テューリンゲン伯戦争（1342–46）でヴェッティン家がテューリンゲンの諸伯を従える（ヴァイマルは1372年）", "source": "https://de.wikipedia.org/wiki/Thüringer_Grafenkrieg"}
+    - {"from": 1382, "owner": "thuringia", "overlord": "hre", "cause": "ケムニッツの分割（ヴェッティン家の兄弟の分割）でバルタザールがテューリンゲンを得る", "source": "https://de.wikipedia.org/wiki/Chemnitzer_Teilung"}
+    - {"from": 1440, "owner": "saxony", "overlord": "hre", "cause": "テューリンゲン方伯フリードリヒ（平和公）が死に、ザクセン選帝侯フリードリヒ2世と弟ヴィルヘルム3世が継ぐ"}
+    - {"from": 1445, "owner": "thuringia", "overlord": "hre", "cause": "アルテンブルクの分割でヴィルヘルム3世がテューリンゲンを得る（ザクセン兄弟戦争 1446–51 へ）", "source": "https://de.wikipedia.org/wiki/Altenburger_Teilung"}
+
+- id: pre1453_erfurt_m
+  name: "エアフルト"
+  until: 1452
+  select:
+    pieces: [DEU-Erfurt_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "mainz", "overlord": "hre", "note": "マインツ大司教の都市。市民の自治が強まり、14世紀には事実上の自由都市"}
+
+- id: pre1453_eichsfeld_m
+  name: "アイヒスフェルト"
+  until: 1452
+  select:
+    pieces: [DEU-Eichsfeld]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1100, "owner": "mainz", "overlord": "hre", "cause": "マインツ大司教がアイヒスフェルト（ハイリゲンシュタット）を領地とする（11–12世紀に次第に）", "source": "https://de.wikipedia.org/wiki/Eichsfeld"}
+
+- id: pre1453_nordhausen_m
+  name: "ノルトハウゼン"
+  until: 1452
+  select:
+    pieces: [DEU-Nordhausen]
+  timeline:
+    - {"from": 1000, "owner": "imperial_domain", "overlord": "hre", "label": "ノルトハウゼン（王領）"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ホーンシュタイン伯領", "note": "ホーンシュタイン伯領と帝国都市ノルトハウゼン"}
+
+- id: pre1453_schwarzburg_m
+  name: "シュヴァルツブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Kyffhauserkreis, DEU-Ilm_Kreis, DEU-Saalfeld_Rudolstadt]
+  note: "ザールフェルト（1056–1389年はケルン大司教・帝国・オルラミュンデ伯・ヴェッティン家と移った）を含む"
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "テューリンゲン", "note": "テューリンゲン地方の諸伯（ルートヴィヒ家・ヴァイマル伯・シュヴァルツブルク伯など）"}
+    - {"from": 1100, "owner": "schwarzburg", "overlord": "hre", "cause": "シュヴァルツブルク＝ケーフェルンブルク伯家（ジッツォ3世）", "source": "https://de.wikipedia.org/wiki/Schwarzburg_(Adelsgeschlecht)"}
+
+- id: pre1453_vogte_m
+  name: "ゲーラ・ヴァイダ（フォークトの地）"
+  until: 1452
+  select:
+    pieces: [DEU-Gera_Kreisfreie_Stadt, DEU-Greiz, DEU-Saale_Orla_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "テューリンゲン", "note": "テューリンゲン地方の諸伯（ルートヴィヒ家・ヴァイマル伯・シュヴァルツブルク伯など）"}
+    - {"from": 1122, "owner": "reuss", "overlord": "hre", "cause": "ヴァイダのフォークト（帝国の代官）エルケンベルトが支配を始める", "source": "https://de.wikipedia.org/wiki/Vögte_von_Weida"}
+
+- id: pre1453_henneberg_m
+  name: "ヘンネベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Schmalkalden_Meiningen, DEU-Suhl_Kreisfreie_Stadt]
+  note: "マイニンゲンは1542年までヴュルツブルク司教領"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1096, "owner": "henneberg", "overlord": "hre", "cause": "ヘンネベルク伯家（ヴュルツブルク城伯）", "source": "https://de.wikipedia.org/wiki/Henneberg_(Adelsgeschlecht)"}
+
+- id: pre1453_kleve_m
+  name: "クレーヴェ・ヴェーゼル"
+  until: 1452
+  select:
+    pieces: [DEU-Kleve, DEU-Wesel, DEU-Oberhausen_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1092, "owner": "julich_cleves", "overlord": "hre", "cause": "クレーヴェ伯家（ディートリヒ1世）", "source": "https://ja.wikipedia.org/wiki/クレーフェ公国"}
+
+- id: pre1453_duisburg_m
+  name: "デュイスブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Duisburg_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1106, "owner": "imperial_domain", "overlord": "hre", "label": "デュイスブルク（王宮・帝国都市）", "cause": "下ロートリンゲン公位がルーヴェン伯（のちのブラバント公）に移り、ライン下流は諸伯とケルン大司教に分かれる", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国"}
+    - {"from": 1290, "owner": "julich_cleves", "overlord": "hre", "cause": "国王ルドルフ1世がデュイスブルクをクレーヴェ伯に質入れ", "source": "https://de.wikipedia.org/wiki/Duisburg"}
+
+- id: pre1453_moers_m
+  name: "メールス（クレーフェルト）"
+  until: 1452
+  select:
+    pieces: [DEU-Krefeld_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1106, "owner": "other_hre", "overlord": "hre", "label": "メールス伯領", "cause": "下ロートリンゲン公位がルーヴェン伯（のちのブラバント公）に移り、ライン下流は諸伯とケルン大司教に分かれる", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国"}
+
+- id: pre1453_julich_m
+  name: "ユーリヒ・デューレン"
+  until: 1452
+  select:
+    pieces: [DEU-Duren, DEU-Euskirchen, DEU-Heinsberg, DEU-Viersen, DEU-Monchengladbach_Kreisfreie_Stadt]
+  note: "ハインスベルク領主領（1484年にユーリヒ）、ヘルレ公国の南部（フィーアゼン周辺）、ケルン大司教領の一部を含む"
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1106, "owner": "julich", "overlord": "hre", "cause": "下ロートリンゲン公位がルーヴェン伯（のちのブラバント公）に移り、ライン下流は諸伯とケルン大司教に分かれる。ユーリヒ伯家が台頭", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国"}
+    - {"from": 1423, "owner": "julich_berg", "overlord": "hre", "cause": "ユーリヒ公家の断絶。ベルク公アドルフがユーリヒ公国を継ぎ、ユーリヒ＝ベルクの連合が生まれる", "source": "https://ja.wikipedia.org/wiki/ユーリヒ公国"}
+
+- id: pre1453_aachen_m
+  name: "アーヘン"
+  until: 1452
+  select:
+    pieces: [DEU-Stadteregion_Aachen]
+  timeline:
+    - {"from": 1000, "owner": "imperial_domain", "overlord": "hre", "label": "アーヘン（カール大帝の王宮）", "note": "国王の戴冠の地"}
+    - {"from": 1250, "owner": "julich", "overlord": "hre", "cause": "ユーリヒ伯がアーヘンの周り（モンシャウ・エシュヴァイラー）を固める（帝国都市アーヘンは独立）"}
+    - {"from": 1423, "owner": "julich_berg", "overlord": "hre", "cause": "ユーリヒ公家の断絶。ベルク公アドルフがユーリヒ公国を継ぎ、ユーリヒ＝ベルクの連合が生まれる", "source": "https://ja.wikipedia.org/wiki/ユーリヒ公国"}
+
+- id: pre1453_cologne_l_m
+  name: "ケルン大司教領（ライン左岸）"
+  until: 1452
+  select:
+    pieces: [DEU-Rhein_Kreis_Neuss, DEU-Rhein_Erft_Kreis, DEU-Bonn_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "cologne", "overlord": "hre", "note": "ケルン大司教の領地（ノイス・ボン）"}
+
+- id: pre1453_koln_m
+  name: "ケルン"
+  until: 1452
+  select:
+    pieces: [DEU-Koln_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "cologne", "overlord": "hre", "note": "ケルン大司教の都。ドイツ最大の都市"}
+    - {"from": 1288, "owner": "cologne_city", "overlord": "hre", "cause": "ヴォーリンゲンの戦いで大司教が敗れ、ケルン市が事実上自立（1475年に帝国自由都市）", "source": "https://ja.wikipedia.org/wiki/ヴォーリンゲンの戦い"}
+
+- id: pre1453_berg_m
+  name: "ベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Dusseldorf_Kreisfreie_Stadt, DEU-Mettmann, DEU-Wuppertal_Kreisfreie_Stadt, DEU-Solingen_Kreisfreie_Stadt, DEU-Remscheid_Kreisfreie_Stadt, DEU-Leverkusen_Kreisfreie_Stadt, DEU-Rheinisch_Bergischer_Kreis, DEU-Mulheim_an_der_Ruhr_Kreisfreie_Stadt, DEU-Oberbergischer_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1101, "owner": "julich_berg", "overlord": "hre", "cause": "アドルフ1世がベルク伯を名のる", "source": "https://ja.wikipedia.org/wiki/ベルク公国"}
+
+- id: pre1453_sieg_m
+  name: "ジークブルク・ブランケンベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Rhein_Sieg_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1101, "owner": "other_hre", "overlord": "hre", "label": "ジークブルク修道院・ブランケンベルク領主領"}
+    - {"from": 1363, "owner": "julich_berg", "overlord": "hre", "cause": "ベルク伯がザイン家からブランケンベルクを得る"}
+
+- id: pre1453_essen_m
+  name: "エッセン"
+  until: 1452
+  select:
+    pieces: [DEU-Essen_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "エッセン帝国修道院"}
+
+- id: pre1453_mark_m
+  name: "マルク"
+  until: 1452
+  select:
+    pieces: [DEU-Bochum_Kreisfreie_Stadt, DEU-Ennepe_Ruhr_Kreis, DEU-Hagen_Kreisfreie_Stadt, DEU-Hamm_Kreisfreie_Stadt, DEU-Herne_Kreisfreie_Stadt, DEU-Markischer_Kreis, DEU-Unna]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "mark", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。アルテナ伯（1198年からマルク伯）が台頭", "source": "https://ja.wikipedia.org/wiki/マルク伯領"}
+    - {"from": 1398, "owner": "julich_cleves", "overlord": "hre", "cause": "クレーヴェ伯アドルフ2世がマルク伯領も継ぎ、クレーヴェ＝マルクの同君連合となる（1391/98）", "source": "https://ja.wikipedia.org/wiki/マルク伯領"}
+
+- id: pre1453_dortmund_m
+  name: "ドルトムント"
+  until: 1452
+  select:
+    pieces: [DEU-Dortmund_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "帝国都市ドルトムント", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+
+- id: pre1453_vest_m
+  name: "レックリングハウゼン"
+  until: 1452
+  select:
+    pieces: [DEU-Bottrop_Kreisfreie_Stadt, DEU-Gelsenkirchen_Kreisfreie_Stadt, DEU-Recklinghausen]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "cologne", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ケルン大司教がヴェストファーレン公位を得る", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_olpe_m
+  name: "ザウアーラント南部（オルペ）・ゾースト"
+  until: 1452
+  select:
+    pieces: [DEU-Olpe, DEU-Soest]
+  note: "ゾースト市はゾースト・フェーデ（1444–49）でクレーヴェ公のものに"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "cologne", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ケルン大司教がヴェストファーレン公位を得る", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_arnsberg_m
+  name: "アルンスベルク（ザウアーラント北部）"
+  until: 1452
+  select:
+    pieces: [DEU-Hochsauerlandkreis]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "アルンスベルク伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+    - {"from": 1368, "owner": "cologne", "overlord": "hre", "cause": "アルンスベルク伯ゴットフリート4世が伯領をケルン大司教に売る", "source": "https://de.wikipedia.org/wiki/Grafschaft_Arnsberg"}
+
+- id: pre1453_munsterland_m
+  name: "ミュンスターラント"
+  until: 1452
+  select:
+    pieces: [DEU-Borken, DEU-Coesfeld, DEU-Munster_Kreisfreie_Stadt, DEU-Steinfurt, DEU-Warendorf]
+  note: "テクレンブルク伯領・シュタインフルト領主領を含む"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "munster", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_ravensberg_m
+  name: "ラーフェンスベルク（ビーレフェルト）"
+  until: 1452
+  select:
+    pieces: [DEU-Bielefeld_Kreisfreie_Stadt, DEU-Gutersloh, DEU-Herford]
+  note: "帝国修道院ヘルフォルト、リートベルク伯領・レーダ領主領を含む"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "ravensberg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1346, "owner": "julich_berg", "overlord": "hre", "cause": "ラーフェンスベルクの相続人マルガレーテとユーリヒのゲルハルトの結婚で、ベルク家のものに", "source": "https://de.wikipedia.org/wiki/Grafschaft_Ravensberg"}
+
+- id: pre1453_lippe_m
+  name: "リッペ"
+  until: 1452
+  select:
+    pieces: [DEU-Lippe]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "lippe", "overlord": "hre", "cause": "リッペの領主ベルンハルト2世が勢力を固める（リップシュタットの建設 1185）", "source": "https://de.wikipedia.org/wiki/Bernhard_II._(Lippe)"}
+
+- id: pre1453_paderborn_m
+  name: "パーダーボルン・コルヴァイ"
+  until: 1452
+  select:
+    pieces: [DEU-Paderborn, DEU-Hoxter]
+  note: "帝国修道院コルヴァイ（ヘクスター）を含む"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "paderborn", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_minden_m
+  name: "ミンデン"
+  until: 1452
+  select:
+    pieces: [DEU-Minden_Lubbecke]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "minden", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_osnabruck_m
+  name: "オスナブリュック"
+  until: 1452
+  select:
+    pieces: [DEU-Osnabruck_Kreisfreie_Stadt, DEU-Osnabruck_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "osnabruck", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_emsland_m
+  name: "エムスラント"
+  until: 1452
+  select:
+    pieces: [DEU-Emsland]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "ravensberg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+    - {"from": 1252, "owner": "munster", "overlord": "hre", "cause": "ラーフェンスベルク伯がフェヒタとエムスラントをミュンスター司教に売る（ミュンスターの下司教領の始まり）", "source": "https://de.wikipedia.org/wiki/Niederstift_Münster"}
+
+- id: pre1453_vechta_m
+  name: "フェヒタ"
+  until: 1452
+  select:
+    pieces: [DEU-Vechta]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "ravensberg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+    - {"from": 1252, "owner": "munster", "overlord": "hre", "cause": "ラーフェンスベルク伯がフェヒタとエムスラントをミュンスター司教に売る（ミュンスターの下司教領の始まり）", "source": "https://de.wikipedia.org/wiki/Niederstift_Münster"}
+
+- id: pre1453_cloppenburg_m
+  name: "クロッペンブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Cloppenburg]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "テクレンブルク伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+    - {"from": 1400, "owner": "munster", "overlord": "hre", "cause": "ミュンスター司教がテクレンブルク伯からクロッペンブルクを奪う", "source": "https://de.wikipedia.org/wiki/Niederstift_Münster"}
+
+- id: pre1453_bentheim_m
+  name: "ベントハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Grafschaft_Bentheim]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ベントハイム伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+
+- id: pre1453_east_frisia_m
+  name: "東フリースラント"
+  until: 1452
+  select:
+    pieces: [DEU-Aurich, DEU-Emden_Kreisfreie_Stadt, DEU-Leer, DEU-Leer_2, DEU-Wittmund]
+  note: "14世紀後半から首長（トム・ブローク家・ウケナ家、のちツィルクセナ家）が争った"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "certainty": "uncertain", "note": "フリース人の地。ザクセン公・諸伯の支配は名目的"}
+    - {"from": 1100, "owner": "frisia", "overlord": "hre", "cause": "フリース人の諸地方が伯の支配を離れ、自治の農民共同体（フリースラントの自由）となる（12世紀）", "source": "https://en.wikipedia.org/wiki/Frisian_freedom"}
+    - {"from": 1441, "owner": "east_frisia", "overlord": "hre", "cause": "ツィルクセナ家のウルリヒが東フリースラントの首長たちの上に立つ（1464年に帝国伯）", "source": "https://de.wikipedia.org/wiki/Ulrich_I._(Ostfriesland)"}
+
+- id: pre1453_jever_m
+  name: "イェファーラント（エストリンゲン）"
+  until: 1452
+  select:
+    pieces: [DEU-Friesland_DE]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "certainty": "uncertain", "note": "フリース人の地。ザクセン公・諸伯の支配は名目的"}
+    - {"from": 1100, "owner": "frisia", "overlord": "hre", "cause": "フリース人の諸地方が伯の支配を離れ、自治の農民共同体（フリースラントの自由）となる（12世紀）", "source": "https://en.wikipedia.org/wiki/Frisian_freedom"}
+    - {"from": 1359, "owner": "jever", "overlord": "hre", "cause": "エド・ヴィームケン（父）がエストリンゲン・リュストリンゲンの首長に", "source": "https://de.wikipedia.org/wiki/Herrschaft_Jever"}
+
+- id: pre1453_rustringen_m
+  name: "シュテディンゲン・リュストリンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Wesermarsch, DEU-Wilhelmshaven_Kreisfreie_Stadt, DEU-Wilhelmshaven_Kreisfreie_Stadt_2]
+  note: "北部のブートヤーディンゲン（リュストリンゲン）のフリース人は1514年までオルデンブルクに従わなかった（郡が粗いので描かない）"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "certainty": "uncertain", "note": "フリース人の地。ザクセン公・諸伯の支配は名目的"}
+    - {"from": 1100, "owner": "frisia", "overlord": "hre", "cause": "フリース人の諸地方が伯の支配を離れ、自治の農民共同体（フリースラントの自由）となる（12世紀）", "source": "https://en.wikipedia.org/wiki/Frisian_freedom"}
+    - {"from": 1234, "owner": "oldenburg", "overlord": "hre", "cause": "シュテディンゲン十字軍でシュテディンゲンの農民が敗れ、オルデンブルク伯が進出", "source": "https://de.wikipedia.org/wiki/Stedinger"}
+
+- id: pre1453_oldenburg_m
+  name: "オルデンブルク・デルメンホルスト"
+  until: 1452
+  select:
+    pieces: [DEU-Ammerland, DEU-Oldenburg_Landkreis, DEU-Oldenburg_Oldenburg_Kreisfreie_Stadt, DEU-Delmenhorst_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "oldenburg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。オルデンブルク伯家（1108年から伯）が自立", "source": "https://de.wikipedia.org/wiki/Grafschaft_Oldenburg"}
+
+- id: pre1453_bremen_c_m
+  name: "ブレーメン"
+  until: 1452
+  select:
+    pieces: [DEU-Bremen_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "bremen_archbishopric", "overlord": "hre", "note": "ハンブルク＝ブレーメン大司教座の都"}
+    - {"from": 1186, "owner": "bremen", "overlord": "hre", "cause": "皇帝フリードリヒ1世のゲルンハウゼン特許状で市民の自治が認められる", "source": "https://ja.wikipedia.org/wiki/ブレーメン"}
+
+- id: pre1453_stade_m
+  name: "シュターデ（ブレーメン大司教領）"
+  until: 1452
+  select:
+    pieces: [DEU-Bremerhaven_Kreisfreie_Stadt, DEU-Bremerhaven_Kreisfreie_Stadt_2, DEU-Cuxhaven, DEU-Osterholz, DEU-Stade, DEU-Stade_2]
+  note: "ハーデルン地方（クックスハーフェン）はザクセン＝ラウエンブルク公領、リッツェビュッテルは1394年からハンブルク領"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "bremen_archbishopric", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ブレーメン大司教がシュターデ伯領を得る（1236年確定）", "source": "https://de.wikipedia.org/wiki/Erzstift_Bremen"}
+
+- id: pre1453_verden_m
+  name: "フェルデン"
+  until: 1452
+  select:
+    pieces: [DEU-Verden, DEU-Rotenburg_Wumme]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "verden", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_diepholz_m
+  name: "ディープホルツ"
+  until: 1452
+  select:
+    pieces: [DEU-Diepholz]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ディープホルツ領主領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+
+- id: pre1453_hoya_m
+  name: "ホーヤ"
+  until: 1452
+  select:
+    pieces: [DEU-Nienburg_Weser]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ホーヤ伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+
+- id: pre1453_schaumburg_m
+  name: "シャウムブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Schaumburg]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "schaumburg", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。シャウエンブルク伯家（1110年–）のヴェーザー川の本領", "source": "https://de.wikipedia.org/wiki/Grafschaft_Schaumburg"}
+
+- id: pre1453_calenberg_m
+  name: "カレンベルク（ハノーファー・ハーメルン）"
+  until: 1452
+  select:
+    pieces: [DEU-Region_Hannover, DEU-Hameln_Pyrmont]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "brunswick", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ヴェルフ家は家領（ブラウンシュヴァイク・リューネブルク）だけを保つ", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1432, "owner": "hanover", "overlord": "hre", "cause": "ブラウンシュヴァイク公国の分割でカレンベルク侯領が生まれる（ヴィルヘルム1世）", "source": "https://de.wikipedia.org/wiki/Fürstentum_Calenberg"}
+
+- id: pre1453_hildesheim_m
+  name: "ヒルデスハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Hildesheim, DEU-Peine, DEU-Salzgitter_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "hildesheim", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_brunswick_m
+  name: "ブラウンシュヴァイク・ヴォルフェンビュッテル"
+  until: 1452
+  select:
+    pieces: [DEU-Braunschweig_Kreisfreie_Stadt, DEU-Wolfenbuttel, DEU-Helmstedt, DEU-Wolfsburg_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "brunswick", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ヴェルフ家は家領（ブラウンシュヴァイク・リューネブルク）だけを保つ", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+
+- id: pre1453_goslar_m
+  name: "ゴスラー（ハルツ）"
+  until: 1452
+  select:
+    pieces: [DEU-Goslar]
+  timeline:
+    - {"from": 1000, "owner": "imperial_domain", "overlord": "hre", "label": "ゴスラー（王宮と銀山）", "note": "ザーリアー朝の王宮とランメルスベルクの銀山"}
+    - {"from": 1254, "owner": "brunswick", "overlord": "hre", "cause": "シュタウフェン朝の滅亡（大空位時代）。王領が諸侯・都市に分かれる。ハルツの森はブラウンシュヴァイク公の領地に", "note": "帝国都市ゴスラー（市そのもの）は独立を保った。郡はハルツの森（ブラウンシュヴァイク領）が大部分"}
+
+- id: pre1453_holzminden_m
+  name: "ホルツミンデン（エーファーシュタイン）"
+  until: 1452
+  select:
+    pieces: [DEU-Holzminden]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "エーファーシュタイン伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+    - {"from": 1408, "owner": "brunswick", "overlord": "hre", "cause": "エーファーシュタイン・フェーデの末、エーファーシュタイン伯領がブラウンシュヴァイク公のものに", "source": "https://de.wikipedia.org/wiki/Grafschaft_Everstein"}
+
+- id: pre1453_gottingen_m
+  name: "ゲッティンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Gottingen]
+  note: "1435年に侯オットー（片目公）が統治を諸身分に委ね、1463年にカレンベルクに併合された"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "brunswick", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ヴェルフ家は家領（ブラウンシュヴァイク・リューネブルク）だけを保つ", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1291, "owner": "gottingen", "overlord": "hre", "cause": "ブラウンシュヴァイク公国の分割でゲッティンゲン侯領が分かれる（1345年から独自の系統）", "source": "https://de.wikipedia.org/wiki/Fürstentum_Göttingen"}
+
+- id: pre1453_grubenhagen_m
+  name: "グルーベンハーゲン（ノルトハイム）"
+  until: 1452
+  select:
+    pieces: [DEU-Northeim]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "brunswick", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ヴェルフ家は家領（ブラウンシュヴァイク・リューネブルク）だけを保つ", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1291, "owner": "grubenhagen", "overlord": "hre", "cause": "ブラウンシュヴァイク公国の分割でグルーベンハーゲン侯領が分かれる", "source": "https://de.wikipedia.org/wiki/Fürstentum_Grubenhagen"}
+
+- id: pre1453_luneburg_m
+  name: "リューネブルク・ツェレ"
+  until: 1452
+  select:
+    pieces: [DEU-Celle, DEU-Gifhorn, DEU-Luneburg_Landkreis, DEU-Harburg, DEU-Uelzen, DEU-Heidekreis]
+  note: "1370–88年のリューネブルク継承戦争ではザクセン＝ヴィッテンベルク公が一時支配した"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "brunswick", "overlord": "hre", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される。ヴェルフ家は家領（ブラウンシュヴァイク・リューネブルク）だけを保つ", "source": "https://ja.wikipedia.org/wiki/ハインリヒ3世_(ザクセン公)"}
+    - {"from": 1269, "owner": "celle", "overlord": "hre", "cause": "ブラウンシュヴァイク＝リューネブルク公国の分割でリューネブルク侯領が分かれる", "source": "https://de.wikipedia.org/wiki/Fürstentum_Lüneburg"}
+
+- id: pre1453_dannenberg_m
+  name: "ダンネンベルク（ヴェントラント）"
+  until: 1452
+  select:
+    pieces: [DEU-Luchow_Dannenberg]
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "certainty": "uncertain", "note": "スラヴ人（ドラヴェーノ・ポラーブ人）の地（ヴェントラント）"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ダンネンベルク伯領・リュヒョウ伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
+    - {"from": 1303, "owner": "celle", "overlord": "hre", "cause": "ダンネンベルク伯家の断絶でリューネブルク侯のものに", "source": "https://de.wikipedia.org/wiki/Grafschaft_Dannenberg"}

@@ -8052,6 +8052,19 @@
       owner: shan_states
       cause: "元が上ビルマの征緬行省を廃して軍を引き揚げる。シャン人の国が治める"
       source: "https://en.wikipedia.org/wiki/Second_Mongol_invasion_of_Burma"
+    - from: 1342
+      owner: mong_mao
+      cause: "麓川（ムンマオ）の思可法が元に背いて自立し、ビルマ北部のシャン人の国々を従える"
+      source: "https://en.wikipedia.org/wiki/Mong_Mao"
+    - from: 1382
+      owner: mong_mao
+      overlord: ming
+      cause: "麓川の思倫発が明に降り、麓川平緬宣慰使に任じられる"
+      source: "https://en.wikipedia.org/wiki/Mong_Mao"
+    - from: 1442
+      owner: shan_states
+      cause: "明の麓川の役（1436–49）で麓川が砕かれる。思任発はアヴァに逃れた"
+      source: "https://ja.wikipedia.org/wiki/麓川の役"
 
 - id: m10_mm_katha
   name: カター（タガウン）
@@ -8094,6 +8107,21 @@
       cause: "シャン人のモーガウン・モーフニンの国が興る（13世紀）"
       note: "始まりの年ははっきりしない（モーガウンは1215年に開かれたと伝える）"
       source: "https://en.wikipedia.org/wiki/Mogaung_State"
+    - from: 1342
+      owner: mong_mao
+      certainty: uncertain
+      cause: "麓川（ムンマオ）の思可法が元に背いて自立し、ビルマ北部のシャン人の国々を従える"
+      source: "https://en.wikipedia.org/wiki/Mong_Mao"
+    - from: 1382
+      owner: mong_mao
+      overlord: ming
+      certainty: uncertain
+      cause: "麓川の思倫発が明に降り、麓川平緬宣慰使に任じられる"
+      source: "https://en.wikipedia.org/wiki/Mong_Mao"
+    - from: 1442
+      owner: shan_states
+      cause: "明の麓川の役（1436–49）で麓川が砕かれる。思任発はアヴァに逃れた"
+      source: "https://ja.wikipedia.org/wiki/麓川の役"
 
 - id: m10_mm_far_north
   name: ビルマ最北部（プータオ・ホーマリン）
@@ -8111,11 +8139,44 @@
       cause: "シャン人の国が北部の谷に広がる"
       source: "https://en.wikipedia.org/wiki/Hkamti_Long"
 
+- id: m10_mm_muse
+  name: ムセ（瑞麗川の南）
+  until: 1452
+  select:
+    pieces: [MMR-Muse]
+  timeline:
+    - from: 1000
+      owner: null
+      certainty: uncertain
+      note: "大理国の西南の辺境"
+      source: "https://en.wikipedia.org/wiki/Shan_States"
+    - from: 1220
+      owner: shan_states
+      certainty: uncertain
+      cause: "タイ系のシャン人の国が興る"
+      source: "https://en.wikipedia.org/wiki/Shan_States"
+    - from: 1300
+      owner: shan_states
+      source: "https://en.wikipedia.org/wiki/Shan_States"
+    - from: 1342
+      owner: mong_mao
+      cause: "麓川（ムンマオ）の思可法が元に背いて自立し、ビルマ北部のシャン人の国々を従える"
+      source: "https://en.wikipedia.org/wiki/Mong_Mao"
+    - from: 1382
+      owner: mong_mao
+      overlord: ming
+      cause: "麓川の思倫発が明に降り、麓川平緬宣慰使に任じられる"
+      source: "https://en.wikipedia.org/wiki/Mong_Mao"
+    - from: 1442
+      owner: shan_states
+      cause: "明の麓川の役（1436–49）で麓川が砕かれる。思任発はアヴァに逃れた"
+      source: "https://ja.wikipedia.org/wiki/麓川の役"
+
 - id: m10_mm_shan
   name: シャン高原
   until: 1452
   select:
-    pieces: [MMR-Kyaukme, MMR-Langkho, MMR-Lashio, MMR-Loilen, MMR-Mongmit, MMR-Muse, MMR-Taunggyi]
+    pieces: [MMR-Kyaukme, MMR-Langkho, MMR-Lashio, MMR-Loilen, MMR-Mongmit, MMR-Taunggyi]
   timeline:
     - from: 1000
       owner: null
@@ -8178,10 +8239,15 @@
       certainty: uncertain
       note: "大理国の西の境"
       source: "https://en.wikipedia.org/wiki/Kokang"
-    - from: 1253
-      owner: yuan
+    - from: 1254
+      owner: mongol_empire
       certainty: nominal
       cause: "モンゴルが大理国を征服する（1253–54）"
+      source: "https://en.wikipedia.org/wiki/Kokang"
+    - from: 1260
+      owner: yuan
+      certainty: nominal
+      cause: "フビライが大ハーンに即位する"
       source: "https://en.wikipedia.org/wiki/Kokang"
     - from: 1368
       owner: null

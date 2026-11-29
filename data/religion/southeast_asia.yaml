@@ -1,4 +1,5 @@
 # 宗教の分布：東南アジア（ミャンマー・タイ・ラオス・カンボジア・ベトナム・マレーシア・シンガポール・ブルネイ・インドネシア・フィリピン・東ティモール）1648–2025
+# 1000–1452 は 2026-11-29 に M14 が追加（各地域の timeline の先頭の 1000 年からの項目と、末尾の until: 1452 の地域）。1453 年以後の値は変えていない。
 # 形式は docs/religion-format.md（「南アジア・東南アジア」の節）。main = 住民の多数派、minor = 2〜3割以上の少数派。
 # - 大陸部は上座部仏教（theravada）。ベトナムは東アジアの方針に合わせて、儒教・仏教（大乗）・道教と祖先祭祀が重なる
 #   民間信仰（vietnamese_folk）で塗る。山地の少数民族の在来の信仰（精霊信仰）は other。
@@ -14,6 +15,9 @@
   select:
     iso: [MMR]
   timeline:
+    - from: 1000
+      main: theravada
+      note: 下ビルマのモン人（タトン・ペグー）は上座部仏教を信仰した。
     - from: 1453
       main: theravada
       note: 上座部仏教。ハンタワディー（ペグー）のダンマゼーディー王（在位 1472–92）がスリランカの大寺派にならって僧団を改革した（カルヤーニー碑文）。タウングー朝のバインナウン（在位 1551–81）は征服したシャンの地にも仏教を広めた。
@@ -43,6 +47,15 @@
   select:
     pieces: [MMR-Maungdaw]
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: hindu
+    - from: 1150
+      main: theravada
+    - from: 1430
+      main: theravada
+      minor: sunni
+      note: ナラメイッラ（ミン・ソー・モン）がベンガル＝スルタン朝の助けでアラカンに戻り、ミャウー朝を建てた（1430）。
     - from: 1453
       main: theravada
       minor: sunni
@@ -77,6 +90,8 @@
   select:
     pieces: [MMR-Falam, MMR-Hakha, MMR-Mindat]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -95,6 +110,8 @@
   select:
     pieces: [MMR-Myitkyina, MMR-Bhamo, MMR-Mohnyin, MMR-Puta_O]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: theravada
@@ -111,6 +128,8 @@
   select:
     pieces: [MMR-Loikaw, MMR-Bawlake]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: theravada
       minor: other
@@ -126,6 +145,8 @@
   select:
     pieces: [MMR-Matman, MMR-Hopang]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: theravada
@@ -138,6 +159,8 @@
   select:
     pieces: [MMR-Laukkaing]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: theravada
@@ -151,6 +174,8 @@
   select:
     pieces: [MMR-Hkamti]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: theravada
@@ -165,6 +190,10 @@
   select:
     iso: [THA]
   timeline:
+    - from: 1000
+      main: theravada
+      note: チャオプラヤー川の流域はモン人のドヴァーラヴァティーの地で、上座部仏教が行われた。ラヴォー（ロッブリー）は 11〜13 世紀にアンコール朝の支配を受けた。タイ人のスコータイ朝（1238 年ごろ）・アユタヤ朝（1351）は上座部仏教を保護した。
+      source: "https://ja.wikipedia.org/wiki/ドヴァーラヴァティー王国"
     - from: 1453
       main: theravada
       note: アユタヤ朝の上座部仏教。トライローカナート王（在位 1448–88）が国の制度を整え、ランナー王国のティローカラート王（在位 1441–87）は第8回仏典結集（1477）を開いた。
@@ -178,6 +207,13 @@
   select:
     adm1: ["THA/Pattani Province", "THA/Yala Province", "THA/Narathiwat Province", "THA/Satun Province"]
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: hindu
+      note: ランカスカ（パタニ）。
+    - from: 1300
+      main: theravada
+      minor: mahayana
     - from: 1453
       main: theravada
       minor: sunni
@@ -197,6 +233,14 @@
   select:
     adm1: ["THA/Songkhla Province", "THA/Krabi Province", "THA/Phangnga Province"]
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: hindu
+    - from: 1250
+      main: theravada
+      minor: mahayana
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
       minor: sunni
@@ -211,6 +255,14 @@
   select:
     iso: [LAO]
   timeline:
+    - from: 1000
+      main: other
+      note: ラーオ人などタイ系の人々やクム人の精霊（ピー）の信仰。
+    - from: 1353
+      main: theravada
+      minor: other
+      note: ファー・グムがラーンサーン王国を建て（1353）、カンボジアから上座部仏教と仏像（パバーン）を迎えたとされる。
+      source: "https://ja.wikipedia.org/wiki/ラーンサーン王国"
     - from: 1453
       main: theravada
       minor: other
@@ -224,6 +276,11 @@
   select:
     pieces: [LAO-Phongsaly, LAO-Luang_Namtha, LAO-Oudomxay, LAO-Xekong, LAO-Attapeu, LAO-Houaphan, LAO-Xiangkhouang, LAO-Xaisomboun]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1353
+      main: other
+      minor: theravada
     - from: 1453
       main: other
       minor: theravada
@@ -238,6 +295,18 @@
   select:
     iso: [KHM]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝。王はシヴァ・ヴィシュヌの神殿を建てた（スーリヤヴァルマン2世のアンコール＝ワット、12 世紀前半）。
+      source: "https://ja.wikipedia.org/wiki/アンコール・ワット"
+    - from: 1181
+      main: mahayana
+      minor: hindu
+      note: ジャヤヴァルマン7世（1181–1218 年ごろ）が大乗仏教を保護し、アンコール＝トムとバイヨンを建てた。
+    - from: 1300
+      main: theravada
+      note: 13 世紀の末までに上座部仏教が民衆に広まった（周達観『真臘風土記』、1296–97 年の見聞）。
     - from: 1453
       main: theravada
     - from: 1648
@@ -253,6 +322,14 @@
   select:
     pieces: [KHM-Phnom_Penh]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+    - from: 1181
+      main: mahayana
+      minor: hindu
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -269,6 +346,8 @@
   select:
     adm1: ["KHM/Ratanakiri Province", "KHM/Mondulkiri"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: theravada
@@ -283,6 +362,10 @@
   select:
     iso: [VNM]
   timeline:
+    - from: 1000
+      main: vietnamese_folk
+      note: 大越（李朝 1009–1225・陳朝 1225–1400）。李朝は仏教を厚く保護し、陳朝では仏教の竹林派が生まれた。儒教も文廟（1070）・科挙（1075）とともに広まった。
+      source: "https://ja.wikipedia.org/wiki/李朝_(ベトナム)"
     - from: 1453
       main: vietnamese_folk
       note: 黎朝。黎聖宗（在位 1460–97）が明にならって朱子学・科挙を重んじ、洪徳律を定めた。民衆は祖先祭祀・仏教・道教と村の守り神（城隍）を合わせて信仰した。
@@ -305,6 +388,10 @@
     pieces: [VNM-Qu_ng_Nam, VNM-a_N_ng, VNM-Qu_ng_Ngai, VNM-Binh_nh]
   until: 1647
   timeline:
+    - from: 1000
+      main: hindu
+      note: チャンパー。都はインドラプラ（ドンズオン、大乗仏教の寺院）からヴィジャヤ（ビンディン）に移った（1000 年ごろ）。ミーソンはシヴァ派の聖地。
+      source: "https://ja.wikipedia.org/wiki/チャンパ王国"
     - from: 1453
       main: hindu
       note: チャンパー王国（都ヴィジャヤ、いまのビンディン）。チャム人のヒンドゥー教（シヴァ信仰）。ミーソン聖域がある。
@@ -325,6 +412,8 @@
     pieces: [VNM-Phu_Yen]
   until: 1647
   timeline:
+    - from: 1000
+      main: hindu
     - from: 1453
       main: hindu
       note: チャンパー王国の地。
@@ -353,6 +442,12 @@
   select:
     pieces: [VNM-ng_Nai]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝の領域（メコン・デルタ）。
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -370,6 +465,12 @@
   select:
     pieces: [VNM-Ho_Chi_Minh, VNM-Binh_D_ng, VNM-Ba_R_a_V_ng_Tau, VNM-Long_An, VNM-Ti_n_Giang, VNM-Con_o, VNM-Tay_Ninh]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝の領域（メコン・デルタ）。
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -383,6 +484,12 @@
   select:
     pieces: [VNM-An_Giang, VNM-Kien_Giang, VNM-C_n_Th, VNM-H_u_Giang, VNM-B_c_Lieu, VNM-Ca_Mau, VNM-V_nh_Long, VNM-B_n_Tre, VNM-ng_Thap]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝の領域（メコン・デルタ）。
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -405,6 +512,12 @@
   select:
     pieces: [VNM-V_nh_Long, VNM-B_n_Tre, VNM-ng_Thap]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝の領域（メコン・デルタ）。
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -421,6 +534,12 @@
   select:
     pieces: [VNM-Tra_Vinh, VNM-Soc_Tr_ng]
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝の領域（メコン・デルタ）。
+    - from: 1300
+      main: theravada
     - from: 1453
       main: theravada
     - from: 1648
@@ -437,6 +556,8 @@
   select:
     pieces: [VNM-Ninh_Thu_n, VNM-Binh_Thu_n]
   timeline:
+    - from: 1000
+      main: hindu
     - from: 1453
       main: hindu
       note: チャンパーの南部（パーンドゥランガ）。チャム人のヒンドゥー教（シヴァ信仰）。
@@ -462,6 +583,8 @@
   select:
     pieces: [VNM-Khanh_Hoa]
   timeline:
+    - from: 1000
+      main: hindu
     - from: 1453
       main: hindu
     - from: 1648
@@ -475,6 +598,8 @@
   select:
     pieces: [VNM-Lai_Chau, VNM-i_n_Bien, VNM-S_n_La, VNM-Ha_Giang]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -485,6 +610,8 @@
   select:
     pieces: [VNM-Lao_Cai, VNM-Yen_Bai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: vietnamese_folk
@@ -500,6 +627,8 @@
   select:
     pieces: [VNM-Kon_Tum, VNM-Gia_Lai, VNM-k_L_k, VNM-k_Nong, VNM-Binh_Ph_c]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -519,6 +648,8 @@
   select:
     pieces: [VNM-Lam_ng]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -539,6 +670,14 @@
   select:
     iso: [MYS]
   timeline:
+    - from: 1000
+      main: other
+      minor: hindu
+      note: ケダ（ブジャン渓谷）などの港市にはヒンドゥー教・仏教の寺院があり、シュリーヴィジャヤやチョーラ朝（1025 年の遠征）と結びついた。内陸の人々は精霊の信仰。
+    - from: 1420
+      main: sunni
+      minor: other
+      note: マラッカ王国の改宗（15 世紀前半）とともに、半島の港市にイスラームが広まった。
     - from: 1453
       main: sunni
       minor: hindu
@@ -631,6 +770,11 @@
   select:
     adm1: ["MYS/Sabah"]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1420
+      main: other
+      minor: sunni
     - from: 1453
       main: other
       minor: sunni
@@ -647,6 +791,11 @@
   select:
     adm1: ["MYS/Sarawak"]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1420
+      main: other
+      minor: sunni
     - from: 1453
       main: other
       minor: sunni
@@ -669,6 +818,15 @@
   select:
     iso: [SGP]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1300
+      main: other
+      minor: hindu
+      note: 14 世紀のテマセク（シンガプーラ）。フォート・カニングの丘に王宮があったとされる。14 世紀末に攻められて衰えた。
+    - from: 1420
+      main: sunni
+      minor: other
     - from: 1453
       main: sunni
     - from: 1648
@@ -684,6 +842,14 @@
     iso: [BRN]
     adm1: ["MYS/Labuan"]
   timeline:
+    - from: 1000
+      main: other
+      minor: hindu
+      note: 渤泥（ポニ）。宋・明に朝貢した。
+    - from: 1370
+      main: sunni
+      minor: other
+      note: 王（アワン・アラク・ブタタール＝スルタン・ムハンマド・シャー）がイスラームに改宗したと伝えられる（14 世紀後半）。
     - from: 1453
       main: sunni
       note: ブルネイの王家は 14 世紀末〜15 世紀にイスラームに改宗した。16 世紀前半のボルキア王のときにボルネオ北部・フィリピンまで勢力を広げた。
@@ -698,6 +864,8 @@
   select:
     iso: [IDN]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: sunni
       note: スマトラ北部（サムドラ・パサイ、13 世紀末）やマラッカ海峡の港市では、すでにイスラームが広まっていた。ジャワのマジャパヒト王国（ヒンドゥー教・仏教）は衰え、ジャワ北岸の港市（グレシク・トゥバン・デマク）でムスリムが増えた。15〜17 世紀、ムスリム商人とスーフィー（ジャワではワリ・ソンゴ「九聖人」）の布教で、島々の港市から内陸へイスラームが広がった。
@@ -716,6 +884,18 @@
     adm1: ["IDN/Central Java", "IDN/Special Region of Yogyakarta", "IDN/East Java"]
   until: 1647
   timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: 古マタラム王国の後、東ジャワのクディリ（1045 年ごろ–1222）・シンガサリ（1222–92）・マジャパヒト（1293–）が続いた。シヴァ派と大乗仏教が並んで信仰された（ボロブドゥール・プランバナン）。
+      source: "https://ja.wikipedia.org/wiki/マジャパヒト王国"
+    - from: 1293
+      main: hindu
+      note: マジャパヒト王国では、シヴァ神と仏陀を同じとみる信仰（シヴァ・ブッダ）が行われた（プラパンチャ『ナーガラクルターガマ』1365）。
+    - from: 1420
+      main: hindu
+      minor: sunni
+      note: 北岸の港町（グレシク・トゥバン）にムスリムの商人が住み、マウラナ・マリク・イブラヒム（1419 年没）などワリ・ソンゴの布教が始まった。
     - from: 1453
       main: hindu
       minor: sunni
@@ -736,6 +916,9 @@
     adm1: ["IDN/West Java", "IDN/Banten", "IDN/Jakarta Special Capital Region"]
   until: 1647
   timeline:
+    - from: 1000
+      main: hindu
+      note: スンダ王国（のちのパジャジャラン）。
     - from: 1453
       main: hindu
       note: スンダ王国（パジャジャラン）のヒンドゥー教。チルボンでは 15 世紀後半にイスラームが広まった（スナン・グヌン・ジャティ）。
@@ -754,6 +937,15 @@
     adm1: ["IDN/South Sumatra", "IDN/Jambi", "IDN/Bengkulu"]
   until: 1647
   timeline:
+    - from: 1000
+      main: mahayana
+      minor: other
+      note: シュリーヴィジャヤの中心のパレンバン。大乗仏教の学問の中心で、アティーシャもここで学んだ（11 世紀初め）。1025 年にチョーラ朝の遠征を受け、11 世紀の後はジャンビ（ムラユ）に中心が移った（ムアラ・ジャンビの仏教寺院群）。
+      source: "https://ja.wikipedia.org/wiki/シュリーヴィジャヤ王国"
+    - from: 1377
+      main: other
+      minor: mahayana
+      note: マジャパヒトの攻撃（1377 年ごろ）でパレンバンが衰え、華人の頭目が港を治めた。
     - from: 1453
       main: other
       minor: sunni
@@ -770,6 +962,8 @@
     adm1: ["IDN/West Sumatra"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: パガルユン王国（アーディティヤヴァルマンの王統。ヒンドゥー教・仏教）の地。民衆は在来の慣習（アダット）と信仰。
@@ -786,6 +980,8 @@
     adm1: ["IDN/Lampung"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1550
@@ -800,6 +996,12 @@
     adm1: ["IDN/South Kalimantan"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
+    - from: 1350
+      main: hindu
+      minor: other
+      note: ヌガラ・ディパ（14 世紀）などジャワ系の王国。
     - from: 1453
       main: hindu
       minor: other
@@ -817,6 +1019,8 @@
     adm1: ["IDN/South Sulawesi", "IDN/West Sulawesi", "IDN/Southeast Sulawesi", "IDN/Gorontalo"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: ブギス人・マカッサル人の在来の信仰（ビッスの祭司、叙事詩『イ・ラ・ガリゴ』）。
@@ -833,6 +1037,8 @@
     adm1: ["IDN/North Sulawesi"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: ミナハサ・サンギヘなどの在来の信仰。16 世紀後半にポルトガル・スペインの宣教師が布教した。
@@ -842,6 +1048,8 @@
     adm1: ["IDN/North Maluku"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -860,6 +1068,8 @@
     adm1: ["IDN/West Nusa Tenggara"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: ササク人・スンバワ人の在来の信仰（ヒンドゥー教・仏教の影響を受ける）。マジャパヒトに従った。
@@ -880,6 +1090,8 @@
     adm1: ["IDN/East Nusa Tenggara"]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: 在来の信仰（祖霊・マラプ〈スンバ〉など）。ティモールの白檀を求めて華人・ジャワ人・ポルトガル人が来た。
@@ -888,6 +1100,9 @@
   select:
     adm1: ["IDN/Bali"]
   timeline:
+    - from: 1000
+      main: hindu
+      note: ウダヤナ王（10 世紀末–11 世紀初め）の時代にジャワとの結びつきが強まった。1343 年にマジャパヒトが征服した。
     - from: 1453
       main: hindu
       note: マジャパヒト王国の崩壊（1520 年代）の後、ジャワのヒンドゥー教徒の貴族・僧がバリに移り、ゲルゲル王国のもとでバリ＝ヒンドゥーが栄えた。
@@ -901,6 +1116,8 @@
   select:
     pieces: [IDN-Banyuwangi]
   timeline:
+    - from: 1000
+      main: hindu
     - from: 1453
       main: hindu
       note: ジャワ東端のブランバンガン王国はマジャパヒトの後もヒンドゥー教の国として残った。
@@ -921,6 +1138,8 @@
   select:
     pieces: [IDN-Flores_Timur, IDN-Sikka, IDN-Lembata]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1570
@@ -943,6 +1162,8 @@
   select:
     pieces: [IDN-Manggarai, IDN-Manggarai_Barat, IDN-Manggarai_Timur, IDN-Ngada, IDN-Nagekeo, IDN-Ende]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1008,6 +1229,8 @@
   select:
     pieces: [IDN-Lombok_Barat, IDN-Kota_Mataram]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: ササク人の在来の信仰（ヒンドゥー教・仏教の影響を受けた「ボダ」）。
@@ -1030,6 +1253,8 @@
   select:
     pieces: [IDN-Tapanuli_Utara, IDN-Toba_Samosir, IDN-Samosir, IDN-Humbang_Hasundutan, IDN-Danau_Toba]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1052,6 +1277,8 @@
   select:
     pieces: [IDN-Dairi, IDN-Pakpak_Bharat]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1067,6 +1294,8 @@
   select:
     pieces: [IDN-Karo]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1081,6 +1310,8 @@
   select:
     pieces: [IDN-Simalungun, IDN-Tapanuli_Tengah, IDN-Kota_Sibolga]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1096,6 +1327,8 @@
   select:
     pieces: [IDN-Kota_Pematang_Siantar]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1110,6 +1343,8 @@
   select:
     pieces: [IDN-Tapanuli_Selatan, IDN-Kota_Padangsidimpuan, IDN-Mandailing_Natal, IDN-Padang_Lawas, IDN-Padang_Lawas_Utara]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1126,6 +1361,8 @@
   select:
     pieces: [IDN-Nias, IDN-Nias_Barat, IDN-Nias_Selatan, IDN-Nias_Utara, IDN-Kota_Gunungsitoli]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1161,6 +1398,8 @@
   select:
     pieces: [IDN-Kepulauan_Mentawai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1189,6 +1428,8 @@
   select:
     adm1: ["IDN/West Kalimantan"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1205,6 +1446,8 @@
   select:
     pieces: [IDN-Landak, IDN-Sanggau, IDN-Sekadau, IDN-Sintang, IDN-Bengkayang]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1224,6 +1467,8 @@
   select:
     pieces: [IDN-Kapuas_Hulu, IDN-Melawi]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1240,6 +1485,8 @@
   select:
     pieces: [IDN-Sambas, IDN-Mempawah, IDN-Kota_Pontianak]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1259,6 +1506,8 @@
   select:
     pieces: [IDN-Kota_Singkawang]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1277,6 +1526,8 @@
   select:
     adm1: ["IDN/Central Kalimantan"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1294,6 +1545,8 @@
   select:
     adm1: ["IDN/East Kalimantan", "IDN/North Kalimantan"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1310,6 +1563,8 @@
   select:
     pieces: [IDN-Kutai_Barat, IDN-Mahakam_Hulu, IDN-Malinau]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1323,6 +1578,8 @@
   select:
     pieces: [IDN-Minahasa, IDN-Minahasa_Selatan, IDN-Minahasa_Tenggara, IDN-Minahasa_Utara, IDN-Kota_Manado, IDN-Kota_Tomohon, IDN-Kota_Bitung, IDN-Kepulauan_Sangihe, IDN-Kepulauan_Talaud, IDN-Siau_Tagulandang_Biaro]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1570
@@ -1364,6 +1621,8 @@
   select:
     adm1: ["IDN/Central Sulawesi"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: トラジャ系などの在来の信仰。
@@ -1380,6 +1639,8 @@
   select:
     pieces: [IDN-Poso, IDN-Morowali_Utara]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1399,6 +1660,8 @@
   select:
     pieces: [IDN-Tana_Toraja, IDN-Toraja_Utara, IDN-Mamasa]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1418,6 +1681,8 @@
   select:
     pieces: [IDN-Kota_Ambon]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1443,6 +1708,8 @@
   select:
     pieces: [IDN-Maluku_Tengah, IDN-Seram_Bagian_Barat, IDN-Buru]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1470,6 +1737,8 @@
   select:
     pieces: [IDN-Seram_Bagian_Timur]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: sunni
       minor: other
@@ -1483,6 +1752,8 @@
   select:
     pieces: [IDN-Buru_Selatan]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1497,6 +1768,8 @@
   select:
     pieces: [IDN-Maluku_Tenggara]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1512,6 +1785,8 @@
   select:
     pieces: [IDN-Kota_Tual]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: sunni
       minor: other
@@ -1526,6 +1801,8 @@
   select:
     pieces: [IDN-Kepulauan_Aru, IDN-Maluku_Tenggara_Barat, IDN-Maluku_Barat_Daya]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1540,6 +1817,8 @@
   select:
     pieces: [IDN-Halmahera_Utara]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1556,6 +1835,8 @@
   select:
     pieces: [IDN-Halmahera_Barat, IDN-Halmahera_Timur, IDN-Pulau_Morotai]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: sunni
       minor: other
@@ -1570,6 +1851,8 @@
   select:
     adm1: ["IDN/Papua"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1589,6 +1872,8 @@
   select:
     adm1: ["IDN/West Papua"]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1607,6 +1892,9 @@
   select:
     iso: [PHL]
   timeline:
+    - from: 1000
+      main: other
+      note: バランガイ（小さな集落の共同体）の精霊（アニト）の信仰。トンド・ブトゥアンなどの首長国が宋・元と交易した（ブトゥアンの朝貢 1001）。
     - from: 1453
       main: other
       note: フィリピン諸島の在来の信仰（アニト〈祖霊〉の崇拝）。南部のスールー・ミンダナオからイスラームが北へ広がり、マニラにもムスリムの首長（ラジャ・スレイマンなど）がいた。
@@ -1635,6 +1923,8 @@
   select:
     pieces: [PHL-Apayao, PHL-Benguet, PHL-Ifugao, PHL-Kalinga]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1653,6 +1943,8 @@
   select:
     pieces: [PHL-Mountain_Province]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1669,6 +1961,8 @@
   select:
     pieces: [PHL-Palawan, PHL-Occidental_Mindoro, PHL-Oriental_Mindoro]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1600
@@ -1690,6 +1984,16 @@
   select:
     pieces: [PHL-Sulu, PHL-Tawi_Tawi, PHL-Basilan, PHL-Maguindanao, PHL-Cotabato_City, PHL-Lanao_del_Sur]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1380
+      main: other
+      minor: sunni
+      note: 伝えでは、カリーム・ウル・マフドゥームがスールーでイスラームを広めた（1380 年ごろ）。
+    - from: 1450
+      main: sunni
+      minor: other
+      note: シャリーフ・ウル・ハーシムがスールー王国（スルタン国）を建てた（1450 年ごろ）。
     - from: 1453
       main: sunni
       minor: other
@@ -1711,6 +2015,8 @@
     pieces: [PHL-Maguindanao, PHL-Cotabato_City]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1725,6 +2031,8 @@
     pieces: [PHL-Lanao_del_Sur]
   until: 1647
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: ラナオ湖周辺のマラナオ人。在来の信仰。
@@ -1740,6 +2048,14 @@
   select:
     pieces: [PHL-City_of_Isabela]
   timeline:
+    - from: 1000
+      main: other
+    - from: 1380
+      main: other
+      minor: sunni
+    - from: 1450
+      main: sunni
+      minor: other
     - from: 1453
       main: sunni
     - from: 1648
@@ -1752,6 +2068,8 @@
   select:
     pieces: [PHL-Zamboanga_del_Norte, PHL-Zamboanga_del_Sur, PHL-Zamboanga_Sibugay]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1769,6 +2087,8 @@
   select:
     pieces: [PHL-Misamis_Oriental, PHL-Misamis_Occidental, PHL-Camiguin, PHL-Agusan_del_Norte, PHL-Surigao_del_Norte, PHL-Surigao_del_Sur, PHL-Dinagat_Islands]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1620
@@ -1789,6 +2109,8 @@
   select:
     pieces: [PHL-Bukidnon, PHL-Agusan_del_Sur, PHL-Davao_del_Norte, PHL-Davao_del_Sur, PHL-Davao_Oriental, PHL-Davao_Occidental, PHL-Compostela_Valley]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1810,6 +2132,8 @@
   select:
     pieces: [PHL-Lanao_del_Norte]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       note: マラナオ人の在来の信仰。
@@ -1832,6 +2156,8 @@
   select:
     pieces: [PHL-Cotabato, PHL-South_Cotabato, PHL-Sarangani]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
       minor: sunni
@@ -1855,6 +2181,8 @@
   select:
     iso: [TLS]
   timeline:
+    - from: 1000
+      main: other
     - from: 1453
       main: other
     - from: 1648
@@ -1872,3 +2200,278 @@
     - from: 1999
       main: catholic
       note: カトリックが約 97%（2015）。
+
+# ---- 1000–1452 年だけの区分け（until: 1452。1453 年以後は上の地域の記述が効く。M14、2026-11-29）----
+
+- id: rel_pagan_pre
+  name: 上ビルマ（パガン朝の中心、1000–1452）
+  select:
+    pieces: [MMR-Mandalay, MMR-Kyaukse, MMR-Meiktila, MMR-Myingyan, MMR-Nyaung_U, MMR-Pakokku, MMR-Magway, MMR-Minbu, MMR-Sagaing, MMR-Shwebo, MMR-Monywa, MMR-Yamethin, MMR-Thayet, MMR-Pyay, MMR-Taungoo, MMR-Thayarwady, MMR-Yinmarbin, MMR-Gangaw, MMR-Kale, MMR-Mawlaik, MMR-Tamu, MMR-Katha, MMR-Kanbalu, MMR-Pyinoolwin, MMR-Oke_Ta_Ra, MMR-Det_Khi_Na, MMR-Mongmit]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: hindu
+      note: パガン（バガン）。アリー僧の密教的な仏教や、ヒンドゥー教の神々の信仰が行われた。
+    - from: 1057
+      main: theravada
+      note: アノーヤター（アニルッダ）がタトンを征服し（1057）、モン人の上座部仏教を取り入れた。パガンに多くの仏塔・寺院が建てられた（シュエジーゴン・パゴダ、アーナンダ寺院）。
+      source: "https://ja.wikipedia.org/wiki/パガン王朝"
+
+- id: rel_arakan_pre
+  name: アラカン（1000–1452）
+  select:
+    pieces: [MMR-Kyaukpyu, MMR-Mrauk_U, MMR-Thandwe, MMR-Sittwe]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: hindu
+      note: ヴェーサーリーの王国（アラカン）。大乗仏教とヒンドゥー教が行われた。
+    - from: 1150
+      main: theravada
+      note: パガン・スリランカとの交流で上座部仏教が広まった（年は目安）。
+
+- id: rel_shan_pre
+  name: シャン高原（1000–1452）
+  select:
+    pieces: [MMR-Kengtung, MMR-Kyaukme, MMR-Langkho, MMR-Lashio, MMR-Loilen, MMR-Monghsat, MMR-Muse, MMR-Tachileik, MMR-Taunggyi]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      note: パラウン・ワなどモン・クメール系の山地民の地。
+    - from: 1300
+      main: other
+      minor: theravada
+      note: タイ系のシャン人が移り住み、シャンの国々ができた（13〜14 世紀）。
+    - from: 1400
+      main: theravada
+      minor: other
+
+- id: rel_lanna_pre
+  name: 北タイ（チエンマイ・チエンラーイ・パヤオ・ナーン・プレー、1000–1452）
+  select:
+    pieces: [THA-Chiang_Mai_Province, THA-Chiang_Rai_Province, THA-Phayao_Province, THA-Nan_Province, THA-Phrae_Province]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: theravada
+      note: ラワ人やタイ系の人々の精霊の信仰。ハリプンチャイ（ランプーン）のモン人の上座部仏教が広まり始めた。
+    - from: 1292
+      main: theravada
+      minor: other
+      note: マンラーイがハリプンチャイを征服し（1292）、チエンマイを建てて（1296）ランナー王国の都とした。
+    - from: 1370
+      main: theravada
+      note: スリランカ系の上座部仏教（スマナ長老、1369）が伝わった。
+
+- id: rel_mae_hong_son_pre
+  name: メーホンソン（1000–1452）
+  select:
+    pieces: [THA-Mae_Hong_Son_Province]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+    - from: 1400
+      main: theravada
+      minor: other
+
+- id: rel_thai_east_pre
+  name: タイ東部（1000–1452）
+  select:
+    pieces: [THA-Chachoengsao_Province, THA-Chon_Buri_Province, THA-Rayong_Province, THA-Chanthaburi_Province, THA-Trat_Province, THA-Prachin_Buri_Province, THA-Sa_Kaeo_Province]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: hindu
+      minor: mahayana
+      note: アンコール朝の領域。
+    - from: 1300
+      main: theravada
+      minor: hindu
+    - from: 1400
+      main: theravada
+
+- id: rel_isan_pre
+  name: タイ東北部（イサーン、1000–1452）
+  select:
+    pieces: [THA-Loei_Province, THA-Nong_Khai_Province, THA-Bueng_Kan_Province, THA-Udon_Thani_Province, THA-Nong_Bua_Lam_Phu_Province, THA-Sakon_Nakhon_Province, THA-Nakhon_Phanom_Province, THA-Mukdahan_Province, THA-Khon_Kaen_Province, THA-Kalasin, THA-Maha_Sarakham_Province, THA-Roi_Et_Province, THA-Yasothon_Province, THA-Amnat_Charoen_Province, THA-Ubon_Ratchathani_Province, THA-Chaiyaphum_Province, THA-Nakhon_Ratchasima_Province, THA-Surin_Province, THA-Buri_Ram_Province, THA-Si_Sa_Ket_Province]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: hindu
+      minor: theravada
+      note: アンコール朝の領域。ピマーイ（大乗仏教）・パノム・ルン（シヴァ派）の寺院。チー川・ムン川の流域にはモン人の上座部仏教の遺跡もある。
+    - from: 1300
+      main: theravada
+      minor: hindu
+    - from: 1400
+      main: theravada
+
+- id: rel_thai_south_pre
+  name: タイ南部（チュムポーン〜ナコーンシータンマラート・プーケット、1000–1452）
+  select:
+    pieces: [THA-Chumphon_Province, THA-Surat_Thani_Province, THA-Nakhon_Si_Thammarat_Province, THA-Phatthalung_Province, THA-Trang_Province, THA-Phuket_Province, THA-Ranong_Province]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: mahayana
+      minor: hindu
+      note: シュリーヴィジャヤの勢力下のチャイヤー・タンブラリンガ（ナコーンシータンマラート）。大乗仏教とヒンドゥー教。
+    - from: 1250
+      main: theravada
+      minor: mahayana
+      note: タンブラリンガのチャンドラバーヌ王の時代（13 世紀）にスリランカの上座部仏教が伝わった。
+    - from: 1300
+      main: theravada
+
+- id: rel_laos_south_pre
+  name: ラオス南部（チャンパーサック・サワンナケート・サーラワン、1000–1452）
+  select:
+    pieces: [LAO-Champasack, LAO-Pakse, LAO-Khong, LAO-Moonlapamok, LAO-Pathoomphone, LAO-Paksxong, LAO-Phonthong, LAO-Sanasomboon, LAO-Sukhuma, LAO-Bachiangchaleunsook, LAO-Salavan, LAO-Savannakhet]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: hindu
+      minor: other
+      note: アンコール朝の領域。チャンパーサックのワット・プーはシヴァ派の聖地。
+    - from: 1300
+      main: theravada
+      minor: other
+
+- id: rel_quangbinh_pre
+  name: クアンビン・クアンチ北部（1000–1452）
+  select:
+    pieces: [VNM-Ba_Don, VNM-Bo_Trach, VNM-Dong_Hoi, VNM-Le_Thuy, VNM-Minh_Hoa, VNM-Quang_Ninh, VNM-Quang_Trach, VNM-Tuyen_Hoa, VNM-Vinh_Linh, VNM-Gio_Linh]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: hindu
+      note: チャンパーの北部（布政・地哩・麻令）。
+    - from: 1069
+      main: hindu
+      minor: vietnamese_folk
+      note: 李聖宗の遠征で、チャンパーが布政・地哩・麻令の三州を大越に割譲した（1069）。
+    - from: 1150
+      main: vietnamese_folk
+      minor: hindu
+    - from: 1250
+      main: vietnamese_folk
+
+- id: rel_thuan_hoa_pre
+  name: 順化（クアンチ南部・フエ、1000–1452）
+  select:
+    pieces: [VNM-Cam_Lo, VNM-Da_Krong, VNM-Dong_Ha, VNM-Hai_Lang, VNM-Huong_Hoa, VNM-Quang_Tri, VNM-Trieu_Phong, VNM-Th_a_Thien_Hu]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: hindu
+      note: チャンパーの烏州・里州の地。
+    - from: 1306
+      main: hindu
+      minor: vietnamese_folk
+      note: チャンパー王が陳朝の玄珍公主を迎える代わりに烏州・里州を割譲し、順州・化州とされた（1306）。
+    - from: 1350
+      main: vietnamese_folk
+      minor: hindu
+    - from: 1400
+      main: vietnamese_folk
+
+- id: rel_malacca_pre
+  name: マラッカ（1000–1452）
+  select:
+    pieces: [MYS-Malacca]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+    - from: 1414
+      main: sunni
+      minor: hindu
+      note: マラッカ王国の王（メガト・イスカンダル・シャー）がイスラームに改宗した（1414 年ごろ）。
+      source: "https://ja.wikipedia.org/wiki/マラッカ王国"
+
+- id: rel_terengganu_pre
+  name: トレンガヌ（1000–1452）
+  select:
+    pieces: [MYS-Terengganu]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: hindu
+    - from: 1303
+      main: other
+      minor: sunni
+      note: トレンガヌ碑文（1303 年ごろ）にマレー語でイスラームの法が刻まれた。
+    - from: 1420
+      main: sunni
+      minor: other
+
+- id: rel_aceh_pre
+  name: アチェ（1000–1452）
+  select:
+    pieces: [IDN-Aceh_Barat, IDN-Aceh_Barat_Daya, IDN-Aceh_Besar, IDN-Aceh_Jaya, IDN-Aceh_Selatan, IDN-Aceh_Singkil, IDN-Aceh_Tamiang, IDN-Aceh_Timur, IDN-Aceh_Utara, IDN-Bireuen, IDN-Kota_Banda_Aceh, IDN-Kota_Langsa, IDN-Kota_Lhokseumawe, IDN-Kota_Sabang, IDN-Nagan_Raya, IDN-Pidie, IDN-Pidie_Jaya, IDN-Simeulue, IDN-Kota_Subulussalam]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: hindu
+      note: ラムリなどの港市。インドとの交易でヒンドゥー教・仏教が伝わった。
+    - from: 1270
+      main: other
+      minor: sunni
+      note: サムドラ＝パサイの王マリク・アッサーレフが改宗した（1267 年ごろ、墓石 1297）。マルコ＝ポーロ（1292）はプルラクのムスリムを記した。
+      source: "https://ja.wikipedia.org/wiki/サムドラ・パサイ王国"
+    - from: 1350
+      main: sunni
+      minor: other
+      note: イブン＝バットゥータが訪れた（1345）ころのパサイはイスラームの中心。
+
+- id: rel_gayo_pre
+  name: ガヨ高地（1000–1452）
+  select:
+    pieces: [IDN-Aceh_Tengah, IDN-Bener_Meriah, IDN-Gayo_Lues, IDN-Aceh_Tenggara]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+    - from: 1400
+      main: other
+      minor: sunni
+
+- id: rel_sumatra_east_pre
+  name: 東スマトラ（1000–1452）
+  select:
+    pieces: [IDN-Asahan, IDN-Batu_Bara, IDN-Deli_Serdang, IDN-Kota_Binjai, IDN-Kota_Medan, IDN-Kota_Tanjung_Balai, IDN-Kota_Tebing_Tinggi, IDN-Labuhan_Batu, IDN-Labuhan_Batu_Selatan, IDN-Labuhan_Batu_Utara, IDN-Langkat, IDN-Serdang_Bedagai]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: hindu
+      note: コタ・チナ（メダンの近く）などの港市。
+    - from: 1350
+      main: other
+      minor: sunni
+      note: アル（ハル）王国。14 世紀にイスラームが広まった（年は目安）。
+    - from: 1420
+      main: sunni
+      minor: other
+
+- id: rel_riau_pre
+  name: リアウ・リアウ諸島・バンカ・ブリトゥン（1000–1452）
+  select:
+    pieces: [IDN-Bengkalis, IDN-Indragiri_Hilir, IDN-Indragiri_Hulu, IDN-Kampar, IDN-Kepulauan_Meranti, IDN-Kota_Dumai, IDN-Kota_Pekanbaru, IDN-Kuantan_Singingi, IDN-Pelalawan, IDN-Rokan_Hilir, IDN-Rokan_Hulu, IDN-Siak, IDN-Bintan, IDN-Karimun, IDN-Kepulauan_Anambas, IDN-Kota_Batam, IDN-Kota_Tanjung_Pinang, IDN-Lingga, IDN-Natuna, IDN-Bangka, IDN-Bangka_Barat, IDN-Bangka_Selatan, IDN-Bangka_Tengah, IDN-Belitung, IDN-Belitung_Timur, IDN-Kota_Pangkal_Pinang]
+  until: 1452
+  timeline:
+    - from: 1000
+      main: other
+      minor: mahayana
+      note: シュリーヴィジャヤの勢力圏。カンパルのムアラ・タクスに仏教寺院の遺跡がある。
+    - from: 1420
+      main: sunni
+      minor: other
+      note: マラッカ王国の下でイスラームが広まった（年は目安）。
