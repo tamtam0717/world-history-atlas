@@ -135,7 +135,11 @@
   - 田村さんの決定：封建国家は「王国の外枠＋大諸侯」（フランス王国 –1452、分裂期のポーランド 1138–1319、ブルグント王国。政体の `frame: true | {from,to}`。hre などもこれに移した）。遊牧国家・広い帝国は実効支配は濃く辺境は斜線、1260 年ごろ以後の4ハン国は別々の色。
   - 都市：founded がなく 1453 年より前の人口推計もない都市は「最初の推計年の 150 年前」から描く（docs/data-format.md の「都市」）。中央アジアの歴史都市（サマルカンド・ブハラ・ヘラート・カーブルなど）を追加。
   - 1453 年以降を直した例外は docs/review/fixes.md（タタールのくびき 1453–79、オークニーの言語、小笠原、イングランドの short 名など）。
-- 次：476–999（指示書 docs/agent-brief-476-999.md。田村さんの決定：アッバース朝の地方王朝は独自色＋アッバース朝の帯、カロリング朝の分割後は東・西・中部フランクを別々の色で皇帝の枠なし、主要国はきちんと辺境は斜線）。
+- 476–999（全世界、2026-12-02）：A1〜A14 の14担当 → 整合（docs/integration-notes-476.md）→ 独立レビュー4本（docs/review/476_*.md）→ 修正。指示書は docs/agent-brief-476-999.md。**表示範囲は 476–2025（最終目標の期間がそろった）**。
+  - 田村さんの決定：アッバース朝の地方王朝は独自色＋アッバース朝の帯（ブワイフ朝などは王朝が続く間 1000 年以降も帯）、カロリング朝の分割後は東・西・中部フランクを別々の色で皇帝の枠なし（王国の外枠 frame は東フランク 880–961・イタリア王国 888–961・西フランク 888– に使う）、主要国はきちんと辺境は斜線。
+  - アッバース朝の色を #b7ad54 に（ビザンツと区別）。第一次ブルガリア帝国を #b8a0e0 に（キエフ＝ルーシと区別）。手書きの「フランス史」（data/histories/france.yaml）を追加。
+  - 都市：founded がなければ最初の人口推計年の 150 年前から描く（首都の年が早ければそれから、1453 年からは必ず描く）を全都市に。
+  - 1000 年以降を直した例外は docs/review/fixes.md（ルーシの正教化、ホラズム語、コペト山脈北のオアシス、ズィヤード朝の帯、都市の延長、ファールスなどのゾロアスター教など）。
 - 次の候補：残るピースの宿題（オイペン・マルメディ、ブリガ・テンダ、ザール、ベルリン東西、ニコシア、ウォルビス・ベイ、タンジール、オントンジャワ）、画面の改良。
 - オセアニアのピース（2026-11-23）：AUS は州のまま split で、南オーストラリアを東経132・135度（_west_of_132E・_132_135E）、北部準州を東経135度（_west_of_135E）、クイーンズランドの東経141度以西（_west_of_141E、1862）、トレス海峡諸島（_Torres_Strait_Islands_1872・_1879、サイバイ・ボイグは Natural Earth で補う）、AUS-Albany（キング・ジョージ湾 1826）。AUS-Other_Territories はジャーヴィス湾だけになり、クリスマス島 CXR・ココス諸島 CCK・ノーフォーク島 NFK を分けた（split の parts に iso を書ける）。NZL は地方のまま units で NZL-Waikato_Basin・Rohe_Potae・Ruapehu_District・New_Plymouth_District・Whakatane_District。PNG は 1885 年の英独境界の直線でモロベ・エンガ・チンブ（_south_of_1885_line）、ヘラ（_north_of_1885_line）を分けた。SLB-Shortland_Islands、USA-Kauai_and_Niihau、USA-Manu_a_Islands（この2つは A1 の所属データがまだない）。FJI（州）と KIR（環礁）は world_adm2 にした（旧 FJI-Central など4つと KIR-Gilbert_Islands・Line_Islands は消えた。参照なし）。Natural Earth から NCL PYF WLF COK NIU TKL PCN UMI CLP HMD、ケルマデック・亜南極諸島・マッコーリー島、フェニックス諸島・ライン諸島南部・ツバルとマーシャルの欠けた環礁（add_ne_pieces の clip）。チャタム・北マリアナ北部・ミクロネシアの離島は add_from_ne。南極は ATA-Antarctica の1ピースのまま。全16,331ピース（pieces.topo.json 7.5MB、gzip 1.77MB）。
   - 残り：src/modern.ts の MODERN_NAMES に CXR CCK NFK HMD COK NIU TKL NCL PYF WLF PCN UMI CLP がない。オントンジャワ（Natural Earth にもない）、フライ川の突出部（1895）、北部準州の南北分割（1927–31、南緯20度）は未分割。
