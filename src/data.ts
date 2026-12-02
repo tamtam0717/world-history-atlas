@@ -480,10 +480,16 @@ export function fallbackColor(id: string): string {
 }
 
 /** 都市の、その年の推定人口（推計のある年の間を線形補間。範囲外は端の値） */
+const popPoints = new WeakMap<City, [number, number][]>();
 export function cityPop(c: City, year: number): number {
-  const pts = Object.entries(c.pop ?? {})
-    .map(([y, v]) => [Number(y), v] as [number, number])
-    .sort((a, b) => a[0] - b[0]);
+  // 人口の推計の点は年の順に並べたものを覚えておく（年を動かすたびに全都市で呼ばれるため）
+  let pts = popPoints.get(c);
+  if (!pts) {
+    pts = Object.entries(c.pop ?? {})
+      .map(([y, v]) => [Number(y), v] as [number, number])
+      .sort((a, b) => a[0] - b[0]);
+    popPoints.set(c, pts);
+  }
   if (!pts.length) return 0;
   if (year <= pts[0][0]) return pts[0][1];
   for (let i = 1; i < pts.length; i++) {

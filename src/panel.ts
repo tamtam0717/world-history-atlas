@@ -372,7 +372,7 @@ export class Panel {
       ul.dataset.order = key;
       // 一覧より下を読んでいるときは、一覧の高さの変化だけスクロールを補正する
       const below = scroller ? ul.getBoundingClientRect().bottom <= scroller.getBoundingClientRect().top : false;
-      const h0 = ul.offsetHeight;
+      const h0 = below ? ul.offsetHeight : 0;
       for (const h of ul.querySelectorAll(":scope > li.out-head, :scope > li.rel-head")) h.remove();
       const selP = sel ? this.idx.polityById.get(sel) : undefined;
       const selColor = selP?.color ?? "var(--accent)";

@@ -9,7 +9,7 @@
 //   手で書いた members は舞台に土地がある間、選んだもの（anchor）は KEEP 以上を持つ間（小さな国はいちばん広い時の半分以上の間。
 //   ほかに当事者のいない年は土地がある間）は当事者。
 // - 節目：当事者それぞれの節目（polity-milestones.ts。舞台の中の領土の変化・舞台の中の出来事だけ）を、当事者だった年の分だけ合わせる。
-// 計算は舞台と anchor ごとに一度だけ（全年 1453–2025）。
+// 計算は舞台と anchor ごとに一度だけ（表示範囲の全年）。
 
 import type { Topology } from "topojson-specification";
 import type { AtlasIndex, History } from "./data";

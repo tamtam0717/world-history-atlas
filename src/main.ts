@@ -189,11 +189,21 @@ async function main() {
     return left / m.width < bottom / m.height ? { left, bottom: 0 } : { left: 0, bottom };
   }
   // 出来事・国境の変化は、地図に映っている地域のものから先に並べる（地図を動かし終えたら並べ直す）
+  // 地図とシートの位置は、大きさが変わったときだけ測り直す（年を動かすたびにパネルを書き換えた直後に測ると、強制的なレイアウト計算で重くなる）
+  let probeRects: { mh: number; mtop: number; ptop: number } | null = null;
+  const probeRo = new ResizeObserver(() => (probeRects = null));
+  probeRo.observe($("#map"));
+  probeRo.observe($("#panel"));
+  window.addEventListener("resize", () => (probeRects = null));
   panel.viewProbe = () => {
     if (!mobile.matches) return map.viewProbe();
     // シートを大きく引き上げて読んでいるときに全部が「範囲の外」にならないよう、地図の上 4 割は見えているものとする
-    const m = $("#map").getBoundingClientRect();
-    return map.viewProbe(Math.max(m.height * 0.4, $("#panel").getBoundingClientRect().top - m.top));
+    if (!probeRects) {
+      const m = $("#map").getBoundingClientRect();
+      probeRects = { mh: m.height, mtop: m.top, ptop: $("#panel").getBoundingClientRect().top };
+    }
+    const r = probeRects;
+    return map.viewProbe(Math.max(r.mh * 0.4, r.ptop - r.mtop));
   };
   // 動かし終えた時点では新しい範囲のタイルがまだ描かれていないことがあるので、描画が落ち着いたときにもう一度並べる
   const arrange = () => panel.arrangeByView();
@@ -1030,6 +1040,8 @@ async function main() {
   await map.ready;
   mapReady = true;
   document.body.classList.add("ready");
+  // 国を初めて選んだときの「〇〇史」・節目の計算に使うピースの面積を、手の空いたときに計算しておく
+  polityMs.prepareAreas();
   // 植民地は地図の所属から求めるので、最初の描画が終わってから選び直す（URL で植民地を指定して開いたとき）
   if (state.colony) {
     colonyPieces = map.colonyPieces(state.colony);
@@ -1040,6 +1052,7 @@ async function main() {
     updateUi();
   }
   panel.arrangeByView(false); // 地図の準備ができたので、映っている地域の出来事を先にする
+  renderLegend(); // 凡例（所属なし・間接統治など）も、地図が描けてから数え直す
   // 国の情報の「上位の政体」「間接統治」は地図の所属から求めるので、最初の描画が終わってから出し直す
   if (state.polity && !state.colony && !isDist(state.layer)) panel.renderPolity(state.polity, state.year, map.overlordOf(state.polity), map.indirectOf(state.polity));
   // URL で国を指定して開いたときも、その国へ寄る（カードに隠れない位置に）

@@ -6,12 +6,13 @@ import * as maplibregl from "maplibre-gl";
 import type { GeoJSONSource, Map as MLMap, StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import polylabel from "polylabel";
-import { feature, merge, mesh, neighbors } from "topojson-client";
+import { feature, merge, neighbors } from "topojson-client";
 import type { GeometryCollection, MultiPolygon, Polygon, Topology } from "topojson-specification";
-import type { Feature, FeatureCollection, Geometry, MultiPolygon as GeoMultiPolygon } from "geojson";
+import type { Feature, FeatureCollection, Geometry, MultiLineString, MultiPolygon as GeoMultiPolygon } from "geojson";
 import { AtlasIndex, cityCapitalOf, cityName, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type Polity, type ReligionEntry, type TimelineEntry } from "./data";
 import { assignColors, MODERN_NAMES, modernName } from "./modern";
 import { Colonies, labelName, type ColonyRef } from "./colonies";
+import { ArcLines, FastMesh } from "./mesh";
 
 type PieceProps = { id: string; name: string; iso: string; adm1?: string; adm2?: string };
 type PieceGeom = (Polygon<PieceProps> | MultiPolygon<PieceProps>) & { id?: string };
@@ -138,6 +139,12 @@ export interface BlankInfo {
 export interface ViewProbe {
   at(lon: number, lat: number): { inView: boolean; dist: number };
   holds(polities: string[], box?: readonly number[] | null): boolean;
+}
+
+/** viewProbe の、画面に入っているピースごとの面積の見積もり（持ち主によらない部分） */
+interface ViewSurvey {
+  items: { i: number; lon: number; lat: number; a: number }[];
+  total: number;
 }
 
 /** 植民地の説明（カード用。地図のその年の所属から求める） */
@@ -305,6 +312,14 @@ export class AtlasMap {
       else if (o >= 0 || i < 0 || this.modernOn || !this.cb.onBlank) this.cb.onSelect(o >= 0 ? this.idx.atlas.polities[o].id : null);
       else this.cb.onBlank(i); // 所属なし・データ未整備の土地：その説明を出す
     });
+    this.map.on("resize", () => {
+      this.containerSize = null;
+      this.visCache.clear();
+    });
+    // 画面に描かれているピースの一覧（renderedPieces）は、ピースのタイルが読み込まれるたびに取り直す
+    this.map.on("sourcedata", (e) => {
+      if (e.sourceId === "pieces") this.visCache.clear();
+    });
     this.map.on("mousemove", (e) => this.hover(e.point, e.originalEvent));
     this.map.on("mouseout", () => (this.tooltip.style.display = "none"));
   }
@@ -366,11 +381,12 @@ export class AtlasMap {
     }
     // 川の名前用：細かく曲がる線のままだと線に沿った文字が置けないので、強めに単純化した別のソースを使う
     map.addSource("rivers-lbl", { type: "geojson", data: EMPTY, tolerance: 8 });
-    map.addSource("modern-borders", { type: "geojson", data: this.modernBorders() });
+    // 現代の国境と国名は、現代の表示に切り替えたときに初めて作る（applyModern。最初の表示を軽くするため）
+    map.addSource("modern-borders", { type: "geojson", data: EMPTY });
     map.addSource("pending-borders", { type: "geojson", data: this.pendingBorders() });
     map.addSource("pending-labels", { type: "geojson", data: this.pendingLabels() });
     map.addSource("pending-coast", { type: "geojson", data: { type: "FeatureCollection", features: [this.pendingCoast(this.pending)] } });
-    map.addSource("modern-labels", { type: "geojson", data: this.modernLabels() });
+    map.addSource("modern-labels", { type: "geojson", data: EMPTY });
     map.addSource("modern-cities", { type: "geojson", data: this.modernCities() });
     map.addSource("seas", { type: "geojson", data: this.seas() });
 
@@ -861,15 +877,46 @@ export class AtlasMap {
       if (f && hasZoom(f)) this.zoomFilters.set(l.id, f);
     }
     const apply = () => {
+      clearTimeout(this.filterTimer);
+      this.filterTimer = 0;
       const z = Math.round(this.map.getZoom() * 10) / 10;
       if (z === this.lastFilterZoom) return;
       this.lastFilterZoom = z;
-      const sub = (x: unknown): unknown =>
-        Array.isArray(x) ? (x.length === 1 && x[0] === "zoom" ? z : x.map(sub)) : x;
-      for (const [id, f] of this.zoomFilters) this.map.setFilter(id, sub(f) as never);
+      this.lastFilterAt = performance.now();
+      for (const [id, f] of this.zoomFilters) this.map.setFilter(id, this.zoomSub(f) as never);
     };
-    this.map.on("zoom", apply);
+    // filter を変えるたびに、そのソースのタイルが作り直される。拡大・縮小の最中は間を空けて（最後の分は必ず）置き換える
+    const FILTER_GAP = 150;
+    this.map.on("zoom", () => {
+      if (this.filterTimer) return;
+      const wait = FILTER_GAP - (performance.now() - this.lastFilterAt);
+      if (wait <= 0) apply();
+      else this.filterTimer = window.setTimeout(apply, wait);
+    });
+    this.map.on("zoomend", apply);
     apply();
+  }
+  private filterTimer = 0;
+  private lastFilterAt = -Infinity;
+  /** filter の ["zoom"] を、いま置き換えに使っている拡大率に */
+  private zoomSub(x: unknown): unknown {
+    const z = Number.isNaN(this.lastFilterZoom) ? Math.round(this.map.getZoom() * 10) / 10 : this.lastFilterZoom;
+    const sub = (x: unknown): unknown => (Array.isArray(x) ? (x.length === 1 && x[0] === "zoom" ? z : x.map(sub)) : x);
+    return sub(x);
+  }
+  /**
+   * 川の filter（運河は開通年から）。年は「その年までに開通した運河のうち最も新しい年」にまとめ、運河の開通をまたがない限り
+   * filter を変えない（filter を変えると川のタイルが作り直されて重いため）。拡大率の置き換え（zoomFilters）にも登録する
+   */
+  private canalYears: number[] = [];
+  private setRiverFilters(year: number) {
+    let eff = 0;
+    for (const y of this.canalYears) if (y <= year) eff = Math.max(eff, y);
+    for (const [id, extra] of [["rivers", 0], ["rivers-label", 1.2]] as const) {
+      const f = this.riverFilter(eff, extra);
+      this.zoomFilters.set(id, f);
+      this.map.setFilter(id, this.zoomSub(f) as never);
+    }
   }
 
   render(year: number) {
@@ -930,19 +977,20 @@ export class AtlasMap {
 
     // 斜線（不確実・名目的・占領）と、国名ラベルの位置
     const certNames = idx.atlas.certainty;
-    const hatch: Feature[] = [];
+    const hatch: [string, Feature][] = [];
     // 政体ごとの多角形（どの結合結果の何番目か）
     const polys = new Map<number, { m: Merged; k: number; area: number }[]>();
     for (const [key, g] of groups) {
       if (g.owner < 0) continue;
       const m = this.merged(key, g.pieces);
-      if (HATCHED_CERT.has(certNames[g.cert])) hatch.push({ type: "Feature", properties: { pat: `hatch-${certNames[g.cert]}` }, geometry: m.geo });
+      if (HATCHED_CERT.has(certNames[g.cert])) hatch.push([key, { type: "Feature", properties: { pat: `hatch-${certNames[g.cert]}` }, geometry: m.geo }]);
       if (g.sub) continue;
       let list = polys.get(g.owner);
       if (!list) polys.set(g.owner, (list = []));
       polyAreas(m).forEach((area, k) => list.push({ m, k, area }));
     }
-    this.setData("hatch", { type: "FeatureCollection", features: hatch });
+    // 斜線の塊は重ならないので、塊ごとの増減だけを送る（毎年どこかの塊が変わり、全体を送り直すと重いため）
+    this.setDataKeyed("hatch", hatch);
     // 国名は首都のある塊に置く（植民地のほうが広い国でも、本国に名前が出るように）。
     // 首都のない塊のほうが広ければ、そこにも同じ名前を出す
     const capitals = this.capitalPoints(year);
@@ -976,47 +1024,31 @@ export class AtlasMap {
     if (!sb) {
       sb = EMPTY;
       if (subs.length) {
-        const pos = this.posMap();
         const own = this.ownerOf;
-        const geom = mesh(this.topo, this.dataObj(this.pending), (a, b) => {
-          const i = pos.get(a)!;
-          const j = pos.get(b)!;
-          return a !== b && own[i] === own[j] && subOf[i] !== subOf[j];
-        });
+        const geom = this.fastMesh(this.pending).mesh((i, j) => i !== j && own[i] === own[j] && subOf[i] !== subOf[j]);
         sb = { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: geom as Geometry }] };
       }
+      if (this.meshCache.size > 300) this.meshCache.clear();
       this.meshCache.set(subKey, sb);
     }
     this.setData("subunits", sb);
 
     // 国境線（所属の違うピースの間と、海岸線）
+    // 弧ごとの地物にして、前の年との増減だけを地図に送る（世界の国境線は大きく、毎年送り直すと重いため。src/mesh.ts の ArcLines）
     const own = this.ownerOf;
-    const key = hashInts(own);
-    let bd = this.meshCache.get(key);
-    if (!bd) {
-      const pos = this.posMap();
-      const geom = mesh(this.topo, this.dataObj(this.pending), (a, b) => a === b || own[pos.get(a)!] !== own[pos.get(b)!]);
-      bd = { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: dropArtificialEdges(geom as Geometry) }] };
-      if (this.meshCache.size > 300) this.meshCache.clear();
-      this.meshCache.set(key, bd);
-    }
-    this.setData("borders", bd);
+    this.updateArcs("borders", this.fastMesh(this.pending), (i, j) => i === j || own[i] !== own[j]);
 
     // 上位政体の外枠
     const frameOvs = new Set(Array.from(new Set(this.ovOf)).filter((o) => o >= 0 && isFrame(polities[o], year)));
     const ovKey = "ov" + hashInts(this.ovOf) + "|" + hashInts(this.ownerOf) + "|" + [...frameOvs].sort((a, b) => a - b).join(",");
     let ov = this.meshCache.get(ovKey);
     if (!ov) {
-      const pos = this.posMap();
       const ovs = frameOvs;
       const features: Feature[] = [];
       for (const o of ovs) {
         // 枠の政体の直轄地（overlord なしで owner が枠の政体。フランス王領など）も枠の中に入れる
-        const is = (g: unknown) => {
-          const i = pos.get(g)!;
-          return this.ovOf[i] === o || (this.ovOf[i] < 0 && this.ownerOf[i] === o);
-        };
-        const geom = mesh(this.topo, this.dataObj(this.pending), (a, b) => (a === b ? is(a) : is(a) !== is(b)));
+        const is = (i: number) => this.ovOf[i] === o || (this.ovOf[i] < 0 && this.ownerOf[i] === o);
+        const geom = this.fastMesh(this.pending).mesh((a, b) => (a === b ? is(a) : is(a) !== is(b)));
         features.push({
           type: "Feature",
           properties: { kind: "empire" },
@@ -1051,8 +1083,7 @@ export class AtlasMap {
     this.setData("suz", { type: "FeatureCollection", features: suz });
 
     this.setData("cities", this.historicCities(year));
-    this.map.setFilter("rivers", this.riverFilter(year));
-    this.map.setFilter("rivers-label", this.riverFilter(year, 1.2));
+    this.setRiverFilters(year);
     if (isDist(this.layer)) this.renderReligion(year);
     this.renderMovement();
     this.renderHighlight();
@@ -1098,9 +1129,12 @@ export class AtlasMap {
     const n = this.geoms.length;
     const count = new Map<number, number>();
     for (let i = 0; i < n; i++) if (this.ownerOf[i] >= 0) count.set(this.ownerOf[i], (count.get(this.ownerOf[i]) ?? 0) + 1);
+    const entries = new Map<number, TimelineEntry | null>();
     const entryOf = (r: number) => {
+      if (entries.has(r)) return entries.get(r)!;
       let cur: TimelineEntry | null = null;
       for (const e of regions[r]?.timeline ?? []) if (e.from <= year) cur = e;
+      entries.set(r, cur);
       return cur;
     };
     type Kind = "prot" | "mandate" | "colony" | "occ";
@@ -1206,27 +1240,37 @@ export class AtlasMap {
       }
     }
     // 少数派の斜線（同じ minor のピースを結合）
-    const hatch: Feature[] = [];
+    const hatch: [string, Feature][] = [];
     for (const [k, ps] of groups) {
       const [minor, sec10] = k.split(":");
       // 斜線も、世俗化の度合いに合わせて薄くする
       const op = 1 - secularFade(Number(sec10) / 10);
-      hatch.push({ type: "Feature", properties: { pat: `${key}-hatch-${minor}`, op }, geometry: this.merged(`${key}h${k}`, ps).geo });
+      hatch.push([`${key}${k}`, { type: "Feature", properties: { pat: `${key}-hatch-${minor}`, op }, geometry: this.merged(`${key}h${k}`, ps).geo }]);
     }
-    this.setData("rel-hatch", { type: "FeatureCollection", features: hatch });
+    this.setDataKeyed("rel-hatch", hatch);
 
     // 宗教・言語の境界（main の違うピースの間と、海岸線）
     const own = this.relMain;
-    const mkey = key + hashInts(own);
-    let bd = this.meshCache.get(mkey);
-    if (!bd) {
-      const pos = this.posMap();
-      const geom = mesh(this.topo, this.dataObj(this.distPending[key]), (a, b) => a === b || own[pos.get(a)!] !== own[pos.get(b)!]);
-      bd = { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: dropArtificialEdges(geom as Geometry) }] };
-      if (this.meshCache.size > 300) this.meshCache.clear();
-      this.meshCache.set(mkey, bd);
+    this.updateArcs("rel-borders", this.fastMesh(this.distPending[key]), (i, j) => i === j || own[i] !== own[j]);
+  }
+
+  /** 弧ごとの線のソース（国境線など）を、filter に合う弧だけにする（増減だけを送る） */
+  private arcLines = new Map<string, ArcLines>();
+  private updateArcs(source: string, fm: FastMesh, filter: (a: number, b: number) => boolean) {
+    let al = this.arcLines.get(source);
+    if (!al) {
+      al = new ArcLines(this.topo, (g) => {
+        const d = dropArtificialEdges(g) as MultiLineString;
+        return d.coordinates.length ? d : null;
+      });
+      this.arcLines.set(source, al);
     }
-    this.setData("rel-borders", bd);
+    const diff = al.diff(fm, filter);
+    const src = this.map.getSource(source) as GeoJSONSource | undefined;
+    if (!diff || !src) return;
+    // 最初は全体を setData で（差分にすると、変わった範囲のタイルを求めるのに全部の線の範囲を調べて重い）
+    if (diff.initial) src.setData({ type: "FeatureCollection", features: diff.add });
+    else src.updateData({ add: diff.add, remove: diff.remove });
   }
 
   /** 地図の主題（政治／宗教／言語）を切り替える */
@@ -1300,28 +1344,38 @@ export class AtlasMap {
       const near = Math.abs(back.lat - lat) < 0.5 && Math.abs((((back.lng - lon + 540) % 360) - 180)) < 0.5;
       return { inView: near, dist };
     };
-    // 画面に描かれているピースごとに、画面に入っている面積の見積もり（ピースの外接矩形の 3×3 の点のうち画面内の割合 × 面積）
+    // 画面に描かれているピースごとに、画面に入っている面積の見積もり（ピースの外接矩形の 3×3 の点のうち画面内の割合 × 面積）。
+    // 見積もりは地図の位置と画面の大きさだけで決まるので、それが同じ間は前の結果を使い（年を動かしたとき）、持ち主ごとの集計だけをやり直す
     let owned: Map<number, { lon: number; lat: number; a: number }[]> | null = null;
     let total = 0;
     const survey = () => {
       owned = new Map();
       const layer = isDist(this.layer) ? "rel-fill" : this.modernOn ? "modern-fill" : "fill";
-      const seen = new Set<number>();
-      for (const f of this.map.queryRenderedFeatures([[0, 0], [width, height]], { layers: [layer] })) seen.add(Number(f.id));
-      for (const i of seen) {
-        const m = this.pieceMetrics(i);
-        if (!m) continue;
-        const [w, so, e, n, area] = m;
-        let hit = 0;
-        for (const fx of [0.1, 0.5, 0.9]) for (const fy of [0.1, 0.5, 0.9]) if (at(w + (e - w) * fx, so + (n - so) * fy).inView) hit++;
-        if (!hit) continue;
-        const a = (area * hit) / 9;
-        total += a;
+      const key = `survey|${layer}|${width}x${height}|${this.cameraKey()}`;
+      let base = this.visCache.get(key) as ViewSurvey | undefined;
+      if (!base) {
+        const items: ViewSurvey["items"] = [];
+        let sum = 0;
+        for (const i of this.renderedPieces(layer, width, height)) {
+          const m = this.pieceMetrics(i);
+          if (!m) continue;
+          const [w, so, e, n, area] = m;
+          let hit = 0;
+          for (const fx of [0.1, 0.5, 0.9]) for (const fy of [0.1, 0.5, 0.9]) if (at(w + (e - w) * fx, so + (n - so) * fy).inView) hit++;
+          if (!hit) continue;
+          const a = (area * hit) / 9;
+          sum += a;
+          items.push({ i, lon: (w + e) / 2, lat: (so + n) / 2, a });
+        }
+        this.visCache.set(key, (base = { items, total: sum }));
+      }
+      total = base.total;
+      for (const { i, lon, lat, a } of base.items) {
         const o = this.ownerOf[i];
         if (o < 0) continue;
         let list = owned.get(o);
         if (!list) owned.set(o, (list = []));
-        list.push({ lon: (w + e) / 2, lat: (so + n) / 2, a });
+        list.push({ lon, lat, a });
       }
     };
     const holds = (polities: string[], box?: readonly number[] | null) => {
@@ -1340,6 +1394,31 @@ export class AtlasMap {
       return a >= total * HOLD_SHARE;
     };
     return { at, holds };
+  }
+
+  /** 地図の位置（中心・拡大率・余白）を表す文字列。画面に描かれているピースの一覧などのキャッシュのキーに使う */
+  private cameraKey(): string {
+    const c = this.map.getCenter();
+    const p = this.map.getPadding();
+    return `${c.lng},${c.lat},${this.map.getZoom()},${this.map.getBearing()},${this.map.getPitch()},${p.top},${p.bottom},${p.left},${p.right}`;
+  }
+  /** 地図の位置・タイルが変わるまで使い回す、画面の調べの結果（renderedPieces・viewProbe） */
+  private visCache = new Map<string, unknown>();
+  /**
+   * 画面の矩形（左上 0,0 から width×height）に描かれているピースの番号（queryRenderedFeatures の結果）。
+   * 地図の位置・画面の大きさ・ピースのタイルが変わらない間は、前の結果を返す（年を動かしても変わらないので）
+   */
+  private renderedPieces(layer: string, width: number, height: number): number[] {
+    const key = `rendered|${layer}|${width}x${height}|${this.cameraKey()}`;
+    let list = this.visCache.get(key) as number[] | undefined;
+    if (!list) {
+      const seen = new Set<number>();
+      for (const f of this.map.queryRenderedFeatures([[0, 0], [width, height]], { layers: [layer] })) seen.add(Number(f.id));
+      list = [...seen];
+      if (this.visCache.size > 40) this.visCache.clear();
+      this.visCache.set(key, list);
+    }
+    return list;
   }
 
   /** ピースの外接矩形と面積（km²）。[西, 南, 東, 北, 面積]（初めて使うときに計算する） */
@@ -1394,9 +1473,9 @@ export class AtlasMap {
     let secular = false;
     let visible: Iterable<number> | null = null;
     if (onScreen && this.loaded) {
-      const seen = new Set<number>();
-      for (const f of this.map.queryRenderedFeatures({ layers: ["rel-fill"] })) seen.add(Number(f.id));
-      if (seen.size) visible = seen;
+      const { width, height } = this.viewSize();
+      const seen = this.renderedPieces("rel-fill", width, height + this.bottomInset);
+      if (seen.length) visible = seen;
     }
     const all = visible ?? this.geoms.keys();
     for (const i of all) {
@@ -1563,18 +1642,27 @@ export class AtlasMap {
   }
 
   /**
-   * 歴史データのあるピースだけの GeometryCollection。年ごとの境界線（mesh）はこれだけで計算して軽くする。
+   * 歴史データのあるピースだけの mesh（pend が true のピースを除く。src/mesh.ts）。年ごとの境界線はこれで計算して軽くする。
    * データのないピースとの境は、この中では1つのピースだけが使う弧（a === b）になるので、境界として描かれる
    */
-  private dataObjCache = new Map<boolean[], GeometryCollection>();
-  private dataObj(pend: boolean[]): never {
-    let o = this.dataObjCache.get(pend);
+  private fastMeshCache = new Map<boolean[], FastMesh>();
+  /** すべてのピース（現代の国境など、ピース全体の mesh に使う） */
+  private get allPieces(): boolean[] {
+    return (this.allPiecesCache ??= new Array(this.geoms.length).fill(false));
+  }
+  private allPiecesCache: boolean[] | null = null;
+  private fastMesh(pend: boolean[]): FastMesh {
+    let o = this.fastMeshCache.get(pend);
     if (!o) {
       const gs = (this.topo.objects.pieces as GeometryCollection).geometries;
-      o = { type: "GeometryCollection", geometries: gs.filter((_, i) => !pend[i]) };
-      this.dataObjCache.set(pend, o);
+      const ids: number[] = [];
+      gs.forEach((_, i) => {
+        if (!pend[i]) ids.push(i);
+      });
+      o = new FastMesh(this.topo, ids.map((i) => gs[i]) as never, ids);
+      this.fastMeshCache.set(pend, o);
     }
-    return o as never;
+    return o;
   }
 
   /** 歴史データのないピースの海岸線（とデータのある地域との境）。年によって変わらないので一度だけ作る */
@@ -1582,25 +1670,65 @@ export class AtlasMap {
   private pendingCoast(pend: boolean[]): Feature {
     let f = this.coastCache.get(pend);
     if (!f) {
-      const gs = (this.topo.objects.pieces as GeometryCollection).geometries;
-      const obj = { type: "GeometryCollection", geometries: gs.filter((_, i) => pend[i]) };
-      f = { type: "Feature", properties: {}, geometry: dropArtificialEdges(mesh(this.topo, obj as never, (a, b) => a === b) as Geometry) };
+      f = { type: "Feature", properties: {}, geometry: dropArtificialEdges(this.fastMesh(pend.map((p) => !p)).mesh((a, b) => a === b)) };
       this.coastCache.set(pend, f);
     }
     return f;
   }
 
-  private posMapCache: Map<unknown, number> | null = null;
-  private posMap() {
-    if (!this.posMapCache) {
-      const gs = (this.topo.objects.pieces as GeometryCollection).geometries;
-      this.posMapCache = new Map(gs.map((g, i) => [g, i]));
-    }
-    return this.posMapCache;
-  }
-
+  /**
+   * ソースのデータを差し替える。前に渡したものと同じ内容なら渡さない（setData のたびに地図はタイルを作り直すので、
+   * 年を動かしても変わらない層（外枠・副ラベルなど）を作り直さないようにする）
+   */
   private setData(source: string, data: FeatureCollection) {
+    const sig = this.dataSig(data);
+    if (this.sentSig.get(source) === sig) return;
+    this.sentSig.set(source, sig);
     (this.map.getSource(source) as GeoJSONSource | undefined)?.setData(data);
+  }
+  private sentSig = new Map<string, string>();
+  /**
+   * 重ならない地物の集まりを、キーごとの増減だけ地図に送る（GeoJSONSource.updateData）。
+   * 地物の順番は変わることがあるので、重なりのない（描く順番で見た目の変わらない）ソースにだけ使う
+   */
+  private setDataKeyed(source: string, items: [string, Feature][]) {
+    let st = this.keyed.get(source);
+    if (!st) this.keyed.set(source, (st = { ids: new Map(), sent: new Map() }));
+    const add: Feature[] = [];
+    const seen = new Set<number>();
+    for (const [k, f] of items) {
+      let id = st.ids.get(k);
+      if (id === undefined) st.ids.set(k, (id = st.ids.size + 1));
+      seen.add(id);
+      const sig = this.dataSig({ type: "FeatureCollection", features: [f] });
+      if (st.sent.get(id) === sig) continue;
+      st.sent.set(id, sig);
+      add.push({ ...f, id });
+    }
+    const remove: number[] = [];
+    for (const id of st.sent.keys()) if (!seen.has(id)) remove.push(id);
+    for (const id of remove) st.sent.delete(id);
+    if (add.length || remove.length) (this.map.getSource(source) as GeoJSONSource | undefined)?.updateData({ add, remove });
+  }
+  private keyed = new Map<string, { ids: Map<string, number>; sent: Map<number, string> }>();
+  private geoIds = new WeakMap<object, number>();
+  private geoSeq = 0;
+  /** データの中身を表す文字列：点は座標、それ以外の形はオブジェクトの同一性（キャッシュした結合結果などは同じオブジェクト）と、属性 */
+  private dataSig(fc: FeatureCollection): string {
+    let s = "";
+    for (const f of fc.features) {
+      const g = f.geometry;
+      let gid: string;
+      if (!g) gid = "-";
+      else if (g.type === "Point") gid = g.coordinates.join(",");
+      else {
+        let n = this.geoIds.get(g);
+        if (n === undefined) this.geoIds.set(g, (n = ++this.geoSeq));
+        gid = "#" + n;
+      }
+      s += gid + JSON.stringify(f.properties) + ";";
+    }
+    return s;
   }
 
   /** ピースの集まりを結合した結果。同じ集まりはキャッシュから返す */
@@ -1662,7 +1790,7 @@ export class AtlasMap {
         adj.get(a)!.add(b);
       }
     });
-    // 現代の国の色は、最後の年（ふつうは 2025 年）の地図でその国の大部分を持つ政体の色にそろえる。
+    // 現代の国の色は、最後の年（data/meta.yaml の range の終わり。今は 2026 年）の地図でその国の大部分を持つ政体の色にそろえる。
     // 歴史の地図と切り替えても色が変わらないように。データのない国だけ、隣と重ならない色を割り当てる。
     const year = this.idx.atlas.range[1];
     const polities = this.idx.atlas.polities;
@@ -1694,9 +1822,8 @@ export class AtlasMap {
   }
 
   private modernBorders(): FeatureCollection {
-    const pos = this.posMap();
-    const iso = (g: unknown) => this.geoms[pos.get(g)!].properties!.iso;
-    const geom = mesh(this.topo, this.topo.objects.pieces as never, (a, b) => a === b || iso(a) !== iso(b));
+    const iso = (i: number) => this.geoms[i].properties!.iso;
+    const geom = this.fastMesh(this.allPieces).mesh((a, b) => a === b || iso(a) !== iso(b));
     return { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: dropArtificialEdges(geom as Geometry) }] };
   }
 
@@ -1717,14 +1844,9 @@ export class AtlasMap {
 
   /** 歴史データのない地域の、現代の国どうしの境界（データのある地域との境と海岸線は、ふつうの国境線で描く） */
   private pendingBorders(): FeatureCollection {
-    const pos = this.posMap();
     const pend = this.pending;
     const iso = (i: number) => this.geoms[i].properties!.iso;
-    const geom = mesh(this.topo, this.topo.objects.pieces as never, (a, b) => {
-      const i = pos.get(a)!;
-      const j = pos.get(b)!;
-      return a !== b && pend[i] && pend[j] && iso(i) !== iso(j);
-    });
+    const geom = this.fastMesh(this.allPieces).mesh((i, j) => i !== j && pend[i] && pend[j] && iso(i) !== iso(j));
     return { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: geom as Geometry }] };
   }
 
@@ -1756,8 +1878,14 @@ export class AtlasMap {
     this.applyModern();
   }
 
+  private modernFilled = false;
   private applyModern() {
     const on = this.modernOn;
+    if (on && !this.modernFilled) {
+      this.modernFilled = true;
+      this.setData("modern-borders", this.modernBorders());
+      this.setData("modern-labels", this.modernLabels());
+    }
     const lb = this.labelsOn;
     const rel = isDist(this.layer);
     const set = (layers: string[], v: boolean) => {
@@ -2017,8 +2145,7 @@ export class AtlasMap {
     const r = { indirect: false, unowned: false, nodata: false, pending: false };
     if (!this.loaded || isDist(this.layer) || this.modernOn) return r;
     const { width, height } = this.viewSize();
-    for (const f of this.map.queryRenderedFeatures([[0, 0], [width, height]], { layers: ["fill"] })) {
-      const i = Number(f.id);
+    for (const i of this.renderedPieces("fill", width, height)) {
       const o = this.ownerOf[i];
       if (this.pending[i]) r.pending = true;
       else if (o === -1) r.unowned = true;
@@ -2105,9 +2232,14 @@ export class AtlasMap {
 
   /** 地図の表示部分の大きさ（ピクセル） */
   viewSize(): { width: number; height: number } {
-    const c = this.map.getContainer();
-    return { width: c.clientWidth, height: c.clientHeight - this.bottomInset };
+    // 大きさは地図が大きさを測り直したとき（resize）だけ読み直す（パネルを書き換えた直後に読むと、強制的なレイアウト計算で重くなるため）
+    if (!this.containerSize) {
+      const c = this.map.getContainer();
+      this.containerSize = { width: c.clientWidth, height: c.clientHeight };
+    }
+    return { width: this.containerSize.width, height: this.containerSize.height - this.bottomInset };
   }
+  private containerSize: { width: number; height: number } | null = null;
 
   /**
    * 見かけの半径が r_app ピクセルになる地球儀の半径 R（ピクセル）。MapLibre のカメラは中心の地表から
@@ -2273,8 +2405,10 @@ export class AtlasMap {
     const [rivers, lakes] = await Promise.all([get("rivers.json"), get("lakes.json")]);
     if (lakes) this.setData("lakes", lakes);
     if (rivers) {
+      this.canalYears = [...new Set(rivers.features.map((f) => f.properties?.from).filter((y): y is number => typeof y === "number"))];
       this.setData("rivers", rivers);
       this.setData("rivers-lbl", rivers);
+      this.setRiverFilters(this.year);
     }
   }
 

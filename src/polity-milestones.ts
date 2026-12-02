@@ -87,20 +87,42 @@ export class PolityMilestones {
     private range: [number, number],
   ) {}
 
-  /** ピースごとの面積（km²）。最初に使うときに一度だけ計算する */
+  /** ピースごとの面積（km²）。最初に使うときに一度だけ計算する（prepareAreas で、手の空いたときに少しずつ計算しておける） */
   pieceAreas(): Float64Array {
     if (this.areas) return this.areas;
-    const fc = feature(this.topo, this.topo.objects.pieces as GeometryCollection) as unknown as GeoJSON.FeatureCollection;
-    const out = new Float64Array(fc.features.length);
-    fc.features.forEach((f, i) => {
-      const g = f.geometry;
+    while (this.areaStep(Infinity));
+    return this.areas!;
+  }
+  private partial: Float64Array | null = null;
+  private areaNext = 0;
+  /** 面積を、次のピースから limit ミリ秒ぶんだけ計算する。まだ残っていれば true */
+  private areaStep(limit: number): boolean {
+    const gs = (this.topo.objects.pieces as GeometryCollection).geometries;
+    if (!this.partial) this.partial = new Float64Array(gs.length);
+    const out = this.partial;
+    const t0 = performance.now();
+    while (this.areaNext < gs.length) {
+      const i = this.areaNext++;
+      const g = (feature(this.topo, gs[i] as never) as unknown as GeoJSON.Feature).geometry;
       const polys = g?.type === "Polygon" ? [g.coordinates] : g?.type === "MultiPolygon" ? g.coordinates : [];
       let a = 0;
       for (const p of polys) a += polygonAreaKm2(p as number[][][]);
       out[i] = a;
-    });
+      if ((i & 63) === 0 && performance.now() - t0 > limit) break;
+    }
+    if (this.areaNext < gs.length) return true;
     this.areas = out;
-    return out;
+    return false;
+  }
+  /** 面積を、手の空いたときに少しずつ計算しておく（国を初めて選んだときに待たせないため） */
+  prepareAreas() {
+    const idle =
+      (window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number }).requestIdleCallback ??
+      ((cb: () => void) => window.setTimeout(cb, 50));
+    const run = () => {
+      if (!this.areas && this.areaStep(12)) idle(run, { timeout: 2000 });
+    };
+    idle(run, { timeout: 2000 });
   }
 
   /** その政体の節目（年の昇順）。stage を渡すと舞台の中のものだけ。計算結果はキャッシュする */
