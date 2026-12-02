@@ -141,13 +141,13 @@ export interface ViewProbe {
   holds(polities: string[], box?: readonly number[] | null): boolean;
 }
 
-/** 植民地の説明（カード用。地図のその年の所属から求める） */
 /** viewProbe の、画面に入っているピースごとの面積の見積もり（持ち主によらない部分） */
 interface ViewSurvey {
   items: { i: number; lon: number; lat: number; a: number }[];
   total: number;
 }
 
+/** 植民地の説明（カード用。地図のその年の所属から求める） */
 export interface ColonyInfo {
   ref: ColonyRef;
   /** その年の地図にあるか（ピースが1つ以上） */
@@ -1266,7 +1266,11 @@ export class AtlasMap {
       this.arcLines.set(source, al);
     }
     const diff = al.diff(fm, filter);
-    if (diff) (this.map.getSource(source) as GeoJSONSource | undefined)?.updateData(diff);
+    const src = this.map.getSource(source) as GeoJSONSource | undefined;
+    if (!diff || !src) return;
+    // 最初は全体を setData で（差分にすると、変わった範囲のタイルを求めるのに全部の線の範囲を調べて重い）
+    if (diff.initial) src.setData({ type: "FeatureCollection", features: diff.add });
+    else src.updateData({ add: diff.add, remove: diff.remove });
   }
 
   /** 地図の主題（政治／宗教／言語）を切り替える */

@@ -256,6 +256,8 @@ export class FastMesh {
 export class ArcLines {
   private on: Uint8Array;
   private geo: (Geometry | null | undefined)[];
+  /** まだ1本も描いていない */
+  private empty = true;
   constructor(
     topo: Topology,
     /** 弧の線（1本の MultiLineString）を描く形に直す（日付変更線の見かけの線を除くなど）。何も残らなければ null */
@@ -264,8 +266,12 @@ export class ArcLines {
     this.on = new Uint8Array(topo.arcs.length);
     this.geo = new Array(topo.arcs.length);
   }
-  /** filter に合う弧を描くようにするための差分（前に描いていた弧との違い） */
-  diff(fm: FastMesh, filter: (a: number, b: number) => boolean): { add: Feature[]; remove: number[] } | null {
+  /**
+   * filter に合う弧を描くようにするための差分（前に描いていた弧との違い）。前に何も描いていなければ initial = true
+   * （そのときは差分でなく、add をソースのデータ全体として渡すほうが軽い）
+   */
+  diff(fm: FastMesh, filter: (a: number, b: number) => boolean): { add: Feature[]; remove: number[]; initial: boolean } | null {
+    const initial = this.empty;
     const { ids, first, last } = fm.arcList;
     const next = new Uint8Array(this.on.length);
     for (let k = 0; k < ids.length; k++) if (filter(first[k], last[k])) next[ids[k]] = 1;
@@ -281,6 +287,7 @@ export class ArcLines {
       }
     }
     this.on = next;
-    return add.length || remove.length ? { add, remove } : null;
+    this.empty = initial && !add.length;
+    return add.length || remove.length ? { add, remove, initial } : null;
   }
 }

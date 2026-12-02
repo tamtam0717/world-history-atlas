@@ -1052,6 +1052,7 @@ async function main() {
     updateUi();
   }
   panel.arrangeByView(false); // 地図の準備ができたので、映っている地域の出来事を先にする
+  renderLegend(); // 凡例（所属なし・間接統治など）も、地図が描けてから数え直す
   // 国の情報の「上位の政体」「間接統治」は地図の所属から求めるので、最初の描画が終わってから出し直す
   if (state.polity && !state.colony && !isDist(state.layer)) panel.renderPolity(state.polity, state.year, map.overlordOf(state.polity), map.indirectOf(state.polity));
   // URL で国を指定して開いたときも、その国へ寄る（カードに隠れない位置に）
