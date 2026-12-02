@@ -2735,9 +2735,9 @@
     pieces: ["CZE-Cheb"]
   timeline:
     - {from: 1000, owner: "bavaria", overlord: "hre", note: "バイエルンのノルトガウの一部"}
-    - {from: 1149, owner: "other_hre", overlord: "hre", label: "エーガー（シュタウフェン家・帝国直轄領）", cause: "フリードリヒ1世（バルバロッサ）がフォーブルク家のアデーラとの結婚でエーガー地方を得る（のち帝国直轄領）", source: "https://en.wikipedia.org/wiki/Egerland"}
+    - {from: 1146, owner: "imperial_domain", overlord: "hre", label: "エーガーラント（帝国領）", cause: "国王コンラート3世がエーガーラント（エーガー・ノルトガウの北部）を帝国領とする（1149年ごろフリードリヒ1世〈バルバロッサ〉がアデーラとの結婚で受け継ぎ、シュタウフェン家の帝国領の中心となる）", source: "https://en.wikipedia.org/wiki/Egerland"}
     - {from: 1266, owner: "bohemia", overlord: "hre", cause: "オタカル2世がエーガーを占める"}
-    - {from: 1276, owner: "other_hre", overlord: "hre", label: "エーガー（帝国直轄領）", cause: "ウィーン条約でオタカル2世が放棄"}
+    - {from: 1276, owner: "imperial_domain", overlord: "hre", label: "エーガーラント（帝国領）", cause: "ウィーン条約でオタカル2世が放棄"}
     - {from: 1322, owner: "bohemia", overlord: "hre", cause: "皇帝ルートヴィヒ4世がエーガーをボヘミア王ヨハンに質入れ（以後ボヘミアの一部となる）", source: "https://en.wikipedia.org/wiki/Egerland"}
 
 - id: pre1453_teschen
@@ -2749,8 +2749,9 @@
     - {from: 1000, owner: "poland", note: "シロンスク（シュレジエン）の一部"}
     - {from: 1039, owner: "bohemia", certainty: "uncertain", cause: "ボヘミア公ブジェチスラフ1世がポーランドに攻め入り、シロンスクを占める", source: "https://ja.wikipedia.org/wiki/ブジェチスラフ1世"}
     - {from: 1054, owner: "poland", cause: "クヴェードリンブルクの裁定で、貢納と引き換えにシロンスクがポーランドに戻る", source: "https://en.wikipedia.org/wiki/Bretislaus_I,_Duke_of_Bohemia"}
+    - {from: 1138, owner: "silesia", overlord: "poland", cause: "ボレスワフ3世の遺言で、シロンスクが長子ヴワディスワフ2世の公領となる（シロンスク・ピャスト家）", source: "https://ja.wikipedia.org/wiki/ボレスワフ3世の遺言"}
     - {from: 1327, owner: "bohemia", overlord: "hre", cause: "テッシェン公カジミェシュ1世（ピャスト家）がボヘミア王ヨハンに臣従。1335年のトレンチーン条約でポーランドもシロンスクのボヘミア帰属を認める", source: "https://en.wikipedia.org/wiki/Duchy_of_Teschen"}
-  note: "1290年からピャスト家のテッシェン公領。1138年からのポーランドの分裂期は、シロンスクの諸公の領地（地図ではポーランドの色）"
+  note: "1290年からピャスト家のテッシェン公領。1138年からのポーランドの分裂期は、シロンスクの諸公の領地（ポーランド王国の外枠の中のシロンスク公。北東担当の m_teschen と同じ）"
 
 - id: pre1453_jesenik
   name: ナイセ（ニサ）侯領の南部（イェセニーク）
@@ -2761,6 +2762,7 @@
     - {from: 1000, owner: "poland", note: "シロンスクの一部（のちブレスラウ司教領）"}
     - {from: 1039, owner: "bohemia", certainty: "uncertain", cause: "ボヘミア公ブジェチスラフ1世がシロンスクを占める", source: "https://ja.wikipedia.org/wiki/ブジェチスラフ1世"}
     - {from: 1054, owner: "poland", cause: "クヴェードリンブルクの裁定でシロンスクがポーランドに戻る"}
+    - {from: 1138, owner: "silesia", overlord: "poland", cause: "ボレスワフ3世の遺言で、シロンスクがシロンスク・ピャスト家の公領となる", source: "https://ja.wikipedia.org/wiki/ボレスワフ3世の遺言"}
     - {from: 1342, owner: "bohemia", overlord: "hre", cause: "ブレスラウ司教がボヘミア王ヨハンに臣従し、ナイセ侯領がボヘミア王冠の封土に", source: "https://en.wikipedia.org/wiki/Duchy_of_Nysa"}
 
 - id: pre1030_west_slovakia
@@ -2980,8 +2982,10 @@
   select:
     pieces: ["HRV-Op_ina_Ston", "HRV-Op_ina_Janjina", "HRV-Op_ina_Orebi", "HRV-Op_ina_Trpanj"]
   timeline:
-    - {from: 1000, owner: "serbia_despotate", note: "フム（ザフムリェ）の一部"}
-    - {from: 1190, owner: "serbia_despotate", cause: "フムがネマニッチ家のセルビアの支配下に入る"}
+    - {from: 1000, owner: "zeta", certainty: "uncertain", note: "フム（ザフムリェ）の一部"}
+    - {from: 1019, owner: "byzantine", certainty: "uncertain"}
+    - {from: 1042, owner: "zeta", cause: "ドゥクリャのステファン・ヴォイスラヴがフムを従える", source: "https://en.wikipedia.org/wiki/Zachlumia"}
+    - {from: 1186, owner: "medieval_serbia", cause: "ステファン・ネマニャの弟ミロスラヴがフムを治める（フムがネマニッチ家のセルビアの支配下に入る）", source: "https://en.wikipedia.org/wiki/Zachlumia"}
   note: "1333年にラグーザがセルビア王ステファン・ドゥシャンとボスニアのバンから買い取った"
 
 - id: pre1345_mljet
@@ -2990,8 +2994,10 @@
   select:
     pieces: ["HRV-Op_ina_Mljet"]
   timeline:
-    - {from: 1000, owner: "serbia_despotate", note: "フム（ザフムリェ）の一部"}
-    - {from: 1190, owner: "serbia_despotate", cause: "フムがネマニッチ家のセルビアの支配下に入る"}
+    - {from: 1000, owner: "zeta", certainty: "uncertain", note: "フム（ザフムリェ）の一部"}
+    - {from: 1019, owner: "byzantine", certainty: "uncertain"}
+    - {from: 1042, owner: "zeta", cause: "ドゥクリャのステファン・ヴォイスラヴがフムを従える", source: "https://en.wikipedia.org/wiki/Zachlumia"}
+    - {from: 1186, owner: "medieval_serbia", cause: "ステファン・ネマニャの弟ミロスラヴがフムを治める（フムがネマニッチ家のセルビアの支配下に入る）", source: "https://en.wikipedia.org/wiki/Zachlumia"}
   note: "1345年にラグーザ領となった"
 
 - id: pre1252_lastovo
@@ -3010,9 +3016,12 @@
   select:
     pieces: ["HRV-Op_ina_Dubrova_ko_primorje"]
   timeline:
-    - {from: 1000, owner: "serbia_despotate", note: "フム（ザフムリェ）の一部"}
-    - {from: 1190, owner: "serbia_despotate", cause: "フムがネマニッチ家のセルビアの支配下に入る"}
-    - {from: 1326, owner: "bosnia_kingdom", cause: "ボスニアのバン、スチェパン2世コトロマニッチがフムを得る", source: "https://en.wikipedia.org/wiki/Stephen_II,_Ban_of_Bosnia"}
+    - {from: 1000, owner: "zeta", certainty: "uncertain", note: "フム（ザフムリェ）の一部"}
+    - {from: 1019, owner: "byzantine", certainty: "uncertain"}
+    - {from: 1042, owner: "zeta", cause: "ドゥクリャのステファン・ヴォイスラヴがフムを従える", source: "https://en.wikipedia.org/wiki/Zachlumia"}
+    - {from: 1186, owner: "medieval_serbia", cause: "ステファン・ネマニャの弟ミロスラヴがフムを治める（フムがネマニッチ家のセルビアの支配下に入る）", source: "https://en.wikipedia.org/wiki/Zachlumia"}
+    - {from: 1326, owner: "bosnia_kingdom", overlord: "hungary", cause: "ボスニアのバン、スチェパン2世コトロマニッチがフムを得る", source: "https://en.wikipedia.org/wiki/Stephen_II,_Ban_of_Bosnia"}
+    - {from: 1377, owner: "bosnia_kingdom", cause: "トヴルトコ1世が王として戴冠", source: "https://ja.wikipedia.org/wiki/トヴルトコ1世"}
   note: "1399年にラグーザがボスニア王から買い取った"
 
 - id: pre1419_konavle
@@ -3021,8 +3030,10 @@
   select:
     pieces: ["HRV-Op_ina_Konavle"]
   timeline:
-    - {from: 1000, owner: "serbia_despotate", note: "トラヴニアの一部"}
-    - {from: 1373, owner: "bosnia_kingdom", cause: "ボスニアのバン、トヴルトコ1世がセルビアの諸侯アルトマノヴィチを破ってトラヴニアを得る", source: "https://en.wikipedia.org/wiki/Tvrtko_I_of_Bosnia"}
+    - {from: 1000, owner: "zeta", note: "トラヴニアの一部"}
+    - {from: 1186, owner: "medieval_serbia", cause: "ステファン・ネマニャがトラヴニアを含むドゥクリャを従える", source: "https://en.wikipedia.org/wiki/Travunia"}
+    - {from: 1373, owner: "bosnia_kingdom", overlord: "hungary", cause: "ボスニアのバン、トヴルトコ1世がセルビアの諸侯アルトマノヴィチを破ってトラヴニアを得る", source: "https://en.wikipedia.org/wiki/Tvrtko_I_of_Bosnia"}
+    - {from: 1377, owner: "bosnia_kingdom", cause: "トヴルトコ1世が王として戴冠", source: "https://ja.wikipedia.org/wiki/トヴルトコ1世"}
   note: "1419年（西半分、サンダリ・フラニッチから）と1427年（東半分、パヴロヴィチ家から）にラグーザが買い取った。ピースが1つなので1419年で切り替える"
 
 - id: pre1453_istria_west_coast
