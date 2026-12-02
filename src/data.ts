@@ -45,6 +45,11 @@ export interface Polity extends Sourced {
   short?: string;
   color?: string;
   kind?: string;
+  /**
+   * 帝国・王国の外枠として描く（overlord に使われたとき、帯ではなく外枠）。true なら常に、
+   * { from, to } ならその年の間だけ（例：france は 1452 年まで。docs/data-format.md）
+   */
+  frame?: boolean | { from?: number; to?: number };
   rulers?: Ruler[];
   periods?: Period[];
   note?: string;

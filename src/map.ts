@@ -9,7 +9,7 @@ import polylabel from "polylabel";
 import { feature, merge, mesh, neighbors } from "topojson-client";
 import type { GeometryCollection, MultiPolygon, Polygon, Topology } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry, MultiPolygon as GeoMultiPolygon } from "geojson";
-import { AtlasIndex, cityCapitalOf, cityName, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type ReligionEntry, type TimelineEntry } from "./data";
+import { AtlasIndex, cityCapitalOf, cityName, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type Polity, type ReligionEntry, type TimelineEntry } from "./data";
 import { assignColors, MODERN_NAMES, modernName } from "./modern";
 import { Colonies, labelName, type ColonyRef } from "./colonies";
 
@@ -83,8 +83,16 @@ const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
 const FONT = ["Noto Sans Medium"];
 const FONT_REGULAR = ["Noto Sans Regular"];
 const LOCAL_FONT = '"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", "Meiryo", sans-serif';
-/** 帝国の枠として描く上位政体（それ以外の overlord は宗主権として、宗主国の色の帯で描く） */
-const EMPIRE_FRAMES = new Set(["hre", "rhine_confederation", "german_confederation", "north_german_confederation", "hungary_crown"]);
+/**
+ * 帝国・王国の枠として描く上位政体か（データの polities の frame。それ以外の overlord は宗主権として、宗主国の色の帯で描く）。
+ * frame: true なら常に、{ from, to } ならその年の間だけ（例：フランス王国は 1452 年まで封建王国の外枠、その後の保護国などは帯）
+ */
+function isFrame(p: Polity, year: number): boolean {
+  const f = p.frame;
+  if (!f) return false;
+  if (f === true) return true;
+  return (f.from == null || year >= f.from) && (f.to == null || year <= f.to);
+}
 
 /** 地域へのジャンプ（W・E・NA・SA・AF・AS・OC） */
 export type MapRegion = "world" | "europe" | "na" | "sa" | "af" | "as" | "oc";
@@ -982,14 +990,19 @@ export class AtlasMap {
     this.setData("borders", bd);
 
     // 上位政体の外枠
-    const ovKey = "ov" + hashInts(this.ovOf);
+    const frameOvs = new Set(Array.from(new Set(this.ovOf)).filter((o) => o >= 0 && isFrame(polities[o], year)));
+    const ovKey = "ov" + hashInts(this.ovOf) + "|" + hashInts(this.ownerOf) + "|" + [...frameOvs].sort((a, b) => a - b).join(",");
     let ov = this.meshCache.get(ovKey);
     if (!ov) {
       const pos = this.posMap();
-      const ovs = new Set(Array.from(this.ovOf).filter((o) => o >= 0 && EMPIRE_FRAMES.has(polities[o].id)));
+      const ovs = frameOvs;
       const features: Feature[] = [];
       for (const o of ovs) {
-        const is = (g: unknown) => this.ovOf[pos.get(g)!] === o;
+        // 枠の政体の直轄地（overlord なしで owner が枠の政体。フランス王領など）も枠の中に入れる
+        const is = (g: unknown) => {
+          const i = pos.get(g)!;
+          return this.ovOf[i] === o || (this.ovOf[i] < 0 && this.ownerOf[i] === o);
+        };
         const geom = mesh(this.topo, this.dataObj(this.pending), (a, b) => (a === b ? is(a) : is(a) !== is(b)));
         features.push({
           type: "Feature",
@@ -1006,7 +1019,7 @@ export class AtlasMap {
     const suzGroups = new Map<string, { o: number; owner: number; pieces: number[] }>();
     for (let i = 0; i < this.geoms.length; i++) {
       const o = this.ovOf[i];
-      if (o < 0 || EMPIRE_FRAMES.has(polities[o].id) || this.ownerOf[i] < 0) continue;
+      if (o < 0 || frameOvs.has(o) || this.ownerOf[i] < 0) continue;
       const k = `${o}|${this.ownerOf[i]}`;
       let g = suzGroups.get(k);
       if (!g) suzGroups.set(k, (g = { o, owner: this.ownerOf[i], pieces: [] }));

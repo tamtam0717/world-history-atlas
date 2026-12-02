@@ -115,6 +115,12 @@ for (const p of polities) {
     if (x?.name != null) warn(`${p._file} の ${p.id}: periods[${i}] に name "${x.name}" があります（君主なら rulers の下へ）`);
   });
   (p.periods ?? []).forEach((x, i) => normImages(x, `${p._file} の ${p.id}: periods[${i}]`));
+  // 外枠（frame）：true か {from, to}（年。両端を含み、どちらも省略可）
+  if (p.frame != null && p.frame !== true) {
+    const f = p.frame;
+    const ok = typeof f === "object" && !Array.isArray(f) && Object.keys(f).every((k) => ["from", "to"].includes(k)) && [f.from, f.to].every((v) => v == null || typeof v === "number");
+    if (!ok) warn(`${p._file} の ${p.id}: frame は true か {from, to}（年の数値、省略可）で書いてください（${JSON.stringify(f)}）`);
+  }
   (p.rulers ?? []).forEach((x, i) => {
     if (x?.name == null) warn(`${p._file} の ${p.id}: rulers[${i}]（${x?.from ?? "?"}–）に name がありません（情勢なら periods の下へ）`);
   });
