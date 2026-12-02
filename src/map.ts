@@ -263,6 +263,19 @@ export class AtlasMap {
     });
     this.map.touchZoomRotate.disableRotation();
     this.map.keyboard.disable(); // キー操作は shortcuts.ts で扱う
+    // 地球全体が見えるくらいの縮尺では、画面の端でピンチしても地球が回らないよう、画面の中央を中心に拡大・縮小する。
+    // 大きく拡大しているときは、指の位置を中心にする（見たい場所へ寄れるように）
+    const syncPinchAround = () => {
+      const around = this.map.getZoom() < 4 ? "center" : undefined;
+      if (around === pinchAround) return;
+      pinchAround = around;
+      this.map.touchZoomRotate.disable();
+      this.map.touchZoomRotate.enable(around ? { around } : undefined);
+      this.map.touchZoomRotate.disableRotation();
+    };
+    let pinchAround: "center" | undefined = undefined;
+    syncPinchAround();
+    this.map.on("zoomend", syncPinchAround);
 
     this.ready = new Promise((resolve) => {
       this.map.on("load", () => {
