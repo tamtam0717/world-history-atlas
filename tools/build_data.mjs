@@ -115,6 +115,12 @@ for (const p of polities) {
     if (x?.name != null) warn(`${p._file} の ${p.id}: periods[${i}] に name "${x.name}" があります（君主なら rulers の下へ）`);
   });
   (p.periods ?? []).forEach((x, i) => normImages(x, `${p._file} の ${p.id}: periods[${i}]`));
+  // 外枠（frame）：true か {from, to}（年。両端を含み、どちらも省略可）
+  if (p.frame != null && p.frame !== true) {
+    const f = p.frame;
+    const ok = typeof f === "object" && !Array.isArray(f) && Object.keys(f).every((k) => ["from", "to"].includes(k)) && [f.from, f.to].every((v) => v == null || typeof v === "number");
+    if (!ok) warn(`${p._file} の ${p.id}: frame は true か {from, to}（年の数値、省略可）で書いてください（${JSON.stringify(f)}）`);
+  }
   (p.rulers ?? []).forEach((x, i) => {
     if (x?.name == null) warn(`${p._file} の ${p.id}: rulers[${i}]（${x?.from ?? "?"}–）に name がありません（情勢なら periods の下へ）`);
   });
@@ -714,6 +720,20 @@ const cities = readYaml("cities.yaml");
     if (typeof c.lon !== "number" || typeof c.lat !== "number") warn(`cities.yaml: ${c.id} の座標がありません`);
     for (const k of c.capital ?? []) checkPolity(k.polity, `cities.yaml の ${c.id}`);
     normImages(c, `cities.yaml の ${c.id}`);
+  }
+  // 建設年（founded）がなく、1453 年より前の人口推計もない都市は、1453 年より前の地図では
+  // 「最初の推計年の 150 年前」（首都になった年がそれより前ならその年）から描く。1453 年以降の表示は変えない。
+  // （後世の都市や、後世の大きな人口が中世の地図に出ないようにするため。docs/data-format.md の「都市」）
+  const UNKNOWN_SPAN = 150;
+  const OLD_DATA_START = 1453;
+  for (const c of cities) {
+    if (c.founded != null) continue;
+    const ys = Object.keys(c.pop ?? {}).map(Number);
+    const first = ys.length ? Math.min(...ys) : Infinity;
+    if (first < OLD_DATA_START) continue;
+    const capFrom = Math.min(...(c.capital ?? []).map((k) => k.from ?? -Infinity), Infinity);
+    const from = Math.min(first - UNKNOWN_SPAN, OLD_DATA_START, capFrom);
+    if (Number.isFinite(from) && from > meta.range[0]) c.founded = from;
   }
 }
 const modernCitiesFile = path.join(DATA, "generated", "cities_modern.json");

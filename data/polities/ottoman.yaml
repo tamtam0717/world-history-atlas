@@ -3,10 +3,20 @@
 # ---------------------------------------------------------------- オスマン帝国
 - id: ottoman
   name: オスマン帝国
+  names:
+    - {to: 1361, name: "オスマン侯国", kind: "侯国（ベイリク）"}
   short: オスマン帝国
   color: "#a9cf98"
   kind: 帝国
   rulers:
+    - {name: "オスマン1世", title: "ベイ", from: 1299, to: 1324, note: "即位年は伝承（1299年ごろ）。", source: "https://ja.wikipedia.org/wiki/オスマン1世"}
+    - {name: "オルハン", title: "ベイ", from: 1324, to: 1362, note: "ブルサを都とし、ガリポリからバルカンに渡った。", source: "https://ja.wikipedia.org/wiki/オルハン"}
+    - {name: "ムラト1世", title: "スルタン", from: 1362, to: 1389, note: "エディルネを取り、イェニチェリを置いたとされる。コソヴォの戦いで暗殺された。", source: "https://ja.wikipedia.org/wiki/ムラト1世"}
+    - {name: "バヤズィト1世", title: "スルタン", from: 1389, to: 1402, note: "「稲妻」。ニコポリスの戦いで十字軍を破ったが、アンカラの戦いでティムールに捕らえられた。", source: "https://ja.wikipedia.org/wiki/バヤズィト1世"}
+    - {name: "スレイマン・チェレビ", title: "ルメリの君主（空位時代）", from: 1402, to: 1411, source: "https://en.wikipedia.org/wiki/Süleyman_Çelebi"}
+    - {name: "ムーサー・チェレビ", title: "ルメリの君主（空位時代）", from: 1411, to: 1413, source: "https://en.wikipedia.org/wiki/Musa_Çelebi"}
+    - {name: "メフメト1世", title: "スルタン", from: 1413, to: 1421, note: "兄弟の争い（空位時代）を終わらせた。", source: "https://ja.wikipedia.org/wiki/メフメト1世"}
+    - {name: "ムラト2世", title: "スルタン", from: 1421, to: 1451, note: "ヴァルナの戦い（1444）・第二次コソヴォの戦い（1448）で十字軍を破った。1444–46年は子メフメト2世に位を譲っていた。", source: "https://ja.wikipedia.org/wiki/ムラト2世"}
     - {name: "メフメト2世", title: "スルタン", from: 1451, to: 1481, note: "コンスタンティノープルを征服（1453）し、イスタンブルを都とした。「征服王（ファーティフ）」", source: "https://ja.wikipedia.org/wiki/メフメト2世"}
     - {name: "バヤズィト2世", title: "スルタン", from: 1481, to: 1512, source: "https://ja.wikipedia.org/wiki/バヤズィト2世"}
     - {name: "セリム1世", title: "スルタン", from: 1512, to: 1520, note: "チャルディラーンの戦い（1514）でサファヴィー朝を破り、マムルーク朝を滅ぼした（1517）。", source: "https://ja.wikipedia.org/wiki/セリム1世"}
@@ -54,6 +64,10 @@
       note: 最後のスルタン。1922年11月1日にアンカラの大国民議会がスルタン制を廃止し、イギリスの軍艦で亡命した。いとこのアブデュルメジト2世がカリフ（宗教上の位）だけを1924年3月まで継いだ。
       source: "https://ja.wikipedia.org/wiki/メフメト6世"
   periods:
+    - {from: 1299, to: 1361, text: "ビザンツ帝国との境のビテュニアに興ったトルコ人の小侯国。オルハンがブルサ・ニカイアを取り、ガリポリ（1354）からバルカンに進んだ。", source: "https://ja.wikipedia.org/wiki/オスマン帝国"}
+    - {from: 1362, to: 1402, text: "ムラト1世・バヤズィト1世がバルカンとアナトリアの侯国を次々に従え、マリツァ・コソヴォ・ニコポリスの戦いに勝った。", source: "https://ja.wikipedia.org/wiki/オスマン帝国"}
+    - {from: 1402, to: 1413, text: "アンカラの戦いでバヤズィト1世がティムールに敗れ、息子たちが争う空位時代となった。アナトリアの侯国が復活した。", source: "https://ja.wikipedia.org/wiki/オスマン帝国の空位時代"}
+    - {from: 1413, to: 1452, text: "メフメト1世・ムラト2世が国を立て直し、アナトリアの侯国を再び併合した。ヴァルナの戦い（1444）で十字軍を破った。", source: "https://ja.wikipedia.org/wiki/オスマン帝国"}
     - from: 1453
       to: 1481
       text: メフメト2世がコンスタンティノープルを征服して都とし、セルビア・モレア・ボスニア・トレビゾンド・カラマンを次々に併合した。黒海はほぼ「オスマンの湖」となった。
@@ -107,11 +121,23 @@
 # ---------------------------------------------------------------- ドナウ二公国
 - id: wallachia
   name: ワラキア公国
+  names:
+    - {to: 1329, name: "ワラキア（ヴォイヴォダ領）", kind: "ヴォイヴォダ領（ハンガリー王の宗主権下）"}
   short: ワラキア
   color: "#c9b6e3"
   kind: 公国（オスマン帝国の付庸国）
   note: 1716年からはオスマン帝国がイスタンブルのギリシア系（ファナリオティス）から公を任命した（ファナリオティス時代、1716–1821）。在位年は記憶による部分が多い（要確認）。
   rulers:
+    - {name: "バサラブ1世", title: "ワラキア公", from: 1310, to: 1352, note: "ポサダの戦い（1330）でハンガリー王を破った。", source: "https://ja.wikipedia.org/wiki/バサラブ1世"}
+    - {name: "ニコラエ・アレクサンドル", title: "ワラキア公", from: 1352, to: 1364, source: "https://en.wikipedia.org/wiki/Nicholas_Alexander_of_Wallachia"}
+    - {name: "ヴラディスラフ1世", title: "ワラキア公", from: 1364, to: 1377, source: "https://en.wikipedia.org/wiki/Vladislav_I_of_Wallachia"}
+    - {name: "ラドゥ1世", title: "ワラキア公", from: 1377, to: 1383, source: "https://en.wikipedia.org/wiki/Radu_I_of_Wallachia"}
+    - {name: "ダン1世", title: "ワラキア公", from: 1383, to: 1386, source: "https://en.wikipedia.org/wiki/Dan_I_of_Wallachia"}
+    - {name: "ミルチャ1世（老公）", title: "ワラキア公", from: 1386, to: 1418, note: "ロヴィネの戦い（1395）でオスマン軍と戦った。", source: "https://ja.wikipedia.org/wiki/ミルチャ1世"}
+    - {name: "ミハイル1世", title: "ワラキア公", from: 1418, to: 1420, source: "https://en.wikipedia.org/wiki/Mihail_I_of_Wallachia"}
+    - {name: "ダン2世", title: "ワラキア公", from: 1420, to: 1431, note: "ラドゥ2世と交互に在位。", source: "https://en.wikipedia.org/wiki/Dan_II_of_Wallachia"}
+    - {name: "アレクサンドル1世アルデア", title: "ワラキア公", from: 1431, to: 1436, source: "https://en.wikipedia.org/wiki/Alexander_I_Aldea"}
+    - {name: "ヴラド2世ドラクル", title: "ワラキア公", from: 1436, to: 1447, note: "1442–43年に一時追われた。", source: "https://en.wikipedia.org/wiki/Vlad_II_Dracul"}
     - {name: "ヴラディスラフ2世", title: "ワラキア公", from: 1447, to: 1456, source: "https://en.wikipedia.org/wiki/Vladislav_II_of_Wallachia"}
     - {name: "ヴラド3世（串刺し公）", title: "ワラキア公", from: 1456, to: 1462, note: "1448年にも短く在位。オスマン帝国に貢納を拒み、1462年にメフメト2世に追われた。ドラキュラ伝説のモデル。", source: "https://ja.wikipedia.org/wiki/ヴラド3世"}
     - {name: "ラドゥ美男公", title: "ワラキア公", from: 1462, to: 1475, note: "1473–1475年はバサラブ・ライオタと交互に在位。", source: "https://en.wikipedia.org/wiki/Radu_cel_Frumos"}
@@ -210,6 +236,7 @@
     - {name: バルブ・シュティルベイ, title: ワラキア公, from: 1849, to: 1856, note: 1853–1854年はクリミア戦争でロシア軍が占領し、一時退去。, source: "https://en.wikipedia.org/wiki/Barbu_Dimitrie_Știrbei"}
     - {name: アレクサンドル2世ギカ（代理）, title: カイマカム（公の代理）, from: 1856, to: 1858, source: "https://en.wikipedia.org/wiki/Alexandru_II_Ghica"}
   periods:
+    - {from: 1310, to: 1452, text: "カルパティア山脈の南にバサラブ1世がまとめたルーマニア人の公国。ハンガリーから自立し（1330）、ミルチャ1世の時代からオスマン帝国に貢納した。", source: "https://ja.wikipedia.org/wiki/ワラキア公国"}
     - from: 1453
       to: 1593
       text: オスマン帝国に貢納する公国。ヴラド3世（1456–62）は貢納を拒んで抵抗したが、公はしだいにオスマン帝国の承認で選ばれるようになり、ブライラ（1540）・ジュルジュなどドナウ川沿いの要塞はオスマン帝国の直轄地とされた。
@@ -238,8 +265,18 @@
   short: モルダヴィア
   color: "#9fcad6"
   kind: 公国（オスマン帝国の付庸国）
-  note: 公の交代がきわめて頻繁で、在位年は記憶による部分が多い（要確認）。
+  note: "公の交代がきわめて頻繁で、在位年は記憶による部分が多い（要確認）。1359–1452年の在位年も記憶による部分が多い（要確認）。"
   rulers:
+    - {name: "ボグダン1世", title: "モルダヴィア公", from: 1359, to: 1365, source: "https://ja.wikipedia.org/wiki/ボグダン1世"}
+    - {name: "ラツク", title: "モルダヴィア公", from: 1365, to: 1375, source: "https://en.wikipedia.org/wiki/Lațcu_of_Moldavia"}
+    - {name: "ペトル1世", title: "モルダヴィア公", from: 1375, to: 1391, note: "ポーランド王に臣従した（1387）。", source: "https://en.wikipedia.org/wiki/Petru_I_of_Moldavia"}
+    - {name: "ロマン1世", title: "モルダヴィア公", from: 1391, to: 1394, source: "https://en.wikipedia.org/wiki/Roman_I_of_Moldavia"}
+    - {name: "シュテファン1世", title: "モルダヴィア公", from: 1394, to: 1399, source: "https://en.wikipedia.org/wiki/Stephen_I_of_Moldavia"}
+    - {name: "ユガ", title: "モルダヴィア公", from: 1399, to: 1400, source: "https://en.wikipedia.org/wiki/Iuga_of_Moldavia"}
+    - {name: "アレクサンドル善良公", title: "モルダヴィア公", from: 1400, to: 1432, source: "https://en.wikipedia.org/wiki/Alexander_the_Good"}
+    - {name: "イリエ", title: "モルダヴィア公", from: 1432, to: 1442, note: "弟シュテファン2世と分け持った（1435–42）。", source: "https://en.wikipedia.org/wiki/Iliaș_of_Moldavia"}
+    - {name: "シュテファン2世", title: "モルダヴィア公", from: 1433, to: 1447, source: "https://en.wikipedia.org/wiki/Stephen_II_of_Moldavia"}
+    - {name: "ボグダン2世", title: "モルダヴィア公", from: 1449, to: 1451, note: "シュテファン大公の父。", source: "https://en.wikipedia.org/wiki/Bogdan_II_of_Moldavia"}
     - {name: "アレクサンドル2世", title: "モルダヴィア公", from: 1452, to: 1454}
     - {name: "ペトル・アロン", title: "モルダヴィア公", from: 1454, to: 1457, note: "1456年にオスマン帝国への貢納を始めた。", source: "https://en.wikipedia.org/wiki/Petru_Aron"}
     - {name: "シュテファン3世（大公）", title: "モルダヴィア公", from: 1457, to: 1504, note: "ヴァスルイの戦い（1475）でオスマン軍を破った。1484年にキリアとアッケルマンを失い、のち貢納を再開した。", source: "https://ja.wikipedia.org/wiki/シュテファン3世_(モルダヴィア公)"}
@@ -342,6 +379,7 @@
     - {name: テオドル・バルシュ, title: カイマカム（公の代理）, from: 1856, to: 1857, source: "https://en.wikipedia.org/wiki/Teodor_Balș"}
     - {name: ニコラエ・ヴォゴリデ, title: カイマカム（公の代理）, from: 1857, to: 1858, note: 合同に反対する選挙の不正で問題となった。, source: "https://en.wikipedia.org/wiki/Nicolae_Vogoride"}
   periods:
+    - {from: 1359, to: 1452, text: "ボグダン1世がハンガリーから自立して建てたルーマニア人の公国。ドニエストル川と黒海に達し、ポーランドとハンガリーの間で揺れた。", source: "https://ja.wikipedia.org/wiki/モルダヴィア公国"}
     - from: 1453
       to: 1504
       text: シュテファン大公の時代。ポーランド王に臣従しつつ、1456年からオスマン帝国に貢納した。1473年に貢納を止めて戦い、ヴァスルイで勝ったが、1484年に黒海沿岸のキリアとアッケルマンを失った。
@@ -373,6 +411,7 @@
   kind: 共和国（オスマン帝国に貢納）
   note: ドゥブロヴニク（現クロアチア）の都市共和国。地図のピースは担当 D（HRV）が描く。1808年にナポレオンにより廃止され、1815年にオーストリア領となった。
   periods:
+    - {from: 1000, to: 1452, text: "アドリア海の港町ドゥブロヴニク。ビザンツ帝国、1205 年からヴェネツィアの支配を受けたが、1358 年のザダル条約でハンガリー王の保護下の自治共和国となった。バルカン内陸の銀・塩と地中海を結ぶ交易で栄えた。", source: "https://ja.wikipedia.org/wiki/ラグーザ共和国"}
     - from: 1453
       to: 1525
       text: ハンガリー王の保護のもとで自治を保った商業共和国。1458年からオスマン帝国にも貢納した。
@@ -1500,6 +1539,9 @@
   kind: 王国（オスマン帝国の宗主権下）
   note: ジョージア西部の王国。王位をめぐる内紛が続いた。
   rulers:
+    - {name: "ダヴィト6世ナリン", title: "イメレティ王", from: 1259, to: 1293, source: "https://en.wikipedia.org/wiki/David_VI_of_Georgia"}
+    - {name: "コンスタンティネ1世", title: "イメレティ王", from: 1293, to: 1327, source: "https://en.wikipedia.org/wiki/Constantine_I_of_Imereti"}
+    - {name: "ミハイル", title: "イメレティ王", from: 1327, to: 1329, source: "https://en.wikipedia.org/wiki/Michael_of_Imereti"}
     - {name: "バグラト2世", title: "イメレティ王", from: 1463, to: 1478, note: "1465–1478年はジョージア王バグラト6世。", source: "https://en.wikipedia.org/wiki/Bagrat_VI_of_Georgia"}
     - {name: "アレクサンドレ2世", title: "イメレティ王", from: 1478, to: 1510, source: "https://en.wikipedia.org/wiki/Alexander_II_of_Imereti"}
     - {name: "バグラト3世", title: "イメレティ王", from: 1510, to: 1565, source: "https://en.wikipedia.org/wiki/Bagrat_III_of_Imereti"}
@@ -1721,6 +1763,7 @@
 - id: oman
   name: オマーン
   names:
+    - {to: 1153, name: "オマーン（イバード派のイマーム国）", short: "オマーン"}
     - {to: 1623, name: オマーン（ナブハーン朝・イバード派のイマーム）, short: オマーン}
     - {to: 1748, name: オマーン（ヤアーリバ朝）}
     - {from: 1749, to: 1969, name: オマーン（ブーサイード朝）}
@@ -1743,6 +1786,7 @@
   note: 1650年にマスカットからポルトガルを追い、インド洋西部の海上勢力となった。1749年からブーサイード朝。1784年にバローチスターンのグワーダルを得た。サイイド・サイード（1806–1856）は東アフリカのザンジバルに都を移したが、その死後ザンジバルは別の国となった（1861年）。19世紀後半にはイギリスの影響が強まった（1891年の協定）。
   source: "https://ja.wikipedia.org/wiki/オマーンの歴史"
   periods:
+    - {from: 1000, to: 1452, text: "内陸のイバード派のイマームと、沿岸の港を押さえる勢力（ブワイフ朝・セルジューク朝の総督、のちホルムズ王国）に分かれていた。12 世紀なかばからナブハーン朝が内陸を治め、沿岸のスハール・カルハートはインド洋交易で栄えた。", source: "https://ja.wikipedia.org/wiki/オマーンの歴史"}
     - from: 1453
       to: 1623
       text: 内陸はナブハーン家の王とイバード派のイマームが分け持ち、沿岸のマスカット・ソハールはホルムズ王国、1507年からポルトガルの支配下にあった。
@@ -2703,7 +2747,7 @@
   short: マハラ
   color: "#b7ccb4"
   kind: スルタン国
-  note: アラビア半島南東部のマハラ地方とソコトラ島を治めたスルタン国（アフラール家）。マハラ語・ソコトラ語（南アラビア諸語）の地。1886年にイギリスの保護下に入った（アデン保護領）。
+  note: "アラビア半島南東部のマハラ地方とソコトラ島を治めたスルタン国（アフラール家）。マハラ語・ソコトラ語（南アラビア諸語）の地。1886年にイギリスの保護下に入った（アデン保護領）。1430年以前のマハラ・ソコトラは所属なし（部族の地）として描く。成立年は要確認。"
   source: "https://en.wikipedia.org/wiki/Mahra_Sultanate"
 
 - id: yemen
@@ -2712,6 +2756,7 @@
   color: "#9fc6bf"
   kind: 共和国
   names:
+    - {to: 1452, name: "ザイド派イマーム国（サアダ）", short: "ザイド派"}
     - {to: 1871, name: イエメン（ザイド派イマーム国・カースィム朝）, short: イエメン, kind: イマーム国（ザイド派）}
     - {from: 1872, to: 1917, name: イエメン（イマーム・ヤフヤーの自治領）, short: イエメン, kind: ザイド派イマームの自治領（オスマン帝国の宗主権下）}
     - {from: 1918, to: 1961, name: イエメン王国（ムタワッキル王国）, short: イエメン, kind: 王国（ザイド派のイマーム）}
@@ -2719,6 +2764,7 @@
     - {from: 1990, name: イエメン共和国, short: イエメン, kind: 共和国}
   note: 北部の高地はシーア派の一派ザイド派のイマームの地。オスマン帝国は1849年に沿岸のティハーマ、1872年にサナアを押さえたが、イマームの抵抗が続き、1911年のダアン条約で高地の自治を認めた。1918年にオスマン軍が撤退して王国となった。1962年の革命で共和国となり、王党派（サウジアラビアが支援）と共和派（エジプトが支援）の内戦が1970年まで続いた。1990年に南イエメンと統合した。2014年からフーシ派（アンサール・アッラー）がサナアを押さえ、2015年からサウジアラビアなどが介入する内戦が続く。
   periods:
+    - {from: 1000, to: 1452, text: "北部の高地サアダを本拠とするザイド派のイマームが、南のスンナ派・イスマーイール派の王朝（スライフ朝・アイユーブ朝・ラスール朝・ターヒル朝）と争いながら続いた。", source: "https://ja.wikipedia.org/wiki/イエメンの歴史"}
     - from: 1453
       to: 1596
       text: ザイド派のイマームが北部の高地を治め、南部はターヒル朝。1517年にマムルーク朝の遠征軍がターヒル朝を倒し、1538年からオスマン帝国がアデン・ティハーマ・サナアを押さえた。
@@ -2814,13 +2860,47 @@
 # ================================================================ 1453–1647 の政体（担当E）
 - id: byzantine
   name: ビザンツ帝国
+  names:
+    - {from: 1204, to: 1260, name: "ビザンツ帝国（ニケーア・エピロスなどに分裂）"}
   short: ビザンツ帝国
   color: "#d9b8d6"
   kind: 帝国
   rulers:
+    - {name: "バシレイオス2世", title: "ビザンツ皇帝", from: 976, to: 1025, note: "「ブルガリア人殺し」。第一次ブルガリア帝国を滅ぼした（1018）。", source: "https://ja.wikipedia.org/wiki/バシレイオス2世"}
+    - {name: "コンスタンティノス8世", title: "ビザンツ皇帝", from: 1025, to: 1028, source: "https://en.wikipedia.org/wiki/Constantine_VIII"}
+    - {name: "ロマノス3世", title: "ビザンツ皇帝", from: 1028, to: 1034, source: "https://en.wikipedia.org/wiki/Romanos_III_Argyros"}
+    - {name: "ミカエル4世", title: "ビザンツ皇帝", from: 1034, to: 1041, source: "https://en.wikipedia.org/wiki/Michael_IV_the_Paphlagonian"}
+    - {name: "ミカエル5世", title: "ビザンツ皇帝", from: 1041, to: 1042, source: "https://en.wikipedia.org/wiki/Michael_V_Kalaphates"}
+    - {name: "コンスタンティノス9世", title: "ビザンツ皇帝", from: 1042, to: 1055, note: "在位中に東西教会が分裂した（1054）。ゾエ・テオドラと共同。", source: "https://en.wikipedia.org/wiki/Constantine_IX_Monomachos"}
+    - {name: "テオドラ", title: "女帝", from: 1055, to: 1056, source: "https://en.wikipedia.org/wiki/Theodora_Porphyrogenita"}
+    - {name: "ミカエル6世", title: "ビザンツ皇帝", from: 1056, to: 1057, source: "https://en.wikipedia.org/wiki/Michael_VI_Bringas"}
+    - {name: "イサキオス1世コムネノス", title: "ビザンツ皇帝", from: 1057, to: 1059, source: "https://en.wikipedia.org/wiki/Isaac_I_Komnenos"}
+    - {name: "コンスタンティノス10世ドゥーカス", title: "ビザンツ皇帝", from: 1059, to: 1067, source: "https://en.wikipedia.org/wiki/Constantine_X_Doukas"}
+    - {name: "ロマノス4世ディオゲネス", title: "ビザンツ皇帝", from: 1068, to: 1071, note: "マンジケルトの戦いでアルプ・アルスランに捕らえられた。", source: "https://en.wikipedia.org/wiki/Romanos_IV_Diogenes"}
+    - {name: "ミカエル7世ドゥーカス", title: "ビザンツ皇帝", from: 1071, to: 1078, source: "https://en.wikipedia.org/wiki/Michael_VII_Doukas"}
+    - {name: "ニケフォロス3世", title: "ビザンツ皇帝", from: 1078, to: 1081, source: "https://en.wikipedia.org/wiki/Nikephoros_III_Botaneiates"}
+    - {name: "アレクシオス1世コムネノス", title: "ビザンツ皇帝", from: 1081, to: 1118, note: "教皇に援軍を求め、第1回十字軍のきっかけをつくった。プロノイア制を広げた。", source: "https://ja.wikipedia.org/wiki/アレクシオス1世コムネノス"}
+    - {name: "ヨハネス2世コムネノス", title: "ビザンツ皇帝", from: 1118, to: 1143, source: "https://en.wikipedia.org/wiki/John_II_Komnenos"}
+    - {name: "マヌエル1世コムネノス", title: "ビザンツ皇帝", from: 1143, to: 1180, note: "ミュリオケファロンの戦い（1176）でルーム＝セルジューク朝に敗れた。", source: "https://en.wikipedia.org/wiki/Manuel_I_Komnenos"}
+    - {name: "アレクシオス2世コムネノス", title: "ビザンツ皇帝", from: 1180, to: 1183, source: "https://en.wikipedia.org/wiki/Alexios_II_Komnenos"}
+    - {name: "アンドロニコス1世コムネノス", title: "ビザンツ皇帝", from: 1183, to: 1185, source: "https://en.wikipedia.org/wiki/Andronikos_I_Komnenos"}
+    - {name: "イサキオス2世アンゲロス", title: "ビザンツ皇帝", from: 1185, to: 1195, note: "1203–04年に復位。", source: "https://en.wikipedia.org/wiki/Isaac_II_Angelos"}
+    - {name: "アレクシオス3世アンゲロス", title: "ビザンツ皇帝", from: 1195, to: 1203, source: "https://en.wikipedia.org/wiki/Alexios_III_Angelos"}
+    - {name: "アレクシオス4世アンゲロス", title: "ビザンツ皇帝", from: 1203, to: 1204, source: "https://en.wikipedia.org/wiki/Alexios_IV_Angelos"}
+    - {name: "アレクシオス5世ドゥーカス", title: "ビザンツ皇帝", from: 1204, to: 1204, source: "https://en.wikipedia.org/wiki/Alexios_V_Doukas"}
+    - {name: "ミカエル8世パレオロゴス", title: "ビザンツ皇帝", from: 1261, to: 1282, note: "コンスタンティノープルを奪回（1261）。シチリアの晩鐘を後押しした。", source: "https://ja.wikipedia.org/wiki/ミカエル8世パレオロゴス"}
+    - {name: "アンドロニコス2世パレオロゴス", title: "ビザンツ皇帝", from: 1282, to: 1328, source: "https://en.wikipedia.org/wiki/Andronikos_II_Palaiologos"}
+    - {name: "アンドロニコス3世パレオロゴス", title: "ビザンツ皇帝", from: 1328, to: 1341, source: "https://en.wikipedia.org/wiki/Andronikos_III_Palaiologos"}
+    - {name: "ヨハネス5世パレオロゴス", title: "ビザンツ皇帝", from: 1341, to: 1391, note: "在位中にヨハネス6世カンタクゼノス（1347–54）、アンドロニコス4世（1376–79）、ヨハネス7世（1390）が帝位を奪った。", source: "https://en.wikipedia.org/wiki/John_V_Palaiologos"}
+    - {name: "マヌエル2世パレオロゴス", title: "ビザンツ皇帝", from: 1391, to: 1425, note: "西ヨーロッパを回って援軍を求めた。", source: "https://en.wikipedia.org/wiki/Manuel_II_Palaiologos"}
+    - {name: "ヨハネス8世パレオロゴス", title: "ビザンツ皇帝", from: 1425, to: 1448, note: "フィレンツェ公会議（1439）で教会の合同に応じた。", source: "https://en.wikipedia.org/wiki/John_VIII_Palaiologos"}
     - {name: コンスタンティノス11世, title: 皇帝, from: 1449, to: 1453, note: 1453年5月29日、コンスタンティノープル陥落の際に戦死。, source: "https://ja.wikipedia.org/wiki/コンスタンティノス11世パレオロゴス"}
   note: 1453年5月のコンスタンティノープル陥落で滅んだ。地図は年末の状態なので、1453年の地図には描かない（出来事の関係国として使う）。
   source: "https://ja.wikipedia.org/wiki/東ローマ帝国"
+  periods:
+    - {from: 1000, to: 1071, text: "バシレイオス2世がブルガリアを滅ぼし、バルカンからアルメニアまでを治める最盛期を迎えた。その後は文官と軍人の争いで弱まり、1054年に東西教会が分裂した。", source: "https://ja.wikipedia.org/wiki/東ローマ帝国"}
+    - {from: 1071, to: 1204, text: "マンジケルトの戦いでアナトリアの大半をトルコ人に奪われた。コムネノス朝が十字軍とともに回復を図ったが、ヴェネツィアに商業特権を与え、第4回十字軍にコンスタンティノープルを奪われた。", source: "https://ja.wikipedia.org/wiki/東ローマ帝国"}
+    - {from: 1261, to: 1453, text: "パレオロゴス朝がコンスタンティノープルを取り戻したが、内戦とセルビア・オスマン帝国の進出で縮み、14世紀末にはコンスタンティノープルとモレアなどだけになった。", source: "https://ja.wikipedia.org/wiki/パレオロゴス朝"}
 
 - id: morea
   name: モレア専制公領
@@ -2828,9 +2908,15 @@
   color: "#deb4d7"
   kind: 専制公領（オスマン帝国に貢納）
   rulers:
+    - {name: "マヌエル・カンタクゼノス", title: "モレア専制公", from: 1349, to: 1380, source: "https://en.wikipedia.org/wiki/Manuel_Kantakouzenos"}
+    - {name: "マタイオス・カンタクゼノス", title: "モレア専制公", from: 1380, to: 1383, source: "https://en.wikipedia.org/wiki/Matthew_Kantakouzenos"}
+    - {name: "テオドロス1世パレオロゴス", title: "モレア専制公", from: 1383, to: 1407, source: "https://en.wikipedia.org/wiki/Theodore_I_Palaiologos"}
+    - {name: "テオドロス2世パレオロゴス", title: "モレア専制公", from: 1407, to: 1443, source: "https://en.wikipedia.org/wiki/Theodore_II_Palaiologos"}
+    - {name: "コンスタンティノス・パレオロゴス", title: "モレア専制公", from: 1443, to: 1449, note: "のちの最後のビザンツ皇帝。", source: "https://ja.wikipedia.org/wiki/コンスタンティノス11世パレオロゴス"}
     - {name: デメトリオス・パレオロゴス, title: モレア専制公, from: 1449, to: 1460, note: 東部（ミストラ）を治めた。1460年にオスマン帝国に降る。, source: "https://en.wikipedia.org/wiki/Demetrios_Palaiologos"}
     - {name: トマス・パレオロゴス, title: モレア専制公, from: 1428, to: 1460, note: 西部（パトラ）を治めた。1460年にイタリアへ逃れる。, source: "https://en.wikipedia.org/wiki/Thomas_Palaiologos"}
   periods:
+    - {from: 1349, to: 1452, text: "ミストラを都とするビザンツ皇帝一族の専制公領。アカイア侯国の残りを合わせてペロポネソス半島をほぼ取り戻した。ゲミストス・プレトンらが活躍し、文化が栄えた。", source: "https://ja.wikipedia.org/wiki/モレアス専制公領"}
     - from: 1453
       to: 1460
       text: ビザンツ皇帝の弟二人がペロポネソス半島を分け持ち、オスマン帝国に貢納した。兄弟の争いとアルバニア人の反乱に乗じてメフメト2世が1458年に北部、1460年に残りを征服した。
@@ -2842,25 +2928,40 @@
   color: "#e3c6d9"
   kind: 帝国（コムネノス家）
   rulers:
+    - {name: "アレクシオス1世コムネノス", title: "皇帝", from: 1204, to: 1222, source: "https://en.wikipedia.org/wiki/Alexios_I_of_Trebizond"}
+    - {name: "アンドロニコス1世ギドス", title: "皇帝", from: 1222, to: 1235, source: "https://en.wikipedia.org/wiki/Andronikos_I_of_Trebizond"}
+    - {name: "マヌエル1世", title: "皇帝", from: 1238, to: 1263, source: "https://en.wikipedia.org/wiki/Manuel_I_of_Trebizond"}
+    - {name: "ヨハネス2世", title: "皇帝", from: 1280, to: 1297, source: "https://en.wikipedia.org/wiki/John_II_of_Trebizond"}
+    - {name: "アレクシオス2世", title: "皇帝", from: 1297, to: 1330, source: "https://en.wikipedia.org/wiki/Alexios_II_of_Trebizond"}
+    - {name: "アレクシオス3世", title: "皇帝", from: 1349, to: 1390, source: "https://en.wikipedia.org/wiki/Alexios_III_of_Trebizond"}
+    - {name: "マヌエル3世", title: "皇帝", from: 1390, to: 1417, source: "https://en.wikipedia.org/wiki/Manuel_III_of_Trebizond"}
+    - {name: "アレクシオス4世", title: "皇帝", from: 1417, to: 1429, source: "https://en.wikipedia.org/wiki/Alexios_IV_of_Trebizond"}
     - {name: ヨハネス4世, title: 皇帝, from: 1429, to: 1459, source: "https://en.wikipedia.org/wiki/John_IV_of_Trebizond"}
     - {name: ダヴィド, title: 皇帝, from: 1459, to: 1461, note: 1461年にメフメト2世に降り、1463年に処刑された。, source: "https://en.wikipedia.org/wiki/David_of_Trebizond"}
   periods:
+    - {from: 1204, to: 1452, text: "コムネノス家の兄弟がグルジア女王タマルの援助で建てた国。黒海の交易（タブリーズへの道）で栄え、モンゴル・トルクメンと婚姻で結んで生き残った。", source: "https://ja.wikipedia.org/wiki/トレビゾンド帝国"}
     - from: 1453
       to: 1461
       text: 黒海南東岸のビザンツ系の小帝国。白羊朝のウズン・ハサンと婚姻で結んだが、1461年にメフメト2世に攻め落とされた。
   source: "https://ja.wikipedia.org/wiki/トレビゾンド帝国"
+  note: "ほかに短い在位の皇帝がいる（主な皇帝だけを書く）。"
 
 - id: serbia_despotate
   name: セルビア専制公国
+  names:
+    - {to: 1401, name: "セルビア侯国（モラヴィア・セルビア）", short: "セルビア", kind: "侯国"}
   short: セルビア
   color: "#e6aaa4"
   kind: 専制公国（オスマン帝国に貢納）
   rulers:
+    - {name: "ラザル・フレベリャノヴィチ", title: "公（クネズ）", from: 1371, to: 1389, note: "コソヴォの戦いで戦死。", source: "https://ja.wikipedia.org/wiki/ラザル・フレベリャノヴィチ"}
+    - {name: "ステファン・ラザレヴィチ", title: "公、1402年から専制公", from: 1389, to: 1427, source: "https://ja.wikipedia.org/wiki/ステファン・ラザレヴィチ"}
     - {name: ジュラジ・ブランコヴィチ, title: 専制公, from: 1427, to: 1456, source: "https://en.wikipedia.org/wiki/Đurađ_Branković"}
     - {name: ラザル・ブランコヴィチ, title: 専制公, from: 1456, to: 1458, source: "https://en.wikipedia.org/wiki/Lazar_Branković"}
     - {name: ステファン・ブランコヴィチ, title: 専制公, from: 1458, to: 1459, note: 摂政団（未亡人ヘレナら）とともに統治。, source: "https://en.wikipedia.org/wiki/Stefan_Branković"}
     - {name: ステファン・トマシェヴィチ, title: 専制公, from: 1459, to: 1459, note: ボスニア王の子。スメデレヴォ陥落（6月）でボスニアへ戻る。, source: "https://en.wikipedia.org/wiki/Stephen_Tomašević_of_Bosnia"}
   periods:
+    - {from: 1371, to: 1452, text: "セルビア帝国の解体後、ラザル公がモラヴァ川流域にまとめた国。コソヴォの戦い（1389）ののちオスマン帝国に臣従し、ステファン・ラザレヴィチがビザンツ皇帝から専制公の位を得た。スメデレヴォを都とした。", source: "https://ja.wikipedia.org/wiki/セルビア専制公国"}
     - from: 1453
       to: 1459
       text: スメデレヴォを都とするブランコヴィチ家の国。オスマン帝国に貢納しつつハンガリーに頼ったが、1455年に銀山のノヴォ・ブルド、1459年にスメデレヴォを失って滅んだ。
@@ -2868,13 +2969,23 @@
 
 - id: bosnia_kingdom
   name: ボスニア王国
+  names:
+    - {to: 1376, name: "ボスニア＝バン国", short: "ボスニア", kind: "バン国（ハンガリー王の宗主権下）"}
   short: ボスニア
   color: "#b5e0d6"
   kind: 王国
   rulers:
+    - {name: "クリン", title: "バン", from: 1180, to: 1204, source: "https://en.wikipedia.org/wiki/Kulin_of_Bosnia"}
+    - {name: "ステパン2世コトロマニッチ", title: "バン", from: 1322, to: 1353, source: "https://en.wikipedia.org/wiki/Stephen_II,_Ban_of_Bosnia"}
+    - {name: "トヴルトコ1世", title: "バン、1377年から王", from: 1353, to: 1391, note: "セルビア・ボスニアの王として戴冠し、アドリア海沿岸も取った。", source: "https://ja.wikipedia.org/wiki/トヴルトコ1世"}
+    - {name: "ダビシャ", title: "王", from: 1391, to: 1395, source: "https://en.wikipedia.org/wiki/Stephen_Dabiša"}
+    - {name: "イェレナ", title: "女王", from: 1395, to: 1398, source: "https://en.wikipedia.org/wiki/Jelena_Gruba"}
+    - {name: "オストヤ", title: "王", from: 1398, to: 1404, note: "1409–18年にも在位。", source: "https://en.wikipedia.org/wiki/Stephen_Ostoja"}
+    - {name: "トヴルトコ2世", title: "王", from: 1404, to: 1409, note: "1421–43年にも在位。", source: "https://en.wikipedia.org/wiki/Tvrtko_II"}
     - {name: スチェパン・トマシュ, title: ボスニア王, from: 1443, to: 1461, source: "https://en.wikipedia.org/wiki/Stephen_Thomas_of_Bosnia"}
     - {name: スチェパン・トマシェヴィチ, title: ボスニア王, from: 1461, to: 1463, note: 教皇から王冠を受けオスマン帝国への貢納を拒んだが、1463年にメフメト2世に捕らえられ処刑された。, source: "https://en.wikipedia.org/wiki/Stephen_Tomašević_of_Bosnia"}
   periods:
+    - {from: 1180, to: 1452, text: "ハンガリー王の宗主権の下のバン（太守）の国から、トヴルトコ1世の時代に王国となった。ボスニア教会（「異端」とされた）が力を持ち、銀山で栄えた。", source: "https://ja.wikipedia.org/wiki/ボスニア王国"}
     - from: 1453
       to: 1463
       text: コトロマニッチ家の王国。ボゴミル派（ボスニア教会）とカトリックの対立、有力貴族（ヘルツェゴヴィナのコサチャ家など）の自立に悩み、1463年にオスマン帝国に征服された。北部の一部はハンガリーが奪い返した（ヤイツェ・バナト）。
@@ -2897,10 +3008,22 @@
 
 - id: zeta
   name: ゼタ（ツルノイェヴィチ家）
+  names:
+    - {to: 1185, name: "ドゥクリャ（ゼタ）", short: "ドゥクリャ", kind: "公国（1077年から王国）"}
+    - {from: 1356, to: 1420, name: "ゼタ（バルシッチ家）", short: "ゼタ"}
   short: ゼタ
   color: "#cf9fa8"
   kind: 公国
   rulers:
+    - {name: "ヨヴァン・ヴラディミル", title: "ドゥクリャ公", from: 1000, to: 1016, source: "https://en.wikipedia.org/wiki/Jovan_Vladimir"}
+    - {name: "ステファン・ヴォイスラヴ", title: "ドゥクリャ公", from: 1040, to: 1043, source: "https://en.wikipedia.org/wiki/Stefan_Vojislav"}
+    - {name: "ミハイロ1世", title: "ドゥクリャ公、1077年から王", from: 1046, to: 1081, source: "https://en.wikipedia.org/wiki/Mihailo_I_of_Duklja"}
+    - {name: "コンスタンティン・ボディン", title: "王", from: 1081, to: 1101, source: "https://en.wikipedia.org/wiki/Constantine_Bodin"}
+    - {name: "バルシャ1世", title: "ゼタの領主", from: 1356, to: 1362, source: "https://en.wikipedia.org/wiki/Balša_I"}
+    - {name: "ジュラジ1世バルシッチ", title: "ゼタの領主", from: 1362, to: 1378, source: "https://en.wikipedia.org/wiki/Đurađ_I_Balšić"}
+    - {name: "バルシャ2世", title: "ゼタの領主", from: 1378, to: 1385, source: "https://en.wikipedia.org/wiki/Balša_II"}
+    - {name: "ジュラジ2世バルシッチ", title: "ゼタの領主", from: 1385, to: 1403, source: "https://en.wikipedia.org/wiki/Đurađ_II_Balšić"}
+    - {name: "バルシャ3世", title: "ゼタの領主", from: 1403, to: 1421, source: "https://en.wikipedia.org/wiki/Balša_III"}
     - {name: ステファン・ツルノイェヴィチ, title: ゼタの領主, from: 1451, to: 1465, source: "https://en.wikipedia.org/wiki/Stefan_Crnojević"}
     - {name: イヴァン・ツルノイェヴィチ, title: ゼタの領主, from: 1465, to: 1490, note: 1482年ごろツェティニェに都を移し、修道院を建てた。, source: "https://en.wikipedia.org/wiki/Ivan_Crnojević"}
     - {name: ジュラジ・ツルノイェヴィチ, title: ゼタの領主, from: 1490, to: 1496, note: ツェティニェに印刷所を開いた（1494）。, source: "https://en.wikipedia.org/wiki/Đurađ_Crnojević"}
@@ -2925,11 +3048,24 @@
 
 - id: athens_duchy
   name: アテネ公国
+  names:
+    - {to: 1310, name: "アテネ公国（ド・ラ・ロッシュ家・ブリエンヌ家）", short: "アテネ"}
+    - {from: 1311, to: 1387, name: "アテネ公国（カタルーニャ傭兵団）", short: "アテネ"}
   short: アテネ公国
   color: "#bcd0e6"
   kind: 公国（アッチャイウォーリ家。オスマン帝国に貢納）
   rulers:
-    - {name: ネリオ2世・アッチャイウォーリ, title: アテネ公, from: 1451, to: 1453, source: "https://en.wikipedia.org/wiki/Nerio_II_Acciaioli"}
+    - {name: "オトン・ド・ラ・ロッシュ", title: "アテネの領主", from: 1205, to: 1225, source: "https://en.wikipedia.org/wiki/Otto_de_la_Roche"}
+    - {name: "ギー1世・ド・ラ・ロッシュ", title: "アテネの領主（1260年から公）", from: 1225, to: 1263, source: "https://en.wikipedia.org/wiki/Guy_I_de_la_Roche"}
+    - {name: "ジャン1世", title: "アテネ公", from: 1263, to: 1280, source: "https://en.wikipedia.org/wiki/John_I_de_la_Roche"}
+    - {name: "ギヨーム1世", title: "アテネ公", from: 1280, to: 1287, source: "https://en.wikipedia.org/wiki/William_I_de_la_Roche"}
+    - {name: "ギー2世", title: "アテネ公", from: 1287, to: 1308, source: "https://en.wikipedia.org/wiki/Guy_II_de_la_Roche"}
+    - {name: "ゴーティエ・ド・ブリエンヌ", title: "アテネ公", from: 1308, to: 1311, note: "カタルーニャ傭兵団に敗れて戦死。", source: "https://en.wikipedia.org/wiki/Walter_V,_Count_of_Brienne"}
+    - {name: "シチリア王家（アラゴン家）の公", title: "アテネ公", from: 1312, to: 1388, note: "カタルーニャ傭兵団がシチリア王家の一族を公に迎えた。", source: "https://en.wikipedia.org/wiki/Catalan_Company"}
+    - {name: "ネリオ1世・アッチャイウォーリ", title: "アテネ公", from: 1388, to: 1394, source: "https://en.wikipedia.org/wiki/Nerio_I_Acciaioli"}
+    - {name: "アントニオ1世・アッチャイウォーリ", title: "アテネ公", from: 1403, to: 1435, note: "1395–1402年はヴェネツィアがアテネを治めた。", source: "https://en.wikipedia.org/wiki/Antonio_I_Acciaioli"}
+    - {name: ネリオ2世・アッチャイウォーリ, title: アテネ公, from: 1435, to: 1451, note: "1439–41年は兄弟のアントニオ2世が公位を奪った。", source: "https://en.wikipedia.org/wiki/Nerio_II_Acciaioli"}
+    - {name: フランチェスコ1世・アッチャイウォーリ, title: アテネ公, from: 1451, to: 1452, note: "ネリオ2世の幼い子。母キアーラ・ゾルジが摂政をつとめた（1454年まで）。", source: "https://en.wikipedia.org/wiki/Chiara_Zorzi"}
     - {name: キアーラ・ゾルジとバルトロメオ・コンタリーニ, title: アテネ公（摂政）, from: 1453, to: 1455, source: "https://en.wikipedia.org/wiki/Chiara_Zorzi"}
     - {name: フランコ・アッチャイウォーリ, title: アテネ公, from: 1455, to: 1456, note: 1456年にアテネを追われ、テーベを与えられたが1460年に殺された。, source: "https://en.wikipedia.org/wiki/Franco_Acciaioli"}
   periods:
@@ -2944,6 +3080,14 @@
   color: "#b9dfe0"
   kind: 公国（ヴェネツィア系。1537年からオスマン帝国に貢納）
   rulers:
+    - {name: "マルコ1世・サヌード", title: "ナクソス公", from: 1207, to: 1227, source: "https://en.wikipedia.org/wiki/Marco_I_Sanudo"}
+    - {name: "アンジェロ・サヌード", title: "ナクソス公", from: 1227, to: 1262, source: "https://en.wikipedia.org/wiki/Angelo_Sanudo"}
+    - {name: "マルコ2世・サヌード", title: "ナクソス公", from: 1262, to: 1303, source: "https://en.wikipedia.org/wiki/Marco_II_Sanudo"}
+    - {name: "フランチェスコ1世・クリスポ", title: "ナクソス公", from: 1383, to: 1397, note: "クリスポ家の始まり。", source: "https://en.wikipedia.org/wiki/Francesco_I_Crispo"}
+    - {name: "ジャコモ1世・クリスポ", title: "ナクソス公", from: 1397, to: 1418, source: "https://en.wikipedia.org/wiki/Giacomo_I_Crispo"}
+    - {name: "ジョヴァンニ2世・クリスポ", title: "ナクソス公", from: 1418, to: 1433, source: "https://en.wikipedia.org/wiki/Giovanni_II_Crispo"}
+    - {name: "ジャコモ2世・クリスポ", title: "ナクソス公", from: 1433, to: 1447, source: "https://en.wikipedia.org/wiki/Giacomo_II_Crispo"}
+    - {name: "ジャン・ジャコモ・クリスポ", title: "ナクソス公", from: 1447, to: 1453, source: "https://en.wikipedia.org/wiki/Gian_Giacomo_Crispo"}
     - {name: グリエルモ2世・クリスポ, title: ナクソス公, from: 1453, to: 1463, source: "https://en.wikipedia.org/wiki/Duchy_of_the_Archipelago"}
     - {name: フランチェスコ2世・クリスポ, title: ナクソス公, from: 1463, to: 1463, source: "https://en.wikipedia.org/wiki/Duchy_of_the_Archipelago"}
     - {name: ジャコモ3世・クリスポ, title: ナクソス公, from: 1463, to: 1480, source: "https://en.wikipedia.org/wiki/Duchy_of_the_Archipelago"}
@@ -2964,6 +3108,9 @@
   color: "#c3d9b0"
   kind: 領主国（ジェノヴァ系。オスマン帝国に貢納）
   rulers:
+    - {name: "フランチェスコ1世・ガッティルージオ", title: "レスボスの領主", from: 1355, to: 1384, source: "https://en.wikipedia.org/wiki/Francesco_I_Gattilusio"}
+    - {name: "フランチェスコ2世・ガッティルージオ", title: "レスボスの領主", from: 1384, to: 1404, source: "https://en.wikipedia.org/wiki/Francesco_II_Gattilusio"}
+    - {name: "ヤコポ・ガッティルージオ", title: "レスボスの領主", from: 1404, to: 1428, source: "https://en.wikipedia.org/wiki/Jacopo_Gattilusio"}
     - {name: ドリノ1世・ガッティルージオ, title: レスボスの領主, from: 1428, to: 1455, source: "https://en.wikipedia.org/wiki/Dorino_I_Gattilusio"}
     - {name: ドメニコ・ガッティルージオ, title: レスボスの領主, from: 1455, to: 1458, source: "https://en.wikipedia.org/wiki/Domenico_Gattilusio"}
     - {name: ニッコロ・ガッティルージオ, title: レスボスの領主, from: 1458, to: 1462, source: "https://en.wikipedia.org/wiki/Niccolò_Gattilusio"}
@@ -2975,16 +3122,24 @@
 
 - id: tocco
   name: トッコ家の領地（ケファロニア＝ザキントス宮中伯領）
+  names:
+    - {to: 1330, name: ケファロニア＝ザキントス宮中伯領（オルシーニ家）, short: ケファロニア, kind: 宮中伯領（シチリア王・ナポリ王の封臣）}
   short: トッコ家
   color: "#d4c4e8"
   kind: 宮中伯領（ナポリ王の封臣。オスマン帝国に貢納）
   rulers:
+    - {name: "レオナルド1世トッコ", title: "ケファロニア宮中伯", from: 1357, to: 1376, source: "https://en.wikipedia.org/wiki/Leonardo_I_Tocco"}
+    - {name: "カルロ1世トッコ", title: "ケファロニア宮中伯・エピロス専制侯", from: 1376, to: 1429, source: "https://en.wikipedia.org/wiki/Carlo_I_Tocco"}
+    - {name: "カルロ2世トッコ", title: "ケファロニア宮中伯・エピロス専制侯", from: 1429, to: 1448, source: "https://en.wikipedia.org/wiki/Carlo_II_Tocco"}
     - {name: レオナルド3世・トッコ, title: ケファロニア＝ザキントス宮中伯・エピロス専制公, from: 1448, to: 1479, note: 1479年にナポリへ逃れる。, source: "https://en.wikipedia.org/wiki/Leonardo_III_Tocco"}
   periods:
+    - {from: 1185, to: 1330, text: "シチリア王国の提督マルガリトゥスが取ったイオニア海の島々を、1195 年からイタリアのオルシーニ家が宮中伯として治めた。オルシーニ家は 1318 年にエピロス専制侯国も継いだが、1325 年にケファロニア・ザキントスをナポリのアンジュー家に奪われた（レフカダは 1331 年まで保つ）。", source: "https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos"}
+    - {from: 1357, to: 1452, text: "ナポリ王からケファロニア・ザキントスを封じられたトッコ家が、レフカダ、のちエピロス（ヨアニナ・アルタ）まで広げた。1430 年からオスマン帝国に貢納した。", source: "https://en.wikipedia.org/wiki/Carlo_I_Tocco"}
     - from: 1453
       to: 1479
       text: イタリア系のトッコ家がイオニア諸島（ケファロニア・ザキントス・レフカダ）とアカルナニアの一部を保ったが、1479年にオスマン軍に追われた。
   source: "https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos"
+  note: "1185–1324年のケファロニア＝ザキントス宮中伯（オルシーニ家）もこの色で描く（1325–56年はナポリのアンジュー家の直轄）。"
 
 - id: cyprus_kingdom
   name: キプロス王国（リュジニャン家）
@@ -2992,12 +3147,26 @@
   color: "#e6c9a0"
   kind: 王国（マムルーク朝に貢納）
   rulers:
+    - {name: "ギー・ド・リュジニャン", title: "キプロスの領主", from: 1192, to: 1194, source: "https://en.wikipedia.org/wiki/Guy_of_Lusignan"}
+    - {name: "エメリー（アモーリー）", title: "キプロス王", from: 1194, to: 1205, source: "https://en.wikipedia.org/wiki/Aimery_of_Cyprus"}
+    - {name: "ユーグ1世", title: "キプロス王", from: 1205, to: 1218, source: "https://en.wikipedia.org/wiki/Hugh_I_of_Cyprus"}
+    - {name: "アンリ1世", title: "キプロス王", from: 1218, to: 1253, source: "https://en.wikipedia.org/wiki/Henry_I_of_Cyprus"}
+    - {name: "ユーグ2世", title: "キプロス王", from: 1253, to: 1267, source: "https://en.wikipedia.org/wiki/Hugh_II_of_Cyprus"}
+    - {name: "ユーグ3世", title: "キプロス王", from: 1267, to: 1284, source: "https://en.wikipedia.org/wiki/Hugh_III_of_Cyprus"}
+    - {name: "ジャン1世", title: "キプロス王", from: 1284, to: 1285, source: "https://en.wikipedia.org/wiki/John_I_of_Cyprus"}
+    - {name: "アンリ2世", title: "キプロス王", from: 1285, to: 1324, source: "https://en.wikipedia.org/wiki/Henry_II_of_Cyprus"}
+    - {name: "ユーグ4世", title: "キプロス王", from: 1324, to: 1359, source: "https://en.wikipedia.org/wiki/Hugh_IV_of_Cyprus"}
+    - {name: "ピエール1世", title: "キプロス王", from: 1359, to: 1369, note: "アレクサンドリアを襲った（1365）。", source: "https://en.wikipedia.org/wiki/Peter_I_of_Cyprus"}
+    - {name: "ピエール2世", title: "キプロス王", from: 1369, to: 1382, source: "https://en.wikipedia.org/wiki/Peter_II_of_Cyprus"}
+    - {name: "ジャック1世", title: "キプロス王", from: 1382, to: 1398, source: "https://en.wikipedia.org/wiki/James_I_of_Cyprus"}
+    - {name: "ジャニュ（ヤヌス）", title: "キプロス王", from: 1398, to: 1432, note: "ヒロキティアの戦い（1426）でマムルーク軍に捕らえられた。", source: "https://en.wikipedia.org/wiki/Janus_of_Cyprus"}
     - {name: ジャン2世, title: キプロス王, from: 1432, to: 1458, source: "https://en.wikipedia.org/wiki/John_II_of_Cyprus"}
     - {name: シャルロット, title: キプロス女王, from: 1458, to: 1464, note: 異母弟ジャックとの争いに敗れた。, source: "https://en.wikipedia.org/wiki/Charlotte,_Queen_of_Cyprus"}
     - {name: ジャック2世, title: キプロス王, from: 1464, to: 1473, note: マムルーク朝の支援で王位を得た（1460年にニコシアを取る）。, source: "https://en.wikipedia.org/wiki/James_II_of_Cyprus"}
     - {name: ジャック3世, title: キプロス王, from: 1473, to: 1474, note: 乳児。, source: "https://en.wikipedia.org/wiki/James_III_of_Cyprus"}
     - {name: カテリーナ・コルナーロ, title: キプロス女王, from: 1474, to: 1489, note: ヴェネツィア貴族の出身。1489年に島をヴェネツィアに譲った。, source: "https://ja.wikipedia.org/wiki/カテリーナ・コルナーロ"}
   periods:
+    - {from: 1192, to: 1452, text: "イェルサレム王国を失ったリュジニャン家の王国。十字軍国家の亡命者を受け入れ、東地中海の交易で栄えたが、ジェノヴァにファマグスタを奪われ（1373）、マムルーク朝に貢納した（1426）。", source: "https://ja.wikipedia.org/wiki/キプロス王国"}
     - from: 1453
       to: 1489
       text: 十字軍のリュジニャン家の王国。1426年からマムルーク朝に貢納した。王位争いにヴェネツィアが介入し、最後の女王カテリーナ・コルナーロのもとで実権はヴェネツィアに移った。
@@ -3010,6 +3179,27 @@
   kind: スルタン国（マムルーク軍人の政権）
   home_iso: [EGY, SYR]
   rulers:
+    - {name: "シャジャル・アッドゥッル", title: "スルタン（女性）", from: 1250, to: 1250, source: "https://ja.wikipedia.org/wiki/シャジャル・アッドゥッル"}
+    - {name: "アイバク", title: "スルタン", from: 1250, to: 1257, source: "https://en.wikipedia.org/wiki/Aybak"}
+    - {name: "マンスール・アリー", title: "スルタン", from: 1257, to: 1259, note: "アイバクの子。少年のスルタンで、クトゥズに廃された。", source: "https://en.wikipedia.org/wiki/Al-Mansur_Ali_(Mamluk_sultan)"}
+    - {name: "クトゥズ", title: "スルタン", from: 1259, to: 1260, note: "アイン・ジャールートの戦いでモンゴル軍を破った。", source: "https://ja.wikipedia.org/wiki/クトゥズ"}
+    - {name: "バイバルス", title: "スルタン", from: 1260, to: 1277, note: "カイロにアッバース家のカリフを迎え、十字軍の城を次々に落とした。", source: "https://ja.wikipedia.org/wiki/バイバルス"}
+    - {name: "バラカ・ハーン（サイード）", title: "スルタン", from: 1277, to: 1279, note: "バイバルスの子。", source: "https://en.wikipedia.org/wiki/Al-Said_Barakah"}
+    - {name: "カラーウーン", title: "スルタン", from: 1279, to: 1290, source: "https://en.wikipedia.org/wiki/Qalawun"}
+    - {name: "アシュラフ・ハリール", title: "スルタン", from: 1290, to: 1293, note: "アッコンを攻め落とした（1291）。", source: "https://en.wikipedia.org/wiki/Al-Ashraf_Khalil"}
+    - {name: "ナースィル・ムハンマド", title: "スルタン", from: 1293, to: 1341, note: "3度即位（1293–94・1299–1309・1310–41）。最盛期。", source: "https://ja.wikipedia.org/wiki/ナースィル・ムハンマド"}
+    - {name: "ナースィル・ムハンマドの子たち（アブー・バクル・クジュク・イスマーイール・シャーバーン1世・ハーッジー1世）", title: "スルタン", from: 1341, to: 1347, note: "実権はアミールたちが握り、短い在位のスルタンが続いた。", source: "https://ja.wikipedia.org/wiki/マムルーク朝"}
+    - {name: "ナースィル・ハサン", title: "スルタン", from: 1347, to: 1351, note: "カイロのスルタン・ハサン・モスクを建てた（1354–61年にふたたび在位）。", source: "https://en.wikipedia.org/wiki/An-Nasir_Hasan"}
+    - {name: "サーリフ・サーリフ", title: "スルタン", from: 1351, to: 1354, source: "https://en.wikipedia.org/wiki/As-Salih_Salih"}
+    - {name: "ナースィル・ハサン（2度目）", title: "スルタン", from: 1354, to: 1361, source: "https://en.wikipedia.org/wiki/An-Nasir_Hasan"}
+    - {name: "マンスール・ムハンマド", title: "スルタン", from: 1361, to: 1363, source: "https://en.wikipedia.org/wiki/Al-Mansur_Muhammad_II"}
+    - {name: "アシュラフ・シャーバーン", title: "スルタン", from: 1363, to: 1377, note: "1365年にキプロス王ピエール1世にアレクサンドリアを略奪された。", source: "https://en.wikipedia.org/wiki/Al-Ashraf_Sha%27ban"}
+    - {name: "マンスール・アリー2世", title: "スルタン", from: 1377, to: 1381, source: "https://en.wikipedia.org/wiki/Al-Mansur_Ali_II"}
+    - {name: "サーリフ・ハーッジー2世", title: "スルタン", from: 1381, to: 1382, note: "バルクークに廃された（1389–90年にふたたび在位）。", source: "https://en.wikipedia.org/wiki/As-Salih_Hajji"}
+    - {name: "バルクーク", title: "スルタン", from: 1382, to: 1399, note: "ブルジー・マムルーク朝の最初のスルタン（1389–90年に一時退位）。", source: "https://en.wikipedia.org/wiki/Barquq"}
+    - {name: "ファラジュ", title: "スルタン", from: 1399, to: 1412, source: "https://en.wikipedia.org/wiki/An-Nasir_Faraj"}
+    - {name: "ムアイヤド・シャイフ", title: "スルタン", from: 1412, to: 1421, source: "https://en.wikipedia.org/wiki/Al-Mu%27ayyad_Shaykh"}
+    - {name: "バルスバーイ", title: "スルタン", from: 1422, to: 1438, note: "キプロスを従え、香辛料の交易を独占した。", source: "https://en.wikipedia.org/wiki/Barsbay"}
     - {name: ジャクマク, title: スルタン, from: 1438, to: 1453, source: "https://en.wikipedia.org/wiki/Az-Zahir_Sayf ad-Din_Jaqmaq"}
     - {name: ウスマーン, title: スルタン, from: 1453, to: 1453, source: "https://en.wikipedia.org/wiki/Al-Mansur_Uthman"}
     - {name: イーナール, title: スルタン, from: 1453, to: 1461, source: "https://en.wikipedia.org/wiki/Sayf_ad-Din_Inal"}
@@ -3025,13 +3215,15 @@
     - {name: カーンスーフ・ガウリー, title: スルタン, from: 1501, to: 1516, note: マルジュ・ダービクの戦いで戦死。, source: "https://en.wikipedia.org/wiki/Al-Ashraf_Qansuh_al-Ghawri"}
     - {name: トゥーマーンバーイ2世, title: スルタン, from: 1516, to: 1517, note: 1517年4月にカイロで処刑された。, source: "https://en.wikipedia.org/wiki/Al-Ashraf_Tuman_bay_II"}
   periods:
+    - {from: 1250, to: 1382, text: "アイユーブ朝の奴隷軍人（マムルーク）が建てた王朝（バフリー・マムルーク朝）。モンゴルを退け、十字軍国家を滅ぼし（1291）、メッカ・メディナを保護した。カイロはイスラーム世界の中心として栄えた。", source: "https://ja.wikipedia.org/wiki/マムルーク朝"}
+    - {from: 1382, to: 1452, text: "チェルケス人のマムルークのブルジー・マムルーク朝。黒死病とティムールのシリア侵入（1400–01）で打撃を受けたが、香辛料交易で富を保った。", source: "https://ja.wikipedia.org/wiki/マムルーク朝"}
     - from: 1453
       to: 1496
       text: エジプトとシリアを治め、メッカ・メディナの守護者としてアッバース家のカリフを保護した。カーイトバーイの時代には北の国境でオスマン帝国と争った（1485–91年）。
     - from: 1497
       to: 1517
       text: 香辛料貿易をポルトガルに奪われ（1509年ディーウ沖の海戦）財政が苦しくなる。1516年マルジュ・ダービク、1517年カイロ郊外のライダーニーヤでオスマン軍の鉄砲・大砲に敗れ、滅んだ。
-  note: シリア側（現シリア・レバノン・イスラエル・パレスチナ・ヨルダン、トルコ南部）は担当 E、エジプトは担当 A が描く。在位年は記憶による（要確認）。
+  note: "シリア側（現シリア・レバノン・イスラエル・パレスチナ・ヨルダン、トルコ南部）は担当 E、エジプトは担当 A が描く。在位年は記憶による（要確認）。エジプトのピースは担当 M1 が塗る。ほかに短い在位のスルタンが多い（主なスルタンだけを書く）。"
   source: "https://ja.wikipedia.org/wiki/マムルーク朝"
 
 - id: karaman
@@ -3040,10 +3232,15 @@
   color: "#d9a77c"
   kind: 侯国（ベイリク）
   rulers:
+    - {name: "カラマン・ベイ", title: "ベイ", from: 1256, to: 1263, source: "https://en.wikipedia.org/wiki/Karaman_Bey"}
+    - {name: "メフメト・ベイ", title: "ベイ", from: 1263, to: 1277, note: "トルコ語を公用語にしたと伝えられる。", source: "https://en.wikipedia.org/wiki/Mehmet_I_of_Karaman"}
+    - {name: "アラーエッティン・ベイ", title: "ベイ", from: 1361, to: 1398, source: "https://en.wikipedia.org/wiki/Alaattin_Ali_Bey"}
+    - {name: "メフメト2世", title: "ベイ", from: 1402, to: 1423, source: "https://en.wikipedia.org/wiki/Mehmet_II_of_Karaman"}
     - {name: イブラヒム2世, title: カラマン侯, from: 1424, to: 1464, source: "https://en.wikipedia.org/wiki/İbrahim_II_of_Karaman"}
     - {name: イスハク, title: カラマン侯, from: 1464, to: 1465, note: 要確認}
     - {name: ピール・アフメト, title: カラマン侯, from: 1465, to: 1474, note: 要確認, source: "https://en.wikipedia.org/wiki/Pir_Ahmet"}
   periods:
+    - {from: 1256, to: 1452, text: "エルメネク・ラレンデ（カラマン）から興った侯国。ルーム＝セルジューク朝の後継を自任してコンヤを都とし、オスマン帝国と争い続けた。", source: "https://ja.wikipedia.org/wiki/カラマン侯国"}
     - from: 1453
       to: 1474
       text: コンヤを都にアナトリア中南部を治めたトルコ系の侯国。オスマン帝国の長年の敵で、白羊朝やヴェネツィアと結んだが、1468年にコンヤを失い、1474年までに滅んだ。
@@ -3057,6 +3254,8 @@
   rulers:
     - {name: イスマーイール・ベイ, title: ジャンダル侯, from: 1443, to: 1461, note: スィノプをメフメト2世に明け渡した。, source: "https://en.wikipedia.org/wiki/İsmail_Bey_of_Isfendiyar"}
   source: "https://en.wikipedia.org/wiki/Isfendiyarids"
+  periods:
+    - {from: 1291, to: 1452, text: "カスタモヌ・スィノプを治めたトルコ人の侯国（イスフェンディヤル家）。スィノプの港の銅の交易で栄えた。", source: "https://en.wikipedia.org/wiki/Isfendiyarids"}
 
 - id: dulkadir
   name: ドゥルカディル侯国
@@ -3072,6 +3271,7 @@
     - {name: アラユッデヴレ・ボズクルト, title: ドゥルカディル侯, from: 1480, to: 1515, note: トゥルナダーの戦いでオスマン軍に敗れ、殺された。, source: "https://en.wikipedia.org/wiki/Alaüddevle_Bozkurt_Bey"}
     - {name: アリー・ベイ, title: ドゥルカディル侯, from: 1515, to: 1522, note: オスマン帝国が立てた。, source: "https://en.wikipedia.org/wiki/Dulkadirids"}
   periods:
+    - {from: 1337, to: 1452, text: "エルビスタン・マラシュのトルクメンの侯国。マムルーク朝とオスマン帝国の間の緩衝国。", source: "https://en.wikipedia.org/wiki/Dulkadirids"}
     - from: 1453
       to: 1522
       text: マラシュ・エルビスタンを本拠とするトルクメンの侯国。マムルーク朝とオスマン帝国の間で揺れ、両国の戦争（1485–91年）のきっかけにもなった。1515年にオスマン帝国に屈し、1522年に併合された。
@@ -3083,6 +3283,8 @@
   color: "#ddd8ba"
   kind: 侯国（ベイリク）
   note: アダナを本拠とするトルクメンの侯国。1517年まではマムルーク朝、その後はオスマン帝国に従い、1608年に直轄化された。君主は省略。
+  periods:
+    - {from: 1378, to: 1452, text: "アダナを本拠とするトルクメンの侯国。キリキア＝アルメニア王国の滅亡（1375）の後にチュクロワ平野を治め、マムルーク朝に従った。", source: "https://en.wikipedia.org/wiki/Ramadanids"}
   source: "https://en.wikipedia.org/wiki/Ramadanids"
 
 - id: qara_qoyunlu
@@ -3091,9 +3293,13 @@
   color: "#a6aee1"
   kind: トルクメン系の王朝
   rulers:
+    - {name: "カラ・ムハンマド", title: "ベイ", from: 1380, to: 1389, source: "https://en.wikipedia.org/wiki/Qara_Mahammad"}
+    - {name: "カラ・ユースフ", title: "ベイ", from: 1389, to: 1420, note: "ティムールに追われてマムルーク朝に逃れ（1400–05）、戻ってタブリーズ・バグダードを取った。", source: "https://ja.wikipedia.org/wiki/カラ・ユースフ"}
+    - {name: "イスカンダル", title: "スルタン", from: 1420, to: 1436, source: "https://en.wikipedia.org/wiki/Qara_Iskander"}
     - {name: ジャハーン・シャー, title: スルタン, from: 1438, to: 1467, note: ティムール朝からイラン中部・南部を奪い、最大の領土を築いたが、ウズン・ハサンに敗れて殺された。, source: "https://en.wikipedia.org/wiki/Jahan_Shah"}
     - {name: ハサン・アリー, title: スルタン, from: 1467, to: 1468, source: "https://en.wikipedia.org/wiki/Hasan_Ali_(Qara_Qoyunlu)"}
   periods:
+    - {from: 1375, to: 1452, text: "ヴァン湖の北の遊牧トルクメンの連合。カラ・ユースフがアゼルバイジャン・イラクを取り、ジャハーン・シャーがティムール朝からイラン西部・中部を奪った。", source: "https://ja.wikipedia.org/wiki/黒羊朝"}
     - from: 1453
       to: 1468
       text: タブリーズを都に、アゼルバイジャン・イラク・イラン西部と中部を治めたトルクメン遊牧民の王朝。シーア派に近いとされる。1467年に白羊朝に敗れて崩れた。
@@ -3105,6 +3311,10 @@
   color: "#d1ed91"
   kind: トルクメン系の王朝
   rulers:
+    - {name: "カラ・ユルク・オスマン", title: "ベイ", from: 1403, to: 1435, note: "ティムールに従い、ディヤルバクルを与えられた。", source: "https://en.wikipedia.org/wiki/Qara_Yuluk_Osman"}
+    - {name: "アリー", title: "ベイ", from: 1435, to: 1438, source: "https://en.wikipedia.org/wiki/Ali_Beg_(Aq_Qoyunlu)"}
+    - {name: "ハムザ", title: "ベイ", from: 1438, to: 1444, source: "https://en.wikipedia.org/wiki/Hamza_Beg"}
+    - {name: "ジハーンギール", title: "ベイ", from: 1444, to: 1453, source: "https://en.wikipedia.org/wiki/Jahangir_(Aq_Qoyunlu)"}
     - {name: ウズン・ハサン, title: スルタン, from: 1453, to: 1478, note: 黒羊朝を滅ぼしたが、1473年のオトルクベリの戦いでメフメト2世に敗れた。, source: "https://ja.wikipedia.org/wiki/ウズン・ハサン"}
     - {name: ハリール, title: スルタン, from: 1478, to: 1478, source: "https://en.wikipedia.org/wiki/Aq_Qoyunlu"}
     - {name: ヤアクーブ, title: スルタン, from: 1478, to: 1490, source: "https://en.wikipedia.org/wiki/Yaqub_Beg"}
@@ -3129,6 +3339,12 @@
   color: "#a9cbd9"
   kind: 王朝（ティムールの子孫の諸政権）
   rulers:
+    - {name: "ティムール", title: "アミール", from: 1370, to: 1405, note: "チンギス家の娘婿（キュレゲン）としてアミールを名のった。アンカラの戦い（1402）でオスマン軍を破り、明への遠征の途中オトラルで死んだ。", source: "https://ja.wikipedia.org/wiki/ティムール"}
+    - {name: "ハリール・スルタン", title: "サマルカンドの君主", from: 1405, to: 1409, source: "https://en.wikipedia.org/wiki/Khalil_Sultan"}
+    - {name: "シャー・ルフ", title: "スルタン（ヘラート）", from: 1405, to: 1447, note: "ヘラートを都とし、文化を保護した。", source: "https://ja.wikipedia.org/wiki/シャー・ルフ"}
+    - {name: "ウルグ・ベク", title: "サマルカンドの君主、1447年からスルタン", from: 1409, to: 1449, note: "天文台を建て天文表を作った。子に殺された。", source: "https://ja.wikipedia.org/wiki/ウルグ・ベク"}
+    - {name: "アブドゥッラティーフ", title: "スルタン", from: 1449, to: 1450, source: "https://en.wikipedia.org/wiki/Abdal-Latif_Mirza"}
+    - {name: "アブドゥッラー", title: "スルタン", from: 1450, to: 1451, source: "https://en.wikipedia.org/wiki/Abdullah_Mirza"}
     - {name: アブー・サイード, title: スルタン（サマルカンド、1459年からヘラートも）, from: 1451, to: 1469, note: 白羊朝との戦いで捕らえられ殺された。, source: "https://ja.wikipedia.org/wiki/アブー・サイード_(ティムール朝)"}
     - {name: アブル・カースィム・バーブル, title: ヘラートのスルタン, from: 1449, to: 1457, source: "https://en.wikipedia.org/wiki/Abul-Qasim_Babur_Mirza"}
     - {name: スルタン・アフマド, title: サマルカンドのスルタン, from: 1469, to: 1494, source: "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mirza"}
@@ -3136,6 +3352,8 @@
     - {name: バディー・ウッザマーン, title: ヘラートのスルタン, from: 1506, to: 1507, note: シャイバーニーに追われた。, source: "https://en.wikipedia.org/wiki/Badi%27_al-Zaman_Mirza"}
     - {name: バーブル, title: フェルガナの君主→カーブルの王, from: 1494, to: 1525, note: 1500–01年と1511–12年にサマルカンドを取ったがウズベクに追われ、1504年にカーブルを取った。1526年からムガル帝国（mughal）の皇帝。, source: "https://ja.wikipedia.org/wiki/バーブル"}
   periods:
+    - {from: 1370, to: 1405, text: "ティムールがサマルカンドを都に、中央アジア・イラン・イラクを征服し、インド・シリア・アナトリアに遠征した。", source: "https://ja.wikipedia.org/wiki/ティムール朝"}
+    - {from: 1405, to: 1452, text: "シャー・ルフとウルグ・ベクの時代にヘラート・サマルカンドでトルコ・イスラーム文化が栄えた。西部は黒羊朝に奪われ、シャー・ルフの死後は一族が争った。", source: "https://ja.wikipedia.org/wiki/ティムール朝"}
     - from: 1453
       to: 1500
       text: ティムールの子孫がサマルカンドとヘラートなどに分かれて治めた。政治は分裂したが、ヘラートを中心にペルシア語・チャガタイ語の文学や細密画が栄えた（ティムール朝文化）。
@@ -3164,6 +3382,14 @@
   color: "#dec0df"
   kind: 遊牧国家（チャガタイ家のハン国）
   rulers:
+    - {name: "トゥグルク・ティムール", title: "ハン", from: 1347, to: 1363, note: "イスラームに改宗し、マー・ワラー・アンナフルにも攻め入った。", source: "https://ja.wikipedia.org/wiki/トゥグルク・ティムール"}
+    - {name: "イリヤース・ホージャ", title: "ハン", from: 1363, to: 1368, source: "https://en.wikipedia.org/wiki/Ilyas_Khoja"}
+    - {name: "カマルッディーン", title: "ハン（ドゥグラト部、簒奪）", from: 1368, to: 1392, note: "ティムールの遠征を何度も受けた。", source: "https://en.wikipedia.org/wiki/Qamar-ud-din_Khan_Dughlat"}
+    - {name: "ヒズル・ホージャ", title: "ハン", from: 1389, to: 1399, source: "https://en.wikipedia.org/wiki/Khizr_Khoja"}
+    - {name: "シャムイ・ジャハーン", title: "ハン", from: 1399, to: 1408, source: "https://en.wikipedia.org/wiki/Shams-i-Jahan"}
+    - {name: "ムハンマド・ハン", title: "ハン", from: 1408, to: 1416, source: "https://en.wikipedia.org/wiki/Muhammad_Khan_(Moghulistan)"}
+    - {name: "ナクシュイ・ジャハーン", title: "ハン", from: 1416, to: 1418, source: "https://en.wikipedia.org/wiki/Moghulistan"}
+    - {name: "ウワイス・ハン", title: "ハン", from: 1418, to: 1428, note: "オイラトと戦った（1425–29年はシール・ムハンマドと争う）。在位年は諸説（要確認）。", source: "https://en.wikipedia.org/wiki/Vais_Khan"}
     - {name: エセン・ブカ2世, title: ハン, from: 1429, to: 1462, source: "https://en.wikipedia.org/wiki/Esen_Buqa_II"}
     - {name: ユーヌス・ハン, title: ハン, from: 1462, to: 1487, note: バーブルの母方の祖父。, source: "https://en.wikipedia.org/wiki/Yunus_Khan"}
     - {name: マフムード・ハン, title: ハン（タシュケント）, from: 1487, to: 1508, note: シャイバーニーに敗れて殺された。, source: "https://en.wikipedia.org/wiki/Sultan_Mahmud_Khan"}
@@ -3171,6 +3397,7 @@
     - {name: シャー・ハン, title: ハン（トルファン・東部）, from: 1543, to: 1570, note: マンスール・ハンの子。その死後、トルファン・ハミはヤルカンドのハン家の一族の支配に入った。在位年は要確認, source: "https://en.wikipedia.org/wiki/Shah_Khan"}
   note: 1514年からはスルターン・サイードがカシュガル・ヤルカンドでヤルカンド・ハン国（yarkent）を開き、天山の北の遊牧地はしだいにカザフとキルギスのものとなった。在位年は要確認。
   periods:
+    - {from: 1347, to: 1452, text: "チャガタイ＝ハン国の東部（セミレチエ・天山・タリム盆地北部）の遊牧のハン国。ドゥグラト部のアミールが実権を握り、ティムールの遠征とオイラトの侵入を受けた。", source: "https://ja.wikipedia.org/wiki/モグーリスタン・ハン国"}
     - from: 1453
       to: 1514
       text: チャガタイ・ハン国の東部を継いだモンゴル系（モグール）の遊牧国家。天山の北（セミレチエ）からタリム盆地までを治め、タシュケントもしばらく支配した。
@@ -3192,6 +3419,7 @@
   color: "#aae5b8"
   kind: 王国（シャー）
   rulers:
+    - {name: "イブラーヒーム1世", title: "シルヴァン・シャー", from: 1382, to: 1417, note: "ティムールに従ってシルヴァンを守った。", source: "https://ja.wikipedia.org/wiki/シルヴァン・シャー朝"}
     - {name: ハリールッラー1世, title: シルヴァン・シャー, from: 1417, to: 1465, source: "https://en.wikipedia.org/wiki/Khalilullah_I"}
     - {name: ファッルフ・ヤッサール, title: シルヴァン・シャー, from: 1465, to: 1500, note: イスマーイール1世に敗れて殺された。, source: "https://en.wikipedia.org/wiki/Farrukh_Yassar"}
     - {name: バフラーム・ベグ／ガーズィー・ベグ, title: シルヴァン・シャー, from: 1500, to: 1501, note: 要確認}
@@ -3199,6 +3427,7 @@
     - {name: ハリールッラー2世, title: シルヴァン・シャー, from: 1524, to: 1535, source: "https://en.wikipedia.org/wiki/Shirvanshah"}
     - {name: シャールフ, title: シルヴァン・シャー, from: 1535, to: 1538, source: "https://en.wikipedia.org/wiki/Shirvanshah"}
   periods:
+    - {from: 1000, to: 1452, text: "カスピ海西岸（シャマヒ・バクー）のシルヴァン・シャー朝。セルジューク朝・ジョージア・モンゴル・ティムールに従いながら続いた。", source: "https://ja.wikipedia.org/wiki/シルヴァン・シャー朝"}
     - from: 1453
       to: 1538
       text: カスピ海西岸のシャマヒとバクーを都とした古い王朝。黒羊朝・白羊朝、のちサファヴィー朝に従い、1538年にタフマースプ1世に併合された。
@@ -3206,14 +3435,39 @@
 
 - id: georgian_kingdoms
   name: ジョージア（グルジア）王国
+  names:
+    - {to: 1007, name: "アブハジア王国（バグラト3世）", short: "ジョージア"}
   short: ジョージア
   color: "#d3a88b"
   kind: 王国（バグラティオニ家）
   rulers:
+    - {name: "バグラト3世", title: "アブハジア王、1008年からジョージア王", from: 978, to: 1014, note: "ジョージアを初めて統一した。", source: "https://ja.wikipedia.org/wiki/バグラト3世"}
+    - {name: "ギオルギ1世", title: "ジョージア王", from: 1014, to: 1027, source: "https://en.wikipedia.org/wiki/George_I_of_Georgia"}
+    - {name: "バグラト4世", title: "ジョージア王", from: 1027, to: 1072, source: "https://en.wikipedia.org/wiki/Bagrat_IV_of_Georgia"}
+    - {name: "ギオルギ2世", title: "ジョージア王", from: 1072, to: 1089, source: "https://en.wikipedia.org/wiki/George_II_of_Georgia"}
+    - {name: "ダヴィト4世（建設王）", title: "ジョージア王", from: 1089, to: 1125, note: "ディドゴリの戦い（1121）でセルジューク軍を破り、トビリシを都とした。", source: "https://ja.wikipedia.org/wiki/ダヴィト4世"}
+    - {name: "デメトレ1世", title: "ジョージア王", from: 1125, to: 1156, source: "https://en.wikipedia.org/wiki/Demetrius_I_of_Georgia"}
+    - {name: "ギオルギ3世", title: "ジョージア王", from: 1156, to: 1184, source: "https://en.wikipedia.org/wiki/George_III_of_Georgia"}
+    - {name: "タマル", title: "女王", from: 1184, to: 1213, note: "最盛期。詩人ルスタヴェリが『豹皮の騎士』を書いた。", source: "https://ja.wikipedia.org/wiki/タマル_(ジョージア女王)"}
+    - {name: "ギオルギ4世（ラシャ）", title: "ジョージア王", from: 1213, to: 1223, source: "https://en.wikipedia.org/wiki/George_IV_of_Georgia"}
+    - {name: "ルスダン", title: "女王", from: 1223, to: 1245, note: "モンゴルとジャラールッディーンの侵入を受けた。", source: "https://en.wikipedia.org/wiki/Rusudan_of_Georgia"}
+    - {name: "ダヴィト7世ウル", title: "ジョージア王（東部）", from: 1247, to: 1270, source: "https://en.wikipedia.org/wiki/David_VII_of_Georgia"}
+    - {name: "デメトレ2世", title: "ジョージア王", from: 1270, to: 1289, source: "https://en.wikipedia.org/wiki/Demetrius_II_of_Georgia"}
+    - {name: "ヴァフタング2世ほか", title: "ジョージア王", from: 1289, to: 1314, note: "イル＝ハン国が王を立てかえた。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Georgia"}
+    - {name: "ギオルギ5世（輝ける王）", title: "ジョージア王", from: 1314, to: 1346, note: "モンゴルの支配を脱し、再統一した。", source: "https://en.wikipedia.org/wiki/George_V_of_Georgia"}
+    - {name: "ダヴィト9世", title: "ジョージア王", from: 1346, to: 1360, source: "https://en.wikipedia.org/wiki/David_IX_of_Georgia"}
+    - {name: "バグラト5世", title: "ジョージア王", from: 1360, to: 1393, note: "ティムールに捕らえられた（1386）。", source: "https://en.wikipedia.org/wiki/Bagrat_V_of_Georgia"}
+    - {name: "ギオルギ7世", title: "ジョージア王", from: 1393, to: 1407, source: "https://en.wikipedia.org/wiki/George_VII_of_Georgia"}
+    - {name: "コンスタンティネ1世", title: "ジョージア王", from: 1407, to: 1411, source: "https://en.wikipedia.org/wiki/Constantine_I_of_Georgia"}
+    - {name: "アレクサンドレ1世", title: "ジョージア王", from: 1412, to: 1442, source: "https://en.wikipedia.org/wiki/Alexander_I_of_Georgia"}
+    - {name: "ヴァフタング4世", title: "ジョージア王", from: 1442, to: 1446, source: "https://en.wikipedia.org/wiki/Vakhtang_IV_of_Georgia"}
     - {name: ギオルギ8世, title: ジョージア王, from: 1446, to: 1465, note: 1465年からカヘティ王。, source: "https://en.wikipedia.org/wiki/George_VIII_of_Georgia"}
     - {name: バグラト6世, title: ジョージア王（イメレティ出身）, from: 1465, to: 1478, source: "https://en.wikipedia.org/wiki/Bagrat_VI_of_Georgia"}
     - {name: コンスタンティネ2世, title: ジョージア王, from: 1478, to: 1490, note: 1490年に統一を諦め、カルトリ王となる。, source: "https://en.wikipedia.org/wiki/Constantine_II_of_Georgia"}
   periods:
+    - {from: 1008, to: 1236, text: "バグラティオニ家がジョージアを統一し、ダヴィト4世・タマル女王の時代にコーカサスの大国となった（黄金時代）。", source: "https://ja.wikipedia.org/wiki/ジョージア王国"}
+    - {from: 1236, to: 1330, text: "モンゴルに征服され、東部はイル＝ハン国に従い、西部（イメレティ）は別の王国となった。", source: "https://ja.wikipedia.org/wiki/ジョージア王国"}
+    - {from: 1330, to: 1452, text: "ギオルギ5世が再統一したが、黒死病とティムールの8度の侵入で荒れ、15世紀後半に分裂へ向かった。", source: "https://ja.wikipedia.org/wiki/ジョージア王国"}
     - from: 1453
       to: 1490
       text: コンスタンティノープル陥落で西ヨーロッパと切り離され、王族と諸侯の争いが続いた。1460年代からイメレティ・カヘティ・サムツヘが自立し、1490年の会議で三王国と諸侯領への分裂が認められた。
@@ -3232,7 +3486,7 @@
     - {name: クヴァルクヴァレ3世, title: アタベグ, from: 1518, to: 1535, source: "https://en.wikipedia.org/wiki/Principality_of_Samtskhe"}
     - {name: カイホスロー2世, title: アタベグ, from: 1545, to: 1573, note: 1535–1545年はイメレティ王バグラト3世がサムツヘを併合していた（ムルジャヘティの戦い〜ソホイスタの戦い）。, source: "https://en.wikipedia.org/wiki/Principality_of_Samtskhe"}
     - {name: クヴァルクヴァレ4世, title: アタベグ, from: 1573, to: 1582, note: オスマン帝国に降った。, source: "https://en.wikipedia.org/wiki/Principality_of_Samtskhe"}
-  note: 在位年は要確認。1578年以降もジャケリ家はオスマン帝国のチルドゥル州の総督として続いた（1625年にイスラームに改宗した家系が世襲）。
+  note: "在位年は要確認。1578年以降もジャケリ家はオスマン帝国のチルドゥル州の総督として続いた（1625年にイスラームに改宗した家系が世襲）。1268–1334年はイル＝ハン国に直接従った（ジャケリ家のベカ1世・サルギス1世など）。"
   source: "https://en.wikipedia.org/wiki/Principality_of_Samtskhe"
 
 - id: hormuz
@@ -3240,8 +3494,9 @@
   short: ホルムズ
   color: "#80e2d7"
   kind: 王国（港市国家）
-  note: ペルシア湾の入口のホルムズ島を都に、イラン側とアラビア側の沿岸の港（マスカット・ソハール・バーレーンなど）を治めた交易国家。1515年からポルトガルの保護下（王はポルトガルに貢納）、1622年にホルムズ島がサファヴィー朝・イギリス東インド会社に落とされて滅んだ。君主は省略。
+  note: "ペルシア湾の入口のホルムズ島を都に、イラン側とアラビア側の沿岸の港（マスカット・ソハール・バーレーンなど）を治めた交易国家。1515年からポルトガルの保護下（王はポルトガルに貢納）、1622年にホルムズ島がサファヴィー朝・イギリス東インド会社に落とされて滅んだ。君主は省略。1300年ごろ大陸のミーナーブ（旧ホルムズ）からジャルン島（新ホルムズ）へ移った。"
   periods:
+    - {from: 1100, to: 1452, text: "ペルシア湾の入口の港市国家。はじめは大陸のミーナーブ（旧ホルムズ）にあり、1300 年ごろジャルン島（新ホルムズ）に移った。インドと西アジアを結ぶ中継貿易で栄え、イル＝ハン国・ティムール朝に従いながらアラビア側の港も治めた。", source: "https://ja.wikipedia.org/wiki/ホルムズ王国"}
     - from: 1453
       to: 1507
       text: インド洋と西アジアを結ぶ中継貿易の港として栄えた。
@@ -3263,6 +3518,7 @@
       to: 1524
       text: アラビア半島東部のハサー（アフサー）を本拠としたベドウィンの王朝。バーレーンやカティーフも治め、ナジュドにも勢力を広げた。
   source: "https://en.wikipedia.org/wiki/Jabrids"
+  note: "ジャルワーン家に代わった年代ははっきりしない（地図では1440年からとした。要確認）。"
 
 - id: tahirid
   name: ターヒル朝（イエメン）
@@ -3304,3 +3560,1139 @@
   kind: 在地王朝
   note: ギーラーン東部のラーヒージャーンを本拠としたザイド派（のち十二イマーム派）のサイイドの王朝。サファヴィー教団の幼いイスマーイールをかくまった（1494–99年）。1592年にアッバース1世に併合された。君主は省略。
   source: "https://en.wikipedia.org/wiki/Karkiya_dynasty"
+
+# ================================================================ 1000–1452 の政体（担当M5）
+
+- id: first_bulgaria
+  name: "第一次ブルガリア帝国"
+  short: "ブルガリア"
+  color: "#a8d4a0"
+  kind: "帝国（サムイルの国）"
+  rulers:
+    - {name: "サムイル", title: "ツァーリ", from: 997, to: 1014, note: "976年から実権を握り、997年にツァーリ。クレイディオンの戦い（1014）の敗北の直後に死んだ。", source: "https://ja.wikipedia.org/wiki/サムイル_(ブルガリア皇帝)"}
+    - {name: "ガヴリル・ラドミル", title: "ツァーリ", from: 1014, to: 1015, source: "https://en.wikipedia.org/wiki/Gavril_Radomir_of_Bulgaria"}
+    - {name: "イヴァン・ヴラディスラフ", title: "ツァーリ", from: 1015, to: 1018, source: "https://en.wikipedia.org/wiki/Ivan_Vladislav_of_Bulgaria"}
+  periods:
+    - {from: 1000, to: 1018, text: "サムイルがオフリド・プレスパを本拠にマケドニア・アルバニア・ブルガリア西部を治め、ビザンツ皇帝バシレイオス2世と戦い続けた。クレイディオンの戦い（1014）で大敗し、1018年に滅んだ。", source: "https://ja.wikipedia.org/wiki/サムイル_(ブルガリア皇帝)"}
+  source: "https://ja.wikipedia.org/wiki/第一次ブルガリア帝国"
+
+- id: second_bulgaria
+  name: "第二次ブルガリア帝国"
+  names:
+    - {from: 1371, name: "タルノヴォ・ツァーリ国", short: "ブルガリア"}
+  short: "ブルガリア"
+  color: "#5fc5ab"
+  kind: "帝国（アセン家・テルテル家・シシュマン家）"
+  rulers:
+    - {name: "ペタル4世", title: "ツァーリ", from: 1185, to: 1197, note: "兄弟のイヴァン・アセン1世（1189–96）とともに治めた。", source: "https://en.wikipedia.org/wiki/Peter_II_of_Bulgaria"}
+    - {name: "イヴァン・アセン1世", title: "ツァーリ", from: 1189, to: 1196, source: "https://en.wikipedia.org/wiki/Ivan_Asen_I_of_Bulgaria"}
+    - {name: "カロヤン", title: "ツァーリ", from: 1197, to: 1207, note: "アドリアノープルの戦い（1205）でラテン皇帝ボードゥアン1世を捕らえた。", source: "https://ja.wikipedia.org/wiki/カロヤン"}
+    - {name: "ボリル", title: "ツァーリ", from: 1207, to: 1218, source: "https://en.wikipedia.org/wiki/Boril_of_Bulgaria"}
+    - {name: "イヴァン・アセン2世", title: "ツァーリ", from: 1218, to: 1241, note: "クロコトニツァの戦い（1230）で勝ち、帝国の最大版図を築いた。", source: "https://ja.wikipedia.org/wiki/イヴァン・アセン2世"}
+    - {name: "カリマン1世", title: "ツァーリ", from: 1241, to: 1246, source: "https://en.wikipedia.org/wiki/Kaliman_I_of_Bulgaria"}
+    - {name: "ミハイル・アセン1世", title: "ツァーリ", from: 1246, to: 1256, source: "https://en.wikipedia.org/wiki/Michael_Asen_I_of_Bulgaria"}
+    - {name: "コンスタンティン・ティフ", title: "ツァーリ", from: 1257, to: 1277, source: "https://en.wikipedia.org/wiki/Constantine_Tikh_of_Bulgaria"}
+    - {name: "イヴァイロ", title: "ツァーリ", from: 1278, to: 1280, note: "農民出身の反乱の指導者。", source: "https://ja.wikipedia.org/wiki/イヴァイロ"}
+    - {name: "ゲオルギ1世テルテル", title: "ツァーリ", from: 1280, to: 1292, source: "https://en.wikipedia.org/wiki/George_I_of_Bulgaria"}
+    - {name: "スミレツ", title: "ツァーリ", from: 1292, to: 1298, source: "https://en.wikipedia.org/wiki/Smilets_of_Bulgaria"}
+    - {name: "テオドル・スヴェトスラフ", title: "ツァーリ", from: 1300, to: 1322, source: "https://en.wikipedia.org/wiki/Theodore_Svetoslav_of_Bulgaria"}
+    - {name: "ゲオルギ2世テルテル", title: "ツァーリ", from: 1322, to: 1323, source: "https://en.wikipedia.org/wiki/George_II_of_Bulgaria"}
+    - {name: "ミハイル3世シシュマン", title: "ツァーリ", from: 1323, to: 1330, note: "ヴェルブジュドの戦い（1330）でセルビアに敗れて戦死。", source: "https://en.wikipedia.org/wiki/Michael_Shishman_of_Bulgaria"}
+    - {name: "イヴァン・ステファン", title: "ツァーリ", from: 1330, to: 1331, source: "https://en.wikipedia.org/wiki/Ivan_Stephen_of_Bulgaria"}
+    - {name: "イヴァン・アレクサンダル", title: "ツァーリ", from: 1331, to: 1371, source: "https://en.wikipedia.org/wiki/Ivan_Alexander_of_Bulgaria"}
+    - {name: "イヴァン・シシュマン", title: "ツァーリ（タルノヴォ）", from: 1371, to: 1395, note: "1393年にタルノヴォを失い、1395年に処刑されたと伝えられる。", source: "https://en.wikipedia.org/wiki/Ivan_Shishman_of_Bulgaria"}
+  periods:
+    - {from: 1185, to: 1241, text: "アセンとペタルの反乱で独立し、カロヤン・イヴァン・アセン2世の時代にラテン帝国・エピロスを破ってバルカンの大国となった。", source: "https://ja.wikipedia.org/wiki/第二次ブルガリア帝国"}
+    - {from: 1241, to: 1330, text: "モンゴルの侵入（1242）ののちジョチ・ウルスに貢納し、王位をめぐる争いと農民反乱（イヴァイロ）で衰えた。", source: "https://ja.wikipedia.org/wiki/第二次ブルガリア帝国"}
+    - {from: 1331, to: 1393, text: "イヴァン・アレクサンダルの下で文化が栄えたが、ヴィディン・ドブルジャが分かれ、オスマン帝国の進出でタルノヴォも陥落した（1393）。", source: "https://ja.wikipedia.org/wiki/第二次ブルガリア帝国"}
+  source: "https://ja.wikipedia.org/wiki/第二次ブルガリア帝国"
+
+- id: vidin_tsardom
+  name: "ヴィディン・ツァーリ国"
+  short: "ヴィディン"
+  color: "#e5d490"
+  kind: "ツァーリ国（ブルガリアの分国）"
+  rulers:
+    - {name: "イヴァン・スラツィミル", title: "ツァーリ", from: 1356, to: 1396, source: "https://en.wikipedia.org/wiki/Ivan_Sratsimir_of_Bulgaria"}
+  periods:
+    - {from: 1356, to: 1396, text: "イヴァン・アレクサンダルの長子イヴァン・スラツィミルがヴィディンで自立した国。ハンガリー（1365–69）とオスマン帝国に圧され、ニコポリスの戦い（1396）ののち併合された。", source: "https://en.wikipedia.org/wiki/Tsardom_of_Vidin"}
+  source: "https://en.wikipedia.org/wiki/Tsardom_of_Vidin"
+
+- id: dobruja_despotate
+  name: "ドブルジャ専制公国"
+  short: "ドブルジャ"
+  color: "#c7e0a8"
+  kind: "専制公国"
+  rulers:
+    - {name: "バリク", title: "専制公", from: 1346, to: 1347, source: "https://en.wikipedia.org/wiki/Balik_(Dobruja)"}
+    - {name: "ドブロティツァ", title: "専制公", from: 1347, to: 1386, source: "https://en.wikipedia.org/wiki/Dobrotitsa"}
+    - {name: "イヴァンコ", title: "専制公", from: 1386, to: 1388, source: "https://en.wikipedia.org/wiki/Ivanko_of_Dobruja"}
+  source: "https://en.wikipedia.org/wiki/Despotate_of_Dobruja"
+
+- id: medieval_serbia
+  name: "セルビア王国"
+  names:
+    - {to: 1216, name: "セルビア（ラシュカ）", kind: "大公国（大ジュパン）"}
+    - {from: 1217, to: 1345, name: "セルビア王国"}
+    - {from: 1346, name: "セルビア帝国", kind: "帝国（ネマニッチ朝）"}
+  short: "セルビア"
+  color: "#d7a070"
+  kind: "王国（ネマニッチ朝）"
+  rulers:
+    - {name: "ヴカン", title: "ラシュカの大ジュパン", from: 1083, to: 1112, source: "https://en.wikipedia.org/wiki/Vukan_of_Serbia"}
+    - {name: "ステファン・ネマニャ", title: "大ジュパン", from: 1166, to: 1196, note: "ネマニッチ朝の始祖。のち修道士シメオン。", source: "https://ja.wikipedia.org/wiki/ステファン・ネマニャ"}
+    - {name: "ステファン・ネマニッチ（初代戴冠王）", title: "大ジュパン、1217年から王", from: 1196, to: 1228, note: "弟の聖サヴァがセルビア正教会の自治を得た（1219）。", source: "https://ja.wikipedia.org/wiki/ステファン・ネマニッチ"}
+    - {name: "ステファン・ラドスラヴ", title: "王", from: 1228, to: 1233, source: "https://en.wikipedia.org/wiki/Stefan_Radoslav_of_Serbia"}
+    - {name: "ステファン・ヴラディスラヴ", title: "王", from: 1233, to: 1243, source: "https://en.wikipedia.org/wiki/Stefan_Vladislav_of_Serbia"}
+    - {name: "ステファン・ウロシュ1世", title: "王", from: 1243, to: 1276, source: "https://en.wikipedia.org/wiki/Stefan_Uroš_I_of_Serbia"}
+    - {name: "ステファン・ドラグティン", title: "王", from: 1276, to: 1282, note: "退位後はスレムの王（1282–1316）。", source: "https://en.wikipedia.org/wiki/Stefan_Dragutin"}
+    - {name: "ステファン・ウロシュ2世ミルティン", title: "王", from: 1282, to: 1321, source: "https://ja.wikipedia.org/wiki/ステファン・ウロシュ2世ミルティン"}
+    - {name: "ステファン・デチャンスキ", title: "王", from: 1321, to: 1331, source: "https://en.wikipedia.org/wiki/Stefan_Dečanski"}
+    - {name: "ステファン・ウロシュ4世ドゥシャン", title: "王、1346年から皇帝", from: 1331, to: 1355, note: "「セルビア人とギリシア人の皇帝」。ドゥシャン法典（1349）。", source: "https://ja.wikipedia.org/wiki/ステファン・ウロシュ4世ドゥシャン"}
+    - {name: "ステファン・ウロシュ5世", title: "皇帝", from: 1355, to: 1371, note: "諸侯の自立で帝国はばらばらになった。", source: "https://en.wikipedia.org/wiki/Stefan_Uroš_V"}
+  periods:
+    - {from: 1166, to: 1243, text: "ステファン・ネマニャがラシュカを中心にセルビアをまとめ、子ステファンが王に、聖サヴァが自治教会の大主教になった。", source: "https://ja.wikipedia.org/wiki/ネマニッチ朝"}
+    - {from: 1282, to: 1355, text: "ミルティン・ドゥシャンの時代に銀山の富を背景に南へ広がり、ドゥシャンはマケドニア・アルバニア・エピロス・テッサリアを征服して皇帝を名のった。", source: "https://ja.wikipedia.org/wiki/セルビア帝国"}
+    - {from: 1355, to: 1371, text: "ドゥシャンの死後、諸侯が自立した。マリツァの戦い（1371）でヴカシン王が戦死し、ネマニッチ朝も絶えた。", source: "https://ja.wikipedia.org/wiki/セルビア帝国"}
+  source: "https://ja.wikipedia.org/wiki/ネマニッチ朝"
+
+- id: brankovic
+  name: "ブランコヴィチ家の領地"
+  short: "ブランコヴィチ"
+  color: "#dbaa75"
+  kind: "諸侯の領地（コソヴォ）"
+  rulers:
+    - {name: "ヴーク・ブランコヴィチ", title: "領主", from: 1371, to: 1396, source: "https://ja.wikipedia.org/wiki/ヴーク・ブランコヴィチ"}
+    - {name: "ジュラジ・ブランコヴィチ", title: "領主", from: 1402, to: 1427, note: "1427年から専制公。", source: "https://ja.wikipedia.org/wiki/ジュラジ・ブランコヴィチ"}
+  source: "https://ja.wikipedia.org/wiki/ヴーク・ブランコヴィチ"
+
+- id: serbian_lords
+  name: "セルビア人諸侯"
+  short: "セルビア人諸侯"
+  color: "#e1d4a7"
+  kind: "諸侯の領地（オスマン帝国に臣従）"
+  rulers:
+    - {name: "ヴカシン・ムルニャヴチェヴィチ", title: "王（プリレプ）", from: 1365, to: 1371, source: "https://en.wikipedia.org/wiki/Vukašin_Mrnjavčević"}
+    - {name: "ヨヴァン・ウグリェシャ", title: "専制公（セレス）", from: 1365, to: 1371, source: "https://en.wikipedia.org/wiki/Jovan_Uglješa"}
+    - {name: "マルコ王子（クラリェヴィチ・マルコ）", title: "王（プリレプ）", from: 1371, to: 1395, source: "https://ja.wikipedia.org/wiki/マルコ・ムルニャヴチェヴィチ"}
+    - {name: "コンスタンティン・デヤノヴィチ", title: "領主（クマノヴォ・ヴェルブジュド）", from: 1371, to: 1395, source: "https://en.wikipedia.org/wiki/Konstantin_Dejanović"}
+  note: "セルビア帝国の解体後、マケドニアなどに分立した諸侯（ムルニャヴチェヴィチ家・デヤノヴィチ家など）をまとめて描く。どの領地かは副ラベルに書く。"
+  source: "https://en.wikipedia.org/wiki/Fall_of_the_Serbian_Empire"
+
+- id: simeon_uros
+  name: "シメオン・ウロシュの国（テッサリア・エピロス）"
+  short: "テッサリア"
+  color: "#d0aba0"
+  kind: "帝国（ネマニッチ家の分家）"
+  rulers:
+    - {name: "シメオン・ウロシュ", title: "皇帝", from: 1359, to: 1370, source: "https://en.wikipedia.org/wiki/Simeon_Uroš"}
+    - {name: "ヨヴァン・ウロシュ", title: "皇帝", from: 1370, to: 1373, source: "https://en.wikipedia.org/wiki/John_Uroš"}
+    - {name: "トマス・プレリュボヴィチ", title: "専制公（ヨアニナ）", from: 1367, to: 1384, source: "https://en.wikipedia.org/wiki/Thomas_Preljubović"}
+  source: "https://en.wikipedia.org/wiki/Simeon_Uroš"
+
+- id: albanian_lords
+  name: "アルバニア人諸侯"
+  short: "アルバニア人諸侯"
+  color: "#df94c0"
+  kind: "諸侯の領地"
+  rulers:
+    - {name: "カール・トピア", title: "アルバニアの君主（トピア家）", from: 1358, to: 1388, source: "https://en.wikipedia.org/wiki/Karl_Thopia"}
+    - {name: "ギン・ブア・シュパタ", title: "アルタの専制公", from: 1374, to: 1399, source: "https://en.wikipedia.org/wiki/Gjin_Bua_Shpata"}
+    - {name: "ゲオルギ・トピア", title: "ドゥラスの領主", from: 1388, to: 1392, source: "https://en.wikipedia.org/wiki/Gjergj_Thopia"}
+  note: "トピア家・バルシャ家（ゼタの項）・ムザカ家・シュパタ家・ドゥカジニ家・カストリオティ家などのアルバニア人諸侯をまとめて描く。"
+  source: "https://en.wikipedia.org/wiki/Albanian_principalities"
+
+- id: arbanon
+  name: "アルバノン侯国"
+  short: "アルバノン"
+  color: "#8dafce"
+  kind: "侯国（プロゴン家）"
+  rulers:
+    - {name: "プロゴン", title: "アルコン", from: 1190, to: 1198, source: "https://en.wikipedia.org/wiki/Progon_of_Kruja"}
+    - {name: "ギン", title: "アルコン", from: 1198, to: 1208, source: "https://en.wikipedia.org/wiki/Gjin_Progoni"}
+    - {name: "デメトリオス", title: "アルコン", from: 1208, to: 1216, source: "https://en.wikipedia.org/wiki/Demetrius_Progoni"}
+  source: "https://en.wikipedia.org/wiki/Principality_of_Arbanon"
+
+- id: oghuz_yabgu
+  name: "オグズ（オグズのヤブグ国）"
+  short: "オグズ"
+  color: "#efcbdb"
+  kind: "遊牧部族連合"
+  note: "アラル海・シル川下流の遊牧民。11世紀にセルジューク家などが南へ移り、残りはキプチャクに追われた。"
+  source: "https://en.wikipedia.org/wiki/Oghuz_Yabgu_State"
+
+- id: latin_empire
+  name: "ラテン帝国"
+  color: "#e8c07a"
+  kind: "帝国（十字軍国家）"
+  rulers:
+    - {name: "ボードゥアン1世", title: "皇帝", from: 1204, to: 1205, note: "アドリアノープルの戦い（1205）でブルガリアのカロヤンに捕らえられた。", source: "https://ja.wikipedia.org/wiki/ボードゥアン1世_(ラテン皇帝)"}
+    - {name: "アンリ・ド・エノー", title: "皇帝", from: 1205, to: 1216, source: "https://en.wikipedia.org/wiki/Henry_of_Flanders"}
+    - {name: "ピエール・ド・クルトネー", title: "皇帝", from: 1216, to: 1217, source: "https://en.wikipedia.org/wiki/Peter_II_of_Courtenay"}
+    - {name: "ヨランド", title: "女帝（摂政）", from: 1217, to: 1219, source: "https://en.wikipedia.org/wiki/Yolanda_of_Flanders"}
+    - {name: "ロベール・ド・クルトネー", title: "皇帝", from: 1221, to: 1228, source: "https://en.wikipedia.org/wiki/Robert_I,_Latin_Emperor"}
+    - {name: "ボードゥアン2世", title: "皇帝", from: 1228, to: 1261, note: "1229–37年はジャン・ド・ブリエンヌが共同皇帝。", source: "https://en.wikipedia.org/wiki/Baldwin_II,_Latin_Emperor"}
+  periods:
+    - {from: 1204, to: 1261, text: "第4回十字軍がコンスタンティノープルに建てた国。ヴェネツィアが富と島々を得た。ブルガリア・ニケーアに圧されて領土はすぐにコンスタンティノープルの周りだけになり、1261年にニケーアに奪われた。", source: "https://ja.wikipedia.org/wiki/ラテン帝国"}
+  source: "https://ja.wikipedia.org/wiki/ラテン帝国"
+
+- id: nicaea
+  name: "ニケーア帝国"
+  short: "ニケーア"
+  color: "#f0a5d1"
+  kind: "帝国（ラスカリス朝）"
+  rulers:
+    - {name: "テオドロス1世ラスカリス", title: "皇帝", from: 1205, to: 1221, source: "https://ja.wikipedia.org/wiki/テオドロス1世ラスカリス"}
+    - {name: "ヨハネス3世ドゥーカス・ヴァタツェス", title: "皇帝", from: 1221, to: 1254, source: "https://ja.wikipedia.org/wiki/ヨハネス3世ドゥーカス・ヴァタツェス"}
+    - {name: "テオドロス2世ラスカリス", title: "皇帝", from: 1254, to: 1258, source: "https://en.wikipedia.org/wiki/Theodore_II_Laskaris"}
+    - {name: "ヨハネス4世ラスカリス", title: "皇帝", from: 1258, to: 1261, source: "https://en.wikipedia.org/wiki/John_IV_Laskaris"}
+    - {name: "ミカエル8世パレオロゴス", title: "皇帝", from: 1259, to: 1261, note: "1261年にコンスタンティノープルを取り返し、ビザンツ皇帝となる。", source: "https://ja.wikipedia.org/wiki/ミカエル8世パレオロゴス"}
+  periods:
+    - {from: 1204, to: 1261, text: "第4回十字軍のあと、ビザンツの貴族がアナトリア西部のニカイアに建てた亡命政権。ヨハネス3世がトラキア・マケドニアを取り、1261年にコンスタンティノープルを奪回してビザンツ帝国を復活させた。", source: "https://ja.wikipedia.org/wiki/ニカイア帝国"}
+  source: "https://ja.wikipedia.org/wiki/ニカイア帝国"
+
+- id: epirus
+  name: "エピロス専制侯国"
+  names:
+    - {from: 1224, to: 1229, name: "テッサロニキ帝国（エピロス）", short: "テッサロニキ"}
+  short: "エピロス"
+  color: "#b8a0e0"
+  kind: "専制侯国（コムネノス・ドゥーカス家）"
+  rulers:
+    - {name: "ミカエル1世コムネノス・ドゥーカス", title: "支配者", from: 1205, to: 1215, source: "https://en.wikipedia.org/wiki/Michael_I_Komnenos_Doukas"}
+    - {name: "テオドロス・コムネノス・ドゥーカス", title: "支配者、1225年から皇帝", from: 1215, to: 1230, note: "クロコトニツァの戦い（1230）で捕らえられた。", source: "https://en.wikipedia.org/wiki/Theodore_Komnenos_Doukas"}
+    - {name: "ミカエル2世コムネノス・ドゥーカス", title: "専制侯", from: 1230, to: 1268, source: "https://en.wikipedia.org/wiki/Michael_II_Komnenos_Doukas"}
+    - {name: "ニケフォロス1世", title: "専制侯", from: 1268, to: 1297, source: "https://en.wikipedia.org/wiki/Nikephoros_I_Komnenos_Doukas"}
+    - {name: "トマス1世", title: "専制侯", from: 1297, to: 1318, source: "https://en.wikipedia.org/wiki/Thomas_I_Komnenos_Doukas"}
+    - {name: "ニコラオス・オルシーニ", title: "専制侯", from: 1318, to: 1323, source: "https://en.wikipedia.org/wiki/Nicholas_Orsini"}
+    - {name: "ヨハネス・オルシーニ", title: "専制侯", from: 1323, to: 1335, source: "https://en.wikipedia.org/wiki/John_II_Orsini"}
+    - {name: "ニケフォロス2世オルシーニ", title: "専制侯", from: 1335, to: 1340, note: "1356–59年にも復位。", source: "https://en.wikipedia.org/wiki/Nikephoros_II_Orsini"}
+  periods:
+    - {from: 1341, to: 1410, text: "ビザンツ帝国の内戦のなかで、1348 年にセルビアのドゥシャンが征服した。その後はセルビア人の君主（ヨアニナ）、アルバニア人の諸侯（アルタ）、1385 年からイタリアのブオンデルモンティ家（ヨアニナ）が分け合い、1411 年からトッコ家が治めた。", source: "https://en.wikipedia.org/wiki/Despotate_of_Epirus"}
+    - {from: 1205, to: 1230, text: "アルタを都にビザンツの貴族が建てた国。テオドロスはテッサロニキを取って皇帝を名のり（1224）、コンスタンティノープル奪回を争ったが、ブルガリアに敗れた。", source: "https://ja.wikipedia.org/wiki/エピロス専制侯国"}
+    - {from: 1230, to: 1340, text: "エピロスとアイトリアを保ったが、テッサリアが分かれ（1268）、のちイタリアのオルシーニ家が継いだ。1340年までにビザンツ帝国に併合された。", source: "https://ja.wikipedia.org/wiki/エピロス専制侯国"}
+  note: "1385年からのヨアニナ（ブオンデルモンティ家）は副ラベルで描く。"
+  source: "https://ja.wikipedia.org/wiki/エピロス専制侯国"
+
+- id: thessalonica_kingdom
+  name: "テッサロニキ王国"
+  short: "テッサロニキ"
+  color: "#eca284"
+  kind: "王国（十字軍国家）"
+  rulers:
+    - {name: "ボニファーチョ・ディ・モンフェラート", title: "王", from: 1204, to: 1207, source: "https://en.wikipedia.org/wiki/Boniface_I,_Marquis_of_Montferrat"}
+    - {name: "デメトリオ", title: "王", from: 1207, to: 1224, source: "https://en.wikipedia.org/wiki/Demetrius_of_Montferrat"}
+  source: "https://ja.wikipedia.org/wiki/テッサロニキ王国"
+
+- id: thessaly
+  name: "テッサリア（ドゥーカス家）"
+  short: "テッサリア"
+  color: "#7ab8f4"
+  kind: "侯国"
+  rulers:
+    - {name: "ヨハネス1世ドゥーカス", title: "セバストクラトール", from: 1268, to: 1289, source: "https://en.wikipedia.org/wiki/John_I_Doukas_of_Thessaly"}
+    - {name: "コンスタンティノス・ドゥーカス", title: "支配者", from: 1289, to: 1303, source: "https://en.wikipedia.org/wiki/Constantine_Doukas_of_Thessaly"}
+    - {name: "ヨハネス2世ドゥーカス", title: "支配者", from: 1303, to: 1318, source: "https://en.wikipedia.org/wiki/John_II_Doukas"}
+  source: "https://en.wikipedia.org/wiki/Thessaly"
+
+- id: achaea
+  name: "アカイア侯国"
+  short: "アカイア"
+  color: "#ded791"
+  kind: "侯国（十字軍国家）"
+  rulers:
+    - {name: "ギヨーム・ド・シャンプリット", title: "侯", from: 1205, to: 1209, source: "https://en.wikipedia.org/wiki/William_of_Champlitte"}
+    - {name: "ジョフロワ1世・ド・ヴィルアルドゥアン", title: "侯", from: 1209, to: 1229, source: "https://en.wikipedia.org/wiki/Geoffrey_I_of_Villehardouin"}
+    - {name: "ジョフロワ2世・ド・ヴィルアルドゥアン", title: "侯", from: 1229, to: 1246, source: "https://en.wikipedia.org/wiki/Geoffrey_II_of_Villehardouin"}
+    - {name: "ギヨーム2世・ド・ヴィルアルドゥアン", title: "侯", from: 1246, to: 1278, note: "ペラゴニアの戦い（1259）でニケーア軍に捕らえられ、ミストラなどを譲った。", source: "https://en.wikipedia.org/wiki/William_II_of_Villehardouin"}
+    - {name: "シャルル・ダンジュー", title: "侯", from: 1278, to: 1285, note: "のちはナポリのアンジュー家とその代理が治めた。", source: "https://ja.wikipedia.org/wiki/シャルル・ダンジュー"}
+    - {name: "ケントゥリオーネ2世ザッカリア", title: "侯", from: 1404, to: 1430, note: "最後の侯。", source: "https://en.wikipedia.org/wiki/Centurione_II_Zaccaria"}
+  periods:
+    - {from: 1205, to: 1278, text: "第4回十字軍のフランス人騎士がペロポネソス半島に建てた国。ヴィルアルドゥアン家の宮廷は騎士文化で知られた。", source: "https://ja.wikipedia.org/wiki/アカイア公国"}
+    - {from: 1278, to: 1432, text: "アンジュー家の支配下で衰え、ビザンツ側のモレア専制公領に圧されて1430–32年に消えた。", source: "https://ja.wikipedia.org/wiki/アカイア公国"}
+  source: "https://ja.wikipedia.org/wiki/アカイア公国"
+
+- id: seljuk
+  name: "セルジューク朝"
+  names:
+    - {from: 1118, name: "セルジューク朝（サンジャル）"}
+  color: "#f2c46e"
+  kind: "王朝（スルタン）"
+  rulers:
+    - {name: "トゥグリル・ベク", title: "スルタン", from: 1037, to: 1063, note: "1055年にバグダードに入り、カリフからスルタンの称号を受けた。", source: "https://ja.wikipedia.org/wiki/トゥグリル・ベグ"}
+    - {name: "アルプ・アルスラン", title: "スルタン", from: 1063, to: 1072, note: "マンジケルトの戦い（1071）でビザンツ皇帝を捕らえた。", source: "https://ja.wikipedia.org/wiki/アルプ・アルスラーン"}
+    - {name: "マリク・シャー", title: "スルタン", from: 1072, to: 1092, note: "宰相ニザーム・アルムルクがニザーミーヤ学院を開いた。", source: "https://ja.wikipedia.org/wiki/マリク・シャー"}
+    - {name: "マフムード1世", title: "スルタン", from: 1092, to: 1094, source: "https://en.wikipedia.org/wiki/Mahmud_I_(Seljuk_sultan)"}
+    - {name: "バルキヤールク", title: "スルタン", from: 1094, to: 1105, source: "https://en.wikipedia.org/wiki/Barkiyaruq"}
+    - {name: "マリク・シャー2世", title: "スルタン", from: 1105, to: 1105, source: "https://en.wikipedia.org/wiki/Malik-Shah_II"}
+    - {name: "ムハンマド1世タパル", title: "スルタン", from: 1105, to: 1118, source: "https://en.wikipedia.org/wiki/Muhammad_I_Tapar"}
+    - {name: "アフマド・サンジャル", title: "スルタン（東部）", from: 1118, to: 1157, note: "カトワーンの戦い（1141）で西遼に敗れ、オグズの反乱で捕らえられた（1153–56）。", source: "https://ja.wikipedia.org/wiki/アフマド・サンジャル"}
+  periods:
+    - {from: 1038, to: 1092, text: "トルコ系のセルジューク家がホラーサーンからイラン・イラクを征服し、スルタンとしてアッバース朝カリフを保護した。マンジケルトの戦いののちトルコ人がアナトリアに広がった。", source: "https://ja.wikipedia.org/wiki/セルジューク朝"}
+    - {from: 1092, to: 1157, text: "マリク・シャーの死後、王位争いで分裂した。東部はサンジャルが治めたが、西遼とオグズに敗れて滅んだ。", source: "https://ja.wikipedia.org/wiki/セルジューク朝"}
+  source: "https://ja.wikipedia.org/wiki/セルジューク朝"
+
+- id: iraq_seljuk
+  name: "イラク・セルジューク朝"
+  short: "イラク・セルジューク"
+  color: "#f19e8e"
+  kind: "王朝（スルタン）"
+  rulers:
+    - {name: "マフムード2世", title: "スルタン", from: 1118, to: 1131, source: "https://en.wikipedia.org/wiki/Mahmud_II_(Seljuk_sultan)"}
+    - {name: "トゥグリル2世", title: "スルタン", from: 1132, to: 1134, source: "https://en.wikipedia.org/wiki/Toghrul_II"}
+    - {name: "マスウード", title: "スルタン", from: 1134, to: 1152, source: "https://en.wikipedia.org/wiki/Ghiyath_ad-Din_Mas%27ud"}
+    - {name: "ムハンマド2世", title: "スルタン", from: 1153, to: 1159, source: "https://en.wikipedia.org/wiki/Muhammad_II_(Seljuk_sultan)"}
+    - {name: "アルスラーン・シャー", title: "スルタン", from: 1161, to: 1176, source: "https://en.wikipedia.org/wiki/Arslan_Shah_I"}
+    - {name: "トゥグリル3世", title: "スルタン", from: 1176, to: 1194, note: "ホラズム＝シャーのテキシュに敗れて戦死し、セルジューク朝が終わった。", source: "https://en.wikipedia.org/wiki/Toghrul_III"}
+  note: "実権はアタベクのエルデギュズ家が握った（1160年代から）。"
+  source: "https://en.wikipedia.org/wiki/Seljuk_Sultanate_of_Hamadan"
+
+- id: kerman_seljuk
+  name: "ケルマーン・セルジューク朝"
+  short: "ケルマーン"
+  color: "#ffca9e"
+  kind: "王朝"
+  rulers:
+    - {name: "カーヴルト", title: "マリク", from: 1048, to: 1073, source: "https://en.wikipedia.org/wiki/Qavurt"}
+  periods:
+    - {from: 1048, to: 1187, text: "トゥグリル・ベクの甥カーヴルトがケルマーンに建てたセルジューク家の分家。オマーンの沿岸にも力を及ぼした。12 世紀後半に内紛で衰え、1187 年ごろオグズの首長マリク・ディーナールに倒された。", source: "https://en.wikipedia.org/wiki/Kerman_Seljuk_Sultanate"}
+  source: "https://en.wikipedia.org/wiki/Kerman_Seljuk_Sultanate"
+
+- id: rum_seljuk
+  name: "ルーム＝セルジューク朝"
+  short: "ルーム＝セルジューク"
+  color: "#adaf6c"
+  kind: "王朝（スルタン）"
+  rulers:
+    - {name: "スライマーン1世", title: "スルタン", from: 1077, to: 1086, source: "https://en.wikipedia.org/wiki/Suleiman_ibn_Qutalmish"}
+    - {name: "クルチ・アルスラン1世", title: "スルタン", from: 1092, to: 1107, note: "第1回十字軍にドリュラエウムで敗れた。", source: "https://en.wikipedia.org/wiki/Kilij_Arslan_I"}
+    - {name: "マリク・シャー", title: "スルタン", from: 1107, to: 1116, source: "https://en.wikipedia.org/wiki/Malik_Shah_(Rum)"}
+    - {name: "マスウード1世", title: "スルタン", from: 1116, to: 1156, source: "https://en.wikipedia.org/wiki/Mesud_I"}
+    - {name: "クルチ・アルスラン2世", title: "スルタン", from: 1156, to: 1192, note: "ミュリオケファロンの戦い（1176）でビザンツ軍を破った。", source: "https://en.wikipedia.org/wiki/Kilij_Arslan_II"}
+    - {name: "カイホスロー1世", title: "スルタン", from: 1192, to: 1196, note: "1205–11年にも在位。", source: "https://en.wikipedia.org/wiki/Kaykhusraw_I"}
+    - {name: "スライマーン2世", title: "スルタン", from: 1196, to: 1204, source: "https://en.wikipedia.org/wiki/Suleiman_II_(Rum)"}
+    - {name: "カイカーウス1世", title: "スルタン", from: 1211, to: 1220, source: "https://en.wikipedia.org/wiki/Kaykaus_I"}
+    - {name: "カイクバード1世", title: "スルタン", from: 1220, to: 1237, note: "最盛期。キャラバンサライを各地に建てた。", source: "https://en.wikipedia.org/wiki/Kayqubad_I"}
+    - {name: "カイホスロー2世", title: "スルタン", from: 1237, to: 1246, note: "キョセ・ダーの戦い（1243）でモンゴルに敗れた。", source: "https://en.wikipedia.org/wiki/Kaykhusraw_II"}
+    - {name: "カイカーウス2世・クルチ・アルスラン4世・カイクバード2世", title: "スルタン（共同）", from: 1246, to: 1266, source: "https://en.wikipedia.org/wiki/Kaykaus_II"}
+    - {name: "カイホスロー3世", title: "スルタン", from: 1266, to: 1284, source: "https://en.wikipedia.org/wiki/Kaykhusraw_III"}
+    - {name: "マスウード2世", title: "スルタン", from: 1284, to: 1308, note: "1297–1303年はカイクバード3世。", source: "https://en.wikipedia.org/wiki/Mesud_II"}
+  periods:
+    - {from: 1077, to: 1176, text: "セルジューク家の分家がアナトリアに建てた国。十字軍とビザンツ帝国に圧されてコンヤに退いたが、ダニシュメンド朝を併合し、ミュリオケファロンでビザンツ軍を破った。", source: "https://ja.wikipedia.org/wiki/ルーム・セルジューク朝"}
+    - {from: 1176, to: 1243, text: "アンタルヤ・スィノプの港を得て交易で栄え、カイクバード1世の時代に最盛期を迎えた。", source: "https://ja.wikipedia.org/wiki/ルーム・セルジューク朝"}
+    - {from: 1243, to: 1308, text: "キョセ・ダーの戦いでモンゴルに敗れ、イル＝ハン国の属国となった。辺境ではトルコ系の侯国（ベイリク）が自立していった。", source: "https://ja.wikipedia.org/wiki/ルーム・セルジューク朝"}
+  source: "https://ja.wikipedia.org/wiki/ルーム・セルジューク朝"
+
+- id: danishmend
+  name: "ダニシュメンド朝"
+  short: "ダニシュメンド"
+  color: "#b8e0a1"
+  kind: "王朝（アミール）"
+  rulers:
+    - {name: "ダニシュメンド・ガーズィー", title: "アミール", from: 1071, to: 1084, source: "https://en.wikipedia.org/wiki/Danishmend_Gazi"}
+    - {name: "ギュミュシュテギン・ガーズィー", title: "アミール", from: 1084, to: 1134, note: "アンティオキア公ボエモンを捕らえた（1100）。", source: "https://en.wikipedia.org/wiki/Gazi_Gümüshtigin"}
+    - {name: "メリク・ムハンマド", title: "マリク", from: 1134, to: 1142, source: "https://en.wikipedia.org/wiki/Melik_Mehmed_Gazi"}
+  source: "https://ja.wikipedia.org/wiki/ダニシュメンド朝"
+
+- id: saltukid
+  name: "サルトゥク朝"
+  short: "サルトゥク"
+  color: "#c0de9c"
+  kind: "王朝"
+  periods:
+    - {from: 1071, to: 1202, text: "マンジケルトの戦いのあと、エルズルムを治めたトルコ系の王朝。グルジア王国と争い、1202 年にルーム＝セルジューク朝に併合された。", source: "https://en.wikipedia.org/wiki/Saltukids"}
+  source: "https://en.wikipedia.org/wiki/Saltukids"
+
+- id: mengujekid
+  name: "メンギュジェク朝"
+  short: "メンギュジェク"
+  color: "#a8d0b8"
+  kind: "王朝"
+  periods:
+    - {from: 1072, to: 1228, text: "マンジケルトの戦いのあと、エルズィンジャン・ケマフ・ディヴリーを治めたトルコ系の王朝。1228 年ごろルーム＝セルジューク朝に併合された（ディヴリーの大モスクと病院が残る）。", source: "https://en.wikipedia.org/wiki/Mengujekids"}
+  source: "https://en.wikipedia.org/wiki/Mengujekids"
+
+- id: shah_armen
+  name: "シャー・アルメン朝（アフラート）"
+  short: "シャー・アルメン"
+  color: "#ead298"
+  kind: "王朝"
+  periods:
+    - {from: 1100, to: 1207, text: "ヴァン湖の北のアフラートを都としたトルコ系の王朝（シャー・アルメン＝「アルメニアの王」）。グルジア王国と争い、1207 年にアイユーブ朝に併合された。", source: "https://en.wikipedia.org/wiki/Ahlatshahs"}
+  source: "https://en.wikipedia.org/wiki/Ahlatshahs"
+
+- id: artuqid
+  name: "アルトゥク朝"
+  short: "アルトゥク"
+  color: "#c1a691"
+  kind: "王朝（ハスンケイフ家・マルディン家）"
+  note: "トルコ系のアルトゥク家。ハスンケイフ（1102–1232）・マルディン（1104–1409）・ハルプト（1112–1234）の分家をまとめて描く。"
+  periods:
+    - {from: 1102, to: 1408, text: "トルコ系のアルトゥク家が、ハスンケイフ・マルディン・ハルプトに分かれてジャズィーラ北部（ディヤルバクル地方）を治めた。セルジューク朝・ザンギー朝・アイユーブ朝に従い、ハスンケイフ家は 1232 年にアイユーブ朝に倒され、マルディン家はイル＝ハン国・ティムールに従ったのち 1409 年に黒羊朝に滅ぼされた。", source: "https://en.wikipedia.org/wiki/Artuqids"}
+  source: "https://en.wikipedia.org/wiki/Artuqids"
+
+- id: inalid
+  name: "イナル朝（アーミド）"
+  short: "イナル"
+  color: "#93b9cc"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Inalids"
+
+- id: marwanid
+  name: "マルワーン朝"
+  short: "マルワーン"
+  color: "#92acdd"
+  kind: "王朝（クルド人）"
+  rulers:
+    - {name: "ナスル・アッダウラ", title: "アミール", from: 1011, to: 1061, source: "https://en.wikipedia.org/wiki/Nasr_al-Dawla_ibn_Marwan"}
+  source: "https://en.wikipedia.org/wiki/Marwanids"
+
+- id: armenian_cilicia
+  name: "キリキア・アルメニア王国"
+  names:
+    - {to: 1197, name: "キリキア・アルメニア（ルーベン家の侯国）", kind: "侯国"}
+  short: "小アルメニア"
+  color: "#fdacd3"
+  kind: "王国（ルーベン家・ヘトゥム家）"
+  rulers:
+    - {name: "ルーベン1世", title: "侯", from: 1080, to: 1095, source: "https://en.wikipedia.org/wiki/Ruben_I,_Prince_of_Armenia"}
+    - {name: "トロス1世", title: "侯", from: 1100, to: 1129, source: "https://en.wikipedia.org/wiki/Thoros_I,_Prince_of_Armenia"}
+    - {name: "トロス2世", title: "侯", from: 1144, to: 1169, source: "https://en.wikipedia.org/wiki/Thoros_II,_Prince_of_Armenia"}
+    - {name: "ムレー", title: "侯", from: 1170, to: 1175, source: "https://en.wikipedia.org/wiki/Mleh,_Prince_of_Armenia"}
+    - {name: "ルーベン3世", title: "侯", from: 1175, to: 1187, source: "https://en.wikipedia.org/wiki/Ruben_III,_Prince_of_Armenia"}
+    - {name: "レヴォン1世", title: "侯、1198年から王", from: 1187, to: 1219, source: "https://en.wikipedia.org/wiki/Leo_I,_King_of_Armenia"}
+    - {name: "ヘトゥム1世", title: "王", from: 1226, to: 1270, note: "モンゴルと同盟し、カラコルムを訪れた。", source: "https://en.wikipedia.org/wiki/Hethum_I"}
+    - {name: "レヴォン2世", title: "王", from: 1270, to: 1289, source: "https://en.wikipedia.org/wiki/Leo_II,_King_of_Armenia"}
+    - {name: "ヘトゥム2世", title: "王", from: 1289, to: 1307, source: "https://en.wikipedia.org/wiki/Hethum_II,_King_of_Armenia"}
+    - {name: "レヴォン5世", title: "王", from: 1374, to: 1375, note: "最後の王。", source: "https://en.wikipedia.org/wiki/Leo_V,_King_of_Armenia"}
+  periods:
+    - {from: 1080, to: 1375, text: "アルメニア人がタウロス山脈とキリキアの平野に建てた国。十字軍国家と結び、のちモンゴルの同盟者となったが、マムルーク朝に攻められ1375年に滅んだ。", source: "https://ja.wikipedia.org/wiki/キリキア・アルメニア王国"}
+  source: "https://ja.wikipedia.org/wiki/キリキア・アルメニア王国"
+
+- id: eretna
+  name: "エレトナ朝"
+  names:
+    - {from: 1381, name: "カーディー・ブルハーネッディーンの国", short: "スィヴァス"}
+  short: "エレトナ"
+  color: "#c79ec9"
+  kind: "王朝（スルタン）"
+  rulers:
+    - {name: "エレトナ", title: "スルタン", from: 1335, to: 1352, source: "https://en.wikipedia.org/wiki/Eretna"}
+    - {name: "ギヤースッディーン・ムハンマド", title: "スルタン", from: 1352, to: 1365, source: "https://en.wikipedia.org/wiki/Eretnids"}
+    - {name: "アラーウッディーン・アリー", title: "スルタン", from: 1365, to: 1380, source: "https://en.wikipedia.org/wiki/Eretnids"}
+    - {name: "カーディー・ブルハーネッディーン", title: "スルタン", from: 1381, to: 1398, note: "詩人としても知られる。", source: "https://en.wikipedia.org/wiki/Kadi_Burhan_al-Din"}
+  source: "https://en.wikipedia.org/wiki/Eretnids"
+
+- id: germiyan
+  name: "ゲルミヤン侯国"
+  short: "ゲルミヤン"
+  color: "#b8d8d0"
+  kind: "侯国（ベイリク）"
+  periods:
+    - {from: 1300, to: 1428, text: "キュタヒヤを都とするトルクメンの侯国。14 世紀前半には西アナトリアで最も強かった。キュタヒヤが嫁入りの持参金としてオスマン家に渡り（1381）、アンカラの戦いの後に復活したが、最後の君主ヤクプ2世の遺言で 1429 年にオスマン帝国に併合された。", source: "https://en.wikipedia.org/wiki/Germiyanids"}
+  source: "https://en.wikipedia.org/wiki/Germiyanids"
+
+- id: aydin
+  name: "アイドゥン侯国"
+  short: "アイドゥン"
+  color: "#a8c8e8"
+  kind: "侯国（ベイリク）"
+  rulers:
+    - {name: "アイドゥンオウル・ウムル・ベイ", title: "ベイ", from: 1334, to: 1348, note: "エーゲ海で海賊行為を行い、ビザンツの内戦に加わった。", source: "https://en.wikipedia.org/wiki/Umur_Bey"}
+  periods:
+    - {from: 1308, to: 1425, text: "エフェソス（アヤスルク）とイズミルを本拠とする侯国。ウムル・ベイの時代（1334–48）にエーゲ海で略奪を行い、スミルナ十字軍（1344）にイズミルの港を奪われた。1390 年にバヤズィト1世に併合され、アンカラの戦いの後に復活したが、1425 年にオスマン帝国に併合された。", source: "https://en.wikipedia.org/wiki/Aydinids"}
+  source: "https://en.wikipedia.org/wiki/Aydinids"
+
+- id: saruhan
+  name: "サルハン侯国"
+  short: "サルハン"
+  color: "#e0c8a8"
+  kind: "侯国（ベイリク）"
+  periods:
+    - {from: 1313, to: 1410, text: "1313 年にサルハン・ベイがマグネシア（マニサ）を取って建てた侯国。アイドゥン侯国とともにエーゲ海に船を出した。1390 年にバヤズィト1世に併合され、アンカラの戦いの後に復活したが、1410 年ごろオスマン帝国に併合された。", source: "https://en.wikipedia.org/wiki/Saruhanids"}
+  source: "https://en.wikipedia.org/wiki/Saruhanids"
+
+- id: mentese
+  name: "メンテシェ侯国"
+  short: "メンテシェ"
+  color: "#81e7cc"
+  kind: "侯国（ベイリク）"
+  periods:
+    - {from: 1280, to: 1424, text: "カリア（ミラス・ムーラ）を本拠とする海の侯国。エーゲ海で略奪を行い、ロドス島の聖ヨハネ騎士団と争った。1390 年にバヤズィト1世に併合され、アンカラの戦いの後に復活したが、1424 年にオスマン帝国に併合された。", source: "https://en.wikipedia.org/wiki/Menteshe"}
+  source: "https://en.wikipedia.org/wiki/Menteshe"
+
+- id: karasi
+  name: "カラスィ侯国"
+  short: "カラスィ"
+  color: "#e7a1a0"
+  kind: "侯国（ベイリク）"
+  periods:
+    - {from: 1297, to: 1345, text: "バルケスィルを都に、ダーダネルス海峡の南岸（トロアス）を治めた侯国。1345 年ごろ後継ぎ争いに乗じたオルハンに併合され、その兵と船がオスマン帝国のヨーロッパ進出（1354 ガリポリ）を助けた。", source: "https://en.wikipedia.org/wiki/Karasids"}
+  source: "https://en.wikipedia.org/wiki/Karasids"
+
+- id: hamid
+  name: "ハミト侯国"
+  short: "ハミト"
+  color: "#dfd4af"
+  kind: "侯国（ベイリク）"
+  periods:
+    - {from: 1301, to: 1423, text: "エーイルディル・イスパルタを本拠とする侯国（アンタルヤは分家のテケ侯国）。1374 年ごろ領地の一部をムラト1世に売り、アンカラの戦いの後に復活したが、1423 年までにオスマン帝国に併合された。", source: "https://en.wikipedia.org/wiki/Hamidids"}
+  source: "https://en.wikipedia.org/wiki/Hamidids"
+
+- id: jerusalem_kingdom
+  name: "イェルサレム王国"
+  names:
+    - {from: 1191, name: "イェルサレム王国（アッコン）"}
+  short: "イェルサレム王国"
+  color: "#f08a8a"
+  kind: "王国（十字軍国家）"
+  rulers:
+    - {name: "ゴドフロワ・ド・ブイヨン", title: "聖墳墓の守護者", from: 1099, to: 1100, source: "https://ja.wikipedia.org/wiki/ゴドフロワ・ド・ブイヨン"}
+    - {name: "ボードゥアン1世", title: "王", from: 1100, to: 1118, source: "https://ja.wikipedia.org/wiki/ボードゥアン1世_(エルサレム王)"}
+    - {name: "ボードゥアン2世", title: "王", from: 1118, to: 1131, source: "https://en.wikipedia.org/wiki/Baldwin_II_of_Jerusalem"}
+    - {name: "メリザンドとフルク", title: "女王・王", from: 1131, to: 1143, source: "https://en.wikipedia.org/wiki/Melisende,_Queen_of_Jerusalem"}
+    - {name: "ボードゥアン3世", title: "王", from: 1143, to: 1163, source: "https://en.wikipedia.org/wiki/Baldwin_III_of_Jerusalem"}
+    - {name: "アモーリー1世", title: "王", from: 1163, to: 1174, source: "https://en.wikipedia.org/wiki/Amalric_of_Jerusalem"}
+    - {name: "ボードゥアン4世", title: "王", from: 1174, to: 1185, note: "ハンセン病の王。", source: "https://ja.wikipedia.org/wiki/ボードゥアン4世_(エルサレム王)"}
+    - {name: "ボードゥアン5世", title: "王", from: 1185, to: 1186, source: "https://en.wikipedia.org/wiki/Baldwin_V_of_Jerusalem"}
+    - {name: "シビーユとギー・ド・リュジニャン", title: "女王・王", from: 1186, to: 1192, note: "ヒッティーンの戦い（1187）でギーがサラディンに捕らえられた。", source: "https://en.wikipedia.org/wiki/Guy_of_Lusignan"}
+    - {name: "イザベル1世", title: "女王", from: 1192, to: 1205, note: "夫アンリ・ド・シャンパーニュ、アモーリー2世が共に治めた。", source: "https://en.wikipedia.org/wiki/Isabella_I_of_Jerusalem"}
+    - {name: "マリーとジャン・ド・ブリエンヌ", title: "女王・王", from: 1205, to: 1212, source: "https://en.wikipedia.org/wiki/Maria_of_Montferrat"}
+    - {name: "イザベル2世", title: "女王", from: 1212, to: 1228, note: "夫は皇帝フリードリヒ2世。", source: "https://en.wikipedia.org/wiki/Isabella_II_of_Jerusalem"}
+    - {name: "コンラート2世（ドイツ王コンラート4世）", title: "王", from: 1228, to: 1254, source: "https://en.wikipedia.org/wiki/Conrad_II_of_Jerusalem"}
+    - {name: "コンラディン", title: "王", from: 1254, to: 1268, source: "https://en.wikipedia.org/wiki/Conradin"}
+    - {name: "ユーグ3世", title: "王", from: 1268, to: 1284, source: "https://en.wikipedia.org/wiki/Hugh_III_of_Cyprus"}
+    - {name: "アンリ2世", title: "王", from: 1285, to: 1291, note: "アッコン陥落でキプロスへ退いた。", source: "https://en.wikipedia.org/wiki/Henry_II_of_Cyprus"}
+  periods:
+    - {from: 1099, to: 1187, text: "第1回十字軍がイェルサレムを取って建てた王国。沿岸の港町を次々に取り、騎士修道会（テンプル騎士団・聖ヨハネ騎士団）が城を守った。", source: "https://ja.wikipedia.org/wiki/エルサレム王国"}
+    - {from: 1187, to: 1291, text: "ヒッティーンの戦いでイェルサレムを失い、第3回十字軍でアッコンを都に沿岸部を取り戻した。1229–44年はイェルサレムが返された。マムルーク朝に攻められ、1291年のアッコン陥落で終わった。", source: "https://ja.wikipedia.org/wiki/エルサレム王国"}
+  source: "https://ja.wikipedia.org/wiki/エルサレム王国"
+
+- id: antioch
+  name: "アンティオキア公国"
+  short: "アンティオキア"
+  color: "#eb9398"
+  kind: "公国（十字軍国家）"
+  rulers:
+    - {name: "ボエモン1世", title: "公", from: 1098, to: 1111, note: "甥のタンクレードが代わって治めた時期が長い。", source: "https://ja.wikipedia.org/wiki/ボエモン1世"}
+    - {name: "ロジェ・ド・サレルヌ", title: "摂政", from: 1112, to: 1119, note: "「血の野の戦い」で戦死。", source: "https://en.wikipedia.org/wiki/Roger_of_Salerno"}
+    - {name: "ボエモン2世", title: "公", from: 1126, to: 1130, source: "https://en.wikipedia.org/wiki/Bohemond_II_of_Antioch"}
+    - {name: "コンスタンスとレーモン・ド・ポワティエ", title: "女公・公", from: 1136, to: 1149, source: "https://en.wikipedia.org/wiki/Raymond_of_Poitiers"}
+    - {name: "ボエモン3世", title: "公", from: 1163, to: 1201, source: "https://en.wikipedia.org/wiki/Bohemond_III_of_Antioch"}
+    - {name: "ボエモン4世", title: "公", from: 1201, to: 1233, source: "https://en.wikipedia.org/wiki/Bohemond_IV_of_Antioch"}
+    - {name: "ボエモン5世", title: "公", from: 1233, to: 1252, source: "https://en.wikipedia.org/wiki/Bohemond_V_of_Antioch"}
+    - {name: "ボエモン6世", title: "公", from: 1252, to: 1275, note: "1268年にアンティオキアを失った。", source: "https://en.wikipedia.org/wiki/Bohemond_VI_of_Antioch"}
+  source: "https://ja.wikipedia.org/wiki/アンティオキア公国"
+
+- id: edessa
+  name: "エデッサ伯国"
+  short: "エデッサ"
+  color: "#df9c77"
+  kind: "伯国（十字軍国家）"
+  rulers:
+    - {name: "ボードゥアン1世", title: "伯", from: 1098, to: 1100, source: "https://ja.wikipedia.org/wiki/ボードゥアン1世_(エルサレム王)"}
+    - {name: "ボードゥアン2世", title: "伯", from: 1100, to: 1118, source: "https://en.wikipedia.org/wiki/Baldwin_II_of_Jerusalem"}
+    - {name: "ジョスラン1世", title: "伯", from: 1118, to: 1131, source: "https://en.wikipedia.org/wiki/Joscelin_I,_Count_of_Edessa"}
+    - {name: "ジョスラン2世", title: "伯", from: 1131, to: 1149, source: "https://en.wikipedia.org/wiki/Joscelin_II,_Count_of_Edessa"}
+  source: "https://ja.wikipedia.org/wiki/エデッサ伯国"
+
+- id: tripoli_county
+  name: "トリポリ伯国"
+  short: "トリポリ"
+  color: "#fbc9bf"
+  kind: "伯国（十字軍国家）"
+  rulers:
+    - {name: "ベルトラン", title: "伯", from: 1109, to: 1112, source: "https://en.wikipedia.org/wiki/Bertrand_of_Toulouse"}
+    - {name: "ポンス", title: "伯", from: 1112, to: 1137, source: "https://en.wikipedia.org/wiki/Pons,_Count_of_Tripoli"}
+    - {name: "レーモン2世", title: "伯", from: 1137, to: 1152, source: "https://en.wikipedia.org/wiki/Raymond_II,_Count_of_Tripoli"}
+    - {name: "レーモン3世", title: "伯", from: 1152, to: 1187, source: "https://en.wikipedia.org/wiki/Raymond_III,_Count_of_Tripoli"}
+    - {name: "ボエモン4世ほか（アンティオキア公が兼ねる）", title: "伯", from: 1187, to: 1275, source: "https://en.wikipedia.org/wiki/County_of_Tripoli"}
+    - {name: "ボエモン7世", title: "伯", from: 1275, to: 1287, source: "https://en.wikipedia.org/wiki/Bohemond_VII,_Count_of_Tripoli"}
+    - {name: "ルチア", title: "女伯", from: 1287, to: 1289, source: "https://en.wikipedia.org/wiki/Lucia,_Countess_of_Tripoli"}
+  note: "トゥールーズ伯レーモン（サン＝ジル）が1102年から包囲を始め、1109年に子ベルトランが攻め落とした。"
+  source: "https://ja.wikipedia.org/wiki/トリポリ伯国"
+
+- id: fatimid
+  name: "ファーティマ朝"
+  color: "#7fcfa0"
+  kind: "カリフ国（イスマーイール派）"
+  rulers:
+    - {name: "ハーキム", title: "カリフ", from: 996, to: 1021, note: "カイロに知恵の館を開き、イェルサレムの聖墳墓教会を壊させた（1009）。", source: "https://ja.wikipedia.org/wiki/ハーキム"}
+    - {name: "ザーヒル", title: "カリフ", from: 1021, to: 1036, source: "https://en.wikipedia.org/wiki/Al-Zahir_li-I%27zaz_Din_Allah"}
+    - {name: "ムスタンスィル", title: "カリフ", from: 1036, to: 1094, note: "在位60年。飢饉と軍の争いで国が乱れ、宰相バドル・アルジャマーリーが実権を握った。", source: "https://ja.wikipedia.org/wiki/ムスタンスィル"}
+    - {name: "ムスタアリー", title: "カリフ", from: 1094, to: 1101, note: "ニザールとの後継争いでイスマーイール派が分裂（ニザール派）。", source: "https://en.wikipedia.org/wiki/Al-Musta%27li"}
+    - {name: "アーミル", title: "カリフ", from: 1101, to: 1130, source: "https://en.wikipedia.org/wiki/Al-Amir_bi-Ahkam_Allah"}
+    - {name: "ハーフィズ", title: "カリフ", from: 1132, to: 1149, source: "https://en.wikipedia.org/wiki/Al-Hafiz_li-Din_Allah"}
+    - {name: "ザーフィル", title: "カリフ", from: 1149, to: 1154, source: "https://en.wikipedia.org/wiki/Al-Zafir_bi-Amr_Allah"}
+    - {name: "ファーイズ", title: "カリフ", from: 1154, to: 1160, source: "https://en.wikipedia.org/wiki/Al-Fa%27iz_bi-Nasr_Allah"}
+    - {name: "アーディド", title: "カリフ", from: 1160, to: 1171, note: "最後のカリフ。宰相サラディンが王朝を終わらせた。", source: "https://en.wikipedia.org/wiki/Al-Adid"}
+  periods:
+    - {from: 1000, to: 1073, text: "カイロを都に、エジプト・シリア南部・ヒジャーズ・北アフリカ（名目上）を治めたシーア派（イスマーイール派）のカリフ国。カイロのアズハル学院が学問の中心となった。", source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 1073, to: 1171, text: "シリアをセルジューク朝と十字軍に奪われ、エジプトだけとなった。宰相の争いが続き、ザンギー朝の将軍サラディンが宰相となって1171年に王朝を廃した。", source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+  note: "エジプトのピースは担当 M1 が塗る。"
+  source: "https://ja.wikipedia.org/wiki/ファーティマ朝"
+
+- id: ayyubid
+  name: "アイユーブ朝"
+  color: "#f5c38c"
+  kind: "王朝（スルタン）"
+  rulers:
+    - {name: "サラーフッディーン（サラディン）", title: "スルタン", from: 1171, to: 1193, note: "ヒッティーンの戦い（1187）でイェルサレムを奪回し、第3回十字軍と戦った。", source: "https://ja.wikipedia.org/wiki/サラーフッディーン"}
+    - {name: "アズィーズ", title: "スルタン（エジプト）", from: 1193, to: 1198, source: "https://en.wikipedia.org/wiki/Al-Aziz_Uthman"}
+    - {name: "マンスール", title: "スルタン（エジプト）", from: 1198, to: 1200, source: "https://en.wikipedia.org/wiki/Al-Mansur_Muhammad_(Ayyubid)"}
+    - {name: "アーディル1世", title: "スルタン", from: 1200, to: 1218, source: "https://en.wikipedia.org/wiki/Al-Adil_I"}
+    - {name: "カーミル", title: "スルタン", from: 1218, to: 1238, note: "皇帝フリードリヒ2世との協定でイェルサレムを返した（1229）。", source: "https://ja.wikipedia.org/wiki/アル＝カーミル"}
+    - {name: "アーディル2世", title: "スルタン", from: 1238, to: 1240, source: "https://en.wikipedia.org/wiki/Al-Adil_II"}
+    - {name: "サーリフ・アイユーブ", title: "スルタン", from: 1240, to: 1249, note: "マムルーク（奴隷軍人）を多く抱えた。", source: "https://en.wikipedia.org/wiki/As-Salih_Ayyub"}
+    - {name: "トゥーラーン・シャー", title: "スルタン", from: 1249, to: 1250, note: "ルイ9世を捕らえた直後、マムルークに殺された。", source: "https://en.wikipedia.org/wiki/Al-Muazzam_Turanshah"}
+  periods:
+    - {from: 1251, to: 1452, text: "エジプトの本家が倒れたのちも、ダマスクス・アレッポの分家は 1260 年のモンゴル侵入まで、ハマーの分家（歴史家アブル＝フィダー）はマムルーク朝に従って 1341 年まで、ハスンケイフの分家はイル＝ハン国・白羊朝に従って 16 世紀まで続いた。", source: "https://ja.wikipedia.org/wiki/アイユーブ朝"}
+    - {from: 1171, to: 1193, text: "サラディンがエジプトでファーティマ朝を廃し、シリア・ジャズィーラ・イエメンを合わせて十字軍と戦った。スンナ派の学院を各地に建てた。", source: "https://ja.wikipedia.org/wiki/アイユーブ朝"}
+    - {from: 1193, to: 1250, text: "一族がエジプト・ダマスクス・アレッポなどを分け持った。第5回・第7回十字軍をエジプトで退けたが、マムルークに倒された（アレッポ・ダマスクスの分家は1260年まで、ハスンケイフの分家は16世紀まで続く）。", source: "https://ja.wikipedia.org/wiki/アイユーブ朝"}
+  note: "一族の分国（ダマスクス・アレッポ・ハマー・ジャズィーラなど）をまとめて描く。エジプトのピースは担当 M1 が塗る。"
+  source: "https://ja.wikipedia.org/wiki/アイユーブ朝"
+
+- id: zengid
+  name: "ザンギー朝"
+  short: "ザンギー"
+  color: "#b8a0e0"
+  kind: "王朝（アタベク）"
+  rulers:
+    - {name: "ザンギー", title: "アタベク", from: 1127, to: 1146, note: "エデッサを攻め落とした（1144）。", source: "https://ja.wikipedia.org/wiki/イマードゥッディーン・ザンギー"}
+    - {name: "ヌールッディーン", title: "アレッポ・ダマスクスの君主", from: 1146, to: 1174, note: "シリアをまとめ、ジハードを唱えて十字軍と戦った。", source: "https://ja.wikipedia.org/wiki/ヌールッディーン"}
+    - {name: "サイフッディーン・ガーズィー1世", title: "モースルの君主", from: 1146, to: 1149, source: "https://en.wikipedia.org/wiki/Sayf_al-Din_Ghazi_I"}
+    - {name: "クトゥブッディーン・マウドゥード", title: "モースルの君主", from: 1149, to: 1170, source: "https://en.wikipedia.org/wiki/Qutb_al-Din_Mawdud"}
+    - {name: "イッズッディーン・マスウード1世", title: "モースルの君主", from: 1180, to: 1193, source: "https://en.wikipedia.org/wiki/Izz_al-Din_Mas%27ud"}
+  periods:
+    - {from: 1127, to: 1174, text: "モースルのアタベクのザンギーが北シリアに広がり、エデッサ伯国を滅ぼした（1144）。子のヌールッディーンはダマスクスを合わせ（1154）、エジプトに部将シールクーフとサラディンを送った。", source: "https://en.wikipedia.org/wiki/Zengid_dynasty"}
+    - {from: 1175, to: 1261, text: "ヌールッディーンの死後、シリアはサラディンに取られ、モースル・シンジャールなどの分家がアイユーブ朝に従って続いた。", source: "https://en.wikipedia.org/wiki/Zengid_dynasty"}
+  source: "https://ja.wikipedia.org/wiki/ザンギー朝"
+
+- id: burid
+  name: "ブーリー朝"
+  short: "ダマスクス"
+  color: "#a8c8d8"
+  kind: "王朝（アタベク）"
+  rulers:
+    - {name: "トゥグテギーン", title: "アタベク", from: 1104, to: 1128, source: "https://en.wikipedia.org/wiki/Toghtekin"}
+    - {name: "ブーリー", title: "アミール", from: 1128, to: 1132, source: "https://en.wikipedia.org/wiki/Taj_al-Muluk_Buri"}
+    - {name: "ムジールッディーン・アバク", title: "アミール", from: 1140, to: 1154, source: "https://en.wikipedia.org/wiki/Mujir_ad-Din_Abaq"}
+  source: "https://en.wikipedia.org/wiki/Burid_dynasty"
+
+- id: syrian_seljuk
+  name: "シリア・セルジューク朝"
+  short: "シリア・セルジューク"
+  color: "#80b0e8"
+  kind: "王朝"
+  rulers:
+    - {name: "トゥトゥシュ", title: "マリク", from: 1078, to: 1095, source: "https://en.wikipedia.org/wiki/Tutush_I"}
+    - {name: "リドワーン", title: "アレッポのマリク", from: 1095, to: 1113, source: "https://en.wikipedia.org/wiki/Ridwan_of_Aleppo"}
+    - {name: "ドゥカーク", title: "ダマスクスのマリク", from: 1095, to: 1104, source: "https://en.wikipedia.org/wiki/Duqaq"}
+  source: "https://en.wikipedia.org/wiki/Seljuk_Sultanate_of_Syria"
+
+- id: mirdasid
+  name: "ミルダース朝"
+  short: "ミルダース"
+  color: "#aad5cb"
+  kind: "王朝（アラブ人）"
+  rulers:
+    - {name: "サーリフ・イブン・ミルダース", title: "アミール", from: 1024, to: 1029, source: "https://en.wikipedia.org/wiki/Salih_ibn_Mirdas"}
+    - {name: "シブル・アッダウラ・ナスル", title: "アミール", from: 1029, to: 1038, source: "https://en.wikipedia.org/wiki/Shibl_al-Dawla_Nasr"}
+    - {name: "スィマール", title: "アミール", from: 1042, to: 1057, source: "https://en.wikipedia.org/wiki/Thimal_ibn_Salih"}
+    - {name: "マフムード", title: "アミール", from: 1065, to: 1075, source: "https://en.wikipedia.org/wiki/Mahmud_ibn_Nasr"}
+  source: "https://en.wikipedia.org/wiki/Mirdasid_dynasty"
+
+- id: hamdanid
+  name: "ハムダーン朝（アレッポ）"
+  short: "アレッポ"
+  color: "#c8d8a0"
+  kind: "王朝"
+  note: "1000年ごろはルウルウがハムダーン家の名で治めた。"
+  source: "https://ja.wikipedia.org/wiki/ハムダーン朝"
+
+- id: uqaylid
+  name: "ウカイル朝"
+  short: "ウカイル"
+  color: "#d0c8a0"
+  kind: "王朝（アラブ人）"
+  rulers:
+    - {name: "ムスリム・イブン・クライシュ", title: "アミール", from: 1061, to: 1085, source: "https://en.wikipedia.org/wiki/Muslim_ibn_Quraysh"}
+  source: "https://en.wikipedia.org/wiki/Uqaylid_dynasty"
+
+- id: numayrid
+  name: "ヌマイル朝"
+  short: "ヌマイル"
+  color: "#f9beb2"
+  kind: "王朝（アラブ人）"
+  periods:
+    - {from: 1000, to: 1085, text: "ユーフラテス川上流のハッラーン・ラッカ・エデッサ（ウルファ）を治めたアラブの遊牧系の王朝。ファーティマ朝・ビザンツ帝国の間を渡り歩き、セルジューク朝の進出で衰えた。", source: "https://en.wikipedia.org/wiki/Numayrids"}
+  source: "https://en.wikipedia.org/wiki/Numayrids"
+
+- id: abbasid
+  name: "アッバース朝"
+  color: "#e5cde6"
+  kind: "カリフ国"
+  rulers:
+    - {name: "カーディル", title: "カリフ", from: 991, to: 1031, source: "https://en.wikipedia.org/wiki/Al-Qadir"}
+    - {name: "カーイム", title: "カリフ", from: 1031, to: 1075, note: "トゥグリル・ベクにスルタンの称号を与えた（1055）。", source: "https://en.wikipedia.org/wiki/Al-Qa%27im_(Abbasid_caliph)"}
+    - {name: "ムクタディー", title: "カリフ", from: 1075, to: 1094, source: "https://en.wikipedia.org/wiki/Al-Muqtadi"}
+    - {name: "ムスタズヒル", title: "カリフ", from: 1094, to: 1118, source: "https://en.wikipedia.org/wiki/Al-Mustazhir"}
+    - {name: "ムスタルシド", title: "カリフ", from: 1118, to: 1135, source: "https://en.wikipedia.org/wiki/Al-Mustarshid"}
+    - {name: "ラーシド", title: "カリフ", from: 1135, to: 1136, source: "https://en.wikipedia.org/wiki/Al-Rashid_Billah"}
+    - {name: "ムクタフィー", title: "カリフ", from: 1136, to: 1160, source: "https://en.wikipedia.org/wiki/Al-Muqtafi"}
+    - {name: "ムスタンジド", title: "カリフ", from: 1160, to: 1170, source: "https://en.wikipedia.org/wiki/Al-Mustanjid"}
+    - {name: "ムスタディー", title: "カリフ", from: 1170, to: 1180, source: "https://en.wikipedia.org/wiki/Al-Mustadi"}
+    - {name: "ナースィル", title: "カリフ", from: 1180, to: 1225, note: "カリフの権力を立て直した。", source: "https://ja.wikipedia.org/wiki/ナースィル"}
+    - {name: "ザーヒル", title: "カリフ", from: 1225, to: 1226, source: "https://en.wikipedia.org/wiki/Al-Zahir_bi-Amr_Allah"}
+    - {name: "ムスタンスィル", title: "カリフ", from: 1226, to: 1242, note: "ムスタンスィリーヤ学院を建てた。", source: "https://en.wikipedia.org/wiki/Al-Mustansir_I"}
+    - {name: "ムスタアスィム", title: "カリフ", from: 1242, to: 1258, note: "フレグのモンゴル軍に殺され、バグダードのアッバース朝が滅んだ。", source: "https://ja.wikipedia.org/wiki/ムスタアスィム"}
+  periods:
+    - {from: 1000, to: 1157, text: "カリフはブワイフ朝、のちセルジューク朝のスルタンの保護下にあり、宗教上の権威だけを持った。", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
+    - {from: 1157, to: 1258, text: "セルジューク朝の衰えでカリフがイラクを自ら治めた。ナースィルの時代に力を取り戻したが、1258年にモンゴル軍がバグダードを攻め落とし、カリフを殺した（カリフの家系はカイロでマムルーク朝の保護下に続く）。", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
+  note: "地図では、カリフがイラクを自ら治めた1157–1258年だけ塗る。それ以前のバグダードはブワイフ朝・セルジューク朝の色。"
+  source: "https://ja.wikipedia.org/wiki/アッバース朝"
+
+- id: buyid
+  name: "ブワイフ朝"
+  color: "#f4a3ca"
+  kind: "王朝（ダイラム人、シーア派）"
+  rulers:
+    - {name: "バハー・アッダウラ", title: "大アミール", from: 988, to: 1012, source: "https://en.wikipedia.org/wiki/Baha%27_al-Dawla"}
+    - {name: "スルターン・アッダウラ", title: "大アミール", from: 1012, to: 1024, source: "https://en.wikipedia.org/wiki/Sultan_al-Dawla"}
+    - {name: "ジャラール・アッダウラ", title: "大アミール（イラク）", from: 1027, to: 1044, source: "https://en.wikipedia.org/wiki/Jalal_al-Dawla"}
+    - {name: "アブー・カーリージャール", title: "大アミール", from: 1044, to: 1048, source: "https://en.wikipedia.org/wiki/Abu_Kalijar"}
+    - {name: "マリク・ラヒーム", title: "大アミール", from: 1048, to: 1055, note: "トゥグリル・ベクに捕らえられ、王朝が終わった。", source: "https://en.wikipedia.org/wiki/Al-Malik_al-Rahim"}
+  periods:
+    - {from: 1000, to: 1055, text: "ダイラム人のブワイフ家がイラク・イラン西部を分け持ち、大アミールとしてカリフを保護下に置いた。一族の分裂でガズナ朝・セルジューク朝に領土を奪われた。", source: "https://ja.wikipedia.org/wiki/ブワイフ朝"}
+  source: "https://ja.wikipedia.org/wiki/ブワイフ朝"
+
+- id: ilkhanate
+  name: "イル＝ハン国"
+  color: "#e8956a"
+  kind: "ハン国（フレグ家）"
+  rulers:
+    - {name: "フレグ", title: "イル＝ハン", from: 1256, to: 1265, note: "ニザール派の城とバグダードを攻め落とした。", source: "https://ja.wikipedia.org/wiki/フレグ"}
+    - {name: "アバカ", title: "イル＝ハン", from: 1265, to: 1282, source: "https://ja.wikipedia.org/wiki/アバカ"}
+    - {name: "テグデル（アフマド）", title: "イル＝ハン", from: 1282, to: 1284, source: "https://ja.wikipedia.org/wiki/アフマド・テグデル"}
+    - {name: "アルグン", title: "イル＝ハン", from: 1284, to: 1291, source: "https://ja.wikipedia.org/wiki/アルグン"}
+    - {name: "ゲイハトゥ", title: "イル＝ハン", from: 1291, to: 1295, note: "紙幣（鈔）を出して失敗した。", source: "https://ja.wikipedia.org/wiki/ゲイハトゥ"}
+    - {name: "バイドゥ", title: "イル＝ハン", from: 1295, to: 1295, source: "https://ja.wikipedia.org/wiki/バイドゥ"}
+    - {name: "ガザン＝ハン", title: "イル＝ハン", from: 1295, to: 1304, note: "イスラームに改宗し、宰相ラシード・アッディーンに『集史』を書かせた。", source: "https://ja.wikipedia.org/wiki/ガザン"}
+    - {name: "オルジェイトゥ", title: "イル＝ハン", from: 1304, to: 1316, note: "スルターニーヤを都とした。", source: "https://ja.wikipedia.org/wiki/オルジェイトゥ"}
+    - {name: "アブー・サイード", title: "イル＝ハン", from: 1316, to: 1335, note: "後継ぎなく死に、国が分裂した。", source: "https://ja.wikipedia.org/wiki/アブー・サイード"}
+  periods:
+    - {from: 1336, to: 1353, text: "アブー・サイードの死後、ジャライル家・チョバン家などがチンギス家の傀儡のハンを立てて争い、国は分裂した。トガ・テムルはゴルガーンでハンを名のったが、1353 年にサルバダールに殺された。", source: "https://ja.wikipedia.org/wiki/イルハン朝"}
+    - {from: 1256, to: 1295, text: "フレグがイラン・イラクを征服して建てたモンゴルのハン国。元の大ハーンを宗主と仰ぎ、マムルーク朝・ジョチ・ウルスと争った。", source: "https://ja.wikipedia.org/wiki/イルハン朝"}
+    - {from: 1295, to: 1335, text: "ガザン＝ハンがイスラームを国教とし、税制を改めた。イラン・イスラーム文化が栄え、ペルシア語の歴史書・細密画が生まれた。", source: "https://ja.wikipedia.org/wiki/イルハン朝"}
+  source: "https://ja.wikipedia.org/wiki/イルハン朝"
+
+- id: jalayirid
+  name: "ジャライル朝"
+  short: "ジャライル"
+  color: "#d7d7b0"
+  kind: "王朝（モンゴル系）"
+  rulers:
+    - {name: "ハサン・ブズルグ", title: "スルタン", from: 1336, to: 1356, source: "https://en.wikipedia.org/wiki/Hasan_Buzurg"}
+    - {name: "シャイフ・ウヴァイス", title: "スルタン", from: 1356, to: 1374, source: "https://en.wikipedia.org/wiki/Shaikh_Uvais"}
+    - {name: "フサイン1世", title: "スルタン", from: 1374, to: 1382, source: "https://en.wikipedia.org/wiki/Shaikh_Hasan_Jalayir"}
+    - {name: "スルタン・アフマド", title: "スルタン", from: 1382, to: 1410, note: "ティムールに何度も追われ、黒羊朝のカラ・ユースフに殺された。", source: "https://en.wikipedia.org/wiki/Ahmad_Jalayir"}
+  source: "https://ja.wikipedia.org/wiki/ジャライル朝"
+
+- id: chobanid
+  name: "チョバン朝"
+  short: "チョバン"
+  color: "#abc4f7"
+  kind: "王朝（モンゴル系）"
+  rulers:
+    - {name: "ハサン・クーチェク", title: "アミール", from: 1338, to: 1343, source: "https://en.wikipedia.org/wiki/Hasan_Kuchak"}
+    - {name: "マリク・アシュラフ", title: "アミール", from: 1344, to: 1357, source: "https://en.wikipedia.org/wiki/Malek_Ashraf"}
+  source: "https://en.wikipedia.org/wiki/Chobanids"
+
+- id: muzaffarid
+  name: "ムザッファル朝"
+  short: "ムザッファル"
+  color: "#fecb94"
+  kind: "王朝"
+  rulers:
+    - {name: "ムバーリズッディーン・ムハンマド", title: "アミール", from: 1314, to: 1358, source: "https://en.wikipedia.org/wiki/Mubariz_al-Din_Muhammad"}
+    - {name: "シャー・シュジャー", title: "スルタン", from: 1358, to: 1384, note: "詩人ハーフィズの保護者。", source: "https://en.wikipedia.org/wiki/Shah_Shuja_(Muzaffarid)"}
+    - {name: "ザイヌルアービディーン", title: "スルタン", from: 1384, to: 1387, source: "https://en.wikipedia.org/wiki/Zain_al-Abidin_(Muzaffarid)"}
+    - {name: "シャー・マンスール", title: "スルタン", from: 1391, to: 1393, note: "ティムールと戦って戦死。", source: "https://en.wikipedia.org/wiki/Shah_Mansur_(Muzaffarid)"}
+  source: "https://ja.wikipedia.org/wiki/ムザッファル朝"
+
+- id: injuid
+  name: "インジュー朝"
+  short: "インジュー"
+  color: "#90b3a2"
+  kind: "王朝"
+  rulers:
+    - {name: "アブー・イスハーク", title: "スルタン", from: 1343, to: 1357, source: "https://en.wikipedia.org/wiki/Abu_Ishaq_Inju"}
+  source: "https://en.wikipedia.org/wiki/Injuids"
+
+- id: kartid
+  name: "カルト朝"
+  short: "カルト"
+  color: "#bbab69"
+  kind: "王朝（ヘラートのマリク）"
+  rulers:
+    - {name: "シャムスッディーン1世", title: "マリク", from: 1245, to: 1278, source: "https://en.wikipedia.org/wiki/Shams_al-Din_Muhammad_Kart"}
+    - {name: "ギヤースッディーン", title: "マリク", from: 1307, to: 1329, source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Kart"}
+    - {name: "ムイッズッディーン・フサイン", title: "マリク", from: 1332, to: 1370, source: "https://en.wikipedia.org/wiki/Mu%27izz_al-Din_Husayn_ibn_Ghiyath_al-Din"}
+    - {name: "ギヤースッディーン・ピール・アリー", title: "マリク", from: 1370, to: 1381, source: "https://en.wikipedia.org/wiki/Ghiyas_ud-Din_Pir_Ali"}
+  source: "https://en.wikipedia.org/wiki/Kart_dynasty"
+
+- id: sarbadar
+  name: "サルバダール"
+  short: "サルバダール"
+  color: "#e09090"
+  kind: "共同体の国家（サブザヴァール）"
+  note: "モンゴルの支配に背いたイラン人の反乱から生まれた国（1337–81）。首領は次々に入れかわった。"
+  periods:
+    - {from: 1337, to: 1381, text: "サブザヴァールでモンゴルの役人に背いた反乱から生まれたシーア派の国。首領が次々に入れかわり、隣のカルト朝・トガ・テムルと争った。1381 年にティムールに降った。", source: "https://ja.wikipedia.org/wiki/サルバダール運動"}
+  source: "https://ja.wikipedia.org/wiki/サルバダール運動"
+
+- id: qutlugh_khanid
+  name: "クトルグ＝ハン朝（ケルマーン）"
+  short: "ケルマーン"
+  color: "#f3bfc5"
+  kind: "王朝"
+  rulers:
+    - {name: "ブラク・ハージブ", title: "スルタン", from: 1222, to: 1235, source: "https://en.wikipedia.org/wiki/Baraq_Hajib"}
+    - {name: "クトルグ・テルケン・ハトゥン", title: "女王", from: 1257, to: 1282, source: "https://en.wikipedia.org/wiki/Qutlugh_Terken_Khatun"}
+  source: "https://en.wikipedia.org/wiki/Qutlugh-Khanids"
+
+- id: salghurid
+  name: "サルグル朝"
+  short: "サルグル"
+  color: "#b7d5a4"
+  kind: "王朝（ファールスのアタベク）"
+  rulers:
+    - {name: "サアド1世", title: "アタベク", from: 1195, to: 1226, source: "https://en.wikipedia.org/wiki/Sa%27d_I_ibn_Zengi"}
+    - {name: "アブー・バクル", title: "アタベク", from: 1226, to: 1260, note: "詩人サアディーが『薔薇園』を献じた。", source: "https://en.wikipedia.org/wiki/Abu_Bakr_ibn_Sa%27d"}
+    - {name: "アビシュ・ハトゥン", title: "女アタベク", from: 1263, to: 1284, source: "https://en.wikipedia.org/wiki/Abish_Khatun"}
+  source: "https://en.wikipedia.org/wiki/Salghurids"
+
+- id: eldiguzid
+  name: "エルデギュズ朝"
+  short: "エルデギュズ"
+  color: "#b0c8e0"
+  kind: "王朝（アゼルバイジャンのアタベク）"
+  rulers:
+    - {name: "エルデギュズ", title: "アタベク", from: 1136, to: 1175, source: "https://en.wikipedia.org/wiki/Eldiguz"}
+    - {name: "ジャハーン・パフラヴァーン", title: "アタベク", from: 1175, to: 1186, source: "https://en.wikipedia.org/wiki/Muhammad_Jahan_Pahlavan"}
+    - {name: "クズル・アルスラン", title: "アタベク", from: 1186, to: 1191, source: "https://en.wikipedia.org/wiki/Qizil_Arslan"}
+    - {name: "アブー・バクル", title: "アタベク", from: 1191, to: 1210, source: "https://en.wikipedia.org/wiki/Abu_Bakr_(Eldiguzid)"}
+    - {name: "ウズベク", title: "アタベク", from: 1210, to: 1225, source: "https://en.wikipedia.org/wiki/Muzaffar_al-Din_Uzbek"}
+  source: "https://en.wikipedia.org/wiki/Eldiguzids"
+
+- id: kakuyid
+  name: "カークーヤ朝"
+  short: "カークーヤ"
+  color: "#bfaae3"
+  kind: "王朝"
+  rulers:
+    - {name: "アラー・アッダウラ・ムハンマド", title: "アミール", from: 1008, to: 1041, note: "イブン・スィーナー（アヴィケンナ）を宰相とした。", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Rustam_Dushmanziyar"}
+    - {name: "ファラームルズ", title: "アミール", from: 1041, to: 1051, source: "https://en.wikipedia.org/wiki/Faramurz"}
+  source: "https://en.wikipedia.org/wiki/Kakuyids"
+
+- id: ziyarid
+  name: "ジヤール朝"
+  short: "ジヤール"
+  color: "#a0d0c8"
+  kind: "王朝"
+  rulers:
+    - {name: "カーブース", title: "アミール", from: 977, to: 1012, source: "https://en.wikipedia.org/wiki/Qabus"}
+    - {name: "マヌーチフル", title: "アミール", from: 1012, to: 1031, source: "https://en.wikipedia.org/wiki/Manuchihr_(Ziyarid_ruler)"}
+    - {name: "カイ・カーウース", title: "アミール", from: 1049, to: 1087, note: "『カーブースの書』を書いた。", source: "https://en.wikipedia.org/wiki/Keikavus"}
+  source: "https://en.wikipedia.org/wiki/Ziyarid_dynasty"
+
+- id: bavandid
+  name: "バーワンド朝"
+  short: "バーワンド"
+  color: "#90c8a8"
+  kind: "王朝（タバリスターン）"
+  periods:
+    - {from: 1090, to: 1349, text: "カスピ海南岸の山地タバリスターン（マーザンダラーン）の古いイラン系の王朝。セルジューク朝に従い、1210 年にホラズム＝シャーに倒されたが、1238 年に復活してモンゴル・イル＝ハン国に従った。1349 年に家臣のアフラースィヤーブ家に倒された。", source: "https://en.wikipedia.org/wiki/Bavand_dynasty"}
+  source: "https://en.wikipedia.org/wiki/Bavand_dynasty"
+
+- id: rawadid
+  name: "ラッワード朝"
+  short: "ラッワード"
+  color: "#b7d9ef"
+  kind: "王朝（クルド系）"
+  rulers:
+    - {name: "ワフスーダーン", title: "アミール", from: 1020, to: 1059, source: "https://en.wikipedia.org/wiki/Vahsudan_(Rawadid)"}
+    - {name: "マムラーン2世", title: "アミール", from: 1059, to: 1071, source: "https://en.wikipedia.org/wiki/Abu_Nasr_Mamlan_II"}
+  source: "https://en.wikipedia.org/wiki/Rawadid_dynasty"
+
+- id: shaddadid
+  name: "シャッダード朝"
+  short: "シャッダード"
+  color: "#a6a5e7"
+  kind: "王朝（クルド系）"
+  rulers:
+    - {name: "ファドル1世", title: "アミール（ガンジャ）", from: 985, to: 1031, source: "https://en.wikipedia.org/wiki/Fadl_I_ibn_Muhammad"}
+    - {name: "マヌーチフル", title: "アミール（アニ）", from: 1072, to: 1118, source: "https://en.wikipedia.org/wiki/Manuchihr_ibn_Shavur"}
+  note: "ガンジャ（アラン）の本家（–1075）と、アニの分家（1072–1199）。"
+  source: "https://en.wikipedia.org/wiki/Shaddadids"
+
+- id: nizari
+  name: "ニザール派（暗殺教団）"
+  short: "ニザール派"
+  color: "#49bacc"
+  kind: "教団国家（イスマーイール派）"
+  rulers:
+    - {name: "ハサン・サッバーフ", title: "主", from: 1090, to: 1124, note: "アラムートの城を本拠とした。", source: "https://ja.wikipedia.org/wiki/ハサン・サッバーフ"}
+    - {name: "ルクヌッディーン・フルシャー", title: "イマーム", from: 1255, to: 1256, note: "フレグに降った。", source: "https://en.wikipedia.org/wiki/Rukn_al-Din_Khurshah"}
+  note: "アラムート（カズヴィーン州）など山中の城に拠った。地図ではまとまった城の多いクヒスターンだけ塗る。"
+  source: "https://ja.wikipedia.org/wiki/ニザール派"
+
+- id: sistan_maliks
+  name: "スィースターンのマリク政権"
+  short: "スィースターン"
+  color: "#cdc4a6"
+  kind: "在地の王朝（ナスル家・ミフラバーン家）"
+  note: "スィースターンのマリク（王）たち。ナスル家（1029–1225）、ミフラバーン家（1236–1537）。周りの大国に従いながら続いた。"
+  periods:
+    - {from: 1048, to: 1382, text: "スィースターンの在地の王（マリク）たち。セルジューク朝・ゴール朝・ホラズム＝シャー朝・モンゴル・イル＝ハン国に順に従いながら、ナスル家（–1225）とミフラバーン家（1236–）が治めた。", source: "https://en.wikipedia.org/wiki/Mihrabanids"}
+    - {from: 1383, to: 1452, text: "1383 年にティムールに攻められ、ミフラバーン家はティムール朝に従って続いた。", source: "https://en.wikipedia.org/wiki/Mihrabanids"}
+  source: "https://en.wikipedia.org/wiki/Mihrabanids"
+
+- id: saffarid
+  name: "サッファール朝"
+  short: "サッファール"
+  color: "#e0b0a0"
+  kind: "王朝"
+  rulers:
+    - {name: "ハラフ・イブン・アフマド", title: "アミール", from: 963, to: 1002, source: "https://en.wikipedia.org/wiki/Khalaf_ibn_Ahmad"}
+  source: "https://ja.wikipedia.org/wiki/サッファール朝"
+
+- id: mamunid
+  name: "マームーン朝（ホラズム）"
+  short: "ホラズム"
+  color: "#f0d098"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Ma%27munids"
+
+- id: sufi_khwarazm
+  name: "スーフィー朝（ホラズム）"
+  short: "ホラズム"
+  color: "#b8e0c8"
+  kind: "王朝（コンギラト部）"
+  rulers:
+    - {name: "フサイン・スーフィー", title: "アミール", from: 1361, to: 1372, source: "https://en.wikipedia.org/wiki/Sufid_dynasty"}
+    - {name: "ユースフ・スーフィー", title: "アミール", from: 1372, to: 1380, source: "https://en.wikipedia.org/wiki/Sufid_dynasty"}
+  periods:
+    - {from: 1381, to: 1388, text: "ティムールに降って従ったが、背いたため 1388 年にウルゲンチが破壊された。", source: "https://en.wikipedia.org/wiki/Sufid_dynasty"}
+  source: "https://en.wikipedia.org/wiki/Sufid_dynasty"
+
+- id: ghaznavid
+  name: "ガズナ朝"
+  color: "#f6a89f"
+  kind: "王朝（トルコ系）"
+  rulers:
+    - {name: "マフムード", title: "スルタン", from: 998, to: 1030, note: "北インドに17回遠征した。宮廷に詩人フィルドゥスィー・学者ビールーニーがいた。", source: "https://ja.wikipedia.org/wiki/マフムード_(ガズナ朝)"}
+    - {name: "マスウード1世", title: "スルタン", from: 1030, to: 1040, note: "ダンダーナカーンの戦いでセルジューク朝に敗れた。", source: "https://en.wikipedia.org/wiki/Mas%27ud_I_of_Ghazni"}
+    - {name: "マウドゥード", title: "スルタン", from: 1041, to: 1048, source: "https://en.wikipedia.org/wiki/Mawdud_of_Ghazni"}
+    - {name: "イブラーヒーム", title: "スルタン", from: 1059, to: 1099, source: "https://en.wikipedia.org/wiki/Ibrahim_of_Ghazna"}
+    - {name: "マスウード3世", title: "スルタン", from: 1099, to: 1115, source: "https://en.wikipedia.org/wiki/Mas%27ud_III_of_Ghazni"}
+    - {name: "バフラーム・シャー", title: "スルタン", from: 1117, to: 1157, source: "https://en.wikipedia.org/wiki/Bahram-Shah_of_Ghazna"}
+    - {name: "フスラウ・マリク", title: "スルタン", from: 1160, to: 1186, note: "最後の君主。ラホールでゴール朝に降った。", source: "https://en.wikipedia.org/wiki/Khusrau_Malik"}
+  periods:
+    - {from: 1000, to: 1040, text: "サーマーン朝のトルコ系の奴隷軍人が建てた王朝。マフムードがホラーサーン・ホラズムを取り、北インドに繰り返し遠征した。", source: "https://ja.wikipedia.org/wiki/ガズナ朝"}
+    - {from: 1040, to: 1186, text: "ダンダーナカーンの戦いでセルジューク朝にホラーサーンを奪われ、ガズニーとパンジャーブを保った。ゴール朝に圧されてラホールに移り、1186年に滅んだ。", source: "https://ja.wikipedia.org/wiki/ガズナ朝"}
+  note: "パンジャーブなどインド側のピースは担当 M9 が塗る。"
+  source: "https://ja.wikipedia.org/wiki/ガズナ朝"
+
+- id: ghurid
+  name: "ゴール朝"
+  color: "#9bc4b8"
+  kind: "王朝（シャンサバーニー家）"
+  rulers:
+    - {name: "アラーウッディーン・フサイン", title: "スルタン", from: 1149, to: 1161, note: "「世界を焼く者」。ガズニーを焼いた（1150）。", source: "https://en.wikipedia.org/wiki/Ala_al-Din_Husayn"}
+    - {name: "サイフッディーン・ムハンマド", title: "スルタン", from: 1161, to: 1163, source: "https://en.wikipedia.org/wiki/Sayf_al-Din_Muhammad"}
+    - {name: "ギヤースッディーン・ムハンマド", title: "スルタン", from: 1163, to: 1203, source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Muhammad"}
+    - {name: "ムイッズッディーン・ムハンマド（ゴールのムハンマド）", title: "スルタン", from: 1173, to: 1206, note: "ガズニーを治め、第2次タラーインの戦い（1192）で北インドに進出した。1203年から全体のスルタン。", source: "https://ja.wikipedia.org/wiki/ムハンマド・ゴーリー"}
+    - {name: "ギヤースッディーン・マフムード", title: "スルタン", from: 1206, to: 1212, source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Mahmud"}
+  periods:
+    - {from: 1149, to: 1215, text: "アフガニスタン中部の山地ゴールから興った王朝。ガズナ朝を倒し、ムハンマドが北インドに進出した。その死後、インドの領土は奴隷軍人アイバク（奴隷王朝）に、本拠はホラズム＝シャー朝に渡った。", source: "https://ja.wikipedia.org/wiki/ゴール朝"}
+  note: "インド側のピースは担当 M9 が塗る。"
+  source: "https://ja.wikipedia.org/wiki/ゴール朝"
+
+- id: khwarazm
+  name: "ホラズム＝シャー朝"
+  short: "ホラズム"
+  color: "#e0a060"
+  kind: "王朝（アヌーシュ・テギン家）"
+  rulers:
+    - {name: "ムハンマド1世", title: "ホラズム＝シャー", from: 1097, to: 1127, source: "https://ja.wikipedia.org/wiki/ホラズム・シャー朝"}
+    - {name: "アトスズ", title: "ホラズム＝シャー", from: 1127, to: 1156, source: "https://en.wikipedia.org/wiki/Atsiz"}
+    - {name: "イル・アルスラン", title: "ホラズム＝シャー", from: 1156, to: 1172, source: "https://en.wikipedia.org/wiki/Il-Arslan"}
+    - {name: "テキシュ", title: "ホラズム＝シャー", from: 1172, to: 1200, source: "https://en.wikipedia.org/wiki/Tekish"}
+    - {name: "アラーウッディーン・ムハンマド", title: "ホラズム＝シャー", from: 1200, to: 1220, note: "オトラルの事件（1218）でチンギス＝ハンの遠征を招いた。", source: "https://ja.wikipedia.org/wiki/アラーウッディーン・ムハンマド"}
+    - {name: "ジャラールッディーン・メングベルディー", title: "スルタン", from: 1220, to: 1231, source: "https://ja.wikipedia.org/wiki/ジャラールッディーン・メングベルディー"}
+  periods:
+    - {from: 1077, to: 1194, text: "セルジューク朝の総督の家系がホラズムで自立し、カラ・ヒタイ（西遼）に貢納しながら力を蓄えた。", source: "https://ja.wikipedia.org/wiki/ホラズム・シャー朝"}
+    - {from: 1194, to: 1231, text: "テキシュがイラク・セルジューク朝を倒し、ムハンマドが西遼とゴール朝の領土を奪って中央アジア・イランの大国となったが、チンギス＝ハンの遠征（1219–21）で崩れた。", source: "https://ja.wikipedia.org/wiki/ホラズム・シャー朝"}
+  source: "https://ja.wikipedia.org/wiki/ホラズム・シャー朝"
+
+- id: west_kara_khanid
+  name: "西カラ＝ハン朝"
+  short: "カラ＝ハン朝"
+  color: "#89e6c5"
+  kind: "王朝（トルコ系のイスラーム王朝）"
+  note: "カラ＝ハン朝（kara_khanid、担当 M7）が1040年代に東西に分かれたときの西部（ブハラ・サマルカンド）。1212年にホラズム＝シャー朝に滅ぼされた。"
+  periods:
+    - {from: 1042, to: 1212, text: "ブハラ・サマルカンドを治めたトルコ系のイスラーム王朝。1089 年からセルジューク朝、1141 年のカトワーンの戦いの後は西遼（カラ＝キタイ）に従い、1212 年にホラズム＝シャー朝に滅ぼされた。", source: "https://ja.wikipedia.org/wiki/カラハン朝"}
+  source: "https://ja.wikipedia.org/wiki/カラハン朝"
+
+- id: bagratid_armenia
+  name: "バグラトゥニ朝アルメニア"
+  short: "アルメニア"
+  color: "#e595a0"
+  kind: "王国"
+  rulers:
+    - {name: "ガギク1世", title: "王", from: 989, to: 1020, source: "https://en.wikipedia.org/wiki/Gagik_I_of_Armenia"}
+    - {name: "ホヴハンネス・スムバト3世", title: "王", from: 1020, to: 1041, source: "https://en.wikipedia.org/wiki/Hovhannes-Smbat_III"}
+    - {name: "ガギク2世", title: "王", from: 1042, to: 1045, note: "ビザンツ帝国に国を譲らされた。", source: "https://en.wikipedia.org/wiki/Gagik_II_of_Armenia"}
+  periods:
+    - {from: 1000, to: 1045, text: "アニを都に栄えたアルメニア人の王国。分家のカルス王国・タシル＝ゾラゲト王国とともにビザンツ帝国に併合され、セルジューク朝の侵入を受けた。", source: "https://en.wikipedia.org/wiki/Bagratid_Armenia"}
+  source: "https://en.wikipedia.org/wiki/Bagratid_Armenia"
+
+- id: vaspurakan
+  name: "ヴァスプラカン王国"
+  short: "ヴァスプラカン"
+  color: "#d0a097"
+  kind: "王国（アルツルニ家）"
+  rulers:
+    - {name: "セネケリム・ホヴハンネス", title: "王", from: 1003, to: 1021, source: "https://en.wikipedia.org/wiki/Seneqerim-Hovhannes_Artsruni"}
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Vaspurakan"
+
+- id: syunik
+  name: "シュニク王国"
+  short: "シュニク"
+  color: "#eecebb"
+  kind: "王国"
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Syunik"
+
+- id: khachen
+  name: "ハチェン侯国"
+  short: "ハチェン"
+  color: "#c8a8b0"
+  kind: "侯国（アルメニア人）"
+  rulers:
+    - {name: "ハサン・ジャラール", title: "公", from: 1214, to: 1261, source: "https://en.wikipedia.org/wiki/Hasan-Jalal_Dawla"}
+  source: "https://en.wikipedia.org/wiki/Principality_of_Khachen"
+
+- id: tbilisi_emirate
+  name: "ティフリス首長国"
+  short: "ティフリス"
+  color: "#b8d0c0"
+  kind: "首長国（アラブ人）"
+  source: "https://en.wikipedia.org/wiki/Emirate_of_Tbilisi"
+
+- id: kakheti_hereti
+  name: "カヘティ＝ヘレティ王国"
+  short: "カヘティ"
+  color: "#e8d0f0"
+  kind: "王国"
+  rulers:
+    - {name: "クヴィリケ3世", title: "王", from: 1010, to: 1037, source: "https://en.wikipedia.org/wiki/Kvirike_III_of_Kakheti"}
+    - {name: "ガギク", title: "王", from: 1039, to: 1058, source: "https://en.wikipedia.org/wiki/Gagik_of_Kakheti"}
+    - {name: "アグサルタン1世", title: "王", from: 1058, to: 1084, source: "https://en.wikipedia.org/wiki/Aghsartan_I_of_Kakheti"}
+    - {name: "クヴィリケ4世", title: "王", from: 1084, to: 1102, source: "https://en.wikipedia.org/wiki/Kvirike_IV_of_Kakheti"}
+    - {name: "アグサルタン2世", title: "王", from: 1102, to: 1104, source: "https://en.wikipedia.org/wiki/Aghsartan_II_of_Kakheti"}
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Kakheti-Hereti"
+
+- id: qarmatian
+  name: "カルマト派の国"
+  short: "カルマト派"
+  color: "#b0a0c8"
+  kind: "教団国家（イスマーイール派）"
+  note: "バフライン（アラビア東部）に拠った。930年にメッカを襲い黒石を持ち去った。"
+  source: "https://ja.wikipedia.org/wiki/カルマト派"
+
+- id: uyunid
+  name: "ウユーン朝"
+  short: "ウユーン"
+  color: "#d5c1a7"
+  kind: "首長国"
+  source: "https://en.wikipedia.org/wiki/Uyunid_Emirate"
+
+- id: usfurid
+  name: "ウスフール朝"
+  short: "ウスフール"
+  color: "#c0b8d8"
+  kind: "首長国"
+  source: "https://en.wikipedia.org/wiki/Usfurids"
+
+- id: jarwanid
+  name: "ジャルワーン朝"
+  short: "ジャルワーン"
+  color: "#e0c0c8"
+  kind: "首長国"
+  source: "https://en.wikipedia.org/wiki/Jarwanid_dynasty"
+
+- id: ziyadid
+  name: "ズィヤード朝"
+  short: "ズィヤード"
+  color: "#bfddac"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"
+
+- id: najahid
+  name: "ナジャーフ朝"
+  short: "ナジャーフ"
+  color: "#b7cef1"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Najahid_dynasty"
+
+- id: sulayhid
+  name: "スライフ朝"
+  short: "スライフ"
+  color: "#c8a8e0"
+  kind: "王朝（イスマーイール派）"
+  rulers:
+    - {name: "アリー・アッ＝スライヒー", title: "スルタン", from: 1047, to: 1067, source: "https://en.wikipedia.org/wiki/Ali_al-Sulayhi"}
+    - {name: "アフマド・アル＝ムカッラム", title: "スルタン", from: 1067, to: 1084, source: "https://en.wikipedia.org/wiki/Ahmad_al-Mukarram"}
+    - {name: "アルワー・アッ＝スライヒー", title: "女王", from: 1084, to: 1138, note: "ズー・ジブラを都とした。", source: "https://en.wikipedia.org/wiki/Arwa_al-Sulayhi"}
+  source: "https://en.wikipedia.org/wiki/Sulayhid_dynasty"
+
+- id: zurayid
+  name: "ズライ朝（アデン）"
+  short: "ズライ"
+  color: "#d8c8a0"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Zurayids"
+
+- id: hamdanid_yemen
+  name: "ハムダーン族のスルタン（サナア）"
+  short: "サナア"
+  color: "#9cc793"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Hamdanid_sultans_of_Yemen"
+
+- id: mahdid
+  name: "マフディー朝"
+  short: "マフディー"
+  color: "#d0a8a8"
+  kind: "王朝"
+  source: "https://en.wikipedia.org/wiki/Mahdids"
+
+- id: rasulid
+  name: "ラスール朝"
+  short: "ラスール"
+  color: "#8cd6f9"
+  kind: "王朝（スルタン）"
+  rulers:
+    - {name: "マンスール・ウマル1世", title: "スルタン", from: 1229, to: 1249, source: "https://en.wikipedia.org/wiki/Al-Mansur_Umar"}
+    - {name: "ムザッファル・ユースフ1世", title: "スルタン", from: 1249, to: 1295, note: "最盛期。ズファールを征服した。", source: "https://en.wikipedia.org/wiki/Al-Muzaffar_Yusuf_I"}
+    - {name: "アシュラフ・ウマル2世", title: "スルタン", from: 1295, to: 1296, source: "https://en.wikipedia.org/wiki/Al-Ashraf_Umar_II"}
+    - {name: "ムアイヤド・ダーウード", title: "スルタン", from: 1296, to: 1322, source: "https://en.wikipedia.org/wiki/Al-Mu%27ayyad_Dawud"}
+    - {name: "ムジャーヒド・アリー", title: "スルタン", from: 1322, to: 1363, source: "https://en.wikipedia.org/wiki/Al-Mujahid_Ali"}
+    - {name: "アフダル・アッバース", title: "スルタン", from: 1363, to: 1377, source: "https://en.wikipedia.org/wiki/Al-Afdal_al-Abbas"}
+    - {name: "アシュラフ・イスマーイール", title: "スルタン", from: 1377, to: 1400, source: "https://en.wikipedia.org/wiki/Al-Ashraf_Isma%27il"}
+    - {name: "ナースィル・アフマド", title: "スルタン", from: 1400, to: 1424, source: "https://en.wikipedia.org/wiki/An-Nasir_Ahmad"}
+  periods:
+    - {from: 1229, to: 1454, text: "アイユーブ朝の総督家がイエメンで自立した王朝。アデンの港を中心にインド洋と紅海の交易で栄え、学問を保護した。15世紀に衰え、ターヒル朝に代わられた。", source: "https://ja.wikipedia.org/wiki/ラスール朝"}
+  source: "https://ja.wikipedia.org/wiki/ラスール朝"

@@ -1333,3 +1333,439 @@
   timeline:
     - {from: 1453, owner: null, certainty: "uncertain", note: "在地の領主（チョジェ家など）の地。ドゥク派の支配は1650年代から"}
   note: "1648年以降の既存データはブータン（不確実）。"
+
+# ================================================================ 1000–1452（担当M9・生成：scratchpad/M9/units.py。until: 1452。1453 年以降は上の地域が効く）
+
+- id: med_bihar_south
+  name: "マガダ（パトナ・ガヤー・ナーランダー）"
+  until: 1452
+  select:
+    pieces: [IND-Arwal, IND-Aurangabad_2, IND-Bhojpur, IND-Buxar, IND-Gaya, IND-Gopalganj, IND-Jehanabad, IND-Kaimur_Bhabua, IND-Nalanda, IND-Nawada, IND-Patna, IND-Rohtas, IND-Saran, IND-Sheikhpura, IND-Siwan, IND-Vaishali]
+  timeline:
+    - {from: 1000, owner: "pala", note: "パーラ朝の本拠のマガダ。ナーランダー・ヴィクラマシーラなどの仏教の僧院が栄えた"}
+    - {from: 1162, owner: "gahadavala", certainty: "uncertain", cause: "パーラ朝の最後の王ゴーヴィンダパーラがマガダ（ガヤー）を失い、パーラ朝が滅ぶ", source: "https://en.wikipedia.org/wiki/Pala_Empire", note: "西部（シャーハーバード）はガーハダヴァーラ朝、ガヤーの周りはセーナ朝・在地の首長が争った"}
+    - {from: 1200, owner: "ghurid", certainty: "uncertain", cause: "ゴール朝の将軍ムハンマド・バフティヤール・ハルジーがビハールを攻め、オーダンタプリーの僧院を破壊する（ナーランダー僧院もこのころ荒廃）", source: "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"}
+    - {from: 1204, owner: "lakhnauti", cause: "バフティヤール・ハルジーがセーナ朝の都ナディアを襲い（1204年ごろ）、ラクナウティー（ガウル）を都とする", source: "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"}
+    - {from: 1225, owner: "delhi_sultanate", cause: "イルトゥトゥミシュがベンガルに遠征し、ビハールをラクナウティーから切り離してデリーの州とする", source: "https://ja.wikipedia.org/wiki/イルトゥトゥミシュ"}
+    - {from: 1394, owner: "jaunpur", cause: "トゥグルク朝の宰相マリク・サルワル（ホージャ・ジャハーン）が東方の長官としてジャウンプルで自立する（シャルキー朝）", source: "https://en.wikipedia.org/wiki/Jaunpur_Sultanate"}
+
+- id: med_tirhut
+  name: "ティルフト（ミティラー）"
+  until: 1452
+  select:
+    pieces: [IND-Begusarai, IND-Darbhanga, IND-Madhubani, IND-Muzaffarpur, IND-Pashchim_Champaran, IND-Purba_Champaran, IND-Samastipur, IND-Sheohar, IND-Sitamarhi]
+  timeline:
+    - {from: 1000, owner: "pala", certainty: "uncertain"}
+    - {from: 1097, owner: "tirhut", cause: "カルナータ朝のナーニャデーヴァがシムラーオンガド（タライ）を都にミティラー（ティルフト）を治める", source: "https://en.wikipedia.org/wiki/Karnat_dynasty"}
+    - {from: 1324, owner: "tirhut", overlord: "delhi_sultanate", cause: "ギヤースッディーン・トゥグルクがティルフトに攻め込み、カルナータ朝のハリシンハデーヴァがネパールへ逃れる。以後オイニワール家がデリーに従って治める", source: "https://en.wikipedia.org/wiki/Karnat_dynasty"}
+    - {from: 1398, owner: "tirhut", cause: "ティムールの侵入の後、デリーの宗主権がなくなる（ジャウンプル・ベンガルと争う）", source: "https://en.wikipedia.org/wiki/Oiniwar_dynasty"}
+  note: "1350年代にはベンガルのイリヤース・シャーがティルフトを攻めた。詩人ヴィディヤーパティ（14–15世紀）はオイニワール朝の宮廷に仕えた。"
+
+- id: med_bihar_east
+  name: "アンガ（バーガルプル・ムンゲール・プールニヤー）"
+  until: 1452
+  select:
+    pieces: [IND-Araria, IND-Banka, IND-Bhagalpur, IND-Jamui, IND-Katihar, IND-Khagaria, IND-Kishanganj, IND-Lakhisarai, IND-Madhepura, IND-Munger, IND-Purnia, IND-Saharsa, IND-Supaul]
+  timeline:
+    - {from: 1000, owner: "pala", note: "ヴィクラマシーラ僧院（バーガルプル）がある"}
+    - {from: 1162, owner: "sena", certainty: "uncertain", cause: "パーラ朝の最後の王ゴーヴィンダパーラがマガダ（ガヤー）を失い、パーラ朝が滅ぶ", source: "https://en.wikipedia.org/wiki/Pala_Empire"}
+    - {from: 1204, owner: "lakhnauti", cause: "バフティヤール・ハルジーがセーナ朝の都ナディアを襲い（1204年ごろ）、ラクナウティー（ガウル）を都とする", source: "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"}
+    - {from: 1227, owner: "delhi_sultanate", cause: "イルトゥトゥミシュの子ナースィルッディーン・マフムードがラクナウティーのイワズ・ハルジーを破り、ベンガル・ビハールをデリーに従わせる", source: "https://en.wikipedia.org/wiki/Iwaz_Khalji"}
+    - {from: 1287, owner: "lakhnauti", cause: "バルバンの子ブグラー・ハーンがラクナウティーで自立し、ベンガルがデリーから離れる", source: "https://en.wikipedia.org/wiki/Nasiruddin_Bughra_Khan"}
+    - {from: 1324, owner: "delhi_sultanate", cause: "ギヤースッディーン・トゥグルクがベンガルに遠征し、ラクナウティー・ソナルガオン・サトガオンの3州に分けて治める", source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Tughluq"}
+    - {from: 1342, owner: "bengal_sultanate", cause: "ハージー・イリヤースがラクナウティーで即位し（シャムスッディーン・イリヤース・シャー）、ベンガル・スルタン朝（イリヤース・シャーヒー朝）を開く", source: "https://ja.wikipedia.org/wiki/ベンガル・スルタン朝"}
+
+- id: med_bengal_west
+  name: "ガウル・ラール（ベンガル西部・北部）"
+  until: 1452
+  select:
+    pieces: [BGD-Bogra, BGD-Chuadanga, BGD-Dinajpur, BGD-Gaibandha, BGD-Jhenaidah, BGD-Joypurhat, BGD-Kushtia, BGD-Magura, BGD-Meherpur, BGD-Naogaon, BGD-Natore, BGD-Nawabganj, BGD-Pabna, BGD-Panchagarh, BGD-Rajbari, BGD-Rajshahi, BGD-Sirajganj, BGD-Thakurgaon, IND-Bankura, IND-Barddhaman, IND-Birbhum, IND-Dakshin_Dinajpur, IND-Deoghar, IND-Dumka, IND-Godda, IND-Haora, IND-Hugli, IND-Jamtara, IND-Kolkata, IND-Maldah, IND-Murshidabad, IND-Nadia, IND-North_Twenty_Four_Parganas, IND-Pakur, IND-Paschim_Barddhaman, IND-Sahibganj, IND-South_Twenty_Four_Parganas, IND-Uttar_Dinajpur]
+  timeline:
+    - {from: 1000, owner: "pala", note: "パーラ朝の中心（ヴァレーンドラ＝北ベンガルとガウル）。1070年代にはカイヴァルタ（漁民・農民）の反乱でヴァレーンドラを一時失った"}
+    - {from: 1150, owner: "sena", cause: "セーナ朝のヴィジャヤ・セーナがパーラ朝からガウル（北ベンガル）を奪い、ヴァルマン朝を滅ぼしてベンガルを統一する", source: "https://ja.wikipedia.org/wiki/セーナ朝"}
+    - {from: 1204, owner: "lakhnauti", cause: "バフティヤール・ハルジーがセーナ朝の都ナディアを襲い（1204年ごろ）、ラクナウティー（ガウル）を都とする", source: "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"}
+    - {from: 1227, owner: "delhi_sultanate", cause: "イルトゥトゥミシュの子ナースィルッディーン・マフムードがラクナウティーのイワズ・ハルジーを破り、ベンガル・ビハールをデリーに従わせる", source: "https://en.wikipedia.org/wiki/Iwaz_Khalji"}
+    - {from: 1287, owner: "lakhnauti", cause: "バルバンの子ブグラー・ハーンがラクナウティーで自立し、ベンガルがデリーから離れる", source: "https://en.wikipedia.org/wiki/Nasiruddin_Bughra_Khan"}
+    - {from: 1324, owner: "delhi_sultanate", cause: "ギヤースッディーン・トゥグルクがベンガルに遠征し、ラクナウティー・ソナルガオン・サトガオンの3州に分けて治める", source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Tughluq"}
+    - {from: 1342, owner: "bengal_sultanate", cause: "ハージー・イリヤースがラクナウティーで即位し（シャムスッディーン・イリヤース・シャー）、ベンガル・スルタン朝（イリヤース・シャーヒー朝）を開く", source: "https://ja.wikipedia.org/wiki/ベンガル・スルタン朝"}
+  note: "1414–18年はヒンドゥーの地主ラージャ・ガネーシャが実権を握った（ベンガル・スルタン朝のまま描く）。"
+
+- id: med_bengal_east
+  name: "ヴァンガ（ダッカ・ソナルガオン・マイメンシン）"
+  until: 1452
+  select:
+    pieces: [BGD-Bagerhat, BGD-Barguna, BGD-Barisal, BGD-Bhola, BGD-Brahamanbaria, BGD-Chandpur, BGD-Dhaka, BGD-Faridpur, BGD-Feni, BGD-Gazipur, BGD-Gopalganj, BGD-Jamalpur, BGD-Jessore, BGD-Jhalokati, BGD-Khulna, BGD-Kishoreganj, BGD-Lakshmipur, BGD-Madaripur, BGD-Manikganj, BGD-Munshiganj, BGD-Mymensingh, BGD-Narail, BGD-Narayanganj, BGD-Narsingdi, BGD-Netrakona, BGD-Noakhali, BGD-Patuakhali, BGD-Pirojpur, BGD-Satkhira, BGD-Shariatpur, BGD-Sherpur, BGD-Tangail]
+  timeline:
+    - {from: 1000, owner: "east_bengal_kings", note: "チャンドラ朝（都ヴィクラマプラ）"}
+    - {from: 1150, owner: "sena", cause: "セーナ朝のヴィジャヤ・セーナがパーラ朝からガウル（北ベンガル）を奪い、ヴァルマン朝を滅ぼしてベンガルを統一する", source: "https://ja.wikipedia.org/wiki/セーナ朝"}
+    - {from: 1206, owner: "sena", certainty: "uncertain", cause: "バフティヤールに都を追われたセーナ朝がヴィクラマプラ（ダッカの南）に拠って続く", source: "https://en.wikipedia.org/wiki/Sena_dynasty"}
+    - {from: 1230, owner: "east_bengal_kings", certainty: "uncertain", cause: "セーナ朝の後、デーヴァ朝などの在地の王がヴァンガ（東ベンガル）を治める", source: "https://en.wikipedia.org/wiki/Deva_dynasty"}
+    - {from: 1301, owner: "lakhnauti", cause: "ベンガルのシャムスッディーン・フィールーズ・シャーがソナルガオンを取る", source: "https://en.wikipedia.org/wiki/Shamsuddin_Firoz_Shah"}
+    - {from: 1324, owner: "delhi_sultanate", cause: "ギヤースッディーン・トゥグルクがベンガルに遠征し、ラクナウティー・ソナルガオン・サトガオンの3州に分けて治める", source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Tughluq"}
+    - {from: 1338, owner: "sonargaon", cause: "ソナルガオンの長官の武具係ファフルッディーン・ムバーラク・シャーが自立する", source: "https://en.wikipedia.org/wiki/Fakhruddin_Mubarak_Shah"}
+    - {from: 1352, owner: "bengal_sultanate", cause: "イリヤース・シャーがソナルガオンを取り、ベンガルを統一する", source: "https://en.wikipedia.org/wiki/Shamsuddin_Ilyas_Shah"}
+
+- id: med_comilla
+  name: "サマタタ（コミッラー）"
+  until: 1452
+  select:
+    pieces: [BGD-Comilla]
+  timeline:
+    - {from: 1000, owner: "east_bengal_kings", note: "チャンドラ朝の都デーヴァパルヴァタ（マイナーマティ）"}
+    - {from: 1150, owner: "sena", certainty: "uncertain", cause: "セーナ朝のヴィジャヤ・セーナがパーラ朝からガウル（北ベンガル）を奪い、ヴァルマン朝を滅ぼしてベンガルを統一する", source: "https://ja.wikipedia.org/wiki/セーナ朝"}
+    - {from: 1206, owner: "tripura", certainty: "uncertain", cause: "セーナ朝の衰えの後、パッティケーラ王国やトリプラの王が治める（13世紀）", source: "https://en.wikipedia.org/wiki/Pattikera"}
+    - {from: 1400, owner: "tripura", cause: "トリプラのマハー・マーニキヤがマーニキヤ朝を開く（15世紀はじめ）", source: "https://en.wikipedia.org/wiki/Maha_Manikya"}
+
+- id: med_chittagong
+  name: "チッタゴン"
+  until: 1452
+  select:
+    pieces: [BGD-Chittagong, BGD-Cox_s_Bazar]
+  timeline:
+    - {from: 1000, owner: "east_bengal_kings", certainty: "uncertain", note: "ハリケーラ地方。アラブの商人も訪れた港"}
+    - {from: 1150, owner: "arakan", certainty: "uncertain", cause: "チッタゴンはアラカンの王たちの勢力下に入る（12–14世紀）", source: "https://en.wikipedia.org/wiki/History_of_Chittagong"}
+    - {from: 1340, owner: "sonargaon", cause: "ファフルッディーン・ムバーラク・シャーがチッタゴンを取る", source: "https://en.wikipedia.org/wiki/Fakhruddin_Mubarak_Shah"}
+    - {from: 1352, owner: "bengal_sultanate", certainty: "uncertain", cause: "イリヤース・シャーがソナルガオンを取り、ベンガルを統一する", source: "https://en.wikipedia.org/wiki/Shamsuddin_Ilyas_Shah"}
+
+- id: med_cht
+  name: "チッタゴン丘陵"
+  until: 1452
+  select:
+    pieces: [BGD-Bandarban, BGD-Khagrachhari, BGD-Rangamati]
+  timeline:
+    - {from: 1000, owner: "arakan", certainty: "nominal", note: "山地の民の地。アラカンの王の名目的な支配"}
+
+- id: med_sylhet
+  name: "シレット（シュリーハッタ）"
+  until: 1452
+  select:
+    pieces: [BGD-Habiganj, BGD-Maulvibazar, BGD-Sunamganj, BGD-Sylhet, IND-Karimganj]
+  timeline:
+    - {from: 1000, owner: "east_bengal_kings", certainty: "uncertain", note: "チャンドラ朝のシュリーチャンドラの銅板碑文がある"}
+    - {from: 1050, owner: "gour_kingdom", certainty: "uncertain", cause: "チャンドラ朝の衰えの後、ガウル（シレット）・ラウル・ジャインティアなどの在地の王国が分立する", source: "https://en.wikipedia.org/wiki/Gour_Kingdom"}
+    - {from: 1303, owner: "lakhnauti", cause: "シャムスッディーン・フィールーズ・シャーの軍が聖者シャー・ジャラールとともにシレットのガウル王国を降す", source: "https://en.wikipedia.org/wiki/Conquest_of_Sylhet"}
+    - {from: 1324, owner: "delhi_sultanate", cause: "ギヤースッディーン・トゥグルクがベンガルに遠征し、ラクナウティー・ソナルガオン・サトガオンの3州に分けて治める", source: "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Tughluq"}
+    - {from: 1338, owner: "sonargaon", cause: "ソナルガオンの長官の武具係ファフルッディーン・ムバーラク・シャーが自立する", source: "https://en.wikipedia.org/wiki/Fakhruddin_Mubarak_Shah"}
+    - {from: 1352, owner: "bengal_sultanate", cause: "イリヤース・シャーがソナルガオンを取り、ベンガルを統一する", source: "https://en.wikipedia.org/wiki/Shamsuddin_Ilyas_Shah"}
+
+- id: med_koch
+  name: "カーマタ西部（ランプル・ジャルパイグリー・コーチ・ビハール）"
+  until: 1452
+  select:
+    pieces: [BGD-Kurigram, BGD-Lalmonirhat, BGD-Nilphamari, BGD-Rangpur, IND-Alipurduar, IND-Jalpaiguri, IND-Koch_Bihar]
+  timeline:
+    - {from: 1000, owner: "kamarupa", note: "カーマルーパ王国の西部（カラトーヤ川まで）"}
+    - {from: 1257, owner: "kamata", cause: "カーマルーパの王サンディヤがデリーの将軍ユーズバクの侵入を退け、都をカマタプルへ移す（カマタ王国）", source: "https://en.wikipedia.org/wiki/Kamata_Kingdom"}
+  note: "1206年のバフティヤール・ハルジーのチベット遠征、1227年のイワズの遠征はカーマルーパで敗れた。"
+
+- id: med_midnapore
+  name: "ミドナプル（ダンダブクティ）"
+  until: 1452
+  select:
+    pieces: [IND-Jhargram, IND-Paschim_Medinipur, IND-Purba_Medinipur]
+  timeline:
+    - {from: 1000, owner: "pala", certainty: "uncertain"}
+    - {from: 1135, owner: "eastern_ganga", certainty: "uncertain", cause: "東ガンガ朝のアナンタヴァルマン・チョーダガンガがガンジス川の河口の近くまで進む", source: "https://en.wikipedia.org/wiki/Anantavarman_Chodaganga"}
+    - {from: 1434, owner: "gajapati", certainty: "uncertain", cause: "カピレーンドラ・デーヴァが東ガンガ朝の王位を奪い、ガジャパティ朝を開く", source: "https://en.wikipedia.org/wiki/Kapilendra_Deva"}
+
+- id: med_kamrup
+  name: "カーマルーパ（グワーハーティー・ゴールパーラー）"
+  until: 1452
+  select:
+    pieces: [IND-Barpeta, IND-Bongaigaon, IND-Chirang, IND-Dhubri, IND-Goalpara, IND-Kamrup, IND-Kamrup_Metropolitan, IND-Kokrajhar, IND-Nalbari, IND-South_Salmara_Mankachar]
+  timeline:
+    - {from: 1000, owner: "kamarupa", note: "カーマルーパ王国（パーラ家。都ドゥルジャヤ＝グワーハーティー）"}
+    - {from: 1257, owner: "kamata", cause: "カーマルーパの王サンディヤがデリーの将軍ユーズバクの侵入を退け、都をカマタプルへ移す（カマタ王国）", source: "https://en.wikipedia.org/wiki/Kamata_Kingdom"}
+
+- id: med_assam_middle
+  name: "アッサム中部（ナガオン・ソーニトプル・ダラン）"
+  until: 1452
+  select:
+    pieces: [IND-Biswanath, IND-Morigaon, IND-Nagaon, IND-Sonitpur, IND-Baksa, IND-Darrang, IND-Udalguri]
+  timeline:
+    - {from: 1000, owner: "kamarupa"}
+    - {from: 1100, owner: "kamarupa", certainty: "uncertain", cause: "カーマルーパのパーラ家が絶え（12世紀はじめ）、王国の東部は在地の首長の地となる", source: "https://en.wikipedia.org/wiki/Kamarupa"}
+    - {from: 1257, owner: "assam_bhuyans", certainty: "uncertain", cause: "カマタ王国の成立のころ、ブイヤン（在地の地主・武人）が中部アッサムを分け合う", source: "https://en.wikipedia.org/wiki/Baro-Bhuyan"}
+
+- id: med_ahom_core
+  name: "アッサム上部（シヴァサーガル・ジョールハート）"
+  until: 1452
+  select:
+    pieces: [IND-Charaideo, IND-Sivasagar, IND-Jorhat, IND-Majuli]
+  timeline:
+    - {from: 1000, owner: "kamarupa", certainty: "uncertain"}
+    - {from: 1100, owner: null, certainty: "uncertain", cause: "カーマルーパの衰えの後、モラーン人・バラーヒー人などの首長の地", source: "https://en.wikipedia.org/wiki/Ahom_kingdom"}
+    - {from: 1228, owner: "ahom", cause: "タイ系のスカーファーが山を越えてブラマプトラ川上流に入り、アホーム王国を開く（1253年にチャライデオを都とする）", source: "https://en.wikipedia.org/wiki/Sukaphaa"}
+
+- id: med_chutia
+  name: "サディヤ（チュティア王国）"
+  until: 1452
+  select:
+    pieces: [IND-Dhemaji, IND-Dibrugarh, IND-Lakhimpur, IND-Namsai, IND-Tinsukia]
+  timeline:
+    - {from: 1000, owner: "kamarupa", certainty: "uncertain"}
+    - {from: 1100, owner: null, certainty: "uncertain", cause: "カーマルーパの衰えの後、在地の首長の地", source: "https://en.wikipedia.org/wiki/Chutia_Kingdom"}
+    - {from: 1187, owner: "chutia", cause: "ビルパールがサディヤを都にチュティア王国を開く（伝承）", source: "https://en.wikipedia.org/wiki/Chutia_Kingdom"}
+
+- id: med_dimasa
+  name: "ディマプル・ゴーラーガート・カルビ丘陵"
+  until: 1452
+  select:
+    pieces: [IND-Dimapur, IND-Golaghat, IND-Karbi_Anglong_East, IND-Karbi_Anglong_West, IND-Hojai, IND-Dima_Hasao]
+  timeline:
+    - {from: 1000, owner: "kamarupa", certainty: "uncertain"}
+    - {from: 1100, owner: null, certainty: "uncertain", cause: "カーマルーパの衰えの後、在地の首長の地", source: "https://en.wikipedia.org/wiki/Dimasa_Kingdom"}
+    - {from: 1250, owner: "kachari", cause: "ディマサ人のカチャーリー王国がディマプルを都に興る（13世紀）", source: "https://en.wikipedia.org/wiki/Dimasa_Kingdom"}
+
+- id: med_cachar
+  name: "カチャール（バラク川流域）"
+  until: 1452
+  select:
+    pieces: [IND-Cachar, IND-Hailakandi]
+  timeline:
+    - {from: 1000, owner: "kamarupa", certainty: "uncertain"}
+    - {from: 1100, owner: null, certainty: "uncertain", cause: "在地の首長の地", source: "https://en.wikipedia.org/wiki/Cachar_district"}
+    - {from: 1250, owner: "kachari", certainty: "uncertain", cause: "カチャーリー王国の勢力が及ぶ", source: "https://en.wikipedia.org/wiki/Dimasa_Kingdom"}
+
+- id: med_jaintia
+  name: "ジャインティア丘陵"
+  until: 1452
+  select:
+    pieces: [IND-East_Jaintia_Hills, IND-West_Jaintia_Hills]
+  timeline:
+    - {from: 1000, owner: "jaintia", certainty: "uncertain", note: "ジャインティア（スートンガ家）の王国。古い時代の様子ははっきりしない"}
+    - {from: 1300, owner: "jaintia", cause: "ジャインティア王国がジャインティア丘陵とその南の平野を治める（14世紀）", source: "https://en.wikipedia.org/wiki/Jaintia_Kingdom"}
+
+- id: med_khasi
+  name: "カシ丘陵"
+  until: 1452
+  select:
+    pieces: [IND-East_Khasi_Hills, IND-Ribhoi, IND-South_West_Khasi_Hills, IND-West_Khasi_Hills]
+  timeline:
+    - {from: 1000, owner: "khasi", note: "カシ人の首長（スィエム）の小国"}
+
+- id: med_hills
+  name: "北東の山地（アルナーチャル・ナガ・ミゾ・ガロ）"
+  until: 1452
+  select:
+    pieces: [IND-Aizawl, IND-Anjaw, IND-Champhai, IND-Changlang, IND-Dibang_Valley, IND-East_Garo_Hills, IND-East_Kameng, IND-East_Siang, IND-Hnahthial, IND-Kamle, IND-Khawzawl, IND-Kiphire, IND-Kohima, IND-Kolasib, IND-Kra_Daadi, IND-Kurung_Kumey, IND-Lawngtlai, IND-Leparada, IND-Lohit, IND-Longding, IND-Longleng, IND-Lower_Dibang_Valley, IND-Lower_Siang, IND-Lower_Subansiri, IND-Lunglei, IND-Mamit, IND-Mokokchung, IND-Mon, IND-North_Garo_Hills, IND-Pakke_Kessang, IND-Papum_Pare, IND-Peren, IND-Phek, IND-Saiha, IND-Saitual, IND-Serchhip, IND-Shi_Yomi, IND-Siang, IND-South_Garo_Hills, IND-South_West_Garo_Hills, IND-Tirap, IND-Tuensang, IND-Upper_Siang, IND-Upper_Subansiri, IND-West_Garo_Hills, IND-West_Siang, IND-Wokha, IND-Zunheboto]
+  timeline:
+    - {from: 1000, owner: null, note: "ナガ・ミゾ・ガロ・アディなどの山の民の村々。国家の支配は及ばない"}
+
+- id: med_tawang
+  name: "タワン・西カーメン（モン地方）"
+  until: 1452
+  select:
+    pieces: [IND-Tawang, IND-West_Kameng]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "モンパ人の地。チベットの文化圏"}
+    - {from: 1354, owner: "phagmodrupa", certainty: "uncertain", cause: "チベットでパクモドゥ派（チャンチュプ・ギェルツェン）がサキャ派に代わって政権を握る", source: "https://en.wikipedia.org/wiki/Phagmodrupa_dynasty"}
+
+- id: med_manipur
+  name: "マニプル（インパール盆地）"
+  until: 1452
+  select:
+    pieces: [IND-Bishnupur, IND-Imphal_East, IND-Imphal_West, IND-Kakching, IND-Thoubal]
+  timeline:
+    - {from: 1000, owner: "manipur", note: "メイテイ人のニントウジャ家の王国（カングレイパク）"}
+
+- id: med_manipur_hills
+  name: "マニプルの山地"
+  until: 1452
+  select:
+    pieces: [IND-Chandel, IND-Churachandpur, IND-Jiribam, IND-Kamjong, IND-Kangpokpi, IND-Noney, IND-Pherzawl, IND-Senapati, IND-Tamenglong, IND-Tengnoupal, IND-Ukhrul]
+  timeline:
+    - {from: 1000, owner: "manipur", certainty: "uncertain", note: "ナガ・クキの村々。マニプル王の支配はゆるい"}
+
+- id: med_tripura
+  name: "トリプラ"
+  until: 1452
+  select:
+    pieces: [IND-Dhalai, IND-Gomati, IND-Khowai, IND-North_Tripura, IND-Sipahijula, IND-South_Tripura, IND-Unokoti, IND-West_Tripura]
+  timeline:
+    - {from: 1000, owner: "tripura", certainty: "uncertain", note: "トリプラ人の王国。15世紀より前の王の系譜は伝承（『ラージマーラー』）による"}
+    - {from: 1400, owner: "tripura", cause: "マハー・マーニキヤがマーニキヤ朝を開く（15世紀はじめ）", source: "https://en.wikipedia.org/wiki/Maha_Manikya"}
+
+- id: med_orissa_coast
+  name: "オリッサ沿岸（プリー・カタック・バーレーシュワル）"
+  until: 1452
+  select:
+    pieces: [IND-Baleshwar, IND-Bhadrak, IND-Cuttack, IND-Jagatsinghapur, IND-Jajapur, IND-Kendrapara, IND-Khordha, IND-Puri]
+  timeline:
+    - {from: 1000, owner: "somavamshi", note: "ソーマヴァンシー朝（ケーサリー朝）。ブヴァネーシュワルのリンガラージャ寺院は11世紀に建てられた"}
+    - {from: 1112, owner: "eastern_ganga", cause: "東ガンガ朝のアナンタヴァルマン・チョーダガンガがソーマヴァンシー朝のウトカラ（オリッサ中部）を征服する", source: "https://en.wikipedia.org/wiki/Anantavarman_Chodaganga"}
+    - {from: 1434, owner: "gajapati", cause: "カピレーンドラ・デーヴァが東ガンガ朝の王位を奪い、ガジャパティ朝を開く", source: "https://en.wikipedia.org/wiki/Kapilendra_Deva"}
+  note: "プリーのジャガンナート寺院は東ガンガ朝のアナンタヴァルマン・チョーダガンガ、コナーラクの太陽神寺院はナラシンハ1世（13世紀半ば）が建てた。"
+
+- id: med_ganjam
+  name: "ガンジャーム（カリンガ北部）"
+  until: 1452
+  select:
+    pieces: [IND-Gajapati, IND-Ganjam]
+  timeline:
+    - {from: 1000, owner: "eastern_ganga"}
+    - {from: 1434, owner: "gajapati", cause: "カピレーンドラ・デーヴァが東ガンガ朝の王位を奪い、ガジャパティ朝を開く", source: "https://en.wikipedia.org/wiki/Kapilendra_Deva"}
+
+- id: med_kandhamal
+  name: "カンダマール"
+  until: 1452
+  select:
+    pieces: [IND-Kandhamal]
+  timeline:
+    - {from: 1000, owner: "somavamshi", certainty: "uncertain"}
+    - {from: 1112, owner: "garhjat", certainty: "uncertain", cause: "東ガンガ朝のオリッサ征服。山地はコンド人などの首長の地", source: "https://en.wikipedia.org/wiki/Kandhamal_district"}
+
+- id: med_orissa_hills
+  name: "オリッサ北部の山地（ドゥヘーンカナール・ケーンドゥジャル・マユールバンジ）"
+  until: 1452
+  select:
+    pieces: [IND-Anugul, IND-Dhenkanal, IND-Kendujhar, IND-Mayurbhanj, IND-Nayagarh]
+  timeline:
+    - {from: 1000, owner: "garhjat", overlord: "somavamshi", note: "バンジャ家などの小王（ソーマヴァンシー朝の家臣）"}
+    - {from: 1112, owner: "garhjat", overlord: "eastern_ganga", cause: "東ガンガ朝のオリッサ征服。山地の小王は東ガンガ朝に従う", source: "https://en.wikipedia.org/wiki/Garhjat_States"}
+    - {from: 1434, owner: "garhjat", overlord: "gajapati", cause: "ガジャパティ朝の成立", source: "https://en.wikipedia.org/wiki/Kapilendra_Deva"}
+
+- id: med_kosala
+  name: "南コーサラ（サンバルプル・バランギール・カーラーハンディ）"
+  until: 1452
+  select:
+    pieces: [IND-Balangir, IND-Bargarh, IND-Baudh, IND-Debagarh, IND-Jharsuguda, IND-Kalahandi, IND-Nuapada, IND-Sambalpur, IND-Subarnapur]
+  timeline:
+    - {from: 1000, owner: "somavamshi", note: "ソーマヴァンシー朝の故地（都スヴァルナプラ＝ソーンプル）"}
+    - {from: 1110, owner: "ratanpur", certainty: "uncertain", cause: "ラタンプルのカラチュリ家（ハイハヤ朝）が南コーサラを取る", source: "https://en.wikipedia.org/wiki/Kalachuris_of_Ratnapura"}
+    - {from: 1220, owner: "eastern_ganga", certainty: "uncertain", cause: "東ガンガ朝のアナンガビーマ3世がカラチュリ家から西オリッサを奪う", source: "https://en.wikipedia.org/wiki/Anangabhima_Deva_III"}
+    - {from: 1360, owner: "garhjat", overlord: "eastern_ganga", cause: "チャウハーン家がパトナ（バランギール）に王国を開く（14世紀半ば）", source: "https://en.wikipedia.org/wiki/Patna_State"}
+    - {from: 1434, owner: "garhjat", overlord: "gajapati", cause: "ガジャパティ朝の成立", source: "https://en.wikipedia.org/wiki/Kapilendra_Deva"}
+
+- id: med_koraput
+  name: "コーラープト・ラヤガダ（南オリッサの山地）"
+  until: 1452
+  select:
+    pieces: [IND-Koraput, IND-Malkangiri, IND-Nabarangapur, IND-Rayagada]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "森の民の地"}
+    - {from: 1023, owner: "bastar", certainty: "uncertain", cause: "チンダカ・ナーガ家がチャクラコータ（バスタール・コーラープト）に王国を開く", source: "https://en.wikipedia.org/wiki/Chindaka_Naga_dynasty"}
+    - {from: 1324, owner: "garhjat", overlord: "eastern_ganga", certainty: "uncertain", cause: "ナンダプルのシラーヴァンシー家などの小王が治め、東ガンガ朝に従う", source: "https://en.wikipedia.org/wiki/Jeypore_Kingdom"}
+    - {from: 1434, owner: "garhjat", overlord: "gajapati", cause: "ガジャパティ朝の成立", source: "https://en.wikipedia.org/wiki/Kapilendra_Deva"}
+
+- id: med_bastar
+  name: "バスタール"
+  until: 1452
+  select:
+    pieces: [IND-Bastar, IND-Bijapur_2, IND-Dakshin_Bastar_Dantewada, IND-Kondagaon, IND-Narayanpur, IND-Sukma, IND-Uttar_Bastar_Kanker]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "森の民の地"}
+    - {from: 1023, owner: "bastar", cause: "チンダカ・ナーガ家がチャクラコータ（バスタール）に王国を開く", source: "https://en.wikipedia.org/wiki/Chindaka_Naga_dynasty"}
+
+- id: med_chhattisgarh
+  name: "チャッティースガル（ラタンプル・ライプル）"
+  until: 1452
+  select:
+    pieces: [IND-Balod, IND-Baloda_Bazar, IND-Bemetra, IND-Bilaspur_2, IND-Dhamtari, IND-Durg, IND-Gariaband, IND-Gaurella_Pendra_Marwahi, IND-Janjgir_Champa, IND-Kabeerdham, IND-Korba, IND-Mahasamund, IND-Mungeli, IND-Raigarh_2, IND-Raipur, IND-Rajnandgaon]
+  timeline:
+    - {from: 1000, owner: "ratanpur", overlord: "kalachuri", note: "トリプリーのカラチュリ朝の分家（ハイハヤ朝）がトゥマーナ、のちラタンプルを都とした"}
+    - {from: 1100, owner: "ratanpur", cause: "ラタンプルのカラチュリ家がトリプリーの本家から自立する（ジャージャッラデーヴァ1世）", source: "https://en.wikipedia.org/wiki/Kalachuris_of_Ratnapura"}
+
+- id: med_chota_nagpur
+  name: "チョーター・ナーグプル高原"
+  until: 1452
+  select:
+    pieces: [IND-Chatra, IND-Garhwa, IND-Giridih, IND-Gumla, IND-Hazaribagh, IND-Jashpur, IND-Khunti, IND-Kodarma, IND-Koriya, IND-Latehar, IND-Lohardaga, IND-Palamu, IND-Ramgarh, IND-Ranchi, IND-Saraikela_Kharsawan, IND-Simdega, IND-Sundargarh, IND-Surajpur, IND-Surguja, IND-Balrampur_2]
+  timeline:
+    - {from: 1000, owner: "chota_nagpur", note: "ナーガヴァンシー家などの首長とムンダ人・オラオン人の村々（ジャールカンド＝森の地）"}
+
+- id: med_manbhum
+  name: "マーンブーム・シングブーム"
+  until: 1452
+  select:
+    pieces: [IND-Bokaro, IND-Dhanbad, IND-Puruliya, IND-Pashchimi_Singhbhum, IND-Purbi_Singhbhum]
+  timeline:
+    - {from: 1000, owner: "chota_nagpur", certainty: "uncertain"}
+
+- id: med_nepal_valley
+  name: "カトマンズ盆地と周りの山地"
+  until: 1452
+  select:
+    pieces: [NPL-Bhaktapur, NPL-Dhading, NPL-Dolakha, NPL-Kathmandu, NPL-Kavrepalanchok, NPL-Lalitpur, NPL-Nuwakot, NPL-Ramechhap, NPL-Rasuwa, NPL-Sindhupalchok]
+  timeline:
+    - {from: 1000, owner: "malla", note: "タークリー朝の王たちの時代"}
+  note: "1349年にベンガルのイリヤース・シャーがカトマンズ盆地を略奪した（短い遠征なので描かない）。"
+
+- id: med_chaubise
+  name: "ガンダキ川流域（ゴルカ・ラムジュン・カスキ・パルパ）"
+  until: 1452
+  select:
+    pieces: [NPL-Gorkha, NPL-Arghakhanchi, NPL-Baglung, NPL-Gulmi, NPL-Kapilbastu, NPL-Kaski, NPL-Lamjung, NPL-Manang, NPL-Myagdi, NPL-Nawalparasi, NPL-Nawalpur, NPL-Palpa, NPL-Parbat, NPL-Pyuthan, NPL-Syangja, NPL-Tanahu]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "山の小首長とマガル人・グルン人の村々"}
+    - {from: 1391, owner: "nepal_chaubise", cause: "ガンダキ川流域に24の小王国（チャウビセ諸国）が生まれる", source: "https://en.wikipedia.org/wiki/Chaubisi_Rajya"}
+
+- id: med_karnali
+  name: "カルナリ川流域（ジュムラ・ドティ）"
+  until: 1452
+  select:
+    pieces: [NPL-Achham, NPL-Baitadi, NPL-Bajhang, NPL-Bajura, NPL-Dadeldhura, NPL-Dang, NPL-Darchula, NPL-Dolpa, NPL-Doti, NPL-Humla, NPL-Jajarkot, NPL-Jumla, NPL-Kalikot, NPL-Mugu, NPL-Mustang, NPL-Rolpa, NPL-Rukum_E, NPL-Rukum_W, NPL-Salyan, NPL-Surkhet]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "カサ族の首長の地"}
+    - {from: 1100, owner: "khasa_malla", cause: "カサ族の王家がジュムラ（シンジャー）を都に西ネパールとチベット西部を治める（カサ・マッラ王国）", source: "https://en.wikipedia.org/wiki/Khasa_Malla_kingdom"}
+    - {from: 1391, owner: "nepal_baise", cause: "カサ・マッラ王国が崩れ（14世紀末）、カルナリ川流域に22の小王国（バイセ諸国）が生まれる", source: "https://en.wikipedia.org/wiki/Baise_Rajya"}
+
+- id: med_naya_muluk
+  name: "西ネパールのタライ（バンケ・カイラーリー）"
+  until: 1452
+  select:
+    pieces: [NPL-Banke, NPL-Bardiya, NPL-Kailali, NPL-Kanchanpur]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "森の多いタライの平野"}
+    - {from: 1100, owner: "khasa_malla", certainty: "uncertain", cause: "カサ族の王家がジュムラ（シンジャー）を都に西ネパールとチベット西部を治める（カサ・マッラ王国）", source: "https://en.wikipedia.org/wiki/Khasa_Malla_kingdom"}
+    - {from: 1391, owner: "nepal_baise", certainty: "uncertain", cause: "カサ・マッラ王国が崩れ（14世紀末）、カルナリ川流域に22の小王国（バイセ諸国）が生まれる", source: "https://en.wikipedia.org/wiki/Baise_Rajya"}
+
+- id: med_terai_mithila
+  name: "東タライ（ミティラーの北部）"
+  until: 1452
+  select:
+    pieces: [NPL-Bara, NPL-Parsa, NPL-Rautahat, NPL-Sarlahi, NPL-Mahottari, NPL-Dhanusha, NPL-Siraha, NPL-Saptari]
+  timeline:
+    - {from: 1000, owner: "pala", certainty: "uncertain"}
+    - {from: 1097, owner: "tirhut", cause: "カルナータ朝のナーニャデーヴァがシムラーオンガド（タライ）を都にミティラー（ティルフト）を治める", source: "https://en.wikipedia.org/wiki/Karnat_dynasty"}
+    - {from: 1325, owner: null, certainty: "uncertain", cause: "トゥグルク朝の侵入でカルナータ朝の都シムラーオンガドが捨てられ、タライは森に戻る", source: "https://en.wikipedia.org/wiki/Simraungadh"}
+
+- id: med_terai_east
+  name: "マクワンプル・チトワン・モラン"
+  until: 1452
+  select:
+    pieces: [NPL-Chitawan, NPL-Makawanpur, NPL-Sindhuli, NPL-Udayapur, NPL-Morang, NPL-Sunsari, NPL-Jhapa]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "森の多いタライと山すその地"}
+
+- id: med_kirat
+  name: "キラート（ネパール東部の山地）"
+  until: 1452
+  select:
+    pieces: [NPL-Bhojpur, NPL-Dhankuta, NPL-Ilam, NPL-Khotang, NPL-Okhaldhunga, NPL-Panchthar, NPL-Sankhuwasabha, NPL-Solukhumbu, NPL-Taplejung, NPL-Terhathum]
+  timeline:
+    - {from: 1000, owner: "nepal_kirat", certainty: "uncertain"}
+
+- id: med_sikkim
+  name: "シッキム・ダージリン・カリンポン"
+  until: 1452
+  select:
+    pieces: [IND-Darjiling, IND-East_District, IND-Kalimpong, IND-North_District, IND-South_District, IND-West_District]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "レプチャ人・リンブー人の首長の地"}
+
+- id: med_bhutan_west
+  name: "ブータン西部"
+  until: 1452
+  select:
+    pieces: [BTN-Bumthang, BTN-Chukha, BTN-Dagana, BTN-Gasa, BTN-Haa, BTN-Paro, BTN-Punakha, BTN-Samtse, BTN-Sarpang, BTN-Thimpu, BTN-Trongsa, BTN-Tsirang, BTN-Wangdue_Phodrang, BTN-Zhemgang, 116-Dramana_Shakatoe]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "在地の領主とチベット仏教の寺院の地。13世紀からドゥク派などの僧がチベットから来て寺を建てた"}
+
+- id: med_bhutan_east
+  name: "ブータン東部"
+  until: 1452
+  select:
+    pieces: [BTN-Lhuntse, BTN-Mongar, BTN-Pemagatshel, BTN-Samdrup_Jongkhar, BTN-Trashigang, BTN-Trashiyangtse]
+  timeline:
+    - {from: 1000, owner: null, certainty: "uncertain", note: "在地の領主の地"}

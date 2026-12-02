@@ -343,6 +343,8 @@
   select:
     iso: [GEO]
   timeline:
+    - from: 1000
+      main: georgian
     - from: 1453
       main: georgian
     - from: 1648
@@ -354,6 +356,9 @@
   select:
     pieces: [GEO-Tbilisi]
   timeline:
+    - from: 1000
+      main: georgian
+      minor: armenian
     - from: 1453
       main: georgian
       minor: armenian
@@ -378,6 +383,9 @@
   select:
     pieces: [GEO-Abkhazia]
   timeline:
+    - from: 1000
+      main: caucasian
+      minor: georgian
     - from: 1453
       main: caucasian
       minor: georgian
@@ -441,6 +449,12 @@
   select:
     pieces: [GEO-Shida_Kartli, GEO-Mtskheta_Mtianeti]
   timeline:
+    - from: 1000
+      main: georgian
+    - from: 1300
+      main: georgian
+      minor: ossetian
+      note: "モンゴルの侵攻の後、オセット人がカフカス山脈の南へ移り住む。"
     - from: 1453
       main: georgian
       minor: ossetian
@@ -460,6 +474,11 @@
   select:
     iso: [ARM]
   timeline:
+    - from: 1000
+      main: armenian
+    - from: 1400
+      main: armenian
+      minor: azerbaijani
     - from: 1453
       main: armenian
       minor: azerbaijani
@@ -504,6 +523,12 @@
   select:
     pieces: [AZE-Nakhchivan_Autonomous_Republic]
   timeline:
+    - from: 1000
+      main: armenian
+      minor: persian
+    - from: 1300
+      main: armenian
+      minor: azerbaijani
     - from: 1453
       main: armenian
       minor: azerbaijani
@@ -525,6 +550,16 @@
   select:
     iso: [AZE]
   timeline:
+    - from: 1000
+      main: persian
+      minor: caucasian
+      note: "シルヴァンのペルシア語（タート語）と、カフカス・アルバニア人（ウディ語など）の言葉。"
+    - from: 1200
+      main: persian
+      minor: azerbaijani
+    - from: 1350
+      main: azerbaijani
+      minor: armenian
     - from: 1453
       main: azerbaijani
       minor: armenian
@@ -541,6 +576,11 @@
   select:
     pieces: [AZE-Nagorno_Karabakh]
   timeline:
+    - from: 1000
+      main: armenian
+    - from: 1400
+      main: armenian
+      minor: azerbaijani
     - from: 1453
       main: armenian
       minor: azerbaijani
@@ -564,6 +604,9 @@
   select:
     iso: [SYR, LBN, ISR, JOR, "118", "124", "126", "129"]
   timeline:
+    - from: 1000
+      main: arabic
+      note: "アラビア語。山村とキリスト教徒の間ではシリア語（アラム語）も話される。"
     - from: 1453
       main: arabic
     - from: 1648
@@ -579,6 +622,12 @@
   select:
     pieces: [SYR-Al_Hasakeh, SYR-Aleppo]
   timeline:
+    - from: 1000
+      main: arabic
+      minor: hebrew_aramaic
+    - from: 1300
+      main: arabic
+      minor: kurdish
     - from: 1453
       main: arabic
       minor: kurdish
@@ -638,6 +687,9 @@
   select:
     iso: [IRQ]
   timeline:
+    - from: 1000
+      main: arabic
+      note: "アラビア語。北部のキリスト教徒・ユダヤ教徒はアラム語。"
     - from: 1453
       main: arabic
     - from: 1648
@@ -649,6 +701,9 @@
   select:
     pieces: [IRQ-Dohuk, IRQ-Erbil, IRQ-Al_Sulaimaniyah]
   timeline:
+    - from: 1000
+      main: kurdish
+      minor: hebrew_aramaic
     - from: 1453
       main: kurdish
       minor: hebrew_aramaic
@@ -666,6 +721,12 @@
   select:
     pieces: [IRQ-Kirkuk]
   timeline:
+    - from: 1000
+      main: kurdish
+      minor: arabic
+    - from: 1400
+      main: kurdish
+      minor: turkish
     - from: 1453
       main: kurdish
       minor: turkish
@@ -688,6 +749,9 @@
   select:
     pieces: [IRQ-Ninawa, IRQ-Diyala]
   timeline:
+    - from: 1000
+      main: arabic
+      minor: kurdish
     - from: 1453
       main: arabic
       minor: kurdish
@@ -707,6 +771,8 @@
   select:
     iso_all: [SAU, KWT, BHR, QAT, ARE, OMN]   # 範囲外（zone=world）のピースも含める
   timeline:
+    - from: 1000
+      main: arabic
     - from: 1453
       main: arabic
     - from: 1648
@@ -719,6 +785,9 @@
   select:
     iso: [IRN]
   timeline:
+    - from: 1000
+      main: persian
+      note: "ペルシア語（新ペルシア語。フィルドゥシー『シャー・ナーメ』1010年）。"
     - from: 1453
       main: persian
     - from: 1648
@@ -731,6 +800,17 @@
   select:
     pieces: [IRN-East_Azerbaijan, IRN-Ardabil, IRN-Zanjan]
   timeline:
+    - from: 1000
+      main: persian
+      note: "アーザリー語（イラン系）の地。"
+    - from: 1100
+      main: persian
+      minor: azerbaijani
+      note: "セルジューク朝とともにオグズ（トゥルクメン）の遊牧民が入る。"
+    - from: 1300
+      main: azerbaijani
+      minor: persian
+      note: "イル＝ハン国の都タブリーズ。テュルク語化が進む。"
     - from: 1453
       main: azerbaijani
       minor: persian
@@ -744,6 +824,12 @@
   select:
     pieces: [IRN-West_Azerbaijan]
   timeline:
+    - from: 1000
+      main: kurdish
+      minor: persian
+    - from: 1300
+      main: azerbaijani
+      minor: kurdish
     - from: 1453
       main: azerbaijani
       minor: kurdish
@@ -757,6 +843,9 @@
   select:
     pieces: [IRN-Kurdistan, IRN-Kermanshah, IRN-Ilam]
   timeline:
+    - from: 1000
+      main: kurdish
+      minor: persian
     - from: 1453
       main: kurdish
       minor: persian
@@ -770,6 +859,11 @@
   select:
     pieces: [IRN-Hamadan, IRN-Qazvin, IRN-Markazi]
   timeline:
+    - from: 1000
+      main: persian
+    - from: 1250
+      main: persian
+      minor: azerbaijani
     - from: 1453
       main: persian
       minor: azerbaijani
@@ -783,6 +877,11 @@
   select:
     pieces: [IRN-Fars, IRN-Chaharmahal_and_Bakhtiari]
   timeline:
+    - from: 1000
+      main: persian
+    - from: 1400
+      main: persian
+      minor: azerbaijani
     - from: 1453
       main: persian
       minor: azerbaijani
@@ -796,6 +895,9 @@
   select:
     pieces: [IRN-Khuzestan]
   timeline:
+    - from: 1000
+      main: arabic
+      minor: persian
     - from: 1453
       main: arabic
       minor: persian
@@ -813,6 +915,9 @@
   select:
     pieces: [IRN-Hormozgan]
   timeline:
+    - from: 1000
+      main: persian
+      minor: arabic
     - from: 1453
       main: persian
       minor: arabic
@@ -826,6 +931,12 @@
   select:
     pieces: [IRN-Golestan]
   timeline:
+    - from: 1000
+      main: persian
+      minor: turkmen_kazakh
+    - from: 1300
+      main: turkmen_kazakh
+      minor: persian
     - from: 1453
       main: turkmen_kazakh
       minor: persian
@@ -855,6 +966,9 @@
   select:
     pieces: [IRN-Sistan_and_Baluchestan, PAK-Chagai, PAK-Gwadar, PAK-Kech]
   timeline:
+    - from: 1000
+      main: pashto_baluchi
+      minor: persian
     - from: 1453
       main: pashto_baluchi
       minor: persian
@@ -869,6 +983,8 @@
   select:
     adm1: ["AFG/Herat"]
   timeline:
+    - from: 1000
+      main: persian
     - from: 1453
       main: persian
       minor: pashto_baluchi
@@ -882,6 +998,13 @@
   select:
     adm1: ["AFG/Farah", "AFG/Nimruz"]
   timeline:
+    - from: 1000
+      main: persian
+      minor: pashto_baluchi
+    - from: 1400
+      main: pashto_baluchi
+      minor: persian
+      note: "バローチ人がスィースターン・マクランへ移り住む（11–14世紀）。"
     - from: 1453
       main: pashto_baluchi
       minor: persian
@@ -956,6 +1079,8 @@
   select:
     pieces: [AFG-Kapisa, AFG-Parwan, AFG-Panjshir, AFG-Baghlan, AFG-Samangan, AFG-Badakhshan, AFG-Ghor]
   timeline:
+    - from: 1000
+      main: persian
     - from: 1453
       main: persian
     - from: 1648
@@ -966,6 +1091,8 @@
   select:
     pieces: [AFG-Kabul]
   timeline:
+    - from: 1000
+      main: persian
     - from: 1453
       main: persian
       minor: pashto_baluchi
@@ -978,6 +1105,8 @@
   select:
     pieces: [AFG-Balkh]
   timeline:
+    - from: 1000
+      main: persian
     - from: 1453
       main: persian
       minor: uzbek
@@ -990,6 +1119,8 @@
   select:
     pieces: [AFG-Badghis]
   timeline:
+    - from: 1000
+      main: persian
     - from: 1453
       main: persian
       minor: pashto_baluchi
@@ -1002,6 +1133,8 @@
   select:
     pieces: [AFG-Bamyan, AFG-Daykundi]
   timeline:
+    - from: 1000
+      main: persian
     - from: 1453
       main: persian
     - from: 1648
@@ -1012,6 +1145,9 @@
   select:
     pieces: [AFG-Laghman, AFG-Nangarhar, AFG-Kunar, AFG-Sarkani, AFG-Khost, AFG-Paktia, AFG-Paktika, AFG-Kandahar, AFG-Helmand, AFG-Zabul]
   timeline:
+    - from: 1000
+      main: pashto_baluchi
+      note: "パシュトゥーン人（アフガン人）の地。11世紀にはスライマーン山脈の周辺が中心で、カンダハールなど西へはしだいに広がった。"
     - from: 1453
       main: pashto_baluchi
     - from: 1648
@@ -1022,6 +1158,13 @@
   select:
     pieces: [AFG-Ghanzi, AFG-Wardak, AFG-Logar, AFG-Uruzgan]
   timeline:
+    - from: 1000
+      main: persian
+      minor: pashto_baluchi
+    - from: 1400
+      main: pashto_baluchi
+      minor: persian
+      note: "パシュトゥーン人がスライマーン山脈から西へ広がる（15世紀〜）。"
     - from: 1453
       main: pashto_baluchi
       minor: persian
@@ -1034,9 +1177,16 @@
   select:
     pieces: [AFG-Jowzjan, AFG-Faryab, AFG-Sar_e_Pol, AFG-Kunduz, AFG-Takhar]
   timeline:
+    - from: 1000
+      main: persian
+      minor: turkmen_kazakh
     - from: 1453
+      main: persian
+      minor: turkmen_kazakh
+    - from: 1510
       main: uzbek
       minor: persian
+      note: "シャイバーニー朝の征服（1500年代）で、ウズベク人が北部に入る（年は目安）。"
     - from: 1648
       main: uzbek
       minor: persian
@@ -1046,6 +1196,9 @@
   select:
     pieces: [AFG-Nuristan]
   timeline:
+    - from: 1000
+      main: other
+      minor: pashto_baluchi
     - from: 1453
       main: other
       minor: pashto_baluchi
@@ -1058,6 +1211,8 @@
   select:
     pieces: [YEM-Sa_dah_Governorate, YEM-Amran_Governorate, YEM-Hajjah_Governorate, YEM-San_a, YEM-San_a_Governorate, YEM-Al_Mahwit_Governorate, YEM-Dhamar_Governorate, YEM-Al_Jawf_Governorate, YEM-Ma_rib_Governorate, YEM-Raymah_Governorate, YEM-Ibb_Governorate, YEM-Ta_izz_Governorate, YEM-Al_Bayda_Governorate, YEM-Al_Hudaydah_Governorate, YEM-Adan_Governorate, YEM-Lahij_Governorate, YEM-Ad_Dali_Governorate, YEM-Abyan_Governorate, YEM-Shabwah_Governorate, YEM-Hadhramaut]
   timeline:
+    - from: 1000
+      main: arabic
     - from: 1453
       main: arabic
     - from: 1648
@@ -1068,6 +1223,9 @@
   select:
     pieces: [YEM-Al_Mahrah_Governorate, YEM-Socotra]
   timeline:
+    - from: 1000
+      main: other
+      minor: arabic
     - from: 1453
       main: other
       minor: arabic
@@ -1075,3 +1233,236 @@
       main: other
       minor: arabic
       note: マハラ語・ソコトラ語（南アラビア諸語。アラビア語とは別のセム系の言語）。
+
+# ==== 1000–1452 年の区分け（M13 担当、2026-11-29）。until: 1452 の地域で、1453 年以降には効かない ====
+
+- id: lang_ana_central_pre
+  name: アナトリア中央部（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Konya, TUR-Karaman, TUR-Aksaray, TUR-Nev_ehir, TUR-Ni_de, TUR-K_r_ehir, TUR-K_r_kkale, TUR-Ankara, TUR-Yozgat, TUR-Cank_r, TUR-Corum, TUR-Eski_ehir, TUR-Afyonkarahisar, TUR-Kutahya, TUR-U_ak, TUR-Isparta, TUR-Burdur]
+  timeline:
+    - from: 1000
+      main: greek
+    - from: 1100
+      main: greek
+      minor: turkish
+      note: "マンジケルトの戦い（1071）でビザンツ帝国が敗れ、トルコ人の遊牧民がアナトリアに入る。ルーム＝セルジューク朝（都コンヤ）。"
+      source: "https://ja.wikipedia.org/wiki/マンジケルトの戦い"
+    - from: 1200
+      main: turkish
+      minor: greek
+    - from: 1300
+      main: turkish
+
+- id: lang_ana_cappadocia_pontus_inland_pre
+  name: カッパドキアと内陸ポントス（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Kayseri, TUR-Sivas, TUR-Tokat, TUR-Amasya]
+  timeline:
+    - from: 1000
+      main: greek
+      minor: armenian
+    - from: 1150
+      main: turkish
+      minor: armenian
+    - from: 1300
+      main: turkish
+      minor: armenian
+
+- id: lang_ana_armenia_west_pre
+  name: アルメニア高原西部（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Erzincan, TUR-Elaz, TUR-Malatya, TUR-Erzurum, TUR-Bayburt]
+  timeline:
+    - from: 1000
+      main: armenian
+      minor: greek
+    - from: 1200
+      main: armenian
+      minor: turkish
+    - from: 1350
+      main: turkish
+      minor: armenian
+
+- id: lang_ana_south_north_pre
+  name: アナトリア南岸・黒海西部（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Antalya, TUR-Denizli, TUR-Mu_la, TUR-Kastamonu, TUR-Sinop, TUR-Bart_n, TUR-Karabuk, TUR-Zonguldak, TUR-Bolu, TUR-Duzce]
+  timeline:
+    - from: 1000
+      main: greek
+    - from: 1200
+      main: greek
+      minor: turkish
+    - from: 1300
+      main: turkish
+      minor: greek
+    - from: 1400
+      main: turkish
+
+- id: lang_ana_pontus_west_pre
+  name: 黒海中部沿岸（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Samsun, TUR-Ordu, TUR-Giresun]
+  timeline:
+    - from: 1000
+      main: greek
+    - from: 1400
+      main: greek
+      minor: turkish
+
+- id: lang_ana_west_coast_pre
+  name: エーゲ海沿岸とビテュニア（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-zmir, TUR-Manisa, TUR-Ayd_n, TUR-Bal_kesir, TUR-Bursa, TUR-Bilecik, TUR-Sakarya, TUR-Kocaeli, TUR-Yalova]
+  timeline:
+    - from: 1000
+      main: greek
+    - from: 1300
+      main: greek
+      minor: turkish
+    - from: 1350
+      main: turkish
+      minor: greek
+
+- id: lang_ana_canakkale_pre
+  name: ダーダネルス海峡（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Canakkale]
+  timeline:
+    - from: 1000
+      main: greek
+    - from: 1360
+      main: turkish
+      minor: greek
+
+- id: lang_ana_thrace_east_pre
+  name: 東トラキア（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Edirne, TUR-K_rklareli, TUR-Tekirda]
+  timeline:
+    - from: 1000
+      main: greek
+      minor: bulgarian
+    - from: 1370
+      main: greek
+      minor: turkish
+    - from: 1400
+      main: turkish
+      minor: greek
+
+- id: lang_ana_istanbul_pre
+  name: コンスタンティノープル（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-stanbul]
+  timeline:
+    - from: 1000
+      main: greek
+      note: "人口は1000年ごろ数十万人、15世紀には5万人ほどに減った。"
+
+- id: lang_ana_cilicia_pre
+  name: キリキア（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Adana, TUR-Mersin, TUR-Osmaniye, TUR-Kahramanmara, TUR-Gaziantep, TUR-Kilis]
+  timeline:
+    - from: 1000
+      main: greek
+      minor: armenian
+    - from: 1080
+      main: armenian
+      minor: greek
+    - from: 1375
+      main: turkish
+      minor: armenian
+
+- id: lang_ana_hatay_pre
+  name: アンティオキア（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Hatay]
+  timeline:
+    - from: 1000
+      main: greek
+      minor: arabic
+    - from: 1100
+      main: arabic
+      minor: greek
+    - from: 1300
+      main: arabic
+
+- id: lang_ana_upper_mesopotamia_pre
+  name: 上メソポタミア（マルディン・ウルファ、1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Mardin, TUR-anl_urfa, TUR-Ad_yaman]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: hebrew_aramaic
+      note: "シリア語（アラム語）を話すキリスト教徒が多い。"
+    - from: 1400
+      main: kurdish
+      minor: arabic
+
+- id: lang_ana_tigris_van_pre
+  name: ティグリス上流・ヴァン湖（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Diyarbak_r, TUR-Batman, TUR-Siirt, TUR-Bingol, TUR-Mu, TUR-Bitlis, TUR-Van, TUR-A_r, TUR-Tunceli]
+  timeline:
+    - from: 1000
+      main: armenian
+      minor: kurdish
+    - from: 1300
+      main: kurdish
+      minor: armenian
+
+- id: lang_ana_hakkari_pre
+  name: ハッカリ（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Hakkari, TUR-rnak]
+  timeline:
+    - from: 1000
+      main: kurdish
+      minor: hebrew_aramaic
+
+- id: lang_ana_kars_pre
+  name: カルス・アニ（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Kars, TUR-I_d_r]
+  timeline:
+    - from: 1000
+      main: armenian
+    - from: 1300
+      main: armenian
+      minor: turkish
+
+- id: lang_ana_georgian_ne_pre
+  name: タオ・クラルジェティとラズィスタン（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Ardahan, TUR-Artvin, TUR-Rize]
+  timeline:
+    - from: 1000
+      main: georgian
+
+- id: lang_ana_trebizond_pre
+  name: トラブゾン（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUR-Trabzon, TUR-Gumu_hane]
+  timeline:
+    - from: 1000
+      main: greek

@@ -5222,3 +5222,2345 @@
       overlord: ottoman
       cause: "トリポリのオスマン軍がベンガジとキレナイカを支配下に置く（年は要確認）"
       source: "ja.wikipedia: キレナイカ"
+
+# ================================================================ 1000–1452（担当 M1。tools ではなく scratchpad の生成スクリプトで書いた。until: 1452 の地域）
+# 1452 年までの区分け。1453 年以降は上の既存の地域が効く（ここの地域はすべて until: 1452）。
+# 封建国家は「王国の外枠（overlord: france）＋大諸侯」。イングランド王の大陸領は owner: britain ＋ label ＋ overlord: france。
+
+- id: m_france_base
+  name: "フランス王国（中世の諸侯領）"
+  until: 1452
+  select:
+    iso: [FRA]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "王（カペー家）が直接治めたのはパリ・オルレアン周辺の王領だけで、王国の大部分は王に臣従する諸侯の領地だった。ここで上書きしない小さな諸侯領は「その他の諸侯」に含める。", source: "ja.wikipedia: カペー朝"}
+
+- id: m_fr_paris
+  name: "パリと王領の中心"
+  until: 1452
+  select:
+    pieces: [FRA-Paris, FRA-Antony, FRA-Boulogne_Billancourt, FRA-Nanterre, FRA-Bobigny, FRA-Le_Raincy, FRA-Saint_Denis, FRA-Creteil, FRA-L_Hay_les_Roses, FRA-Nogent_sur_Marne, FRA-Argenteuil, FRA-Sarcelles, FRA-Versailles, FRA-Saint_Germain_en_Laye, FRA-Rambouillet, FRA-Palaiseau, FRA-Etampes, FRA-Evry_Courcouronnes, FRA-Melun, FRA-Fontainebleau, FRA-Torcy]
+  timeline:
+    - {from: 1000, owner: "france", note: "カペー朝の王領（イル＝ド＝フランス）。", source: "ja.wikipedia: カペー朝"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1436, owner: "france", cause: "アラスの和約（1435）でブルゴーニュ公がシャルル7世と和解し、1436年4月にパリを奪回", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_orleans
+  name: "オルレアネ"
+  until: 1452
+  select:
+    pieces: [FRA-Orleans, FRA-Pithiviers]
+  timeline:
+    - {from: 1000, owner: "france", note: "カペー家の王領。百年戦争ではオルレアン包囲戦（1428–29）でジャンヌ＝ダルクが解放した。", source: "ja.wikipedia: カペー朝"}
+
+- id: m_fr_laon
+  name: "ランとソワソン、サンリス・コンピエーニュ"
+  until: 1452
+  select:
+    pieces: [FRA-Laon, FRA-Soissons, FRA-Senlis, FRA-Compiegne]
+  timeline:
+    - {from: 1000, owner: "france", note: "ランはカロリング家最後の王たちの拠点。987年からカペー家の王領。", source: "ja.wikipedia: カペー朝"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1429, owner: "france", cause: "ジャンヌ＝ダルクのオルレアン解放とランスでの戴冠の後、北東の諸都市がシャルル7世に従う", source: "ja.wikipedia: ジャンヌ・ダルク"}
+
+- id: m_fr_dreux
+  name: "ドルー"
+  until: 1452
+  select:
+    pieces: [FRA-Dreux]
+  timeline:
+    - {from: 1000, owner: "france", note: "王領（1137年から王の弟ロベールのドルー伯領）。", source: "ja.wikipedia: カペー朝"}
+    - {from: 1421, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "ヘンリ5世の軍がドルーを占領する（ランカスター朝のフランス）", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1438, owner: "france", cause: "シャルル7世の軍がドルーを奪回", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_pontoise
+  name: "ポントワーズ（フランス側のヴェクサン）"
+  until: 1452
+  select:
+    pieces: [FRA-Pontoise]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ヴェクサン伯領", note: "ヴァロワ＝ヴェクサン伯の領地。", source: "https://en.wikipedia.org/wiki/County_of_Vexin"}
+    - {from: 1077, owner: "france", cause: "フィリップ1世がフランス側のヴェクサン（ポントワーズ・マント）を王領に加える", source: "https://en.wikipedia.org/wiki/County_of_Vexin"}
+    - {from: 1419, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "ヘンリ5世がポントワーズ・マントを占領する", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1441, owner: "france", cause: "シャルル7世がポントワーズを包囲して奪回", source: "https://en.wikipedia.org/wiki/Siege_of_Pontoise_(1441)"}
+
+- id: m_fr_mantes
+  name: "マント"
+  until: 1452
+  select:
+    pieces: [FRA-Mantes_la_Jolie]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ヴェクサン伯領", source: "https://en.wikipedia.org/wiki/County_of_Vexin"}
+    - {from: 1077, owner: "france", cause: "フィリップ1世がフランス側のヴェクサンを王領に加える", source: "https://en.wikipedia.org/wiki/County_of_Vexin"}
+    - {from: 1419, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "ヘンリ5世がマントを占領する", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1449, owner: "france", cause: "シャルル7世のノルマンディー奪回（1449–50）", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_gatinais
+  name: "ガティネ（モンタルジ）"
+  until: 1452
+  select:
+    pieces: [FRA-Montargis]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ガティネ伯領", source: "https://en.wikipedia.org/wiki/County_of_G%C3%A2tinais"}
+    - {from: 1068, owner: "france", cause: "フィリップ1世がガティネ伯領を王領に加える", source: "https://en.wikipedia.org/wiki/County_of_G%C3%A2tinais"}
+
+- id: m_fr_sens
+  name: "サンス"
+  until: 1452
+  select:
+    pieces: [FRA-Sens]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "サンス伯領", source: "https://en.wikipedia.org/wiki/County_of_Sens"}
+    - {from: 1055, owner: "france", cause: "アンリ1世がサンス伯領を王領に加える", source: "https://en.wikipedia.org/wiki/County_of_Sens"}
+
+- id: m_fr_beauvais
+  name: "ボーヴェジ（ボーヴェ・クレルモン）"
+  until: 1452
+  select:
+    pieces: [FRA-Beauvais, FRA-Clermont]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "ボーヴェ司教（伯）とクレルモン伯の領地。", source: "ja.wikipedia: カペー朝"}
+    - {from: 1218, owner: "france", cause: "フィリップ2世がクレルモン＝アン＝ボーヴェジ伯領を手に入れる", source: "https://en.wikipedia.org/wiki/County_of_Clermont-en-Beauvaisis"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", note: "ボーヴェ司教はジャンヌ＝ダルクを裁いたコーションだった。", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1429, owner: "france", cause: "ボーヴェの市民がシャルル7世に従い、司教コーションを追放", source: "ja.wikipedia: ピエール・コーション"}
+
+- id: m_fr_vermandois
+  name: "ヴェルマンドワ（サン＝カンタン・ペロンヌ）"
+  until: 1452
+  select:
+    pieces: [FRA-Saint_Quentin, FRA-Peronne]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ヴェルマンドワ伯領", source: "https://en.wikipedia.org/wiki/County_of_Vermandois"}
+    - {from: 1213, owner: "france", cause: "ヴェルマンドワ伯領がフィリップ2世の王領になる（1185年ボーヴ条約、1213年に女伯エレオノールが死去）", source: "https://en.wikipedia.org/wiki/County_of_Vermandois"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約でソンム川の諸都市がブルゴーニュ公に渡される", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_amiens
+  name: "アミアンとモンディディエ"
+  until: 1452
+  select:
+    pieces: [FRA-Amiens, FRA-Montdidier]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "アミアン伯領", source: "https://en.wikipedia.org/wiki/County_of_Amiens"}
+    - {from: 1185, owner: "france", cause: "ボーヴ条約でフィリップ2世がアミアンを王領に加える", source: "https://en.wikipedia.org/wiki/Treaty_of_Boves"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約でソンム川の諸都市がブルゴーニュ公に渡される", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_ponthieu
+  name: "ポンティユー（アブヴィル）"
+  until: 1452
+  select:
+    pieces: [FRA-Abbeville]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ポンティユー伯領", source: "https://en.wikipedia.org/wiki/County_of_Ponthieu"}
+    - {from: 1279, owner: "britain", overlord: "france", label: "ポンティユー伯領", cause: "エドワード1世の妃エレノア（カスティリャ王女）がポンティユー伯領を相続する", source: "https://en.wikipedia.org/wiki/County_of_Ponthieu"}
+    - {from: 1337, owner: "france", cause: "フィリップ6世がイングランド王の大陸領を没収（百年戦争の始まり）", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1360, owner: "britain", label: "ポンティユー伯領", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "france", cause: "百年戦争の再開（1369年）。シャルル5世とデュ・ゲクランが失地を取り戻す", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約でソンム川の諸都市がブルゴーニュ公に渡される", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_boulogne
+  name: "ブーローニュ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Boulogne_sur_Mer]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ブーローニュ伯領", note: "第1回十字軍のゴドフロワ・ド・ブイヨンはブーローニュ伯の子。", source: "https://en.wikipedia.org/wiki/County_of_Boulogne"}
+    - {from: 1419, owner: "burgundy", overlord: "france", cause: "ブルゴーニュ公フィリップ善良公がブーローニュ伯領を押さえる（1435年のアラスの和約で確認）", source: "https://en.wikipedia.org/wiki/County_of_Boulogne"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される（地図ではフランス王国の外枠から外す）", source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m_fr_montreuil
+  name: "モントルイユ"
+  until: 1452
+  select:
+    pieces: [FRA-Montreuil]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "ポンティユー伯・ブーローニュ伯の間の小領主の地。12世紀から王の港町。", source: "https://en.wikipedia.org/wiki/Montreuil,_Pas-de-Calais"}
+    - {from: 1100, owner: "france", note: "王の港町（モントルイユ＝シュル＝メール）。", source: "https://en.wikipedia.org/wiki/Montreuil,_Pas-de-Calais"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1435, owner: "france", cause: "アラスの和約", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_calais
+  name: "カレー"
+  until: 1452
+  select:
+    pieces: [FRA-Calais]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "ブーローニュ伯・ギーヌ伯の領地（12世紀末からアルトワ）。", source: "https://en.wikipedia.org/wiki/County_of_Guînes"}
+    - {from: 1347, owner: "britain", overlord: "france", label: "カレー", cause: "エドワード3世がクレシーの戦いの後、カレーを11か月の包囲で落とす", source: "ja.wikipedia: カレー包囲戦 (1346-1347)"}
+    - {from: 1360, owner: "britain", label: "カレー", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", note: "以後1558年までイングランド領（大陸のイングランドの拠点）。", source: "ja.wikipedia: ブレティニー条約"}
+
+- id: m_fr_artois
+  name: "アルトワ"
+  until: 1452
+  select:
+    pieces: [FRA-Arras, FRA-Bethune, FRA-Lens, FRA-Saint_Omer]
+  timeline:
+    - {from: 1000, owner: "flanders", overlord: "france", note: "フランドル伯領の南部。", source: "ja.wikipedia: フランドル伯"}
+    - {from: 1191, owner: "france", cause: "フィリップ2世が王妃イザベル・ド・エノーの持参地アルトワを王領に加える（1237年から王弟ロベールのアルトワ伯領）", source: "https://en.wikipedia.org/wiki/County_of_Artois"}
+    - {from: 1382, owner: "flanders", overlord: "france", cause: "フランドル伯ルイ・ド・マールがアルトワ伯領を相続する", source: "https://en.wikipedia.org/wiki/County_of_Artois"}
+    - {from: 1384, owner: "burgundy", overlord: "france", cause: "ブルゴーニュ公フィリップ豪胆公が妃マルグリットを通じてフランドル・アルトワを相続する", source: "ja.wikipedia: フィリップ2世 (ブルゴーニュ公)"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される（地図ではフランス王国の外枠から外す）", source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m_fr_lille
+  name: "リール・ドゥエー（ワロン・フランドル）"
+  until: 1452
+  select:
+    pieces: [FRA-Lille, FRA-Douai]
+  timeline:
+    - {from: 1000, owner: "flanders", overlord: "france", source: "ja.wikipedia: フランドル伯"}
+    - {from: 1300, owner: "france", certainty: "occupied", cause: "フランス王フィリップ4世がフランドルを占領（1297–1302）", source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1302, owner: "flanders", overlord: "france", cause: "金拍車の戦い（コルトレイクの戦い）でフランドルの都市民兵がフランス騎士軍を破る", source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1312, owner: "france", cause: "フィリップ4世がフランドルとの戦い（金拍車の戦い 1302、モン＝ザン＝ペヴェルの戦い 1304）の後、リール・ドゥエー・オルシーを得る（1305年アティス条約、1312年に引き渡し）", source: "https://en.wikipedia.org/wiki/Treaty_of_Athis-sur-Orge"}
+    - {from: 1369, owner: "flanders", overlord: "france", cause: "フィリップ豪胆公とフランドル女相続人マルグリットの結婚の条件として、シャルル5世がリール・ドゥエーをフランドル伯に返す", source: "https://en.wikipedia.org/wiki/Walloon_Flanders"}
+    - {from: 1384, owner: "burgundy", overlord: "france", cause: "ブルゴーニュ公がフランドル伯領を相続する", source: "ja.wikipedia: フィリップ2世 (ブルゴーニュ公)"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される（地図ではフランス王国の外枠から外す）", source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m_fr_dunkirk
+  name: "フランドル沿岸（ダンケルク）"
+  until: 1452
+  select:
+    pieces: [FRA-Dunkerque]
+  timeline:
+    - {from: 1000, owner: "flanders", overlord: "france", source: "ja.wikipedia: フランドル伯"}
+    - {from: 1300, owner: "france", certainty: "occupied", cause: "フランス王フィリップ4世がフランドルを占領（1297–1302）", source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1302, owner: "flanders", overlord: "france", cause: "金拍車の戦い（コルトレイクの戦い）でフランドルの都市民兵がフランス騎士軍を破る", source: "https://ja.wikipedia.org/wiki/金拍車の戦い"}
+    - {from: 1384, owner: "burgundy", overlord: "france", cause: "ブルゴーニュ公がフランドル伯領を相続する", source: "ja.wikipedia: フィリップ2世 (ブルゴーニュ公)"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される（地図ではフランス王国の外枠から外す）", source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m_fr_hainaut
+  name: "エノー伯領（ヴァランシエンヌ・アヴェーヌ）"
+  until: 1452
+  select:
+    pieces: [FRA-Valenciennes, FRA-Avesnes_sur_Helpe]
+  timeline:
+    - {from: 1000, owner: "hainaut", overlord: "hre", note: "神聖ローマ帝国のロートリンゲン（ロレーヌ）の一部。", source: "https://en.wikipedia.org/wiki/County_of_Hainaut"}
+    - {from: 1433, owner: "burgundy", overlord: "hre", cause: "デルフト条約でエノー・ホラント・ゼーラントがブルゴーニュ公フィリップ善良公の領地になる", source: "https://en.wikipedia.org/wiki/Treaty_of_Delft"}
+
+- id: m_fr_cambrai
+  name: "カンブレー司教領"
+  until: 1452
+  select:
+    pieces: [FRA-Cambrai]
+  timeline:
+    - {from: 1000, owner: "other_hre", overlord: "hre", label: "カンブレー司教領", source: "https://en.wikipedia.org/wiki/Prince-Bishopric_of_Cambrai"}
+
+- id: m_fr_champagne
+  name: "シャンパーニュ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Epernay, FRA-Vitry_le_Francois, FRA-Troyes, FRA-Bar_sur_Aube, FRA-Nogent_sur_Seine, FRA-Provins, FRA-Chateau_Thierry, FRA-Saint_Dizier, FRA-Chaumont, FRA-Langres]
+  timeline:
+    - {from: 1000, owner: "champagne", overlord: "france", note: "トロワ・モー伯領（1022年ごろまでヴェルマンドワ家、その後ブロワ伯ウード2世が継ぐ）。12–13世紀にはシャンパーニュの大市で栄えた。", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 1284, owner: "france", cause: "シャンパーニュ女伯ジャンヌ（ナバラ女王）がのちのフィリップ4世と結婚し、シャンパーニュは王の手に移る（1361年に正式に王領）", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1429, owner: "france", cause: "ジャンヌ＝ダルクとシャルル7世がランスへ進み、トロワ・シャロンなどが王に従う", source: "ja.wikipedia: ジャンヌ・ダルク"}
+
+- id: m_fr_meaux
+  name: "モー"
+  until: 1452
+  select:
+    pieces: [FRA-Meaux]
+  timeline:
+    - {from: 1000, owner: "champagne", overlord: "france", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 1284, owner: "france", cause: "シャンパーニュ伯領が王の手に移る", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", note: "ヘンリ5世は1421–22年の包囲でモーを落とした。", source: "https://en.wikipedia.org/wiki/Siege_of_Meaux"}
+    - {from: 1439, owner: "france", cause: "シャルル7世の元帥リッシュモンがモーを奪回", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_reims
+  name: "ランス大司教領・シャロン司教領"
+  until: 1452
+  select:
+    pieces: [FRA-Reims, FRA-Chalons_en_Champagne]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "ランス大司教とシャロン司教は王国の聖界諸侯（同輩衆）。ランスは歴代の王の戴冠の地。", source: "ja.wikipedia: ランス"}
+    - {from: 1284, owner: "france", note: "シャンパーニュが王の手に移り、王の勢力の中になる。", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 1420, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "トロワ条約（1420年5月）でイングランド王ヘンリ5世がフランスの王位継承者となり、12月にパリに入る", source: "ja.wikipedia: トロワ条約"}
+    - {from: 1429, owner: "france", cause: "シャルル7世がランスで戴冠する（7月）", source: "ja.wikipedia: ジャンヌ・ダルク"}
+
+- id: m_fr_rethel
+  name: "ルテル・メジエール（アルデンヌ）"
+  until: 1452
+  select:
+    pieces: [FRA-Charleville_Mezieres, FRA-Rethel, FRA-Vouziers]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ルテル伯領", source: "https://en.wikipedia.org/wiki/County_of_Rethel"}
+
+- id: m_fr_sedan
+  name: "スダン"
+  until: 1452
+  select:
+    pieces: [FRA-Sedan]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "ランス大司教・ブイヨンの領主などの小領地。", source: "https://en.wikipedia.org/wiki/Principality_of_Sedan"}
+    - {from: 1424, owner: "sedan", certainty: "uncertain", cause: "ラ・マルク家がスダンを手に入れる", source: "https://en.wikipedia.org/wiki/Principality_of_Sedan"}
+
+- id: m_fr_chartres
+  name: "シャルトル"
+  until: 1452
+  select:
+    pieces: [FRA-Chartres]
+  timeline:
+    - {from: 1000, owner: "blois", overlord: "france", source: "ja.wikipedia: ブロワ伯"}
+    - {from: 1286, owner: "france", cause: "ブロワ女伯ジャンヌがシャルトル伯領をフィリップ3世に売る", source: "ja.wikipedia: ブロワ伯"}
+    - {from: 1421, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "ランカスター朝のフランス", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1432, owner: "france", cause: "シャルル7世の軍がシャルトルを奪回（4月）", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_blois
+  name: "ブロワ・シャトーダン"
+  until: 1452
+  select:
+    pieces: [FRA-Blois, FRA-Chateaudun, FRA-Romorantin_Lanthenay]
+  timeline:
+    - {from: 1000, owner: "blois", overlord: "france", source: "ja.wikipedia: ブロワ伯"}
+    - {from: 1391, owner: "france", cause: "ブロワ伯ギー2世がブロワ伯領を王弟オルレアン公ルイに売る（オルレアン公の領地として王家の中に）", source: "ja.wikipedia: ブロワ伯"}
+
+- id: m_fr_vendome
+  name: "ヴァンドーム"
+  until: 1452
+  select:
+    pieces: [FRA-Vendome]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ヴァンドーム伯領", note: "多くの時期アンジュー伯の家臣。", source: "https://en.wikipedia.org/wiki/County_of_Vend%C3%B4me"}
+
+- id: m_fr_touraine
+  name: "トゥーレーヌ"
+  until: 1452
+  select:
+    pieces: [FRA-Tours, FRA-Chinon, FRA-Loches]
+  timeline:
+    - {from: 1000, owner: "blois", overlord: "france", note: "トゥール伯領はブロワ伯の領地。", source: "ja.wikipedia: トゥーレーヌ"}
+    - {from: 1044, owner: "anjou", overlord: "france", cause: "アンジュー伯ジョフロワ2世（マルテル）がブロワ伯からトゥールを奪う", source: "ja.wikipedia: トゥーレーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（トゥーレーヌ）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1205, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）。シノンとロシュは1205年に落ちた", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+
+- id: m_fr_anjou
+  name: "アンジュー伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Angers, FRA-Saumur, FRA-Cholet, FRA-Segre_en_Anjou_Bleu]
+  timeline:
+    - {from: 1000, owner: "anjou", overlord: "france", note: "フルク3世（ネラ）以来、ロワール川流域に勢力を広げたアンジュー伯の本領。", source: "ja.wikipedia: アンジュー伯"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（アンジュー）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）", note: "1246年から王弟シャルル（のちのシチリア王）のアンジュー伯領、1360年からヴァロワ家のアンジュー公領（王家の親王領）。", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+
+- id: m_fr_maine
+  name: "メーヌ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Le_Mans, FRA-Mamers, FRA-La_Fleche, FRA-Laval, FRA-Mayenne, FRA-Chateau_Gontier_sur_Mayenne]
+  timeline:
+    - {from: 1000, owner: "maine", overlord: "france", source: "https://en.wikipedia.org/wiki/County_of_Maine"}
+    - {from: 1063, owner: "normandy", overlord: "france", cause: "ノルマンディー公ギヨーム（のちのウィリアム1世）がメーヌを征服", source: "https://en.wikipedia.org/wiki/County_of_Maine"}
+    - {from: 1066, owner: "britain", overlord: "france", label: "ノルマン家の領地（メーヌ）", cause: "ノルマン＝コンクエストでノルマンディー公がイングランド王になる", source: "ja.wikipedia: ノルマン・コンクエスト"}
+    - {from: 1087, owner: "normandy", overlord: "france", cause: "ウィリアム1世の死後、長男ロベール（短袴公）がノルマンディー公を継ぐ", source: "https://en.wikipedia.org/wiki/Robert_Curthose"}
+    - {from: 1092, owner: "maine", overlord: "france", cause: "エリー・ド・ラ・フレーシュがメーヌ伯となる", source: "https://en.wikipedia.org/wiki/Elias_I,_Count_of_Maine"}
+    - {from: 1110, owner: "anjou", overlord: "france", cause: "アンジュー伯フルク5世がメーヌ女伯エランブールと結婚し、メーヌを合わせる", source: "https://en.wikipedia.org/wiki/County_of_Maine"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（メーヌ）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+    - {from: 1425, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "ベッドフォード公の軍がル・マンなどメーヌを占領する", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1448, owner: "france", cause: "トゥール休戦の約束によりイングランドがル・マンを明け渡す（3月）", source: "https://en.wikipedia.org/wiki/Truce_of_Tours"}
+
+- id: m_fr_norm_upper
+  name: "上ノルマンディー（ルーアン）"
+  until: 1452
+  select:
+    pieces: [FRA-Rouen, FRA-Dieppe, FRA-Le_Havre, FRA-Bernay, FRA-Les_Andelys]
+  timeline:
+    - {from: 1000, owner: "normandy", overlord: "france", note: "911年にノルマン人（ヴァイキング）の首長ロロがフランス王から与えられた公領。", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 1066, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "ノルマン＝コンクエスト：ノルマンディー公ギヨームがヘースティングズの戦いで勝ち、イングランド王ウィリアム1世となる", source: "ja.wikipedia: ノルマン・コンクエスト"}
+    - {from: 1087, owner: "normandy", overlord: "france", cause: "ウィリアム1世の死後、長男ロベール（短袴公）がノルマンディー公、次男ウィリアム2世がイングランド王を継ぐ", source: "https://en.wikipedia.org/wiki/Robert_Curthose"}
+    - {from: 1106, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "タンシュブレーの戦いでヘンリ1世が兄ロベールを破り、ノルマンディーを合わせる", source: "https://en.wikipedia.org/wiki/Battle_of_Tinchebray"}
+    - {from: 1144, owner: "anjou", overlord: "france", cause: "無政府時代：マティルダの夫アンジュー伯ジョフロワがノルマンディーを征服（1月ルーアン）", source: "ja.wikipedia: 無政府時代"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（ノルマンディー）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）（1204年6月ルーアン降伏）", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+    - {from: 1419, owner: "britain", overlord: "france", label: "ランカスター朝のノルマンディー", cause: "ヘンリ5世がルーアンを包囲して落とす（1419年1月）", source: "https://en.wikipedia.org/wiki/Siege_of_Rouen"}
+    - {from: 1449, owner: "france", cause: "シャルル7世がルーアンを奪回（10月）", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_evreux
+  name: "エヴルー"
+  until: 1452
+  select:
+    pieces: [FRA-Evreux]
+  timeline:
+    - {from: 1000, owner: "normandy", overlord: "france", note: "911年にノルマン人（ヴァイキング）の首長ロロがフランス王から与えられた公領。", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 1066, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "ノルマン＝コンクエスト：ノルマンディー公ギヨームがヘースティングズの戦いで勝ち、イングランド王ウィリアム1世となる", source: "ja.wikipedia: ノルマン・コンクエスト"}
+    - {from: 1087, owner: "normandy", overlord: "france", cause: "ウィリアム1世の死後、長男ロベール（短袴公）がノルマンディー公、次男ウィリアム2世がイングランド王を継ぐ", source: "https://en.wikipedia.org/wiki/Robert_Curthose"}
+    - {from: 1106, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "タンシュブレーの戦いでヘンリ1世が兄ロベールを破り、ノルマンディーを合わせる", source: "https://en.wikipedia.org/wiki/Battle_of_Tinchebray"}
+    - {from: 1144, owner: "anjou", overlord: "france", cause: "無政府時代：マティルダの夫アンジュー伯ジョフロワがノルマンディーを征服（1月ルーアン）", source: "ja.wikipedia: 無政府時代"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（ノルマンディー）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）（1204年6月ルーアン降伏）", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+    - {from: 1328, owner: "navarre", overlord: "france", label: "エヴルー伯領（ナバラ王家）", cause: "エヴルー伯フィリップが妃ジャンヌ2世とともにナバラ王となる", source: "https://en.wikipedia.org/wiki/County_of_%C3%89vreux"}
+    - {from: 1378, owner: "france", cause: "シャルル5世がナバラ王シャルル2世（悪王）のノルマンディーの領地を没収", source: "https://en.wikipedia.org/wiki/Charles_II_of_Navarre"}
+    - {from: 1418, owner: "britain", overlord: "france", label: "ランカスター朝のノルマンディー", cause: "ヘンリ5世のノルマンディー征服（1417–19）", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1449, owner: "france", cause: "シャルル7世のノルマンディー奪回", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_norm_lower
+  name: "下ノルマンディー（カーン・バイユー）"
+  until: 1452
+  select:
+    pieces: [FRA-Caen, FRA-Bayeux, FRA-Lisieux, FRA-Vire_Normandie, FRA-Saint_Lo, FRA-Coutances, FRA-Avranches, FRA-Alencon, FRA-Argentan]
+  timeline:
+    - {from: 1000, owner: "normandy", overlord: "france", note: "911年にノルマン人（ヴァイキング）の首長ロロがフランス王から与えられた公領。", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 1066, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "ノルマン＝コンクエスト：ノルマンディー公ギヨームがヘースティングズの戦いで勝ち、イングランド王ウィリアム1世となる", source: "ja.wikipedia: ノルマン・コンクエスト"}
+    - {from: 1087, owner: "normandy", overlord: "france", cause: "ウィリアム1世の死後、長男ロベール（短袴公）がノルマンディー公、次男ウィリアム2世がイングランド王を継ぐ", source: "https://en.wikipedia.org/wiki/Robert_Curthose"}
+    - {from: 1106, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "タンシュブレーの戦いでヘンリ1世が兄ロベールを破り、ノルマンディーを合わせる", source: "https://en.wikipedia.org/wiki/Battle_of_Tinchebray"}
+    - {from: 1144, owner: "anjou", overlord: "france", cause: "無政府時代：マティルダの夫アンジュー伯ジョフロワがノルマンディーを征服（1月ルーアン）", source: "ja.wikipedia: 無政府時代"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（ノルマンディー）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）（1204年6月ルーアン降伏）", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+    - {from: 1417, owner: "britain", overlord: "france", label: "ランカスター朝のノルマンディー", cause: "ヘンリ5世がカーンを落とす（9月。アザンクールの戦い 1415 の2年後）", source: "https://en.wikipedia.org/wiki/Siege_of_Caen_(1417)"}
+    - {from: 1450, owner: "france", cause: "フォルミニーの戦い（4月）の後、カーン・シェルブールが降伏", source: "ja.wikipedia: フォルミニーの戦い"}
+
+- id: m_fr_cotentin
+  name: "コタンタン（シェルブール）"
+  until: 1452
+  select:
+    pieces: [FRA-Cherbourg_en_Cotentin]
+  timeline:
+    - {from: 1000, owner: "normandy", overlord: "france", note: "911年にノルマン人（ヴァイキング）の首長ロロがフランス王から与えられた公領。", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 1066, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "ノルマン＝コンクエスト：ノルマンディー公ギヨームがヘースティングズの戦いで勝ち、イングランド王ウィリアム1世となる", source: "ja.wikipedia: ノルマン・コンクエスト"}
+    - {from: 1087, owner: "normandy", overlord: "france", cause: "ウィリアム1世の死後、長男ロベール（短袴公）がノルマンディー公、次男ウィリアム2世がイングランド王を継ぐ", source: "https://en.wikipedia.org/wiki/Robert_Curthose"}
+    - {from: 1106, owner: "britain", overlord: "france", label: "ノルマンディー公領", cause: "タンシュブレーの戦いでヘンリ1世が兄ロベールを破り、ノルマンディーを合わせる", source: "https://en.wikipedia.org/wiki/Battle_of_Tinchebray"}
+    - {from: 1144, owner: "anjou", overlord: "france", cause: "無政府時代：マティルダの夫アンジュー伯ジョフロワがノルマンディーを征服（1月ルーアン）", source: "ja.wikipedia: 無政府時代"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アンジュー家の領地（ノルマンディー）", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "france", cause: "フィリップ2世がジョン王からノルマンディー・アンジュー・メーヌ・トゥーレーヌを奪う（1202–05年）（1204年6月ルーアン降伏）", source: "ja.wikipedia: フィリップ2世 (フランス王)"}
+    - {from: 1354, owner: "navarre", overlord: "france", label: "コタンタン（ナバラ王家）", cause: "マント条約でナバラ王シャルル2世がコタンタンを得る", source: "https://en.wikipedia.org/wiki/Treaty_of_Mantes"}
+    - {from: 1378, owner: "britain", overlord: "france", certainty: "occupied", label: "シェルブール（イングランドが借りる）", cause: "ナバラ王シャルル2世がシェルブールをイングランドに貸す", source: "https://en.wikipedia.org/wiki/Cherbourg-Octeville"}
+    - {from: 1394, owner: "navarre", overlord: "france", cause: "イングランドがシェルブールをナバラ王シャルル3世に返す", source: "https://en.wikipedia.org/wiki/Cherbourg-Octeville"}
+    - {from: 1404, owner: "france", cause: "ナバラ王シャルル3世がシェルブールをフランス王に譲る", source: "https://en.wikipedia.org/wiki/Charles_III_of_Navarre"}
+    - {from: 1418, owner: "britain", overlord: "france", label: "ランカスター朝のノルマンディー", cause: "ヘンリ5世がシェルブールを包囲して落とす", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1450, owner: "france", cause: "シェルブールの降伏（8月）でノルマンディーの奪回が終わる", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_perche
+  name: "ペルシュ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Mortagne_au_Perche, FRA-Nogent_le_Rotrou]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ペルシュ伯領", source: "https://en.wikipedia.org/wiki/County_of_Perche"}
+    - {from: 1226, owner: "france", cause: "ペルシュ伯家が絶え、伯領が王に戻る", source: "https://en.wikipedia.org/wiki/County_of_Perche"}
+    - {from: 1418, owner: "britain", overlord: "france", label: "ランカスター朝のフランス（トロワ条約）", cause: "ランカスター朝のフランス", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1449, owner: "france", cause: "シャルル7世のノルマンディー奪回", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_brittany
+  name: "ブルターニュ公国"
+  until: 1452
+  select:
+    regions: [brittany_duchy]
+  timeline:
+    - {from: 1000, owner: "brittany", overlord: "france", note: "ブルトン人の公国。フランス王に臣従しつつ半ば独立。1166–1203年はアンジュー家（ヘンリ2世の子ジョフロワ）が公となった。", source: "ja.wikipedia: ブルターニュ公国"}
+
+- id: m_fr_brest
+  name: "ブレスト"
+  until: 1452
+  select:
+    pieces: [FRA-Brest]
+  timeline:
+    - {from: 1000, owner: "brittany", overlord: "france", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 1342, owner: "britain", overlord: "france", certainty: "occupied", label: "ブレスト（イングランド軍の駐屯）", cause: "ブルターニュ継承戦争で、イングランドが味方のモンフォール家からブレストを預かる", source: "ja.wikipedia: ブルターニュ継承戦争"}
+    - {from: 1397, owner: "brittany", overlord: "france", cause: "イングランドがブレストをブルターニュ公に返す", source: "https://en.wikipedia.org/wiki/Brest,_France"}
+
+- id: m_fr_poitou
+  name: "ポワトゥー"
+  until: 1452
+  select:
+    pieces: [FRA-Poitiers, FRA-Chatellerault, FRA-Montmorillon, FRA-Niort, FRA-Bressuire, FRA-Parthenay, FRA-Fontenay_le_Comte, FRA-La_Roche_sur_Yon, FRA-Les_Sables_d_Olonne]
+  timeline:
+    - {from: 1000, owner: "aquitaine", overlord: "france", note: "ポワティエ伯がアキテーヌ公を兼ねた（ポワトゥー・サントンジュ・リムーザンなどの諸侯がその家臣）。", source: "ja.wikipedia: アキテーヌ公"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1224, owner: "france", cause: "ルイ8世がポワトゥーを征服（1241–71年は王弟アルフォンスの親王領）", source: "https://en.wikipedia.org/wiki/County_of_Poitou"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "百年戦争の再開。シャルル5世がアキテーヌ公領の没収を宣言し、ブレティニー条約の主権の割譲を認めない", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1372, owner: "france", cause: "デュ・ゲクランがポワティエを奪回する（ラ・ロシェルの海戦でカスティリャ艦隊がイングランドを破る）", source: "ja.wikipedia: ベルトラン・デュ・ゲクラン"}
+
+- id: m_fr_saintonge
+  name: "オーニス・サントンジュ（ラ・ロシェル）"
+  until: 1452
+  select:
+    pieces: [FRA-La_Rochelle, FRA-Rochefort, FRA-Saint_Jean_d_Angely, FRA-Saintes, FRA-Jonzac]
+  timeline:
+    - {from: 1000, owner: "aquitaine", overlord: "france", note: "ポワティエ伯がアキテーヌ公を兼ねた（ポワトゥー・サントンジュ・リムーザンなどの諸侯がその家臣）。", source: "ja.wikipedia: アキテーヌ公"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1224, owner: "france", cause: "ルイ8世がラ・ロシェルを落とす（タイユブールの戦い 1242 で確定）", source: "https://en.wikipedia.org/wiki/Saintonge"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "百年戦争の再開。シャルル5世がアキテーヌ公領の没収を宣言し、ブレティニー条約の主権の割譲を認めない", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1372, owner: "france", cause: "ラ・ロシェルの海戦の後、デュ・ゲクランがポワトゥー・サントンジュを奪回", source: "ja.wikipedia: ベルトラン・デュ・ゲクラン"}
+
+- id: m_fr_angoumois
+  name: "アングモワ・リムーザン・マルシュ・ペリゴール"
+  until: 1452
+  select:
+    pieces: [FRA-Angouleme, FRA-Cognac, FRA-Confolens, FRA-Limoges, FRA-Bellac, FRA-Rochechouart, FRA-Tulle, FRA-Brive_la_Gaillarde, FRA-Ussel, FRA-Gueret, FRA-Aubusson, FRA-Perigueux, FRA-Nontron, FRA-Sarlat_la_Caneda, FRA-Bergerac]
+  timeline:
+    - {from: 1000, owner: "aquitaine", overlord: "france", note: "ポワティエ伯がアキテーヌ公を兼ねた（ポワトゥー・サントンジュ・リムーザンなどの諸侯がその家臣）。", source: "ja.wikipedia: アキテーヌ公"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1204, owner: "other_france", overlord: "france", cause: "ジョン王の大陸領の喪失。アングレーム伯・リモージュ子爵・ペリゴール伯などはフランス王に直接臣従する", note: "1259年のパリ条約でイングランド王はリムーザン・ペリゴール・ケルシーの一部への権利を得たが、実際にはほとんど及ばなかった。", source: "ja.wikipedia: パリ条約 (1259年)"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "百年戦争の再開。シャルル5世がアキテーヌ公領の没収を宣言し、ブレティニー条約の主権の割譲を認めない", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1370, owner: "other_france", overlord: "france", cause: "百年戦争の再開（1369年）。シャルル5世とデュ・ゲクランが失地を取り戻す（リモージュは1370年に黒太子に虐殺されたが、まもなくフランス側に戻る）", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_bordelais
+  name: "ボルドー（ギュイエンヌ）"
+  until: 1452
+  select:
+    pieces: [FRA-Bordeaux, FRA-Libourne, FRA-Lesparre_Medoc, FRA-Arcachon]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1294, owner: "france", certainty: "occupied", cause: "フィリップ4世がギュイエンヌを没収・占領（ギュイエンヌ戦争）", source: "https://en.wikipedia.org/wiki/Gascon_War"}
+    - {from: 1303, owner: "britain", overlord: "france", label: "ギュイエンヌ（アキテーヌ公領）", cause: "パリ条約（1303）でギュイエンヌがエドワード1世に返される", source: "https://en.wikipedia.org/wiki/Gascon_War"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "ギュイエンヌ", cause: "シャルル5世がアキテーヌ公領の没収を宣言し、百年戦争が再開", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1451, owner: "france", cause: "シャルル7世の軍がボルドーを落とす（6月）", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1452, owner: "britain", overlord: "france", label: "ギュイエンヌ", cause: "ボルドーの市民が反乱し、タルボットのイングランド軍が10月にボルドーとボルドレの大部分を奪い返す", note: "翌1453年7月のカスティヨンの戦いで敗れ、ボルドーは10月に降伏した。", source: "ja.wikipedia: カスティヨンの戦い"}
+
+- id: m_fr_bazadais
+  name: "ブライ・バザデ"
+  until: 1452
+  select:
+    pieces: [FRA-Blaye, FRA-Langon]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1294, owner: "france", certainty: "occupied", cause: "フィリップ4世がギュイエンヌを没収・占領", source: "https://en.wikipedia.org/wiki/Gascon_War"}
+    - {from: 1303, owner: "britain", overlord: "france", label: "ギュイエンヌ（アキテーヌ公領）", cause: "パリ条約（1303）", source: "https://en.wikipedia.org/wiki/Gascon_War"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "ギュイエンヌ", cause: "百年戦争の再開", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1451, owner: "france", cause: "シャルル7世のギュイエンヌ征服（ブライは5月に落ちた）", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_landes
+  name: "ランド（ダクス・モン＝ド＝マルサン）"
+  until: 1452
+  select:
+    pieces: [FRA-Dax, FRA-Mont_de_Marsan]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "ギュイエンヌ", cause: "百年戦争の再開", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1451, owner: "france", cause: "シャルル7世のギュイエンヌ征服（ダクス・バイヨンヌも8月までに降伏）", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_agenais
+  name: "アジュネ"
+  until: 1452
+  select:
+    pieces: [FRA-Agen, FRA-Marmande, FRA-Nerac, FRA-Villeneuve_sur_Lot]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1196, owner: "toulouse", overlord: "france", cause: "リチャード1世の妹ジャンヌがトゥールーズ伯レーモン6世と結婚し、アジュネを持参する", source: "https://en.wikipedia.org/wiki/Agenais"}
+    - {from: 1249, owner: "france", label: "アルフォンス・ド・ポワティエの親王領", cause: "トゥールーズ伯レーモン7世の死で、王弟アルフォンス（ポワティエ伯）が伯領を継ぐ", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 1271, owner: "france", cause: "アルフォンス・ド・ポワティエと妻ジャンヌが子なく死に、トゥールーズ伯領が王領に入る", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 1279, owner: "britain", overlord: "france", label: "ギュイエンヌ（アジュネ）", cause: "アミアン条約でアジュネがエドワード1世に渡される", source: "https://en.wikipedia.org/wiki/Agenais"}
+    - {from: 1324, owner: "france", cause: "サン＝サルド戦争でシャルル4世がアジュネを占領する", source: "https://en.wikipedia.org/wiki/War_of_Saint-Sardos"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "百年戦争の再開。シャルル5世がアキテーヌ公領の没収を宣言し、ブレティニー条約の主権の割譲を認めない", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1370, owner: "france", cause: "百年戦争の再開（1369年）。シャルル5世とデュ・ゲクランが失地を取り戻す", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_condom
+  name: "コンドモワ"
+  until: 1452
+  select:
+    pieces: [FRA-Condom]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "france", cause: "百年戦争の再開（1369年）。シャルル5世とデュ・ゲクランが失地を取り戻す", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_armagnac
+  name: "アルマニャック伯領（オーシュ・ミランド）"
+  until: 1452
+  select:
+    pieces: [FRA-Auch, FRA-Mirande]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "other_france", overlord: "france", label: "アルマニャック伯領", note: "アルマニャック伯はガスコーニュ公（アキテーヌ公、1154年からはイングランド王）の家臣だが、半ば独立していた。14世紀末からは王国の大諸侯としてブルゴーニュ派と争った（アルマニャック派）。", source: "https://en.wikipedia.org/wiki/County_of_Armagnac"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "other_france", overlord: "france", label: "アルマニャック伯領", cause: "アルマニャック伯が黒太子の課税をフランス王に訴え（1368）、百年戦争が再開", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_bayonne
+  name: "バイヨンヌ・バス＝ナヴァール"
+  until: 1452
+  select:
+    regions: [lower_navarre]
+  timeline:
+    - {from: 1000, owner: "gascony", overlord: "france", note: "ガスコーニュ公領。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1032, owner: "aquitaine", overlord: "france", cause: "ガスコーニュ公家が絶え、公領がアキテーヌ公（ポワティエ伯）の手に移る（1063年に確定）", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
+    - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
+    - {from: 1234, owner: "navarre", label: "低ナバラ（バイヨンヌはイングランド領）", cause: "バス＝ナヴァール（ピレネー北側のナバラ）がナバラ王国の一部になる（12世紀末–13世紀前半）", note: "港町バイヨンヌとラブールは1451年までイングランド領ギュイエンヌ。ピースの大部分はバス＝ナヴァールなので、ナバラ王国の色で描く（1453年以降の描き方とそろえる）。年は要確認。", source: "https://en.wikipedia.org/wiki/Lower_Navarre"}
+    - {from: 1451, owner: "navarre", label: "低ナバラ", cause: "バイヨンヌがフランス軍に降伏し（8月）、ラブールとともにフランス領になる", source: "https://en.wikipedia.org/wiki/Bayonne"}
+
+- id: m_fr_bearn
+  name: "ベアルン"
+  until: 1452
+  select:
+    regions: [bearn]
+  timeline:
+    - {from: 1000, owner: "bearn", overlord: "france", note: "ベアルン子爵領。ガスコーニュ公の家臣（12世紀後半–13世紀にはアラゴン王に臣従した）。1290年にフォワ伯家が継ぐ。", source: "ja.wikipedia: ベアルン"}
+    - {from: 1347, owner: "bearn", cause: "フォワ伯ガストン3世（フェビュス）がベアルンは誰の封土でもないと宣言する", source: "https://en.wikipedia.org/wiki/Gaston_III,_Count_of_Foix"}
+
+- id: m_fr_bigorre
+  name: "ビゴール伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Tarbes, FRA-Argeles_Gazost, FRA-Bagneres_de_Bigorre]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ビゴール伯領", source: "https://en.wikipedia.org/wiki/County_of_Bigorre"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "百年戦争の再開。シャルル5世がアキテーヌ公領の没収を宣言し、ブレティニー条約の主権の割譲を認めない", source: "ja.wikipedia: 百年戦争"}
+    - {from: 1370, owner: "other_france", overlord: "france", label: "ビゴール伯領", cause: "百年戦争の再開（1369年）。シャルル5世とデュ・ゲクランが失地を取り戻す（ルルド城だけは1406年までイングランド軍が守った）", source: "https://en.wikipedia.org/wiki/County_of_Bigorre"}
+
+- id: m_fr_foix
+  name: "フォワ伯領・コマンジュ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Foix, FRA-Pamiers, FRA-Saint_Girons, FRA-Saint_Gaudens]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "フォワ伯・コマンジュ伯の領地。", source: "https://en.wikipedia.org/wiki/County_of_Foix"}
+
+- id: m_fr_toulouse
+  name: "トゥールーズ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Toulouse, FRA-Muret, FRA-Castelsarrasin, FRA-Albi]
+  timeline:
+    - {from: 1000, owner: "toulouse", overlord: "france", note: "トゥールーズ伯はラングドックの大諸侯。12世紀末からカタリ派（アルビジョワ派）が広がった。", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 1249, owner: "france", label: "アルフォンス・ド・ポワティエの親王領", cause: "レーモン7世が死に、娘ジャンヌの夫の王弟アルフォンス（ポワティエ伯）が継ぐ（1229年のパリ条約の取り決め。1271年に王領）", source: "ja.wikipedia: パリ条約 (1229年)"}
+    - {from: 1271, owner: "france", cause: "アルフォンス・ド・ポワティエと妻ジャンヌが子なく死に、トゥールーズ伯領が王領に入る", source: "ja.wikipedia: トゥールーズ伯"}
+
+- id: m_fr_quercy
+  name: "ケルシー・ルエルグ"
+  until: 1452
+  select:
+    pieces: [FRA-Montauban, FRA-Cahors, FRA-Figeac, FRA-Gourdon, FRA-Rodez, FRA-Millau, FRA-Villefranche_de_Rouergue]
+  timeline:
+    - {from: 1000, owner: "toulouse", overlord: "france", note: "ケルシーとルエルグ（ルエルグ伯はトゥールーズ伯家の分家）。", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 1249, owner: "france", label: "アルフォンス・ド・ポワティエの親王領", cause: "トゥールーズ伯領が王弟アルフォンスに移る（1271年に王領）", source: "ja.wikipedia: パリ条約 (1229年)"}
+    - {from: 1271, owner: "france", cause: "アルフォンス・ド・ポワティエと妻ジャンヌが子なく死に、トゥールーズ伯領が王領に入る", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 1360, owner: "britain", label: "アキテーヌ公領（黒太子エドワード）", cause: "ブレティニー・カレー条約（1360年）でイングランド王に完全な主権つきで割譲される", source: "ja.wikipedia: ブレティニー条約"}
+    - {from: 1369, owner: "france", cause: "ケルシー・ルエルグの諸都市が黒太子に背いてフランス王に従う", source: "ja.wikipedia: 百年戦争"}
+
+- id: m_fr_languedoc
+  name: "下ラングドック（カルカソンヌ・ベジエ・ナルボンヌ・ニーム）"
+  until: 1452
+  select:
+    pieces: [FRA-Carcassonne, FRA-Limoux, FRA-Narbonne, FRA-Beziers, FRA-Lodeve, FRA-Castres, FRA-Nimes, FRA-Ales, FRA-Le_Vigan, FRA-Mende, FRA-Florac_Trois_Rivieres]
+  timeline:
+    - {from: 1000, owner: "toulouse", overlord: "france", note: "トランカヴェル家（カルカソンヌ・ベジエ子爵）やナルボンヌ子爵の領地も含む。トゥールーズ伯とバルセロナ伯の両方に臣従する諸侯が多かった。", source: "https://en.wikipedia.org/wiki/Trencavel"}
+    - {from: 1209, owner: "france", certainty: "uncertain", label: "アルビジョワ十字軍の征服地（モンフォール家）", cause: "アルビジョワ十字軍：カルカソンヌ・ベジエが落ち、シモン・ド・モンフォールがトランカヴェル家の領地を得る", source: "ja.wikipedia: アルビジョワ十字軍"}
+    - {from: 1224, owner: "toulouse", overlord: "france", cause: "シモンの子アモーリーが撤退し、トゥールーズ伯とトランカヴェル家が領地を取り戻す", source: "ja.wikipedia: アルビジョワ十字軍"}
+    - {from: 1226, owner: "france", cause: "ルイ8世の十字軍。1229年のパリ条約で下ラングドック（ボーケール・カルカソンヌのセネシャル管区）が王領になる", source: "ja.wikipedia: パリ条約 (1229年)"}
+
+- id: m_fr_montpellier
+  name: "モンペリエ"
+  until: 1452
+  select:
+    pieces: [FRA-Montpellier]
+  timeline:
+    - {from: 1000, owner: "toulouse", overlord: "france", note: "モンペリエの領主（ギレム家）とマグローヌ司教の地。", source: "https://en.wikipedia.org/wiki/Lordship_of_Montpellier"}
+    - {from: 1204, owner: "aragon", overlord: "france", cause: "アラゴン王ペドロ2世がモンペリエの女相続人マリーと結婚する", source: "https://en.wikipedia.org/wiki/Lordship_of_Montpellier"}
+    - {from: 1276, owner: "majorca", overlord: "france", cause: "ハイメ1世の遺言でマヨルカ王国が分かれる", source: "ja.wikipedia: マヨルカ王国"}
+    - {from: 1349, owner: "france", cause: "マヨルカ王ハイメ3世がモンペリエをフィリップ6世に売る", source: "https://en.wikipedia.org/wiki/Lordship_of_Montpellier"}
+
+- id: m_fr_roussillon
+  name: "ルシヨン・セルダーニュ"
+  until: 1452
+  select:
+    regions: [roussillon]
+  timeline:
+    - {from: 1000, owner: "barcelona", note: "ルシヨン伯領（1172年まで独自の伯）とセルダーニュ伯領（1117年にバルセロナ伯領）。カタルーニャの諸伯領は名目上フランス王に臣従していたが、988年から事実上独立し、1258年のコルベイユ条約でフランス王が宗主権を放棄した。", source: "https://en.wikipedia.org/wiki/County_of_Roussillon"}
+    - {from: 1137, owner: "aragon", cause: "バルセロナ伯ラモン・ベレンゲール4世がアラゴン王女ペトロニラと婚約し、アラゴン連合王国ができる", source: "ja.wikipedia: アラゴン連合王国"}
+    - {from: 1276, owner: "majorca", cause: "ハイメ1世の遺言でマヨルカ王国（バレアレス諸島・ルシヨン・モンペリエ）が分かれる", source: "ja.wikipedia: マヨルカ王国"}
+    - {from: 1344, owner: "aragon", cause: "アラゴン王ペドロ4世がマヨルカ王国を併合", source: "ja.wikipedia: マヨルカ王国"}
+
+- id: m_fr_andorra
+  name: "アンドラ"
+  until: 1452
+  select:
+    regions: [andorra]
+  timeline:
+    - {from: 1000, owner: "barcelona", label: "ウルジェイ伯領・ウルジェイ司教領", note: "ウルジェイ司教とウルジェイ伯（のちフォワ伯）が支配した。", source: "ja.wikipedia: アンドラ"}
+    - {from: 1137, owner: "aragon", label: "ウルジェイ伯領・ウルジェイ司教領", cause: "アラゴン連合王国の成立", source: "ja.wikipedia: アンドラ"}
+    - {from: 1278, owner: "andorra", cause: "ウルジェイ司教とフォワ伯の共同統治協約（パレアージュ）", source: "ja.wikipedia: アンドラ"}
+
+- id: m_fr_berry_n
+  name: "ブールジュ（ベリー北部）"
+  until: 1452
+  select:
+    pieces: [FRA-Bourges, FRA-Vierzon, FRA-Saint_Amand_Montrond]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "ブールジュ子爵領", source: "https://en.wikipedia.org/wiki/Viscounty_of_Bourges"}
+    - {from: 1101, owner: "france", cause: "フィリップ1世が十字軍に出るブールジュ子爵から領地を買う", note: "百年戦争中、シャルル7世はブールジュを拠点にした（「ブールジュの王」）。", source: "https://en.wikipedia.org/wiki/Viscounty_of_Bourges"}
+
+- id: m_fr_berry_s
+  name: "ベリー南部（イスーダン・シャトールー）"
+  until: 1452
+  select:
+    pieces: [FRA-Chateauroux, FRA-Issoudun, FRA-La_Chatre, FRA-Le_Blanc]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "デオル家などの領主の地。アキテーヌ公の勢力圏との境。", source: "ja.wikipedia: ベリー"}
+    - {from: 1200, owner: "france", cause: "ル・グレ条約でジョン王がイスーダンなどをフィリップ2世に渡す", source: "https://en.wikipedia.org/wiki/Treaty_of_Le_Goulet"}
+
+- id: m_fr_auvergne_royal
+  name: "オーヴェルニュ（王領）"
+  until: 1452
+  select:
+    pieces: [FRA-Clermont_Ferrand, FRA-Riom, FRA-Issoire, FRA-Thiers]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "オーヴェルニュ伯領", note: "オーヴェルニュ伯は名目上アキテーヌ公の家臣。", source: "https://en.wikipedia.org/wiki/County_of_Auvergne"}
+    - {from: 1213, owner: "france", cause: "フィリップ2世がオーヴェルニュ伯の領地の大部分を没収（「オーヴェルニュの王領」。1241–71年は王弟アルフォンスの親王領）", source: "https://en.wikipedia.org/wiki/County_of_Auvergne"}
+
+- id: m_fr_burgundy
+  name: "ブルゴーニュ公領"
+  until: 1452
+  select:
+    pieces: [FRA-Dijon, FRA-Beaune, FRA-Montbard, FRA-Autun, FRA-Chalon_sur_Saone, FRA-Avallon, FRA-Louhans]
+  timeline:
+    - {from: 1000, owner: "burgundy", overlord: "france", note: "ブルゴーニュ公アンリ（ユーグ・カペーの弟）の公領。", source: "ja.wikipedia: ブルゴーニュ公国"}
+    - {from: 1004, owner: "france", cause: "アンリ公の死後、ロベール2世が公領を攻めて王家のものとする（1016年ディジョン）", source: "ja.wikipedia: ブルゴーニュ公"}
+    - {from: 1032, owner: "burgundy", overlord: "france", cause: "アンリ1世が弟ロベールにブルゴーニュ公領を与える（カペー家のブルゴーニュ公家）", source: "ja.wikipedia: ブルゴーニュ公"}
+    - {from: 1361, owner: "france", cause: "公フィリップ1世（ド・ルーヴル）が若死にし、ジャン2世が公領を王領に合わせる", source: "ja.wikipedia: ブルゴーニュ公"}
+    - {from: 1363, owner: "burgundy", overlord: "france", cause: "ジャン2世が四男フィリップ（豪胆公）にブルゴーニュ公領を与える（ヴァロワ家のブルゴーニュ公国）", source: "ja.wikipedia: フィリップ2世 (ブルゴーニュ公)"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される（地図ではフランス王国の外枠から外す）", source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m_fr_auxerre
+  name: "オーセール伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Auxerre]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "オーセール伯領", note: "ヌヴェール伯の家が持った。", source: "https://en.wikipedia.org/wiki/County_of_Auxerre"}
+    - {from: 1370, owner: "france", cause: "シャルル5世がオーセール伯領を買う", source: "https://en.wikipedia.org/wiki/County_of_Auxerre"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約でオーセール伯領がブルゴーニュ公に渡される", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_macon
+  name: "マコン伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Macon]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", label: "マコン伯領", source: "https://en.wikipedia.org/wiki/County_of_M%C3%A2con"}
+    - {from: 1239, owner: "france", cause: "ルイ9世がマコン伯領を買う", source: "https://en.wikipedia.org/wiki/County_of_M%C3%A2con"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約でマコン伯領がブルゴーニュ公に渡される", source: "ja.wikipedia: アラスの和約"}
+
+- id: m_fr_charolais
+  name: "シャロレー"
+  until: 1452
+  select:
+    pieces: [FRA-Charolles]
+  timeline:
+    - {from: 1000, owner: "burgundy", overlord: "france", note: "ブルゴーニュ公領の南部（1272年からブルボン家の分家のシャロレー伯領）。", source: "https://en.wikipedia.org/wiki/County_of_Charolais"}
+    - {from: 1272, owner: "other_france", overlord: "france", label: "シャロレー伯領", cause: "シャロレー伯領がブルゴーニュ公家から分かれる", source: "https://en.wikipedia.org/wiki/County_of_Charolais"}
+    - {from: 1390, owner: "burgundy", overlord: "france", cause: "ブルゴーニュ公フィリップ豪胆公がシャロレー伯領を買う", source: "https://en.wikipedia.org/wiki/County_of_Charolais"}
+    - {from: 1435, owner: "burgundy", cause: "アラスの和約。フィリップ善良公はシャルル7世の存命中、フランス王への臣従を免除される（地図ではフランス王国の外枠から外す）", source: "https://ja.wikipedia.org/wiki/アラスの和約"}
+
+- id: m_fr_franche_comte
+  name: "ブルゴーニュ伯領（フランシュ＝コンテ）"
+  until: 1452
+  select:
+    regions: [franche_comte]
+  timeline:
+    - {from: 1000, owner: "burgundy_county", overlord: "burgundy_kingdom", note: "ブルグント（アルル）王国の中の伯領。", source: "ja.wikipedia: ブルゴーニュ伯"}
+    - {from: 1033, owner: "burgundy_county", overlord: "hre", cause: "ブルグント王ルドルフ3世の死（1032）で、王国が皇帝コンラート2世に継がれ神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1330, owner: "burgundy", overlord: "hre", cause: "ブルゴーニュ公ウード4世が妃ジャンヌを通じて伯領を得る（公領と伯領の結びつき）", source: "ja.wikipedia: ブルゴーニュ伯"}
+    - {from: 1361, owner: "burgundy_county", overlord: "hre", cause: "公フィリップ1世の死で、伯領は大叔母マルグリット・ド・フランスに移る", source: "ja.wikipedia: ブルゴーニュ伯"}
+    - {from: 1384, owner: "burgundy", overlord: "hre", cause: "ブルゴーニュ公フィリップ豪胆公が妃マルグリット（フランドル女相続人）を通じて伯領を得る", source: "ja.wikipedia: ブルゴーニュ伯"}
+
+- id: m_fr_montbeliard
+  name: "モンベリアール伯領"
+  until: 1452
+  select:
+    regions: [montbeliard]
+  timeline:
+    - {from: 1000, owner: "burgundy_county", overlord: "burgundy_kingdom", note: "モンベリアール伯の地。", source: "https://en.wikipedia.org/wiki/County_of_Montb%C3%A9liard"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "モンベリアール伯領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1397, owner: "wurttemberg", overlord: "hre", cause: "モンベリアールの女相続人アンリエットがヴュルテンベルク伯エーバーハルト4世と婚約する", source: "https://en.wikipedia.org/wiki/County_of_Montb%C3%A9liard"}
+
+- id: m_fr_lyon
+  name: "リヨン"
+  until: 1452
+  select:
+    pieces: [FRA-Lyon]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", note: "リヨン大司教の地。", source: "ja.wikipedia: アルル王国"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "リヨン大司教領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1312, owner: "france", cause: "ヴィエンヌ条約でフィリップ4世がリヨンを併合する", source: "https://en.wikipedia.org/wiki/Lyon"}
+
+- id: m_fr_forez
+  name: "フォレ・ボージョレ"
+  until: 1452
+  select:
+    pieces: [FRA-Villefranche_sur_Saone, FRA-Montbrison, FRA-Saint_Etienne, FRA-Roanne]
+  timeline:
+    - {from: 1000, owner: "other_france", overlord: "france", note: "フォレ伯とボージュー家の領地。", source: "https://en.wikipedia.org/wiki/County_of_Forez"}
+
+- id: m_fr_vivarais
+  name: "ヴィヴァレ"
+  until: 1452
+  select:
+    pieces: [FRA-Privas, FRA-Largentiere, FRA-Tournon_sur_Rhone]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", note: "ヴィヴィエ司教の地。", source: "ja.wikipedia: アルル王国"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "ヴィヴィエ司教領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1308, owner: "other_france", overlord: "france", cause: "ヴィヴィエ司教がフィリップ4世の宗主権を認める", source: "https://en.wikipedia.org/wiki/Vivarais"}
+
+- id: m_fr_dauphine
+  name: "ドーフィネ（ヴィエノワ）"
+  until: 1452
+  select:
+    pieces: [FRA-Grenoble, FRA-Vienne, FRA-La_Tour_du_Pin, FRA-Briancon]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", note: "ヴィエンヌ大司教・グルノーブル司教とアルボン伯の地。", source: "ja.wikipedia: アルル王国"}
+    - {from: 1030, owner: "dauphine", overlord: "burgundy_kingdom", cause: "アルボン伯ギーグ1世がグレジヴォーダンを得る（のちのドーフィネ）", source: "ja.wikipedia: ドーフィネ"}
+    - {from: 1033, owner: "dauphine", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1349, owner: "france", cause: "ドーファン（ヴィエノワ伯）アンベール2世がドーフィネをフランス王家に譲る（以後、王太子が「ドーファン」と呼ばれる）", note: "名目上は帝国の封土のまま。", source: "ja.wikipedia: ドーフィネ"}
+
+- id: m_fr_gap
+  name: "ガプ（ガパンセ）"
+  until: 1452
+  select:
+    pieces: [FRA-Gap]
+  timeline:
+    - {from: 1000, owner: "provence", overlord: "burgundy_kingdom", source: "https://en.wikipedia.org/wiki/Gap,_Hautes-Alpes"}
+    - {from: 1033, owner: "provence", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1232, owner: "dauphine", overlord: "hre", cause: "フォルカルキエ伯家の女相続人がドーファンと結婚し、ガパンセがドーフィネに入る", source: "https://en.wikipedia.org/wiki/Gap,_Hautes-Alpes"}
+    - {from: 1349, owner: "france", cause: "ドーフィネがフランス王家に譲られる", source: "ja.wikipedia: ドーフィネ"}
+
+- id: m_fr_valentinois
+  name: "ヴァランティノワ・ディオワ"
+  until: 1452
+  select:
+    pieces: [FRA-Valence, FRA-Die, FRA-Nyons]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", source: "ja.wikipedia: アルル王国"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "ヴァランティノワ伯領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1419, owner: "france", cause: "ヴァランティノワ・ディオワ伯ルイ2世が伯領をドーファン（のちのシャルル7世）に遺す", source: "https://en.wikipedia.org/wiki/County_of_Valentinois"}
+
+- id: m_fr_savoy
+  name: "サヴォワ伯領"
+  until: 1452
+  select:
+    pieces: [FRA-Chambery, FRA-Albertville, FRA-Saint_Jean_de_Maurienne, FRA-Thonon_les_Bains, FRA-Belley, FRA-Nantua]
+  timeline:
+    - {from: 1000, owner: "savoy", overlord: "burgundy_kingdom", note: "モーリエンヌ伯ウンベルト1世（白い手）に始まるサヴォイア家の本領。1416年に公国。", source: "ja.wikipedia: サヴォイア家"}
+    - {from: 1033, owner: "savoy", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+
+- id: m_fr_genevois
+  name: "ジュネーヴ伯領（ジュヌヴォワ）"
+  until: 1452
+  select:
+    pieces: [FRA-Annecy, FRA-Bonneville, FRA-Saint_Julien_en_Genevois]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", source: "ja.wikipedia: アルル王国"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "ジュネーヴ伯領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1401, owner: "savoy", overlord: "hre", cause: "サヴォイア伯アメデーオ8世がジュネーヴ伯領を買う", source: "https://en.wikipedia.org/wiki/County_of_Geneva"}
+
+- id: m_fr_bresse
+  name: "ブレス"
+  until: 1452
+  select:
+    pieces: [FRA-Bourg_en_Bresse]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", source: "ja.wikipedia: アルル王国"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "バジェ領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1272, owner: "savoy", overlord: "hre", cause: "バジェ家の女相続人シビーユがサヴォイア伯アメデーオ5世と結婚する", source: "https://en.wikipedia.org/wiki/Bresse"}
+
+- id: m_fr_gex
+  name: "ジェクス"
+  until: 1452
+  select:
+    regions: [gex]
+  timeline:
+    - {from: 1000, owner: "burgundy_kingdom", source: "ja.wikipedia: アルル王国"}
+    - {from: 1033, owner: "other_hre", overlord: "hre", label: "ジェクス領", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1353, owner: "savoy", overlord: "hre", cause: "サヴォイア伯アメデーオ6世（緑伯）がジェクスを手に入れる", source: "https://en.wikipedia.org/wiki/Pays_de_Gex"}
+
+- id: m_fr_provence
+  name: "プロヴァンス伯領"
+  until: 1452
+  select:
+    regions: [provence_west, provence_east]
+  timeline:
+    - {from: 1000, owner: "provence", overlord: "burgundy_kingdom", note: "プロヴァンス伯（ボゾン家）の地。", source: "ja.wikipedia: プロヴァンス伯"}
+    - {from: 1033, owner: "provence", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1112, owner: "provence", overlord: "hre", cause: "プロヴァンス女伯ドゥースがバルセロナ伯ラモン・ベレンゲール3世と結婚し、バルセロナ家の伯領になる", source: "ja.wikipedia: プロヴァンス伯"}
+    - {from: 1246, owner: "provence", overlord: "hre", cause: "女伯ベアトリスがフランス王弟シャルル・ダンジュー（のちのシチリア王）と結婚し、アンジュー家の伯領になる", source: "ja.wikipedia: シャルル・ダンジュー"}
+
+- id: m_fr_nice
+  name: "ニース伯領・バルスロネット"
+  until: 1452
+  select:
+    regions: [nice_county, barcelonnette]
+  timeline:
+    - {from: 1000, owner: "provence", overlord: "burgundy_kingdom", source: "ja.wikipedia: プロヴァンス伯"}
+    - {from: 1033, owner: "provence", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1388, owner: "savoy", overlord: "hre", cause: "ニースの帰属：アンジュー家の内紛の中で、ニースがサヴォイア伯アメデーオ7世に従う", source: "https://en.wikipedia.org/wiki/County_of_Nice"}
+
+- id: m_fr_avignon
+  name: "アヴィニョン"
+  until: 1452
+  select:
+    pieces: [FRA-Avignon]
+  timeline:
+    - {from: 1000, owner: "provence", overlord: "burgundy_kingdom", source: "ja.wikipedia: アヴィニョン"}
+    - {from: 1033, owner: "provence", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", note: "1309–77年は教皇がアヴィニョンに住んだ（教皇のバビロン捕囚）。", source: "ja.wikipedia: アルル王国"}
+    - {from: 1348, owner: "papal_states", cause: "教皇クレメンス6世がプロヴァンス女伯ジョヴァンナ1世からアヴィニョンを買う", source: "ja.wikipedia: アヴィニョン"}
+
+- id: m_fr_comtat
+  name: "コンタ・ヴネサン"
+  until: 1452
+  select:
+    pieces: [FRA-Carpentras]
+  timeline:
+    - {from: 1000, owner: "provence", overlord: "burgundy_kingdom", source: "ja.wikipedia: コンタ・ヴネサン"}
+    - {from: 1033, owner: "provence", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1125, owner: "toulouse", overlord: "hre", cause: "プロヴァンス伯とトゥールーズ伯の分割協定で、デュランス川の北（プロヴァンス辺境伯領）がトゥールーズ伯のものになる", source: "ja.wikipedia: コンタ・ヴネサン"}
+    - {from: 1274, owner: "papal_states", cause: "フィリップ3世がコンタ・ヴネサンを教皇に渡す（1229年のパリ条約の取り決め）", source: "ja.wikipedia: コンタ・ヴネサン"}
+
+- id: m_fr_monaco
+  name: "モナコ"
+  until: 1452
+  select:
+    regions: [monaco]
+  timeline:
+    - {from: 1000, owner: "provence", overlord: "burgundy_kingdom", source: "ja.wikipedia: モナコの歴史"}
+    - {from: 1033, owner: "provence", overlord: "hre", cause: "ブルグント王国が神聖ローマ帝国の一部になる", source: "ja.wikipedia: アルル王国"}
+    - {from: 1191, owner: "genoa", cause: "皇帝ハインリヒ6世がモナコをジェノヴァに与える（1215年に城塞）", source: "ja.wikipedia: モナコの歴史"}
+    - {from: 1331, owner: "monaco", cause: "グリマルディ家のシャルル1世がモナコを手に入れる", source: "ja.wikipedia: モナコの歴史"}
+    - {from: 1357, owner: "genoa", cause: "ジェノヴァがモナコを取り戻す", source: "ja.wikipedia: モナコの歴史"}
+    - {from: 1419, owner: "monaco", cause: "グリマルディ家がモナコを買い取り、以後は同家の領地", source: "ja.wikipedia: モナコの歴史"}
+
+- id: m_fr_lorraine
+  name: "ロレーヌ公領（上ロートリンゲン）"
+  until: 1452
+  select:
+    regions: [lorraine_duchy]
+  timeline:
+    - {from: 1000, owner: "lorraine", overlord: "hre", note: "上ロートリンゲン（ロレーヌ）公領。1048年からアルザス家（ロレーヌ家）。", source: "ja.wikipedia: ロレーヌ公"}
+
+- id: m_fr_bar
+  name: "バール伯領（バロワ）"
+  until: 1452
+  select:
+    regions: [barrois]
+  timeline:
+    - {from: 1000, owner: "bar", overlord: "hre", source: "https://en.wikipedia.org/wiki/Duchy_of_Bar"}
+    - {from: 1301, owner: "bar", overlord: "france", cause: "ブルッヘ条約でバール伯アンリ3世がムーズ川西の領地（バロワ・ムヴァン）をフランス王の封土と認める", source: "https://en.wikipedia.org/wiki/Duchy_of_Bar"}
+    - {from: 1430, owner: "provence", overlord: "france", cause: "ルネ・ダンジューが大叔父の枢機卿ルイからバール公領を継ぐ（1431年にロレーヌ公、1434年にアンジュー公・プロヴァンス伯）", source: "ja.wikipedia: ルネ・ダンジュー"}
+
+- id: m_fr_three_bishoprics
+  name: "メス・トゥール・ヴェルダン"
+  until: 1452
+  select:
+    regions: [metz_1552, toul_1552, verdun_1552]
+  timeline:
+    - {from: 1000, owner: "other_hre", overlord: "hre", label: "三司教領", note: "メス・トゥール・ヴェルダンの司教領（メスは13世紀から自由都市）。", source: "ja.wikipedia: 三司教領"}
+
+- id: m_fr_thionville
+  name: "ティオンヴィル（ルクセンブルク伯領）"
+  until: 1452
+  select:
+    regions: [thionville]
+  timeline:
+    - {from: 1000, owner: "luxembourg", overlord: "hre", source: "ja.wikipedia: ルクセンブルク伯"}
+    - {from: 1443, owner: "burgundy", overlord: "hre", cause: "ブルゴーニュ公フィリップ善良公がルクセンブルクを占領する", source: "ja.wikipedia: ルクセンブルク公国"}
+
+- id: m_fr_sundgau
+  name: "ズントガウ（フェレット伯領）"
+  until: 1452
+  select:
+    regions: [upper_alsace]
+  timeline:
+    - {from: 1000, owner: "swabia", overlord: "hre", note: "シュヴァーベン大公領に属したアルザス南部（フェレット伯・モンベリアール伯などの地）。", source: "https://en.wikipedia.org/wiki/County_of_Ferrette"}
+    - {from: 1268, owner: "other_hre", overlord: "hre", label: "フェレット伯領", cause: "シュタウフェン家の断絶でシュヴァーベン大公領が消える", source: "https://en.wikipedia.org/wiki/County_of_Ferrette"}
+    - {from: 1324, owner: "habsburg", overlord: "hre", cause: "フェレットの女相続人ヨハンナがオーストリア公アルブレヒト2世と結婚し、ハプスブルク家の前方オーストリアになる", source: "https://en.wikipedia.org/wiki/County_of_Ferrette"}
+
+- id: m_fr_lower_alsace
+  name: "アルザス（下アルザス・コルマール）"
+  until: 1452
+  select:
+    regions: [lower_alsace]
+  timeline:
+    - {from: 1000, owner: "swabia", overlord: "hre", note: "シュヴァーベン大公領に属し、シュタウフェン家の地盤だった。", source: "ja.wikipedia: アルザス"}
+    - {from: 1268, owner: "other_hre", overlord: "hre", cause: "シュタウフェン家の断絶でシュヴァーベン大公領が消え、アルザスは帝国都市（十都市同盟）・シュトラスブルク司教・諸侯に分かれる", source: "ja.wikipedia: アルザス"}
+
+- id: m_fr_strasbourg
+  name: "シュトラスブルク"
+  until: 1452
+  select:
+    regions: [strasbourg_city]
+  timeline:
+    - {from: 1000, owner: "other_hre", overlord: "hre", label: "シュトラスブルク司教領", source: "ja.wikipedia: ストラスブール"}
+    - {from: 1262, owner: "strasbourg", overlord: "hre", cause: "ハウスベルゲンの戦いで市民が司教に勝ち、自由都市になる", source: "https://en.wikipedia.org/wiki/Battle_of_Hausbergen"}
+
+- id: m_fr_corsica
+  name: "コルシカ島"
+  until: 1452
+  select:
+    regions: [corsica]
+  timeline:
+    - {from: 1000, owner: null, note: "島の諸領主が割拠した（教皇が宗主権を主張）。", source: "ja.wikipedia: コルシカ島"}
+    - {from: 1091, owner: "pisa_republic", certainty: "uncertain", cause: "教皇ウルバヌス2世がコルシカをピサ司教（ピサ）に与える", source: "ja.wikipedia: コルシカ島"}
+    - {from: 1284, owner: "genoa", certainty: "uncertain", cause: "メロリアの海戦でジェノヴァがピサを破る（教皇は1297年にアラゴン王にコルシカを与えたが、実効支配できなかった）", source: "ja.wikipedia: メロリアの海戦"}
+    - {from: 1358, owner: "genoa", cause: "ジェノヴァの「コムーネの地」として治められる", source: "ja.wikipedia: コルシカ島"}
+
+- id: m_es_galicia
+  name: "ガリシア・アストゥリアス・レオン"
+  until: 1452
+  select:
+    pieces: [ESP-Coruna, ESP-Lugo, ESP-Ourense, ESP-Pontevedra, ESP-Asturias, ESP-Leon, ESP-Zamora]
+  timeline:
+    - {from: 1000, owner: "leon", note: "レオン王国（アストゥリアス王国の後身。ガリシアを含む）。サンティアゴ・デ・コンポステーラは巡礼の地。", source: "ja.wikipedia: レオン王国"}
+    - {from: 1230, owner: "castile", cause: "レオン王アルフォンソ9世が死に、子のカスティリャ王フェルナンド3世がレオン王を継ぐ（カスティリャとレオンの最終的な統合）", source: "ja.wikipedia: フェルナンド3世 (カスティーリャ王)"}
+
+- id: m_es_salamanca
+  name: "サラマンカ"
+  until: 1452
+  select:
+    pieces: [ESP-Salamanca]
+  timeline:
+    - {from: 1000, owner: "leon", certainty: "uncertain", note: "ドゥエロ川の南の、人の少ない境界地帯。", source: "ja.wikipedia: レオン王国"}
+    - {from: 1100, owner: "leon", cause: "アルフォンソ6世の婿ライムンドがサラマンカに入植を進める（1102年ごろ）", source: "ja.wikipedia: サラマンカ"}
+    - {from: 1230, owner: "castile", cause: "カスティリャとレオンの統合", source: "ja.wikipedia: フェルナンド3世 (カスティーリャ王)"}
+
+- id: m_es_campos
+  name: "ティエラ・デ・カンポス（パレンシア・バリャドリード）"
+  until: 1452
+  select:
+    pieces: [ESP-Palencia, ESP-Valladolid]
+  timeline:
+    - {from: 1000, owner: "leon", source: "ja.wikipedia: レオン王国"}
+    - {from: 1157, owner: "castile", cause: "アルフォンソ7世の死で、カスティリャ（サンチョ3世）とレオン（フェルナンド2世）がふたたび分かれる", source: "ja.wikipedia: アルフォンソ7世 (カスティーリャ王)"}
+
+- id: m_es_castile
+  name: "カスティリャ（ブルゴス・カンタブリア）"
+  until: 1452
+  select:
+    pieces: [ESP-Burgos, ESP-Cantabria]
+  timeline:
+    - {from: 1000, owner: "castile", note: "カスティリャ伯領（1035年から王国）。1037–65年と1072–1157年はレオンと同じ王が治めた（同君連合）。", source: "ja.wikipedia: カスティーリャ王国"}
+
+- id: m_es_soria
+  name: "ソリア"
+  until: 1452
+  select:
+    pieces: [ESP-Soria]
+  timeline:
+    - {from: 1000, owner: "castile", certainty: "uncertain", note: "ドゥエロ川上流の境界地帯（メディナセリはイスラーム側の拠点）。", source: "ja.wikipedia: カスティーリャ王国"}
+    - {from: 1104, owner: "castile", cause: "アルフォンソ6世がメディナセリを落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_extremadura_n
+  name: "セゴビア・アビラ"
+  until: 1452
+  select:
+    pieces: [ESP-Segovia, ESP-Avila]
+  timeline:
+    - {from: 1000, owner: "castile", certainty: "uncertain", note: "ドゥエロ川とグアダラマ山脈の間の、人の少ない境界地帯。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1088, owner: "castile", cause: "トレド征服の後、アルフォンソ6世がセゴビア・アビラに入植を進める", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_rioja
+  name: "ラ・リオハ・ビスカヤ"
+  until: 1452
+  select:
+    pieces: [ESP-Rioja_La, ESP-Bizkaia]
+  timeline:
+    - {from: 1000, owner: "navarre", note: "パンプローナ（ナバラ）王国の一部。", source: "ja.wikipedia: ナバラ王国"}
+    - {from: 1076, owner: "castile", cause: "ナバラ王サンチョ4世が暗殺され、カスティリャ王アルフォンソ6世がリオハ・ビスカヤを取る", source: "ja.wikipedia: ナバラ王国"}
+
+- id: m_es_alava
+  name: "アラバ・ギプスコア"
+  until: 1452
+  select:
+    pieces: [ESP-Alava, ESP-Gipuzkoa]
+  timeline:
+    - {from: 1000, owner: "navarre", source: "ja.wikipedia: ナバラ王国"}
+    - {from: 1076, owner: "castile", cause: "ナバラ王サンチョ4世の暗殺の後、アルフォンソ6世が取る", source: "ja.wikipedia: ナバラ王国"}
+    - {from: 1134, owner: "navarre", cause: "ナバラ王国の復活（ガルシア・ラミレス）", source: "ja.wikipedia: ナバラ王国"}
+    - {from: 1200, owner: "castile", cause: "カスティリャ王アルフォンソ8世がアラバ・ギプスコアを征服（ナバラは海への出口を失う）", source: "ja.wikipedia: ナバラ王国"}
+
+- id: m_es_navarre
+  name: "ナバラ（パンプローナ）"
+  until: 1452
+  select:
+    pieces: [ESP-Navarra]
+  timeline:
+    - {from: 1000, owner: "navarre", note: "パンプローナ王国（ナバラ王国）。サンチョ3世（大王、1004–35）はアラゴン・カスティリャまで支配した。1076–1134年はアラゴン王が兼ね、1234年からシャンパーニュ伯家、1284–1328年はフランス王が兼ねた（同君連合）。", source: "ja.wikipedia: ナバラ王国"}
+
+- id: m_es_huesca
+  name: "アラゴン（ハカ・ウエスカ）"
+  until: 1452
+  select:
+    pieces: [ESP-Huesca]
+  timeline:
+    - {from: 1000, owner: "navarre", label: "アラゴン伯領", note: "ピレネー山中のアラゴン伯領・ソブラルベ・リバゴルサ（ナバラ王サンチョ3世の領地）。ウエスカ市とその南は1096年までイスラーム側。", source: "ja.wikipedia: アラゴン王国"}
+    - {from: 1035, owner: "aragon", cause: "サンチョ3世の死で、庶子ラミロ1世がアラゴン王となる", source: "ja.wikipedia: アラゴン王国"}
+    - {from: 1096, owner: "aragon", cause: "ペドロ1世がウエスカを落とす（アルコラスの戦い）", source: "ja.wikipedia: アラゴン王国"}
+
+- id: m_es_catalonia
+  name: "カタルーニャ（バルセロナ・ジローナ）"
+  until: 1452
+  select:
+    pieces: [ESP-Barcelona, ESP-Girona]
+  timeline:
+    - {from: 1000, owner: "barcelona", note: "バルセロナ伯を中心とするカタルーニャの諸伯領（名目上はフランス王の臣下）。", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 1137, owner: "aragon", cause: "バルセロナ伯ラモン・ベレンゲール4世がアラゴン王女ペトロニラと婚約し、アラゴン連合王国ができる", source: "ja.wikipedia: アラゴン連合王国"}
+
+- id: m_es_lleida
+  name: "リェイダ（ウルジェイ・パリャルス）"
+  until: 1452
+  select:
+    pieces: [ESP-Lleida]
+  timeline:
+    - {from: 1000, owner: "barcelona", note: "ピレネー山中のウルジェイ伯領・パリャルス伯領。平野のリェイダ（レリダ）市は1149年までイスラーム側。", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 1137, owner: "aragon", cause: "アラゴン連合王国の成立", source: "ja.wikipedia: アラゴン連合王国"}
+    - {from: 1149, owner: "aragon", cause: "ラモン・ベレンゲール4世がリェイダ・フラガを落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_tarragona
+  name: "タラゴナ・トルトサ"
+  until: 1452
+  select:
+    pieces: [ESP-Tarragona]
+  timeline:
+    - {from: 1000, owner: "barcelona", certainty: "uncertain", note: "タラゴナは人の少ない境界地帯。エブロ川下流のトルトサは1148年までイスラーム側。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1137, owner: "aragon", certainty: "uncertain", cause: "アラゴン連合王国の成立", source: "ja.wikipedia: アラゴン連合王国"}
+    - {from: 1148, owner: "aragon", cause: "ラモン・ベレンゲール4世がジェノヴァの艦隊とともにトルトサを落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_zaragoza
+  name: "サラゴサ"
+  until: 1452
+  select:
+    pieces: [ESP-Zaragoza]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_zaragoza", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1110, owner: "almoravid", cause: "ムラービト朝がサラゴサを併合", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1118, owner: "aragon", cause: "アラゴン王アルフォンソ1世（戦人王）がサラゴサを落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_teruel
+  name: "テルエル（アルバラシン）"
+  until: 1452
+  select:
+    pieces: [ESP-Teruel]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "アルバラシンのタイファ", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1104, owner: "almoravid", cause: "ムラービト朝がアルバラシンを併合", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊で、イブン・マルダニーシュがアル＝アンダルス東部を支配", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1171, owner: "aragon", cause: "アラゴン王アルフォンソ2世がテルエルを建設（アルバラシンはアサグラ家の独立した領主領）", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_toledo
+  name: "トレド・マドリード・グアダラハラ"
+  until: 1452
+  select:
+    pieces: [ESP-Toledo, ESP-Madrid, ESP-Guadalajara]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_toledo", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1085, owner: "castile", cause: "アルフォンソ6世がトレドを征服する", source: "ja.wikipedia: トレド"}
+
+- id: m_es_cuenca
+  name: "クエンカ"
+  until: 1452
+  select:
+    pieces: [ESP-Cuenca]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_toledo", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1085, owner: "taifa_valencia", certainty: "uncertain", label: "アル＝カーディルの領地", cause: "トレドを明け渡したアル＝カーディルが、クエンカを保ってバレンシアへ移る（1086年にカスティリャの後ろ盾でバレンシア王に）", source: "https://en.wikipedia.org/wiki/Yahya_al-Qadir"}
+    - {from: 1091, owner: "castile", certainty: "uncertain", cause: "セビーリャ王ムウタミドの嫁ザイダの持参地として、クエンカ・ウクレス・コンスエグラがアルフォンソ6世に渡る", source: "https://en.wikipedia.org/wiki/Zaida_of_Seville"}
+    - {from: 1108, owner: "almoravid", cause: "ウクレスの戦いでムラービト朝がカスティリャを破る", source: "https://en.wikipedia.org/wiki/Battle_of_Ucl%C3%A9s_(1108)"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死で、その領地がムワッヒド朝に従う", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1177, owner: "castile", cause: "アルフォンソ8世がクエンカを落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_la_mancha
+  name: "ラ・マンチャ（シウダー・レアル）"
+  until: 1452
+  select:
+    pieces: [ESP-Ciudad_Real]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_toledo", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1085, owner: "castile", certainty: "uncertain", cause: "トレドの征服。ラ・マンチャはムラービト朝との境界になる", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1147, owner: "castile", cause: "アルフォンソ7世がカラトラバを取る（1158年にカラトラバ騎士団）", source: "ja.wikipedia: カラトラバ騎士団"}
+    - {from: 1195, owner: "almohad", cause: "アラルコスの戦いでムワッヒド朝のヤアクーブ・マンスールがカスティリャを破る", source: "ja.wikipedia: アラルコスの戦い"}
+    - {from: 1212, owner: "castile", cause: "ラス・ナバス・デ・トロサの戦いでキリスト教諸国の連合軍がムワッヒド朝を破る", source: "ja.wikipedia: ナバス・デ・トロサの戦い"}
+
+- id: m_es_valencia
+  name: "バレンシア"
+  until: 1452
+  select:
+    pieces: [ESP-Valencia]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_valencia", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1065, owner: "taifa_toledo", cause: "トレドのマームーンがバレンシアを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1075, owner: "taifa_valencia", cause: "マームーンの死でバレンシアが自立", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "cid_valencia", cause: "エル・シッド（ロドリゴ・ディアス）がバレンシアを征服", source: "ja.wikipedia: エル・シッド"}
+    - {from: 1102, owner: "almoravid", cause: "エル・シッドの未亡人ヒメナがバレンシアを捨て、ムラービト朝が入る", source: "ja.wikipedia: エル・シッド"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死で、その領地がムワッヒド朝に従う", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", certainty: "uncertain", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える（バレンシアはザイヤーン・イブン・マルダニーシュが別に治めた）", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1238, owner: "aragon", cause: "アラゴン王ハイメ1世（征服王）がバレンシアを征服する", source: "ja.wikipedia: ハイメ1世 (アラゴン王)"}
+
+- id: m_es_castellon
+  name: "カステリョン"
+  until: 1452
+  select:
+    pieces: [ESP-Castellon]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_valencia", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1076, owner: "taifa_zaragoza", cause: "サラゴサのムクタディルがトルトサ・デニアを合わせ、バレンシア北部まで勢力を広げる", source: "ja.wikipedia: タイファ"}
+    - {from: 1092, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死で、その領地がムワッヒド朝に従う", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1233, owner: "aragon", cause: "ハイメ1世がブリアナ・ペニスコラを落とす", source: "ja.wikipedia: ハイメ1世 (アラゴン王)"}
+
+- id: m_es_alicante
+  name: "アリカンテ（デニア）"
+  until: 1452
+  select:
+    pieces: [ESP-Alicante]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_denia", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1076, owner: "taifa_zaragoza", cause: "サラゴサのムクタディルがデニアを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1092, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1245, owner: "castile", cause: "アルミスラ条約（1244）の分け方で、カスティリャ王子アルフォンソ（10世）がアリカンテを取る（北のデニアはアラゴン）", source: "https://en.wikipedia.org/wiki/Treaty_of_Almizra"}
+    - {from: 1296, owner: "aragon", cause: "アラゴン王ハイメ2世がアリカンテ・オリウエラを征服（1304年トレリャス条約で確定）", source: "https://en.wikipedia.org/wiki/Treaty_of_Torrellas"}
+
+- id: m_es_murcia
+  name: "ムルシア"
+  until: 1452
+  select:
+    pieces: [ESP-Murcia]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "ムルシアのタイファ", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1078, owner: "taifa_seville", cause: "セビーリャのムウタミドがムルシアを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "mardanish", cause: "イブン・マルダニーシュ（「狼王」）がムルシアを都に独立", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1243, owner: "ibn_hud", overlord: "castile", label: "ムルシア王国（カスティリャの保護下）", cause: "アルカラス条約でムルシアのフード家がカスティリャ王の保護を受け入れる", source: "https://en.wikipedia.org/wiki/Taifa_of_Murcia"}
+    - {from: 1266, owner: "castile", cause: "ムデハルの反乱（1264–66）をアラゴン王ハイメ1世が鎮め、ムルシアをカスティリャに返す", source: "https://en.wikipedia.org/wiki/Revolt_of_the_Mud%C3%A9jars_(1264%E2%80%931266)"}
+
+- id: m_es_albacete
+  name: "アルバセテ"
+  until: 1452
+  select:
+    pieces: [ESP-Albacete]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "ムルシアのタイファ", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1078, owner: "taifa_seville", cause: "セビーリャのムウタミドがムルシアを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1213, owner: "castile", cause: "アルフォンソ8世がアルカラスを落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_almeria
+  name: "アルメリア"
+  until: 1452
+  select:
+    pieces: [ESP-Almeria]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_almeria", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "castile", cause: "アルフォンソ7世がジェノヴァ・ピサ・バルセロナの艦隊とともにアルメリアを落とす", source: "https://en.wikipedia.org/wiki/Siege_of_Almer%C3%ADa_(1147)"}
+    - {from: 1157, owner: "almohad", cause: "ムワッヒド朝がアルメリアを奪回", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1238, owner: "granada", cause: "ナスル朝のムハンマド1世（イブン・アフマル）がアルメリアを従える", source: "ja.wikipedia: ナスル朝"}
+
+- id: m_es_granada
+  name: "グラナダ"
+  until: 1452
+  select:
+    pieces: [ESP-Granada]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_granada", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる（グラナダはベルベル人のズィール家）", source: "ja.wikipedia: タイファ"}
+    - {from: 1090, owner: "almoravid", cause: "ムラービト朝のユースフがグラナダのアブドゥッラーを廃する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1154, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1238, owner: "granada", cause: "ムハンマド1世（イブン・アフマル）がグラナダに入り、ナスル朝を開く", source: "ja.wikipedia: ナスル朝"}
+
+- id: m_es_malaga
+  name: "マラガ"
+  until: 1452
+  select:
+    pieces: [ESP-Malaga]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "マラガのタイファ（ハンムード家）", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1057, owner: "taifa_granada", cause: "グラナダのバーディースがマラガを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1090, owner: "almoravid", cause: "ムラービト朝のユースフがグラナダのアブドゥッラーを廃する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1154, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1238, owner: "granada", cause: "ムハンマド1世（イブン・アフマル）がグラナダに入り、ナスル朝を開く", source: "ja.wikipedia: ナスル朝"}
+
+- id: m_es_jaen
+  name: "ハエン"
+  until: 1452
+  select:
+    pieces: [ESP-Jaen]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_granada", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる（グラナダはベルベル人のズィール家）", source: "ja.wikipedia: タイファ"}
+    - {from: 1090, owner: "almoravid", cause: "ムラービト朝のユースフがグラナダのアブドゥッラーを廃する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
+    - {from: 1169, owner: "almohad", cause: "ムワッヒド朝がハエンを従える", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1232, owner: "granada", cause: "イブン・アフマルがアルホナで立つ", source: "ja.wikipedia: ナスル朝"}
+    - {from: 1246, owner: "castile", cause: "ハエン協定：イブン・アフマルがハエンをフェルナンド3世に渡し、カスティリャ王に臣従する", source: "https://en.wikipedia.org/wiki/Treaty_of_Ja%C3%A9n"}
+
+- id: m_es_cordoba
+  name: "コルドバ"
+  until: 1452
+  select:
+    pieces: [ESP-Cordoba]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_cordoba", cause: "コルドバのカリフ位が廃され、ジャフワル家の共和政になる", source: "ja.wikipedia: タイファ"}
+    - {from: 1070, owner: "taifa_seville", cause: "セビーリャのムウタミドがコルドバを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1148, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1236, owner: "castile", cause: "フェルナンド3世がコルドバを征服", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_seville
+  name: "セビーリャ"
+  until: 1452
+  select:
+    pieces: [ESP-Sevilla]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_seville", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる（セビーリャはアッバード家）", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する（セビーリャ王ムウタミドはモロッコに流された）", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1238, owner: "minor_taifas", label: "セビーリャ（ハフス朝に従う）", cause: "イブン・フードの死。セビーリャはハフス朝の宗主権を認める", source: "https://en.wikipedia.org/wiki/Siege_of_Seville"}
+    - {from: 1248, owner: "castile", cause: "フェルナンド3世がセビーリャを征服（11月）", source: "https://en.wikipedia.org/wiki/Siege_of_Seville"}
+
+- id: m_es_huelva
+  name: "ウエルバ（ニエブラ）"
+  until: 1452
+  select:
+    pieces: [ESP-Huelva]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "ニエブラ・ウエルバのタイファ", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1053, owner: "taifa_seville", cause: "セビーリャのムウタディドがニエブラ・ウエルバを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1234, owner: "minor_taifas", label: "ニエブラのタイファ", cause: "イブン・マフフーズがニエブラで自立（1248年からカスティリャに貢納）", source: "https://en.wikipedia.org/wiki/Taifa_of_Niebla"}
+    - {from: 1262, owner: "castile", cause: "アルフォンソ10世がニエブラを落とす", source: "https://en.wikipedia.org/wiki/Taifa_of_Niebla"}
+
+- id: m_es_cadiz
+  name: "カディス・ヘレス"
+  until: 1452
+  select:
+    pieces: [ESP-Cadiz]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "アルコス・アルヘシラスのタイファ", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1055, owner: "taifa_seville", cause: "セビーリャのムウタディドがアルヘシラス・アルコスを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1238, owner: "minor_taifas", label: "ヘレス", cause: "イブン・フードの死", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1262, owner: "castile", cause: "アルフォンソ10世がカディスを、1264年にヘレスを取る（南のアルヘシラス・ジブラルタルはマリーン朝・ナスル朝との争奪が続き、アルヘシラスは1344年にカスティリャ領）", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_badajoz
+  name: "バダホス"
+  until: 1452
+  select:
+    pieces: [ESP-Badajoz]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる（バダホスはアフタス家）", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1150, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1228, owner: "ibn_hud", cause: "ムワッヒド朝が衰え、イブン・フードがムルシアで反乱を起こしてアル＝アンダルスの大半を従える", source: "https://en.wikipedia.org/wiki/Ibn_Hud"}
+    - {from: 1230, owner: "castile", cause: "レオン王アルフォンソ9世がメリダ・バダホスを落とす（同年に死去し、レオンはカスティリャと統合）", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_es_caceres
+  name: "カセレス"
+  until: 1452
+  select:
+    pieces: [ESP-Caceres]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1150, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", note: "北部のコリア（1142年レオン）・プラセンシア（1186年カスティリャ）はキリスト教側。", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1213, owner: "leon", cause: "アルフォンソ9世がアルカンタラを取る（1229年カセレス）", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1230, owner: "castile", cause: "カスティリャとレオンの統合", source: "ja.wikipedia: フェルナンド3世 (カスティーリャ王)"}
+
+- id: m_es_mallorca
+  name: "マヨルカ島・イビサ島"
+  until: 1452
+  select:
+    pieces: [ESP-Balears_Illes]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_denia", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる（デニアのムジャーヒドがバレアレス諸島を持つ）", source: "ja.wikipedia: タイファ"}
+    - {from: 1076, owner: "minor_taifas", label: "マヨルカのタイファ", cause: "マヨルカの総督がデニアから自立", source: "ja.wikipedia: タイファ"}
+    - {from: 1116, owner: "almoravid", cause: "ピサ・カタルーニャの十字軍（1114–15）の後、ムラービト朝が島を取る", source: "https://en.wikipedia.org/wiki/Balearic_Islands_expedition_of_1113%E2%80%931115"}
+    - {from: 1146, owner: "banu_ghaniya", cause: "ムラービト朝が崩れ、総督のガーニヤ家が自立", source: "https://en.wikipedia.org/wiki/Banu_Ghaniya"}
+    - {from: 1203, owner: "almohad", cause: "ムワッヒド朝がマヨルカを征服", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1229, owner: "aragon", cause: "ハイメ1世がマヨルカを征服（12月。イビサは1235年）", source: "ja.wikipedia: ハイメ1世 (アラゴン王)"}
+    - {from: 1276, owner: "majorca", cause: "ハイメ1世の遺言でマヨルカ王国が分かれる（1279年からアラゴン王に臣従）", source: "ja.wikipedia: マヨルカ王国"}
+    - {from: 1285, owner: "aragon", cause: "アラゴン王アルフォンソ3世が、フランスに味方したマヨルカ王ハイメ2世から島を奪う", source: "ja.wikipedia: マヨルカ王国"}
+    - {from: 1298, owner: "majorca", cause: "アナーニ条約（1295）の取り決めで島がハイメ2世に返される", source: "ja.wikipedia: マヨルカ王国"}
+    - {from: 1344, owner: "aragon", cause: "アラゴン王ペドロ4世がマヨルカ王国を併合", source: "ja.wikipedia: マヨルカ王国"}
+
+- id: m_es_menorca
+  name: "メノルカ島"
+  until: 1452
+  select:
+    pieces: [ESP-Balears_Illes_Menorca]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_denia", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1076, owner: "minor_taifas", label: "マヨルカのタイファ", cause: "マヨルカの総督がデニアから自立", source: "ja.wikipedia: タイファ"}
+    - {from: 1116, owner: "almoravid", cause: "ムラービト朝が島を取る", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1146, owner: "banu_ghaniya", cause: "ガーニヤ家の自立", source: "https://en.wikipedia.org/wiki/Banu_Ghaniya"}
+    - {from: 1203, owner: "almohad", cause: "ムワッヒド朝の征服", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1231, owner: "minor_taifas", overlord: "aragon", label: "メノルカ（アラゴンに貢納）", cause: "カプデペラ条約：メノルカのムスリムがアラゴン王に臣従する", source: "https://en.wikipedia.org/wiki/Treaty_of_Capdepera"}
+    - {from: 1287, owner: "aragon", cause: "アラゴン王アルフォンソ3世がメノルカを征服", source: "https://en.wikipedia.org/wiki/Menorca"}
+    - {from: 1298, owner: "majorca", cause: "アナーニ条約の後、メノルカがマヨルカ王ハイメ2世に返される", source: "ja.wikipedia: マヨルカ王国"}
+    - {from: 1344, owner: "aragon", cause: "アラゴン王ペドロ4世がマヨルカ王国を併合", source: "ja.wikipedia: マヨルカ王国"}
+
+- id: m_es_canary_east
+  name: "カナリア諸島東部（グラン・カナリア・ランサローテ・フエルテベントゥラ）"
+  until: 1452
+  select:
+    pieces: [ESP-Palmas_Las]
+  timeline:
+    - {from: 1000, owner: null, note: "先住民グアンチェ人の島々（国家はない）。", source: "ja.wikipedia: カナリア諸島"}
+    - {from: 1402, owner: "castile", certainty: "nominal", cause: "ノルマンディーのベタンクールがカスティリャ王に臣従してランサローテ・フエルテベントゥラを征服する（1402–05）。グラン・カナリアは1483年まで先住民の島", source: "ja.wikipedia: ジャン・ド・ベタンクール"}
+
+- id: m_es_canary_west
+  name: "カナリア諸島西部（テネリフェ・ラ・パルマ・ゴメラ・イエロ）"
+  until: 1452
+  select:
+    pieces: [ESP-Santa_Cruz_de_Tenerife]
+  timeline:
+    - {from: 1000, owner: null, note: "先住民グアンチェ人の島々（国家はない）。", source: "ja.wikipedia: カナリア諸島"}
+    - {from: 1405, owner: "castile", certainty: "nominal", cause: "ベタンクールがイエロ島を征服（ゴメラは15世紀半ば）。テネリフェ・ラ・パルマは1490年代まで先住民の島", source: "ja.wikipedia: ジャン・ド・ベタンクール"}
+
+- id: m_es_ceuta
+  name: "セウタ"
+  until: 1452
+  select:
+    pieces: [ESP-Ceuta]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1016, owner: "minor_taifas", label: "セウタ（ハンムード家）", cause: "ハンムード家がセウタ・タンジールを拠点に自立（1016年にはコルドバのカリフ位も得る）", source: "https://en.wikipedia.org/wiki/Hammudid_dynasty"}
+    - {from: 1084, owner: "almoravid", cause: "ムラービト朝がセウタを落とす", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がムラービト朝を倒す", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1249, owner: "wattasid", certainty: "uncertain", cause: "アザフィー家がセウタで自立し、のちマリーン朝に従う（1327年に直接支配）", source: "https://en.wikipedia.org/wiki/Azafid_dynasty"}
+    - {from: 1415, owner: "portugal", cause: "ポルトガルのジョアン1世とエンリケ航海王子がセウタを攻略（8月）", source: "ja.wikipedia: セウタ攻略"}
+
+- id: m_es_melilla
+  name: "メリリャ"
+  until: 1452
+  select:
+    pieces: [ESP-Melilla]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "zenata", certainty: "uncertain", cause: "後ウマイヤ朝の崩壊", source: "https://en.wikipedia.org/wiki/Melilla"}
+    - {from: 1084, owner: "almoravid", cause: "ムラービト朝の征服", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がムラービト朝を倒す", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1250, owner: "wattasid", cause: "マリーン朝がモロッコ北部を支配", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_pt_north
+  name: "ミーニョ・ドウロ・トラス＝オス＝モンテス"
+  until: 1452
+  select:
+    adm1: ["PRT/VIANA DO CASTELO", "PRT/BRAGA", "PRT/PORTO", "PRT/VILA REAL", "PRT/BRAGANÃA"]
+  timeline:
+    - {from: 1000, owner: "leon", note: "レオン王国のポルトゥカーレ伯領（ポルト周辺）。", source: "ja.wikipedia: ポルトゥカーレ伯領"}
+    - {from: 1096, owner: "portugal", overlord: "leon", cause: "アルフォンソ6世の婿エンリケ（ブルゴーニュ家）がポルトゥカーレ伯となる（レオン王の臣下）", source: "ja.wikipedia: ポルトゥカーレ伯領"}
+    - {from: 1139, owner: "portugal", cause: "アフォンソ・エンリケスがオーリッケの戦いの後ポルトガル王を名のる（1143年サモラ条約でレオン王が認める）", source: "ja.wikipedia: アフォンソ1世 (ポルトガル王)"}
+
+- id: m_pt_beira_n
+  name: "ベイラ北部（ヴィゼウ・グアルダ）"
+  until: 1452
+  select:
+    adm1: ["PRT/VISEU", "PRT/GUARDA"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1058, owner: "leon", cause: "レオン王フェルナンド1世がヴィゼウ・ラメーゴを落とす", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1096, owner: "portugal", overlord: "leon", cause: "アルフォンソ6世の婿エンリケ（ブルゴーニュ家）がポルトゥカーレ伯となる（レオン王の臣下）", source: "ja.wikipedia: ポルトゥカーレ伯領"}
+    - {from: 1139, owner: "portugal", cause: "アフォンソ・エンリケスがオーリッケの戦いの後ポルトガル王を名のる（1143年サモラ条約でレオン王が認める）", source: "ja.wikipedia: アフォンソ1世 (ポルトガル王)"}
+
+- id: m_pt_coimbra
+  name: "コインブラ・アヴェイロ"
+  until: 1452
+  select:
+    adm1: ["PRT/COIMBRA", "PRT/AVEIRO"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1064, owner: "leon", cause: "フェルナンド1世がコインブラを落とす", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1096, owner: "portugal", overlord: "leon", cause: "アルフォンソ6世の婿エンリケ（ブルゴーニュ家）がポルトゥカーレ伯となる（レオン王の臣下）", source: "ja.wikipedia: ポルトゥカーレ伯領"}
+    - {from: 1139, owner: "portugal", cause: "アフォンソ・エンリケスがオーリッケの戦いの後ポルトガル王を名のる（1143年サモラ条約でレオン王が認める）", source: "ja.wikipedia: アフォンソ1世 (ポルトガル王)"}
+
+- id: m_pt_leiria
+  name: "レイリア"
+  until: 1452
+  select:
+    adm1: ["PRT/LEIRIA"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", certainty: "uncertain", cause: "ムラービト朝がバダホスを併合。レイリアは境界地帯", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1135, owner: "portugal", cause: "アフォンソ・エンリケスがレイリアに城を築く", source: "ja.wikipedia: レイリア"}
+
+- id: m_pt_lisbon
+  name: "リスボン・サンタレン"
+  until: 1452
+  select:
+    adm1: ["PRT/LISBOA", "PRT/SANTARÃM"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "portugal", cause: "アフォンソ1世がサンタレンを、第2回十字軍の艦隊の助けでリスボンを落とす（10月）", source: "ja.wikipedia: リスボン攻防戦"}
+
+- id: m_pt_setubal
+  name: "セトゥーバル（アルカセル・ド・サル）"
+  until: 1452
+  select:
+    adm1: ["PRT/SETÃBAL"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1158, owner: "portugal", cause: "アフォンソ1世がアルカセル・ド・サルを落とす", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1191, owner: "almohad", cause: "ムワッヒド朝のヤアクーブ・マンスールの反撃で、テージョ川の南を失う", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1217, owner: "portugal", cause: "ポルトガルと、ダミエッタに向かう途中の十字軍の艦隊がアルカセル・ド・サルを落とす", source: "https://en.wikipedia.org/wiki/Siege_of_Alc%C3%A1cer_do_Sal_(1217)"}
+
+- id: m_pt_beira_s
+  name: "ベイラ南部・アレンテージョ北部（カステロ・ブランコ・ポルタレグレ）"
+  until: 1452
+  select:
+    adm1: ["PRT/CASTELO BRANCO", "PRT/PORTALEGRE"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1150, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1165, owner: "portugal", certainty: "uncertain", cause: "テンプル騎士団などがテージョ川流域に入植を進める", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 1230, owner: "portugal", cause: "ポルトガルの支配が固まる", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_pt_evora
+  name: "エヴォラ"
+  until: 1452
+  select:
+    adm1: ["PRT/ÃVORA"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1094, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1150, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1165, owner: "portugal", cause: "「恐れ知らずの」ジェラルドがエヴォラを奇襲で落とす", source: "https://en.wikipedia.org/wiki/Gerald_the_Fearless"}
+
+- id: m_pt_beja
+  name: "ベジャ（低アレンテージョ）"
+  until: 1452
+  select:
+    adm1: ["PRT/BEJA"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "taifa_badajoz", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1044, owner: "taifa_seville", cause: "セビーリャのムウタディドがメルトラ・ベジャを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1150, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1234, owner: "portugal", cause: "サンシュ2世がベジャ・メルトラ（1238）を落とす", source: "ja.wikipedia: レコンキスタ"}
+
+- id: m_pt_algarve
+  name: "アルガルヴェ"
+  until: 1452
+  select:
+    adm1: ["PRT/FARO"]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 1031, owner: "minor_taifas", label: "シルヴェスのタイファ", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1063, owner: "taifa_seville", cause: "セビーリャのムウタディドがシルヴェスを併合", source: "ja.wikipedia: タイファ"}
+    - {from: 1091, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがアル＝アンダルスのタイファを併合する", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1151, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1234, owner: "minor_taifas", label: "ニエブラのタイファ", cause: "ムワッヒド朝の崩壊で、ニエブラのイブン・マフフーズがアルガルヴェを治める", source: "https://en.wikipedia.org/wiki/Taifa_of_Niebla"}
+    - {from: 1249, owner: "portugal", cause: "アフォンソ3世がファロを落とし、レコンキスタを完了する（ポルトガル王は「ポルトガルとアルガルヴェの王」を名のる）", source: "ja.wikipedia: アフォンソ3世 (ポルトガル王)"}
+
+- id: m_pt_madeira
+  name: "マデイラ諸島"
+  until: 1452
+  select:
+    adm1: ["PRT/RegiÃ£o AutÃ³noma da Madeira"]
+  timeline:
+    - {from: 1000, owner: null, note: "無人島。", source: "ja.wikipedia: マデイラ諸島"}
+    - {from: 1420, owner: "portugal", cause: "エンリケ航海王子のもとで植民が始まる（1419年に発見）", source: "ja.wikipedia: マデイラ諸島"}
+
+- id: m_pt_azores
+  name: "アゾレス諸島"
+  until: 1452
+  select:
+    adm1: ["PRT/RegiÃ£o AutÃ³noma dos AÃ§ores"]
+  timeline:
+    - {from: 1000, owner: null, note: "無人島。", source: "ja.wikipedia: アゾレス諸島"}
+    - {from: 1439, owner: "portugal", cause: "エンリケ航海王子のもとで植民が始まる（1427年ごろ発見）", source: "ja.wikipedia: アゾレス諸島"}
+
+- id: m_gb_england
+  name: "イングランド"
+  until: 1452
+  select:
+    adm1: ["GBR/England"]
+    pieces: [GBR-Isles_of_Scilly]
+  timeline:
+    - {from: 1000, owner: "britain", note: "アングロ＝サクソン人のイングランド王国（ウェセックス家）。1016–42年はデンマーク王家（クヌート）、1066年からノルマン朝、1154年からプランタジネット朝。", source: "ja.wikipedia: イングランド王国"}
+
+- id: m_gb_cumbria
+  name: "カンブリア（カーライル）"
+  until: 1452
+  select:
+    pieces: [GBR-Cumbria]
+  timeline:
+    - {from: 1000, owner: "strathclyde", note: "ストラスクライド（カンブリア）王国の南部。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+    - {from: 1018, owner: "scotland", certainty: "uncertain", cause: "カラムの戦いのころ、ストラスクライド王国がスコットランド王の一族の支配下に入る", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+    - {from: 1092, owner: "britain", cause: "イングランド王ウィリアム2世がカーライルを取る", source: "https://en.wikipedia.org/wiki/Cumberland"}
+    - {from: 1136, owner: "scotland", cause: "無政府時代の内乱に乗じて、スコットランド王デイヴィッド1世がカンブリアを取る", source: "ja.wikipedia: 無政府時代"}
+    - {from: 1157, owner: "britain", cause: "ヘンリ2世がスコットランド王マルカム4世からカンブリア・ノーサンバーランドを取り戻す", source: "https://en.wikipedia.org/wiki/Cumberland"}
+
+- id: m_gb_northumberland
+  name: "ノーサンバーランド"
+  until: 1452
+  select:
+    pieces: [GBR-Northumberland, GBR-Newcastle_upon_Tyne, GBR-North_Tyneside]
+  timeline:
+    - {from: 1000, owner: "britain", note: "バンバラ伯（ノーサンブリア伯）の地。", source: "https://en.wikipedia.org/wiki/Earl_of_Northumbria"}
+    - {from: 1139, owner: "scotland", cause: "ダラム条約で、スコットランド王の子ヘンリがノーサンブリア伯となる", source: "https://en.wikipedia.org/wiki/Treaty_of_Durham_(1139)"}
+    - {from: 1157, owner: "britain", cause: "ヘンリ2世が取り戻す", source: "https://en.wikipedia.org/wiki/Cumberland"}
+
+- id: m_gb_gwynedd
+  name: "グウィネズ（スノードニアとアングルシー）"
+  until: 1452
+  select:
+    pieces: [GBR-Gwynedd, GBR-Isle_of_Anglesey, GBR-Conwy]
+  timeline:
+    - {from: 1000, owner: "gwynedd", note: "北ウェールズのグウィネズ王国（公国）。", source: "ja.wikipedia: グウィネズ王国"}
+    - {from: 1283, owner: "britain", cause: "エドワード1世のウェールズ征服（1282–83年）。1284年のルドラン法でイングランドに組み込まれる", source: "ja.wikipedia: ウェールズの歴史"}
+
+- id: m_gb_perfeddwlad
+  name: "ペルヴェズウラド（デンビー）"
+  until: 1452
+  select:
+    pieces: [GBR-Denbighshire]
+  timeline:
+    - {from: 1000, owner: "gwynedd", source: "ja.wikipedia: グウィネズ王国"}
+    - {from: 1277, owner: "britain", cause: "アベルコンウィ条約：ルウェリン・アプ・グリフィズがコンウィ川の東をエドワード1世に渡す", source: "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy"}
+
+- id: m_gb_flint
+  name: "フリント（テギングル）"
+  until: 1452
+  select:
+    pieces: [GBR-Flintshire]
+  timeline:
+    - {from: 1000, owner: "gwynedd", source: "ja.wikipedia: グウィネズ王国"}
+    - {from: 1073, owner: "britain", cause: "チェスター伯の家臣ロバートがルドランに城を築く", source: "https://en.wikipedia.org/wiki/Rhuddlan_Castle"}
+    - {from: 1150, owner: "gwynedd", cause: "オワイン・グウィネズがテギングルを取り戻す", source: "https://en.wikipedia.org/wiki/Owain_Gwynedd"}
+    - {from: 1277, owner: "britain", cause: "アベルコンウィ条約", source: "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy"}
+
+- id: m_gb_powys_n
+  name: "北ポウィス（レクサム）"
+  until: 1452
+  select:
+    pieces: [GBR-Wrexham]
+  timeline:
+    - {from: 1000, owner: "powys", source: "ja.wikipedia: ポウィス王国"}
+    - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1063, owner: "powys", cause: "ハロルド・ゴドウィンソンの遠征でグリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1283, owner: "britain", cause: "エドワード1世のウェールズ征服（1282–83年）。1284年のルドラン法でイングランドに組み込まれる", source: "ja.wikipedia: ウェールズの歴史"}
+
+- id: m_gb_powys
+  name: "ポウィス（ブレコン・ラドナーを含む）"
+  until: 1452
+  select:
+    pieces: [GBR-Powys]
+  note: "ピースは現代のポウィス州全体で、北半分（モントゴメリーシャー）がポウィス・ウェンウンウィン、南半分（ブレックノックシャー・ラドナーシャー）は1093年からおおむねマーチャー・ロードの地。分けられないので、12–13世紀はウェールズ人の君侯国として描き、label で南の辺境領を断った。"
+  timeline:
+    - {from: 1000, owner: "powys", note: "中部ウェールズのポウィス王国と南のブリハイニオグ。", source: "ja.wikipedia: ポウィス王国"}
+    - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1063, owner: "powys", cause: "グリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1093, owner: "britain", label: "ウェールズ辺境領（マーチ）", cause: "ノルマン人の辺境諸侯（マーチャー・ロード）がブレコン・ラドナーを征服し、シュルーズベリ伯ロジャー・ド・モンゴメリーがポウィスに攻め込む", source: "https://en.wikipedia.org/wiki/Welsh_Marches"}
+    - {from: 1102, owner: "powys", label: "ポウィス（南のブレコン・ラドナーはマーチャー・ロード）", cause: "ウェールズ人の反乱（1094–98）の後、シュルーズベリ伯ロベール・ド・ベレームが失脚し、ポウィスはブレディン家の君主（カドガン・アプ・ブレディンら）の手に戻る", source: "https://en.wikipedia.org/wiki/Kingdom_of_Powys"}
+    - {from: 1216, owner: "gwynedd", label: "ポウィス・ウェンウンウィン（大ルウェリンが支配）", cause: "大ルウェリンがグウェンウンウィンを追い、南ポウィスを押さえる（グウェンウンウィンは同年に亡命先で死去）", source: "https://en.wikipedia.org/wiki/Gwenwynwyn_ab_Owain"}
+    - {from: 1241, owner: "powys", label: "ポウィス・ウェンウンウィン（南のブレコン・ラドナーはマーチャー・ロード）", cause: "大ルウェリンの死（1240）の後、グリフィズ・アプ・グウェンウンウィンがイングランド王の後ろ盾で所領を取り戻す", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Gwenwynwyn"}
+    - {from: 1257, owner: "gwynedd", cause: "ルウェリン・アプ・グリフィズがグリフィズ・アプ・グウェンウンウィンを追う（グリフィズは1263年にルウェリンに臣従）", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Gwenwynwyn"}
+    - {from: 1267, owner: "gwynedd", cause: "モントゴメリー条約でヘンリ3世がルウェリン・アプ・グリフィズを「ウェールズ大公」と認める", source: "https://en.wikipedia.org/wiki/Treaty_of_Montgomery"}
+    - {from: 1277, owner: "britain", cause: "アベルコンウィ条約", source: "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy"}
+
+- id: m_gb_ceredigion
+  name: "ケレディギオン"
+  until: 1452
+  select:
+    pieces: [GBR-Ceredigion]
+  timeline:
+    - {from: 1000, owner: "deheubarth", source: "ja.wikipedia: デハイバース王国"}
+    - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1063, owner: "deheubarth", cause: "グリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1110, owner: "britain", label: "ウェールズ辺境領（マーチ）", cause: "ヘンリ1世がケレディギオンをギルバート・ド・クレアに与える", source: "https://en.wikipedia.org/wiki/Ceredigion"}
+    - {from: 1136, owner: "deheubarth", cause: "クルグ・マウルの戦いでウェールズ人が勝ち、ケレディギオンを取り戻す（1155年からリース・アプ・グリフィズ（「主君リース」））", source: "https://en.wikipedia.org/wiki/Battle_of_Crug_Mawr"}
+    - {from: 1257, owner: "gwynedd", cause: "ルウェリン・アプ・グリフィズが西ウェールズの諸侯を従える", source: "https://en.wikipedia.org/wiki/Llywelyn_ap_Gruffudd"}
+    - {from: 1277, owner: "britain", cause: "アベルコンウィ条約", source: "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy"}
+
+- id: m_gb_ystrad_tywi
+  name: "イストラド・ティウィ（カーマーゼン）"
+  until: 1452
+  select:
+    pieces: [GBR-Carmarthenshire]
+  timeline:
+    - {from: 1000, owner: "deheubarth", note: "デハイバース王国の中心（ディネヴウル）。カーマーゼンの町は1109年からイングランド王の城。", source: "ja.wikipedia: デハイバース王国"}
+    - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1063, owner: "deheubarth", cause: "グリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1277, owner: "britain", cause: "第1次ウェールズ戦争でエドワード1世がディネヴウルを取る", source: "https://en.wikipedia.org/wiki/Dinefwr_Castle"}
+
+- id: m_gb_pembroke
+  name: "ペンブルック"
+  until: 1452
+  select:
+    pieces: [GBR-Pembrokeshire]
+  timeline:
+    - {from: 1000, owner: "deheubarth", source: "ja.wikipedia: デハイバース王国"}
+    - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1063, owner: "deheubarth", cause: "グリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1093, owner: "britain", label: "ペンブルック伯領（マーチ）", cause: "アルヌルフ・ド・モンゴメリーがペンブルック城を築く（1108年からフランドル人が入植）", source: "https://en.wikipedia.org/wiki/Pembroke_Castle"}
+
+- id: m_gb_glamorgan
+  name: "モルガヌーグ（グラモーガン）・グウェント"
+  until: 1452
+  select:
+    pieces: [GBR-Swansea, GBR-Neath_Port_Talbot, GBR-Bridgend, GBR-Vale_of_Glamorgan, GBR-Cardiff, GBR-Rhondda_Cynon_Taf, GBR-Merthyr_Tydfil, GBR-Caerphilly, GBR-Blaenau_Gwent, GBR-Torfaen, GBR-Monmouthshire, GBR-Newport]
+  timeline:
+    - {from: 1000, owner: "morgannwg", source: "https://en.wikipedia.org/wiki/Morgannwg"}
+    - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1063, owner: "morgannwg", cause: "グリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
+    - {from: 1093, owner: "britain", label: "ウェールズ辺境領（マーチ）", cause: "ロバート・フィッツハモンがグラモーガンを征服する（グウェントは1070年代にヘレフォード伯ウィリアム・フィッツオズバーン）", source: "https://en.wikipedia.org/wiki/Welsh_Marches"}
+
+- id: m_sc_core
+  name: "スコットランド（アルバ王国の中心）"
+  until: 1452
+  select:
+    pieces: [GBR-Aberdeen_City, GBR-Aberdeenshire, GBR-Angus, GBR-Dundee_City, GBR-Perth_and_Kinross, GBR-Fife, GBR-Stirling, GBR-Clackmannanshire, GBR-Falkirk, GBR-City_of_Edinburgh, GBR-West_Lothian, GBR-Midlothian]
+  timeline:
+    - {from: 1000, owner: "scotland", note: "スコット人とピクト人のアルバ王国（スコットランド王国）。", source: "ja.wikipedia: スコットランド王国"}
+    - {from: 1296, owner: "britain", certainty: "occupied", cause: "スコットランド独立戦争：エドワード1世がダンバーの戦いで勝ち、スコットランドを占領する", source: "ja.wikipedia: スコットランド独立戦争"}
+    - {from: 1307, owner: "scotland", cause: "ロバート1世（ブルース）が王となり、イングランド軍を追い出していく（1314年バノックバーンの戦い）", source: "ja.wikipedia: バノックバーンの戦い"}
+
+- id: m_sc_lothian
+  name: "ロージアン東部とボーダーズ"
+  until: 1452
+  select:
+    pieces: [GBR-East_Lothian, GBR-Scottish_Borders]
+  timeline:
+    - {from: 1000, owner: "britain", note: "ノーサンブリアの北部（バンバラ伯の地）。", source: "https://en.wikipedia.org/wiki/Lothian"}
+    - {from: 1018, owner: "scotland", cause: "カラムの戦いでスコットランド王マルカム2世がノーサンブリア軍を破り、ロージアンを得る", source: "https://en.wikipedia.org/wiki/Battle_of_Carham"}
+    - {from: 1296, owner: "britain", certainty: "occupied", cause: "スコットランド独立戦争：エドワード1世がダンバーの戦いで勝ち、スコットランドを占領する", source: "ja.wikipedia: スコットランド独立戦争"}
+    - {from: 1314, owner: "scotland", cause: "バノックバーンの戦い。ロバート1世がロージアン・ボーダーズからイングランド軍を追い出す", source: "ja.wikipedia: バノックバーンの戦い"}
+    - {from: 1334, owner: "britain", certainty: "occupied", cause: "エドワード・ベイリオルがスコットランド南部をエドワード3世に割譲する", source: "https://en.wikipedia.org/wiki/Second_War_of_Scottish_Independence"}
+    - {from: 1341, owner: "scotland", cause: "スコットランド軍がエディンバラ城を取り戻し、デイヴィッド2世が帰国", note: "ロクスバラ城は1460年、ベリックは1482年までイングランド軍が守った。", source: "https://en.wikipedia.org/wiki/Second_War_of_Scottish_Independence"}
+
+- id: m_sc_strathclyde
+  name: "ストラスクライド（クライド川流域・エアシャー）"
+  until: 1452
+  select:
+    pieces: [GBR-Glasgow_City, GBR-East_Dunbartonshire, GBR-West_Dunbartonshire, GBR-Renfrewshire, GBR-East_Renfrewshire, GBR-Inverclyde, GBR-North_Lanarkshire, GBR-South_Lanarkshire, GBR-North_Ayrshire, GBR-East_Ayrshire, GBR-South_Ayrshire]
+  timeline:
+    - {from: 1000, owner: "strathclyde", note: "ブリトン人のストラスクライド（カンブリア）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+    - {from: 1018, owner: "scotland", cause: "最後の王オワインがカラムの戦いのころに死に、王国はスコットランド王の一族に継がれる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+    - {from: 1296, owner: "britain", certainty: "occupied", cause: "スコットランド独立戦争：エドワード1世がダンバーの戦いで勝ち、スコットランドを占領する", source: "ja.wikipedia: スコットランド独立戦争"}
+    - {from: 1307, owner: "scotland", cause: "ロバート1世（ブルース）が王となり、イングランド軍を追い出していく", source: "ja.wikipedia: スコットランド独立戦争"}
+
+- id: m_sc_galloway
+  name: "ギャロウェイ"
+  until: 1452
+  select:
+    pieces: [GBR-Dumfries_and_Galloway]
+  timeline:
+    - {from: 1000, owner: "galloway", certainty: "uncertain", note: "ノルウェー系ゲール人の地。", source: "https://en.wikipedia.org/wiki/Lordship_of_Galloway"}
+    - {from: 1160, owner: "galloway", overlord: "scotland", cause: "スコットランド王マルカム4世がギャロウェイの領主ファーガスを従える", source: "https://en.wikipedia.org/wiki/Lordship_of_Galloway"}
+    - {from: 1235, owner: "scotland", cause: "領主アランの死後の反乱をアレグザンダー2世が鎮め、ギャロウェイを分割する", source: "https://en.wikipedia.org/wiki/Lordship_of_Galloway"}
+    - {from: 1296, owner: "britain", certainty: "occupied", cause: "スコットランド独立戦争：エドワード1世がダンバーの戦いで勝ち、スコットランドを占領する", source: "ja.wikipedia: スコットランド独立戦争"}
+    - {from: 1314, owner: "scotland", cause: "ロバート1世がイングランド軍を追い出す", source: "ja.wikipedia: スコットランド独立戦争"}
+    - {from: 1334, owner: "britain", certainty: "occupied", cause: "エドワード・ベイリオルがスコットランド南部をエドワード3世に割譲する", source: "https://en.wikipedia.org/wiki/Second_War_of_Scottish_Independence"}
+    - {from: 1341, owner: "scotland", cause: "デイヴィッド2世の帰国", source: "https://en.wikipedia.org/wiki/Second_War_of_Scottish_Independence"}
+
+- id: m_sc_argyll
+  name: "アーガイル"
+  until: 1452
+  select:
+    pieces: [GBR-Argyll_and_Bute]
+  timeline:
+    - {from: 1000, owner: "scotland", certainty: "uncertain", note: "スコット人の故地ダール・リアタ。島々とキンタイアはノルウェー系の諸島王国の影響下にあり、1156–64年にはサマーレッドが自立した。", source: "https://en.wikipedia.org/wiki/Argyll"}
+    - {from: 1266, owner: "scotland", cause: "パース条約でノルウェーがヘブリディーズ諸島をスコットランドに譲る", source: "https://en.wikipedia.org/wiki/Treaty_of_Perth"}
+
+- id: m_sc_hebrides
+  name: "アウター・ヘブリディーズ"
+  until: 1452
+  select:
+    pieces: [GBR-Na_h_Eileanan_Siar]
+  timeline:
+    - {from: 1000, owner: "isles_kingdom", certainty: "uncertain", note: "ノルウェー系ゲール人の諸島王国（マン島と諸島）。", source: "https://en.wikipedia.org/wiki/Kingdom_of_the_Isles"}
+    - {from: 1098, owner: "isles_kingdom", overlord: "norway", cause: "ノルウェー王マグヌス3世（裸足王）の遠征で、諸島がノルウェー王の宗主権下に入る", source: "https://en.wikipedia.org/wiki/Kingdom_of_the_Isles"}
+    - {from: 1266, owner: "scotland", cause: "ラーグズの戦い（1263）の後、パース条約でノルウェーがヘブリディーズ諸島とマン島をスコットランドに譲る", note: "1336年から1493年まで「諸島の領主」（マクドナルド家）が半ば独立して治めた。", source: "https://en.wikipedia.org/wiki/Treaty_of_Perth"}
+
+- id: m_sc_orkney
+  name: "オークニー・シェトランド"
+  until: 1452
+  select:
+    pieces: [GBR-Orkney_Islands, GBR-Shetland_Islands]
+  timeline:
+    - {from: 1000, owner: "norway", label: "オークニー伯領", note: "ノルウェー王に臣従するオークニー伯の地（シェトランドは1195年からノルウェー王の直轄）。", source: "ja.wikipedia: オークニー諸島"}
+    - {from: 1397, owner: "norway", overlord: "kalmar_union", label: "オークニー伯領", cause: "カルマル連合の成立", source: "ja.wikipedia: カルマル同盟"}
+
+- id: m_sc_highland
+  name: "ハイランド北部（ロス・サザランド・ケイスネス）"
+  until: 1452
+  select:
+    pieces: [GBR-Highland]
+  timeline:
+    - {from: 1000, owner: "scotland", certainty: "uncertain", note: "モーレイの首長（モーマー）が半ば独立し、北のケイスネス・サザランドはノルウェー系のオークニー伯が治めた。", source: "https://en.wikipedia.org/wiki/Province_of_Moray"}
+    - {from: 1197, owner: "scotland", cause: "ウィリアム1世（獅子王）がケイスネスのオークニー伯ハーラルを従える", source: "https://en.wikipedia.org/wiki/Caithness"}
+
+- id: m_sc_moray
+  name: "モーレイ"
+  until: 1452
+  select:
+    pieces: [GBR-Moray]
+  timeline:
+    - {from: 1000, owner: "scotland", certainty: "uncertain", note: "モーレイの首長（モーマー）が半ば独立していた。マクベス（1040–57年スコットランド王）もその出身。", source: "https://en.wikipedia.org/wiki/Province_of_Moray"}
+    - {from: 1130, owner: "scotland", cause: "ストラカスロの戦いでデイヴィッド1世がモーレイのアンガスを破る", source: "https://en.wikipedia.org/wiki/Battle_of_Stracathro"}
+
+- id: m_ie_base
+  name: "アイルランド"
+  until: 1452
+  select:
+    iso: [IRL]
+    adm1: ["GBR/Northern Ireland"]
+  timeline:
+    - {from: 1000, owner: "connacht", note: "アイルランドは諸王国に分かれ、「上王」の地位を争った。", source: "ja.wikipedia: アイルランドの歴史"}
+    - {from: 1171, owner: "ireland", certainty: "nominal", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+
+- id: m_ie_dublin
+  name: "ダブリン"
+  until: 1452
+  select:
+    pieces: [IRL-ARTANE_WHITEHALL_LEA_6, IRL-BALBRIGGAN_LEA_5, IRL-BALLYFERMOT_DRIMNAGH_LEA_5, IRL-BALLYMUN_FINGLAS_LEA_6, IRL-BLACKROCK_LEA_6, IRL-BLANCHARDSTOWN_MULHUDDART_LEA_5, IRL-CABRA_GLASNEVIN_LEA_7, IRL-CASTLEKNOCK_LEA_6, IRL-CLONDALKIN_LEA_7, IRL-CLONTARF_LEA_6, IRL-DONAGHMEDE_LEA_5, IRL-DUNDRUM_LEA_7, IRL-DUN_LAOGHAIRE_LEA_7, IRL-FIRHOUSE_BOHERNABREENA_LEA_5, IRL-GLENCULLEN_SANDYFORD_LEA_7, IRL-HOWTH_MALAHIDE_LEA_7, IRL-KILLINEY_SHANKILL_LEA_7, IRL-KIMMAGE_RATHMINES_LEA_6, IRL-LUCAN_LEA_5, IRL-NORTH_INNER_CITY_LEA_7, IRL-ONGAR_LEA_5, IRL-PALMERSTOWN_FONTHILL_LEA_5, IRL-PEMBROKE_LEA_5, IRL-RATHFARNHAM_TEMPLEOGUE_LEA_7, IRL-RUSH_LUSK_LEA_5, IRL-SOUTH_EAST_INNER_CITY_LEA_5, IRL-SOUTH_WEST_INNER_CITY_LEA_5, IRL-STILLORGAN_LEA_6, IRL-SWORDS_LEA_7, IRL-TALLAGHT_CENTRAL_LEA_6, IRL-TALLAGHT_SOUTH_LEA_5]
+  timeline:
+    - {from: 1000, owner: "dublin_norse", note: "ヴァイキングが建てたダブリン王国。1052年からはレンスター王・マンスター王などがダブリンを支配し、王を立てた。", source: "ja.wikipedia: ダブリン王国"}
+    - {from: 1170, owner: "ireland", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+
+- id: m_ie_meath
+  name: "ミース・ラウス"
+  until: 1452
+  select:
+    pieces: [IRL-ASHBOURNE_LEA_6, IRL-KELLS_LEA_7, IRL-LAYTOWN_BETTYSTOWN_LEA_7, IRL-NAVAN_LEA_7, IRL-RATOATH_LEA_7, IRL-TRIM_LEA_6, IRL-ARDEE_LEA_6, IRL-DROGHEDA_RURAL_LEA_4, IRL-DROGHEDA_URBAN_LEA_6, IRL-DUNDALK_SOUTH_LEA_7, IRL-DUNDALK_CARLINGFORD_LEA_6]
+  timeline:
+    - {from: 1000, owner: "mide", note: "南イー・ネール（ミデ王国・ブレガ）の地。ラウスは北のアイルギアラとの境。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Meath"}
+    - {from: 1172, owner: "ireland", cause: "ヘンリ2世がミースをヒュー・ド・レイシーに与える", source: "https://en.wikipedia.org/wiki/Lordship_of_Meath"}
+
+- id: m_ie_westmeath
+  name: "ウェストミース・ロングフォード"
+  until: 1452
+  select:
+    pieces: [IRL-ATHLONE_LEA_5, IRL-KINNEGAD_LEA_5, IRL-MOATE_LEA_4, IRL-MULLINGAR_LEA_6, IRL-BALLYMAHON_LEA_6, IRL-GRANARD_LEA_5, IRL-LONGFORD_LEA_7]
+  timeline:
+    - {from: 1000, owner: "mide", source: "https://en.wikipedia.org/wiki/Kingdom_of_Meath"}
+    - {from: 1172, owner: "ireland", cause: "ヘンリ2世がミースをヒュー・ド・レイシーに与える", source: "https://en.wikipedia.org/wiki/Lordship_of_Meath"}
+    - {from: 1366, owner: "ireland", certainty: "nominal", cause: "ゲール系の首長の勢力が盛り返し、イングランド王の支配が及ぶ所が狭まる（1366年キルケニー法）", source: "ja.wikipedia: キルケニー法"}
+
+- id: m_ie_kildare
+  name: "キルデア"
+  until: 1452
+  select:
+    pieces: [IRL-ATHY_LEA_5, IRL-CELBRIDGE_LEA_4, IRL-CLANE_LEA_5, IRL-KILDARE_LEA_5, IRL-LEIXLIP_LEA_3, IRL-MAYNOOTH_LEA_5, IRL-NAAS_LEA_7, IRL-NEWBRIDGE_LEA_6]
+  timeline:
+    - {from: 1000, owner: "leinster", source: "https://en.wikipedia.org/wiki/Kingdom_of_Leinster"}
+    - {from: 1170, owner: "ireland", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+
+- id: m_ie_leinster_s
+  name: "南レンスター（ウェックスフォード・カーロウ・キルケニー）"
+  until: 1452
+  select:
+    pieces: [IRL-ENNISCORTHY_LEA_6, IRL-GOREY_LEA_6, IRL-KILMUCKRIDGE_LEA_4, IRL-NEW_ROSS_LEA_6, IRL-ROSSLARE_LEA_5, IRL-WEXFORD_LEA_7, IRL-CARLOW_LEA_7, IRL-TULLOW_LEA_6, IRL-MUINEBEAG_LEA_5, IRL-CALLAN_THOMASTOWN_LEA_6, IRL-CASTLECOMER_LEA_6, IRL-KILKENNY_LEA_7, IRL-PILTOWN_LEA_5]
+  timeline:
+    - {from: 1000, owner: "leinster", note: "キルケニーはオスレイギ王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Leinster"}
+    - {from: 1170, owner: "ireland", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+    - {from: 1366, owner: "ireland", certainty: "nominal", cause: "ゲール系の首長の勢力が盛り返し、イングランド王の支配が及ぶ所が狭まる（1366年キルケニー法）", source: "ja.wikipedia: キルケニー法"}
+
+- id: m_ie_wicklow
+  name: "ウィックロー"
+  until: 1452
+  select:
+    pieces: [IRL-ARKLOW_LEA_6, IRL-BALTINGLASS_LEA_6, IRL-BRAY_EAST_LEA_4, IRL-BRAY_WEST_LEA_4, IRL-GREYSTONES_LEA_6, IRL-WICKLOW_LEA_6]
+  timeline:
+    - {from: 1000, owner: "leinster", source: "https://en.wikipedia.org/wiki/Kingdom_of_Leinster"}
+    - {from: 1170, owner: "ireland", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+    - {from: 1300, owner: "ireland", certainty: "nominal", cause: "ウィックロー山地のゲール系氏族（オバーン家・オトゥール家）が自立する", source: "https://en.wikipedia.org/wiki/County_Wicklow"}
+
+- id: m_ie_midlands
+  name: "オファリー・リーシュ"
+  until: 1452
+  select:
+    pieces: [IRL-BIRR_LEA_6, IRL-EDENDERRY_LEA_6, IRL-TULLAMORE_LEA_7, IRL-BORRIS_IN_OSSORY_MOUNTMELLICK_LEA_6, IRL-GRAIGUECULLEN_PORTARLINGTON_LEA_6, IRL-PORTLAOISE_LEA_7]
+  timeline:
+    - {from: 1000, owner: "leinster", source: "https://en.wikipedia.org/wiki/Kingdom_of_Leinster"}
+    - {from: 1171, owner: "ireland", certainty: "nominal", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+
+- id: m_ie_waterford
+  name: "ウォーターフォード"
+  until: 1452
+  select:
+    pieces: [IRL-DUNGARVAN_LEA_6, IRL-LISMORE_LEA_3, IRL-PORTLAW_KILMACTHOMAS_LEA_5, IRL-TRAMORE_WATERFORD_CITY_WEST_LEA_6, IRL-WATERFORD_CITY_EAST_LEA_6, IRL-WATERFORD_CITY_SOUTH_LEA_6]
+  timeline:
+    - {from: 1000, owner: "munster_ireland", note: "ヴァイキングの港町ウォーターフォードとデイシ。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Munster"}
+    - {from: 1170, owner: "ireland", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+    - {from: 1366, owner: "ireland", certainty: "nominal", cause: "ゲール系の首長の勢力が盛り返し、イングランド王の支配が及ぶ所が狭まる（1366年キルケニー法）", source: "ja.wikipedia: キルケニー法"}
+
+- id: m_ie_munster_e
+  name: "東マンスター（ティペラリー・リムリック・コーク）"
+  until: 1452
+  select:
+    pieces: [IRL-CAHIR_LEA_4, IRL-CARRICK_ON_SUIR_LEA_5, IRL-CASHEL_TIPPERARY_LEA_7, IRL-CLONMEL_LEA_6, IRL-NENAGH_LEA_5, IRL-ROSCREA_TEMPLEMORE_LEA_4, IRL-THURLES_LEA_5, IRL-NEWPORT_LEA_4, IRL-ADARE_RATHKEALE_LEA_6, IRL-CAPPAMORE_KILMALLOCK_LEA_7, IRL-LIMERICK_CITY_EAST_LEA_7, IRL-LIMERICK_CITY_NORTH_LEA_7, IRL-LIMERICK_CITY_WEST_LEA_7, IRL-NEWCASTLE_WEST_LEA_6, IRL-CARRIGALINE_LEA_6, IRL-COBH_LEA_6, IRL-CORK_CITY_NORTH_EAST_LEA_6, IRL-CORK_CITY_NORTH_WEST_LEA_6, IRL-CORK_CITY_SOUTH_CENTRAL_LEA_6, IRL-CORK_CITY_SOUTH_EAST_LEA_6, IRL-CORK_CITY_SOUTH_WEST_LEA_7, IRL-FERMOY_LEA_6, IRL-MALLOW_LEA_5, IRL-MIDLETON_LEA_7, IRL-BANDON_KINSALE_LEA_6]
+  timeline:
+    - {from: 1000, owner: "munster_ireland", note: "ダール・カシュ家のブライアン・ボルー（上王 1002–14）の王国。1118年からトモンド（オブライエン家）とデズモンド（マッカーシー家）に分かれた。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Munster"}
+    - {from: 1171, owner: "ireland", certainty: "nominal", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる", source: "ja.wikipedia: アイルランド卿"}
+    - {from: 1185, owner: "ireland", cause: "ジョン（のちの王）の遠征。コーク・リムリック・ティペラリーにアングロ＝ノルマンの諸侯が入る", source: "ja.wikipedia: アイルランド卿"}
+    - {from: 1366, owner: "ireland", certainty: "nominal", cause: "ゲール系の首長の勢力が盛り返し、イングランド王の支配が及ぶ所が狭まる（1366年キルケニー法）", source: "ja.wikipedia: キルケニー法"}
+
+- id: m_ie_munster_w
+  name: "西マンスター（ケリー・西コーク・クレア）"
+  until: 1452
+  select:
+    pieces: [IRL-BANTRY_WEST_CORK_LEA_4, IRL-SKIBBEREEN_WEST_CORK_LEA_5, IRL-MACROOM_LEA_6, IRL-KANTURK_LEA_4, IRL-CASTLEISLAND_LEA_4, IRL-CORCA_DHUIBHNE_LEA_3, IRL-KENMARE_LEA_6, IRL-KILLARNEY_LEA_7, IRL-LISTOWEL_LEA_6, IRL-TRALEE_LEA_7, IRL-ENNIS_LEA_7, IRL-ENNISTIMON_LEA_4, IRL-KILLALOE_LEA_5, IRL-KILRUSH_LEA_5, IRL-SHANNON_LEA_7]
+  timeline:
+    - {from: 1000, owner: "munster_ireland", source: "https://en.wikipedia.org/wiki/Kingdom_of_Munster"}
+    - {from: 1171, owner: "ireland", certainty: "nominal", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる。トモンド（クレア）とデズモンド（ケリー・西コーク）はゲール系の王が残った", source: "ja.wikipedia: アイルランド卿"}
+
+- id: m_ie_connacht
+  name: "コナハト"
+  until: 1452
+  select:
+    adm1: ["IRL/Connacht"]
+    exclude: [IRL-NEWPORT_LEA_4]
+  timeline:
+    - {from: 1000, owner: "connacht", note: "オコナー家のコナハト王国。トーロホ・オコナー（1106–56）とローリー・オコナー（最後の上王）が全島に勢力を広げた。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Connacht"}
+    - {from: 1171, owner: "ireland", certainty: "nominal", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる（1175年ウィンザー条約でローリー・オコナーはヘンリ2世に臣従）", source: "https://en.wikipedia.org/wiki/Treaty_of_Windsor_(1175)"}
+    - {from: 1235, owner: "ireland", cause: "リチャード・ド・バーグがコナハトを征服する", source: "https://en.wikipedia.org/wiki/Richard_M%C3%B3r_de_Burgh"}
+    - {from: 1333, owner: "ireland", certainty: "nominal", cause: "アルスター伯ウィリアムが殺され、バーク家がゲール化して自立する", source: "https://en.wikipedia.org/wiki/William_Donn_de_Burgh,_3rd_Earl_of_Ulster"}
+
+- id: m_ie_ulaid
+  name: "ウラド（アントリム・ダウン）"
+  until: 1452
+  select:
+    pieces: [GBR-Antrim_and_Newtownabbey, GBR-Ards_and_North_Down, GBR-Belfast, GBR-Lisburn_and_Castlereagh, GBR-Mid_and_East_Antrim, GBR-Newry_Mourne_and_Down, GBR-Causeway_Coast_and_Glens]
+  timeline:
+    - {from: 1000, owner: "ulaid", source: "https://en.wikipedia.org/wiki/Ulaid"}
+    - {from: 1177, owner: "ireland", cause: "ジョン・ド・クーシーが東アルスターを征服（1205年アルスター伯領）", source: "https://en.wikipedia.org/wiki/Earldom_of_Ulster"}
+    - {from: 1333, owner: "ireland", certainty: "nominal", cause: "アルスター伯ウィリアムが殺され、伯領が崩れる（ゲール系のオニール家などが進出）", source: "https://en.wikipedia.org/wiki/Earldom_of_Ulster"}
+
+- id: m_ie_ailech
+  name: "アイレフ（北イー・ネール）・アイルギアラ"
+  until: 1452
+  select:
+    pieces: [GBR-Derry_City_and_Strabane, GBR-Mid_Ulster, GBR-Fermanagh_and_Omagh, GBR-Armagh_City_Banbridge_and_Craigavon, IRL-BUNCRANA_LEA_5, IRL-CARNDONAGH_LEA_4, IRL-DONEGAL_LEA_6, IRL-GLENTIES_LEA_6, IRL-LETTERKENNY_LEA_7, IRL-LIFFORD_STRANORLAR_LEA_6, IRL-MILFORD_LEA_3, IRL-BAILIEBOROUGH_COOTEHILL_LEA_6, IRL-BALLYJAMESDUFF_LEA_6, IRL-CAVAN_BELTURBET_LEA_6, IRL-BALLYBAY_CLONES_LEA_5, IRL-CARRICKMACROSS_CASTLEBLAYNEY_LEA_6, IRL-MONAGHAN_LEA_7]
+  timeline:
+    - {from: 1000, owner: "ailech", note: "北イー・ネール（アイレフ王国。のちのティル・エオガンとティル・コナル）と、その下のアイルギアラ・ブレフネの諸王。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Ailech"}
+    - {from: 1171, owner: "ireland", certainty: "nominal", cause: "ノルマン人のアイルランド侵入：レンスター王ディアミド・マクマローに招かれたペンブルック伯リチャード（ストロングボウ）がウォーターフォード・ダブリンを落とし（1170）、1171年にヘンリ2世が渡ってアイルランド卿となる。アルスター西部はゲール系の王（オニール家・オドネル家）が治め続けた", source: "ja.wikipedia: アイルランド卿"}
+
+- id: m_is_iceland
+  name: "アイスランド"
+  until: 1452
+  select:
+    iso: [ISL]
+  timeline:
+    - {from: 1000, owner: "iceland_commonwealth", note: "王のいない自由国（930年に全島集会アルシングを開く）。1000年にキリスト教を受け入れた。", source: "ja.wikipedia: アイスランド共和国 (930年-1262年)"}
+    - {from: 1262, owner: "norway", cause: "古誓約（1262–64）でアイスランドの首長たちがノルウェー王ホーコン4世に臣従する", source: "ja.wikipedia: アイスランドの歴史"}
+    - {from: 1397, owner: "norway", overlord: "kalmar_union", cause: "カルマル連合の成立", source: "ja.wikipedia: カルマル同盟"}
+
+- id: m_gl_east_settlement
+  name: "グリーンランド南部（東入植地）"
+  until: 1452
+  select:
+    pieces: [GRL-Kujalleq]
+  timeline:
+    - {from: 1000, owner: "norse_greenland", certainty: "uncertain", note: "赤毛のエイリークが985年ごろに開いたノルウェー人の入植地（東入植地）。", source: "ja.wikipedia: ノース人のグリーンランド植民"}
+    - {from: 1261, owner: "norway", certainty: "uncertain", cause: "グリーンランドの入植者がノルウェー王に臣従する", source: "ja.wikipedia: ノース人のグリーンランド植民"}
+    - {from: 1450, owner: null, cause: "東入植地が絶える（記録は1408年が最後。小氷期で寒くなり、15世紀半ばまでに無人になった）", source: "ja.wikipedia: ノース人のグリーンランド植民"}
+
+- id: m_gl_west_settlement
+  name: "グリーンランド西部（西入植地）"
+  until: 1452
+  select:
+    pieces: [GRL-Sermersooq]
+  timeline:
+    - {from: 1000, owner: "norse_greenland", certainty: "uncertain", note: "ノルウェー人の西入植地（いまのヌーク周辺）。", source: "ja.wikipedia: ノース人のグリーンランド植民"}
+    - {from: 1261, owner: "norway", certainty: "uncertain", cause: "グリーンランドの入植者がノルウェー王に臣従する", source: "ja.wikipedia: ノース人のグリーンランド植民"}
+    - {from: 1350, owner: null, cause: "西入植地が無人になる（1350年ごろ）", source: "ja.wikipedia: ノース人のグリーンランド植民"}
+
+- id: m_gl_rest
+  name: "グリーンランド（北部・東部）"
+  until: 1452
+  select:
+    pieces: [GRL-Northeast_Greenland_National_Park, GRL-Qeqqata, GRL-Qeqertalik, GRL-Avannaata]
+  timeline:
+    - {from: 1000, owner: null, note: "先住民（ドーセット文化、13世紀からチューレ文化のイヌイット）の地。", source: "ja.wikipedia: グリーンランドの歴史"}
+
+- id: m_ma_fez
+  name: "フェズ・メクネス・ターザ"
+  until: 1452
+  select:
+    pieces: [MAR-Prefecture_de_Fes, MAR-Prefecture_de_Meknes, MAR-Province_de_Moulay_Yacoub, MAR-Province_d_El_Hajeb, MAR-Province_d_Ifrane, MAR-Province_de_Sefrou, MAR-Province_de_Taounate, MAR-Province_de_Taza, MAR-Province_de_Guercif, MAR-Province_de_Sidi_Kacem, MAR-Province_de_Sidi_Slimane, MAR-Province_d_Ouezzane, MAR-Province_de_Khemisset, MAR-Province_de_Boulemane, MAR-Province_de_Kenitra, MAR-Larache_Province]
+  timeline:
+    - {from: 1000, owner: "zenata", overlord: "cordoba_caliphate", note: "フェズはマグラーワ族のズィーリー・イブン・アティーヤが後ウマイヤ朝の名で治めた。", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+    - {from: 1010, owner: "zenata", certainty: "uncertain", cause: "後ウマイヤ朝の内乱（フィトナ）で宗主権が消える", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+    - {from: 1069, owner: "almoravid", cause: "ムラービト朝のユースフ・イブン・ターシュフィーンがモロッコ北部を征服する（1069年フェズ、1075年に確定）", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1146, owner: "almohad", cause: "ムワッヒド朝がフェズを落とす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1248, owner: "wattasid", cause: "マリーン朝がムワッヒド朝からモロッコ北部を奪う（1244年メクネス、1248年フェズ）", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_rif
+  name: "リーフとタンジール・テトゥアン"
+  until: 1452
+  select:
+    pieces: [MAR-Tetouan_Province, MAR-Prefecture_de_M_diq_Fnideq, MAR-Chefchaouen_Province, MAR-Al_Hoceima_Province, MAR-Province_de_Driouch, MAR-Province_de_Nador, MAR-Prefecture_of_Tangier_Assilah, MAR-Fahs_Anjra_Province]
+  timeline:
+    - {from: 1000, owner: "cordoba_caliphate", certainty: "uncertain", note: "タンジール・セウタは後ウマイヤ朝の拠点。リーフ山地はネコールの小王国とグマーラ族の地。", source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"}
+    - {from: 1016, owner: "minor_taifas", certainty: "uncertain", label: "ハンムード家", cause: "ハンムード家がセウタ・タンジールで自立", source: "https://en.wikipedia.org/wiki/Hammudid_dynasty"}
+    - {from: 1079, owner: "almoravid", cause: "ムラービト朝がタンジールを落とし、リーフを従える", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがムラービト朝を倒す（1147年マラケシュ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1250, owner: "wattasid", cause: "マリーン朝がムワッヒド朝からモロッコ北部を奪う（1244年メクネス、1248年フェズ）", note: "タンジールは1274年にマリーン朝が直接支配した。", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_east
+  name: "モロッコ東部（ウジダ・フィギグ）"
+  until: 1452
+  select:
+    pieces: [MAR-Prefecture_d_Oujda_Angad, MAR-Province_de_Berkane, MAR-Province_de_Jerada, MAR-Province_de_Taourirt, MAR-Province_de_Figuig]
+  timeline:
+    - {from: 1000, owner: "zenata", certainty: "uncertain", note: "ゼナータ系ベルベル人のマグラーワ族・バヌー・イフラン族の首長たち（後ウマイヤ朝に従う）。", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+    - {from: 1080, owner: "almoravid", cause: "ムラービト朝がウジダ・トレムセンへ進む", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1145, owner: "almohad", cause: "ムワッヒド朝がトレムセン周辺を落とす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1250, owner: "wattasid", cause: "マリーン朝がムワッヒド朝からモロッコ北部を奪う（1244年メクネス、1248年フェズ）。マリーン朝はこの地方の遊牧民の出身", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_tamesna
+  name: "タームスナー（ラバト・カサブランカ・ドゥッカーラ）"
+  until: 1452
+  select:
+    pieces: [MAR-Prefecture_of_Rabat, MAR-Prefecture_of_Sale, MAR-Prefecture_de_Skhirate_Temara, MAR-Province_de_Benslimane, MAR-Prefecture_of_Mohammedia, MAR-Prefecture_of_Casablanca, MAR-Mediouna_Province, MAR-Nouaceur_Province, MAR-Berrechid_Province, MAR-Settat_Province, MAR-El_Jadida_Province, MAR-Province_de_Sidi_Bennour]
+  timeline:
+    - {from: 1000, owner: "barghawata", note: "大西洋岸の平野（タームスナー）の、イスラームの異端とされた独自の信仰をもつバルガワータ族の国。", source: "https://en.wikipedia.org/wiki/Barghawata"}
+    - {from: 1149, owner: "almohad", cause: "ムワッヒド朝がバルガワータを滅ぼす（ムラービト朝は何度も攻めたが従えられなかった）", source: "https://en.wikipedia.org/wiki/Barghawata"}
+    - {from: 1255, owner: "wattasid", cause: "マリーン朝がサレ・ラバトなど大西洋岸に進む", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_tadla
+  name: "ターディラ・中アトラス"
+  until: 1452
+  select:
+    regions: [tadla]
+  timeline:
+    - {from: 1000, owner: "zenata", certainty: "uncertain", note: "ゼナータ系ベルベル人のマグラーワ族・バヌー・イフラン族の首長たち（後ウマイヤ朝に従う）。", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+    - {from: 1060, owner: "almoravid", cause: "ムラービト朝がターディラを征服", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがムラービト朝を倒す（1147年マラケシュ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1269, owner: "wattasid", cause: "マリーン朝がマラケシュを落とし、ムワッヒド朝が滅ぶ（9月）", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_haouz
+  name: "マラケシュと平野（ハウズ）"
+  until: 1452
+  select:
+    pieces: [MAR-Prefecture_de_Marrakech, MAR-Province_d_El_Kelaat_Es_Sraghna, MAR-Essaouira_Province, MAR-Rhamna_Province, MAR-Province_de_Safi, MAR-Province_de_Youssoufia]
+  timeline:
+    - {from: 1000, owner: "zenata", certainty: "uncertain", note: "アグマートのマグラーワ族の首長領。", source: "https://en.wikipedia.org/wiki/Aghmat"}
+    - {from: 1058, owner: "almoravid", cause: "ムラービト朝がアグマートを取る（1070年ごろマラケシュを建設）", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがムラービト朝を倒す（1147年マラケシュ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1269, owner: "wattasid", cause: "マリーン朝がマラケシュを落とし、ムワッヒド朝が滅ぶ（9月）", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_atlas
+  name: "高アトラス（ティンマル）"
+  until: 1452
+  select:
+    pieces: [MAR-Al_Haouz_Province, MAR-Chichaoua_Province]
+  timeline:
+    - {from: 1000, owner: null, note: "マスムーダ族のベルベル人の山地。", source: "https://en.wikipedia.org/wiki/Masmuda"}
+    - {from: 1058, owner: "almoravid", certainty: "uncertain", cause: "ムラービト朝がアグマートを取る", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1125, owner: "almohad", certainty: "uncertain", cause: "イブン・トゥーマルトがティンマルを拠点に、ムワッヒド（神の唯一性を説く者）運動を起こす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがムラービト朝を倒す（1147年マラケシュ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1269, owner: "wattasid", certainty: "uncertain", cause: "ムワッヒド朝が滅び、マリーン朝に従う", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_souss
+  name: "スース・ドラア"
+  until: 1452
+  select:
+    pieces: [MAR-Agadir_Ida_Outanane_Prefecture, MAR-Chtouka_Ait_Baha_Province, MAR-Inezgane_Ait_Melloul_Prefecture, MAR-Taroudant_Province, MAR-Tata_Province, MAR-Tiznit_Province, MAR-Sidi_Ifni_Province, MAR-Ouarzazate_Province, MAR-Zagora_Province]
+  timeline:
+    - {from: 1000, owner: null, note: "ベルベル人の部族の地。", source: "https://en.wikipedia.org/wiki/Souss"}
+    - {from: 1058, owner: "almoravid", cause: "ムラービト朝がスースを征服", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがムラービト朝を倒す（1147年マラケシュ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1269, owner: "wattasid", certainty: "nominal", cause: "ムワッヒド朝が滅び、マリーン朝の宗主権が名目的に及ぶ", source: "ja.wikipedia: マリーン朝"}
+    - {from: 1358, owner: null, cause: "スルタンのアブー・イナーンが殺され、マリーン朝が衰える。スースの部族と聖者（マラブー）が自立", source: "ja.wikipedia: マリーン朝"}
+
+- id: m_ma_tafilalt
+  name: "タフィラルト（シジルマサ）"
+  until: 1452
+  select:
+    pieces: [MAR-Province_d_Errachidia, MAR-Province_de_Midelt, MAR-Province_de_Tinghir]
+  timeline:
+    - {from: 1000, owner: "zenata", certainty: "uncertain", label: "シジルマサ", note: "サハラ交易の北の玄関シジルマサ（マグラーワ族の首長が治めた）。", source: "https://en.wikipedia.org/wiki/Sijilmasa"}
+    - {from: 1055, owner: "almoravid", cause: "ムラービト朝がシジルマサを取る", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがムラービト朝を倒す（1147年マラケシュ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1274, owner: "wattasid", cause: "マリーン朝がシジルマサを取る", source: "https://en.wikipedia.org/wiki/Sijilmasa"}
+    - {from: 1393, owner: null, cause: "シジルマサが内乱で荒れ、衰える", source: "https://en.wikipedia.org/wiki/Sijilmasa"}
+
+- id: m_ma_sahara
+  name: "西サハラ（サンハージャ族の地）"
+  until: 1452
+  select:
+    regions: [morocco_south_nominal, western_sahara]
+    exclude: [MLI-Tombouctou]
+  timeline:
+    - {from: 1000, owner: null, note: "サンハージャ族（ラムトゥーナ族・グダーラ族・マスーファ族）の遊牧民の地。", source: "https://en.wikipedia.org/wiki/Sanhaja"}
+    - {from: 1050, owner: "almoravid", certainty: "uncertain", cause: "イブン・ヤーシーンの教えを受けたラムトゥーナ族がムラービト（修道士の戦士）運動を起こす", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1147, owner: null, cause: "ムラービト朝の滅亡", source: "ja.wikipedia: ムラービト朝"}
+
+- id: m_ml_tombouctou
+  name: "トンブクトゥ地方（サハラ）"
+  until: 1452
+  select:
+    pieces: [MLI-Tombouctou]
+  timeline:
+    - {from: 1000, owner: null, note: "トゥアレグ族の遊牧の地。トンブクトゥの町は1100年ごろトゥアレグ族が開いた。", source: "ja.wikipedia: トンブクトゥ"}
+    - {from: 1325, owner: "mali_empire", certainty: "uncertain", cause: "マンサ＝ムーサの時代にトンブクトゥがマリ王国に入る", source: "ja.wikipedia: マリ帝国"}
+    - {from: 1433, owner: "tuareg", certainty: "uncertain", label: "トンブクトゥ（トゥアレグのアキル）", cause: "トゥアレグ族（アキル・アグ・マラル）がマリ王国からトンブクトゥを取る（1468年にソンガイのソンニ・アリが征服）", source: "ja.wikipedia: トンブクトゥ"}
+
+- id: m_dz_tlemcen
+  name: "トレムセン・オラン"
+  until: 1452
+  select:
+    regions: [tlemcen_kingdom, oran]
+  timeline:
+    - {from: 1000, owner: "zenata", certainty: "uncertain", note: "ゼナータ系ベルベル人のマグラーワ族・バヌー・イフラン族の首長たち（後ウマイヤ朝に従う）。", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+    - {from: 1081, owner: "almoravid", cause: "ムラービト朝がトレムセン・オランを征服する（1082年アルジェまで）", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1145, owner: "almohad", cause: "ムワッヒド朝がトレムセンを落とす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1236, owner: "zayyanid", cause: "ヤグムラーサンがトレムセンでムワッヒド朝から自立し、ザイヤーン朝を開く", source: "ja.wikipedia: ザイヤーン朝"}
+    - {from: 1337, owner: "wattasid", cause: "マリーン朝のアブー・アルハサンがトレムセンを征服する", source: "ja.wikipedia: マリーン朝"}
+    - {from: 1348, owner: "zayyanid", cause: "アブー・アルハサンがカイラワーンで敗れ、ザイヤーン朝が復活", source: "ja.wikipedia: ザイヤーン朝"}
+    - {from: 1352, owner: "wattasid", cause: "マリーン朝のアブー・イナーンがふたたびトレムセンを征服", source: "ja.wikipedia: マリーン朝"}
+    - {from: 1359, owner: "zayyanid", cause: "アブー・ハンムー2世がトレムセンを取り戻す", source: "ja.wikipedia: ザイヤーン朝"}
+
+- id: m_dz_chelif
+  name: "シェリフ川流域・ティテリ・アルジェ"
+  until: 1452
+  select:
+    pieces: [DZA-Chlef, DZA-Ain_Defla, DZA-Mostaganem, DZA-Tissemsilt, DZA-Tipaza, DZA-Blida, DZA-Medea, DZA-Alger, DZA-Boumerdes, DZA-Djelfa]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", note: "ズィール朝（ファーティマ朝のマグリブ総督）の地。アルジェはズィール朝の祖ブルッギーンが建てた。", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1015, owner: "hammadid", overlord: "fatimid", cause: "ハンマード・イブン・ブルッギーンがズィール朝から自立する（1017年に和約）", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1082, owner: "almoravid", cause: "ムラービト朝がアルジェまで進む", note: "東のティテリ（メデア）はハンマード朝に残った。", source: "ja.wikipedia: ムラービト朝"}
+    - {from: 1145, owner: "almohad", cause: "ムワッヒド朝がムラービト朝を倒す", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1236, owner: "zayyanid", certainty: "nominal", cause: "ムワッヒド朝が崩れ、ザイヤーン朝・ハフス朝・マリーン朝がこの地方を争う。アルジェとサアーリバ族は半ば自立", source: "ja.wikipedia: ザイヤーン朝"}
+
+- id: m_dz_kabylia
+  name: "カビリー"
+  until: 1452
+  select:
+    regions: [kabylia_kuku]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1015, owner: "hammadid", overlord: "fatimid", cause: "ハンマード朝の自立", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1049, owner: "hammadid", cause: "ズィール朝・ハンマード朝がファーティマ朝から離れ、アッバース朝のカリフを認める", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1152, owner: "almohad", cause: "ムワッヒド朝がベジャイアを落とし、ハンマード朝を滅ぼす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1229, owner: "hafsid", certainty: "nominal", cause: "ハフス朝がムワッヒド朝から自立する。カビリーの山地の部族は半ば独立", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_dz_bejaia
+  name: "ベジャイア（ブージー）"
+  until: 1452
+  select:
+    regions: [bougie]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1015, owner: "hammadid", overlord: "fatimid", cause: "ハンマード朝の自立", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1049, owner: "hammadid", cause: "ファーティマ朝から離れる", note: "1067年にベジャイアを建設し、1090年にカルア（ハンマード城塞）から都を移した。", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1152, owner: "almohad", cause: "ムワッヒド朝がベジャイアを落とし、ハンマード朝を滅ぼす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1229, owner: "hafsid", cause: "ハフス朝がムワッヒド朝から自立", source: "ja.wikipedia: ハフス朝"}
+    - {from: 1352, owner: "wattasid", cause: "マリーン朝のアブー・イナーンがベジャイアを取る", source: "ja.wikipedia: マリーン朝"}
+    - {from: 1360, owner: "hafsid", cause: "ハフス朝がベジャイアを取り戻す", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_dz_east
+  name: "アルジェリア東部（コンスタンティーヌ・ホドナ・オーレス）"
+  until: 1452
+  select:
+    regions: [algeria_east_hafsid]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1015, owner: "hammadid", overlord: "fatimid", cause: "ハンマード朝の自立（都はホドナ地方のカルア＝ハンマード城塞）", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1049, owner: "hammadid", cause: "ファーティマ朝から離れる", source: "ja.wikipedia: ハンマード朝"}
+    - {from: 1152, owner: "almohad", cause: "ムワッヒド朝がハンマード朝を滅ぼす", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1229, owner: "hafsid", cause: "ハフス朝がムワッヒド朝から自立", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_dz_sahara
+  name: "アルジェリアのサハラ"
+  until: 1452
+  select:
+    regions: [algeria_saharan_nominal, algeria_deep_sahara]
+  timeline:
+    - {from: 1000, owner: null, note: "オアシスの町（ワルグラ・ムザブのイバード派など）と遊牧民の地。", source: "https://en.wikipedia.org/wiki/Ouargla"}
+
+- id: m_tn_north
+  name: "チュニス・北部・内陸"
+  until: 1452
+  select:
+    pieces: [TUN-Tunis, TUN-Ariana, TUN-Ben_Arous, TUN-Manouba, TUN-Bizerte, TUN-Nabeul, TUN-Zaghouan, TUN-Beja, TUN-Jendouba, TUN-El_Kef, TUN-Siliana, TUN-Kairouan, TUN-Kasserine, TUN-Sidi_Bouzid]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", note: "ズィール朝（ファーティマ朝がカイロに移った後のイフリーキヤ総督）。", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1049, owner: "zirid", cause: "ズィール朝のムイッズがファーティマ朝から離れ、アッバース朝のカリフを認める", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1057, owner: "zirid", certainty: "uncertain", cause: "ファーティマ朝が送り込んだアラブ遊牧民バヌー・ヒラールがカイラワーンを荒らし、内陸を奪う（ズィール朝は沿岸のマフディーヤに退く）", source: "ja.wikipedia: バヌー・ヒラール"}
+    - {from: 1148, owner: null, cause: "ノルマン人のシチリア王国がマフディーヤを取り、ズィール朝が滅ぶ。チュニスのフラーサーン家やアラブの部族が割拠", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1159, owner: "almohad", cause: "ムワッヒド朝のアブド・アルムウミンがチュニスを落とし、イフリーキヤを征服する（1160年マフディーヤ）", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1229, owner: "hafsid", cause: "ムワッヒド朝の総督アブー・ザカリーヤーが自立し、ハフス朝を開く", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_tn_sahel
+  name: "サヘル（マフディーヤ・スース・スファックス）"
+  until: 1452
+  select:
+    pieces: [TUN-Mahdia, TUN-Sousse, TUN-Monastir, TUN-Sfax]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", note: "ズィール朝（ファーティマ朝がカイロに移った後のイフリーキヤ総督）。", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1049, owner: "zirid", cause: "ズィール朝のムイッズがファーティマ朝から離れ、アッバース朝のカリフを認める", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1057, owner: "zirid", cause: "バヌー・ヒラールの侵入で、ズィール朝はマフディーヤを都にして沿岸を守る", source: "ja.wikipedia: バヌー・ヒラール"}
+    - {from: 1148, owner: "sicily_kingdom", label: "アフリカ王国（シチリア王国）", cause: "シチリア王ルッジェーロ2世の艦隊がマフディーヤ・スース・スファックスを取る", source: "https://en.wikipedia.org/wiki/Kingdom_of_Africa"}
+    - {from: 1160, owner: "almohad", cause: "ムワッヒド朝がマフディーヤを落とし、ノルマン人を追い出す", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1229, owner: "hafsid", cause: "ハフス朝の自立", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_tn_south
+  name: "チュニジア南部（ガベス・ジェルバ・ジェリド）"
+  until: 1452
+  select:
+    pieces: [TUN-Gabes, TUN-Medenine, TUN-Tataouine, TUN-Gafsa, TUN-Tozeur, TUN-Kebili]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", note: "ズィール朝（ファーティマ朝がカイロに移った後のイフリーキヤ総督）。", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1049, owner: "zirid", cause: "ズィール朝のムイッズがファーティマ朝から離れ、アッバース朝のカリフを認める", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1057, owner: "zirid", certainty: "uncertain", cause: "ファーティマ朝が送り込んだアラブ遊牧民バヌー・ヒラールがカイラワーンを荒らし、内陸を奪う（ズィール朝は沿岸のマフディーヤに退く）", source: "ja.wikipedia: バヌー・ヒラール"}
+    - {from: 1148, owner: null, cause: "ズィール朝の滅亡。ガベスなどは土地の首長が治める（ジェルバ・ガベスは一時ノルマン人に従う）", source: "https://en.wikipedia.org/wiki/Kingdom_of_Africa"}
+    - {from: 1160, owner: "almohad", cause: "ムワッヒド朝のイフリーキヤ征服", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1185, owner: "banu_ghaniya", certainty: "uncertain", cause: "ムラービト朝の残党ガーニヤ家がマヨルカからイフリーキヤに渡り、南部を荒らす", source: "https://en.wikipedia.org/wiki/Banu_Ghaniya"}
+    - {from: 1207, owner: "almohad", cause: "ムワッヒド朝のナースィルがイフリーキヤを取り戻し、アブー・ムハンマド（ハフス家）を総督にする", source: "ja.wikipedia: ハフス朝"}
+    - {from: 1229, owner: "hafsid", cause: "ハフス朝の自立", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_ly_tripolitania
+  name: "トリポリタニア"
+  until: 1452
+  select:
+    regions: [tripoli_city]
+    pieces: [LBY-Al_Jifarah, LBY-Az_Zawiyah, LBY-An_Nuqat_al_Khams, LBY-Al_Marqab, LBY-Misratah, LBY-Surt]
+  timeline:
+    - {from: 1000, owner: "zirid", overlord: "fatimid", source: "ja.wikipedia: ズィール朝"}
+    - {from: 1001, owner: "banu_khazrun", cause: "ゼナータ系のハズルーン家がトリポリで自立する（ファーティマ朝・ズィール朝の間で揺れた）", source: "https://en.wikipedia.org/wiki/Banu_Khazrun"}
+    - {from: 1146, owner: "sicily_kingdom", label: "アフリカ王国（シチリア王国）", cause: "シチリア王ルッジェーロ2世の艦隊がトリポリを取る", source: "https://en.wikipedia.org/wiki/Kingdom_of_Africa"}
+    - {from: 1158, owner: null, certainty: "uncertain", cause: "トリポリの住民がノルマン人に反乱", source: "https://en.wikipedia.org/wiki/Kingdom_of_Africa"}
+    - {from: 1160, owner: "almohad", cause: "ムワッヒド朝のイフリーキヤ征服", source: "ja.wikipedia: ムワッヒド朝"}
+    - {from: 1185, owner: "banu_ghaniya", certainty: "uncertain", cause: "ガーニヤ家とアイユーブ朝のマムルーク（カラークーシュ）がトリポリタニアを荒らす", source: "https://en.wikipedia.org/wiki/Banu_Ghaniya"}
+    - {from: 1207, owner: "almohad", cause: "ムワッヒド朝のナースィルがイフリーキヤを取り戻す", source: "ja.wikipedia: ハフス朝"}
+    - {from: 1229, owner: "hafsid", cause: "ハフス朝の自立", note: "1324–1401年はトリポリの土地の名家（サービト家）がハフス朝の名で治めた。", source: "ja.wikipedia: ハフス朝"}
+
+- id: m_ly_cyrenaica
+  name: "キレナイカ（バルカ）"
+  until: 1452
+  select:
+    regions: [cyrenaica_pre1648]
+  timeline:
+    - {from: 1000, owner: "fatimid", note: "ファーティマ朝のバルカ州。", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 1051, owner: null, cause: "アラブ遊牧民のバヌー・スライム族がキレナイカに入り、ファーティマ朝の支配が消える", source: "ja.wikipedia: バヌー・ヒラール"}
+
+- id: m_ly_interior
+  name: "リビアの内陸（ガダーミス・ジュフラ・クフラ）"
+  until: 1452
+  select:
+    regions: [ghadamis, mizdah, jufrah, kufra]
+  timeline:
+    - {from: 1000, owner: null, note: "オアシスと遊牧民の地。", source: "https://en.wikipedia.org/wiki/Ghadames"}
+
+- id: m_ly_fezzan
+  name: "フェザーン"
+  until: 1452
+  select:
+    regions: [fezzan]
+  timeline:
+    - {from: 1000, owner: "banu_khattab", certainty: "uncertain", note: "ザウィーラのバヌー・ハッターブ（イバード派）の小王国。サハラ交易の中継地。", source: "https://en.wikipedia.org/wiki/Banu_Khattab"}
+    - {from: 1172, owner: null, cause: "アイユーブ朝のマムルーク（カラークーシュ）がザウィーラを荒らし、ハッターブ家が滅ぶ", source: "https://en.wikipedia.org/wiki/Banu_Khattab"}
+    - {from: 1210, owner: "bornu", certainty: "uncertain", cause: "カネム王国がフェザーンに勢力を広げる（ドゥナマ・ディッバラミの時代に最大）", source: "ja.wikipedia: カネム・ボルヌ帝国"}
+    - {from: 1350, owner: null, cause: "カネム王国の内紛で、フェザーンへの支配が消える", source: "ja.wikipedia: カネム・ボルヌ帝国"}
+
+- id: m_eg_egypt
+  name: "エジプト"
+  until: 1452
+  select:
+    regions: [egypt]
+  timeline:
+    - {from: 1000, owner: "fatimid", note: "シーア派（イスマーイール派）のファーティマ朝。969年にエジプトを征服し、カイロを建設した。", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 1171, owner: "ayyubid", cause: "宰相サラディン（サラーフ＝アッディーン）がファーティマ朝を廃し、アイユーブ朝を開く", source: "ja.wikipedia: アイユーブ朝"}
+    - {from: 1250, owner: "mamluk", cause: "マムルーク（奴隷軍人）がスルタンのトゥーラーン・シャーを殺し、マムルーク朝を開く", source: "ja.wikipedia: マムルーク朝"}
+
+- id: m_eg_lower_nubia
+  name: "下ヌビア（アスワン以南）"
+  until: 1452
+  select:
+    pieces: [EGY-Aswan_Governorate, EGY-Aswan_Governorate_Bir_Tawil]
+  timeline:
+    - {from: 1000, owner: "makuria", certainty: "uncertain", note: "第1急流より南の下ヌビアはキリスト教国マクリアの北の州（ノバディア）。アスワンの町はエジプト側。", source: "ja.wikipedia: マクリア王国"}
+    - {from: 1276, owner: "mamluk", cause: "マムルーク朝のバイバルスがマクリアを攻め、ドンゴラに傀儡の王を立てる", source: "ja.wikipedia: マクリア王国"}
+
+- id: m_eg_west
+  name: "西方砂漠（マトルーフ・シーワ）"
+  until: 1452
+  select:
+    regions: [egypt_western_desert]
+  timeline:
+    - {from: 1000, owner: "fatimid", certainty: "nominal", note: "シーア派（イスマーイール派）のファーティマ朝。969年にエジプトを征服し、カイロを建設した。", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 1171, owner: "ayyubid", certainty: "nominal", cause: "宰相サラディン（サラーフ＝アッディーン）がファーティマ朝を廃し、アイユーブ朝を開く", source: "ja.wikipedia: アイユーブ朝"}
+    - {from: 1250, owner: "mamluk", certainty: "nominal", cause: "マムルーク（奴隷軍人）がスルタンのトゥーラーン・シャーを殺し、マムルーク朝を開く", source: "ja.wikipedia: マムルーク朝"}
+
+# ================================================================ 1000–1452 ここまで

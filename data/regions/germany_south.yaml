@@ -6239,3 +6239,1204 @@
       certainty: occupied
       cause: "ヘッセン戦争でカッセル軍がマールブルクを占領"
       source: "https://de.wikipedia.org/wiki/Hessenkrieg"
+
+# ================================================================ 1000–1452（担当 M2）
+# until: 1452 の地域。1453年以降は上の地域の記述が効く。ピースのまとまりは中世の地方（docs/agent-brief-1000-1452.md）。
+
+- id: pre1453_coburg_m
+  name: "コーブルク・ヒルトブルクハウゼン"
+  until: 1452
+  select:
+    pieces: [DEU-Coburg_Kreisfreie_Stadt, DEU-Coburg_Landkreis, DEU-Hildburghausen, DEU-Sonneberg]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "andechs", "overlord": "hre", "cause": "アンデックス家（メラーン公）の領地に"}
+    - {"from": 1248, "owner": "henneberg", "overlord": "hre", "cause": "アンデックス家の断絶。遺領のコーブルクがヘンネベルク伯のものに（「新領地」）"}
+    - {"from": 1353, "owner": "saxony", "overlord": "hre", "cause": "ヘンネベルク家の相続でコーブルクがヴェッティン家のものに", "source": "https://de.wikipedia.org/wiki/Pflege_Coburg"}
+    - {"from": 1445, "owner": "thuringia", "overlord": "hre", "cause": "アルテンブルクの分割でヴィルヘルム3世（テューリンゲン方伯）のものに", "source": "https://de.wikipedia.org/wiki/Altenburger_Teilung"}
+
+- id: pre1453_hesse_n
+  name: "北ヘッセン（カッセル・マールブルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Kassel_Kreisfreie_Stadt, DEU-Kassel_Landkreis, DEU-Schwalm_Eder_Kreis, DEU-Marburg_Biedenkopf, DEU-Werra_Meiner_Kreis]
+  note: "フリッツラーはマインツ大司教領、ツィーゲンハイン伯領（1450年にヘッセン）を含む"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1122, "owner": "thuringia", "overlord": "hre", "cause": "ルートヴィヒ家（のちのテューリンゲン方伯）がギーゾ家の遺領（ヘッセン）を得る", "source": "https://ja.wikipedia.org/wiki/ヘッセン方伯"}
+    - {"from": 1247, "owner": "hesse_kassel", "overlord": "hre", "cause": "テューリンゲン継承戦争。ヘッセンはブラバント公女ゾフィーの子ハインリヒ1世のものとなり、1264年にヘッセン方伯領が生まれる", "source": "https://ja.wikipedia.org/wiki/ヘッセン方伯"}
+
+- id: pre1453_hersfeld_m
+  name: "ヘルスフェルト"
+  until: 1452
+  select:
+    pieces: [DEU-Hersfeld_Rotenburg]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "ヘルスフェルト帝国修道院"}
+    - {"from": 1432, "owner": "hesse_kassel", "overlord": "hre", "cause": "ヘルスフェルト修道院がヘッセン方伯の保護下に入る（1432）", "source": "https://de.wikipedia.org/wiki/Reichsabtei_Hersfeld"}
+
+- id: pre1453_giessen_m
+  name: "ギーセン"
+  until: 1452
+  select:
+    pieces: [DEU-Gieen_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "グライベルク伯領など"}
+    - {"from": 1265, "owner": "hesse_kassel", "overlord": "hre", "cause": "ヘッセン方伯ハインリヒ1世がギーセンを得る", "source": "https://de.wikipedia.org/wiki/Gießen"}
+
+- id: pre1453_vogelsberg_m
+  name: "フォーゲルスベルク（ツィーゲンハイン・ニッダ）"
+  until: 1452
+  select:
+    pieces: [DEU-Vogelsbergkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ツィーゲンハイン伯領など"}
+    - {"from": 1450, "owner": "hesse_kassel", "overlord": "hre", "cause": "ツィーゲンハイン伯家の断絶でヘッセン方伯が継ぐ", "source": "https://de.wikipedia.org/wiki/Grafschaft_Ziegenhain"}
+
+- id: pre1453_waldeck_m
+  name: "ヴァルデック"
+  until: 1452
+  select:
+    pieces: [DEU-Waldeck_Frankenberg]
+  note: "南部（フランケンベルク）はヘッセン（テューリンゲン方伯→ヘッセン方伯）領"
+  timeline:
+    - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre"}
+    - {"from": 1180, "owner": "waldeck", "overlord": "hre", "cause": "シュヴァーレンベルク伯家がヴァルデック城を本拠とする（ヴァルデック伯）", "source": "https://de.wikipedia.org/wiki/Grafschaft_Waldeck"}
+
+- id: pre1453_fulda_m
+  name: "フルダ"
+  until: 1452
+  select:
+    pieces: [DEU-Fulda]
+  timeline:
+    - {"from": 1000, "owner": "fulda", "overlord": "hre", "note": "帝国修道院（744年創建）"}
+
+- id: pre1453_nassau_m
+  name: "ナッサウ・タウヌス"
+  until: 1452
+  select:
+    pieces: [DEU-Hochtaunuskreis, DEU-Rheingau_Taunus_Kreis, DEU-Wiesbaden_Kreisfreie_Stadt, DEU-Limburg_Weilburg]
+  note: "ラインガウ（エルトヴィレ）はマインツ大司教領、ケーニヒシュタインはエップシュタイン家領"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1160, "owner": "nassau", "overlord": "hre", "cause": "ラウレンブルク伯家がナッサウ伯を名のる", "source": "https://ja.wikipedia.org/wiki/ナッサウ家"}
+
+- id: pre1453_dill_m
+  name: "ディレンブルク・ジーゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Lahn_Dill_Kreis, DEU-Siegen_Wittgenstein]
+  note: "帝国都市ヴェッツラーを含む"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1160, "owner": "nassau", "overlord": "hre", "cause": "ラウレンブルク伯家がナッサウ伯を名のる", "source": "https://ja.wikipedia.org/wiki/ナッサウ家"}
+    - {"from": 1255, "owner": "nassau_orange", "overlord": "hre", "cause": "ナッサウ家の分割。オットー系がディレンブルク・ジーゲン（ラーン川の北）を得る", "source": "https://ja.wikipedia.org/wiki/ナッサウ家"}
+
+- id: pre1453_wetterau_m
+  name: "ヴェッテラウ"
+  until: 1452
+  select:
+    pieces: [DEU-Wetteraukreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1156, "owner": "imperial_domain", "overlord": "hre", "label": "ヴェッテラウ（帝国領）", "cause": "フリードリヒ1世がヴェッテラウにフリートベルク・ゲルンハウゼンなどの帝国領を固める", "source": "https://de.wikipedia.org/wiki/Wetterau"}
+    - {"from": 1254, "owner": "other_hre", "overlord": "hre", "label": "ヴェッテラウの諸伯・帝国都市", "cause": "シュタウフェン朝の滅亡（大空位時代）。王領が諸侯・都市に分かれる"}
+
+- id: pre1453_hanau_m
+  name: "ハーナウ・ゲルンハウゼン"
+  until: 1452
+  select:
+    pieces: [DEU-Main_Kinzig_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1156, "owner": "imperial_domain", "overlord": "hre", "label": "ヴェッテラウ（帝国領）", "cause": "フリードリヒ1世がヴェッテラウにフリートベルク・ゲルンハウゼンなどの帝国領を固める", "source": "https://de.wikipedia.org/wiki/Wetterau"}
+    - {"from": 1254, "owner": "other_hre", "overlord": "hre", "label": "ハーナウ領主領・帝国都市ゲルンハウゼン", "cause": "シュタウフェン朝の滅亡（大空位時代）。王領が諸侯・都市に分かれる"}
+
+- id: pre1453_frankfurt_m
+  name: "フランクフルト"
+  until: 1452
+  select:
+    pieces: [DEU-Frankfurt_am_Main_Kreisfreie_Stadt]
+  note: "1356年の金印勅書で国王選挙の地と定められた"
+  timeline:
+    - {"from": 1000, "owner": "imperial_domain", "overlord": "hre", "label": "フランクフルト（王宮）"}
+    - {"from": 1245, "owner": "frankfurt", "overlord": "hre", "cause": "フリードリヒ2世の特許状などで帝国都市に（1220/1245）", "source": "https://ja.wikipedia.org/wiki/フランクフルト"}
+
+- id: pre1453_isenburg_m
+  name: "オッフェンバッハ（イーゼンブルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Offenbach_Landkreis, DEU-Offenbach_am_Main_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "イーゼンブルク家領など"}
+
+- id: pre1453_maintaunus_m
+  name: "ヘーヒスト（マイン・タウヌス）"
+  until: 1452
+  select:
+    pieces: [DEU-Main_Taunus_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "mainz", "overlord": "hre", "cause": "マインツ大司教の領地（ヘーヒスト）"}
+
+- id: pre1453_starkenburg_m
+  name: "ダルムシュタット（カッツェンエルンボーゲン上伯領）"
+  until: 1452
+  select:
+    pieces: [DEU-Darmstadt_Dieburg, DEU-Darmstadt_Kreisfreie_Stadt, DEU-Gro_Gerau]
+  note: "ディーブルクはマインツ大司教領"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "katzenelnbogen", "overlord": "hre", "cause": "カッツェンエルンボーゲン伯家がダルムシュタット周辺（上伯領）を得る（13世紀）", "source": "https://de.wikipedia.org/wiki/Grafschaft_Katzenelnbogen"}
+
+- id: pre1453_bergstrasse_m
+  name: "ベルクシュトラーセ（ロルシュ）"
+  until: 1452
+  select:
+    pieces: [DEU-Bergstrae]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "ロルシュ帝国修道院"}
+    - {"from": 1232, "owner": "mainz", "overlord": "hre", "cause": "皇帝フリードリヒ2世がロルシュ修道院をマインツ大司教に与える", "source": "https://de.wikipedia.org/wiki/Kloster_Lorsch"}
+
+- id: pre1453_odenwald_m
+  name: "オーデンヴァルト（エアバッハ）"
+  until: 1452
+  select:
+    pieces: [DEU-Odenwaldkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "エアバッハ家領"}
+
+- id: pre1453_mainz_m
+  name: "マインツ・ビンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Mainz_Kreisfreie_Stadt, DEU-Mainz_Bingen]
+  timeline:
+    - {"from": 1000, "owner": "mainz", "overlord": "hre", "note": "マインツ大司教（帝国大書記長）の都"}
+
+- id: pre1453_worms_m
+  name: "ヴォルムス"
+  until: 1452
+  select:
+    pieces: [DEU-Worms_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "帝国都市ヴォルムス"}
+
+- id: pre1453_speyer_m
+  name: "シュパイアー"
+  until: 1452
+  select:
+    pieces: [DEU-Speyer_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "帝国都市シュパイアー", "note": "ザーリアー朝の墓所（シュパイアー大聖堂）"}
+
+- id: pre1453_palatinate_m
+  name: "前部プファルツ（アルツァイ・ノイシュタット）"
+  until: 1452
+  select:
+    pieces: [DEU-Alzey_Worms, DEU-Frankenthal_Pfalz_Kreisfreie_Stadt, DEU-Ludwigshafen_am_Rhein_Kreisfreie_Stadt, DEU-Neustadt_an_der_Weinstrae_Kreisfreie_Stadt, DEU-Rhein_Pfalz_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1156, "owner": "palatinate", "overlord": "hre", "cause": "コンラート（フリードリヒ1世の異母弟）がライン宮中伯となり、ライン中流の宮中伯領（プファルツ）が生まれる", "source": "https://ja.wikipedia.org/wiki/プファルツ選帝侯"}
+
+- id: pre1453_leiningen_m
+  name: "ライニンゲン・ドナースベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Bad_Durkheim, DEU-Donnersbergkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ライニンゲン伯領・ボーランデン家領"}
+    - {"from": 1330, "owner": "palatinate", "overlord": "hre", "cause": "14世紀にプファルツが周辺の領地・質を集めて広がる（ライニンゲン伯領などは存続）", "note": "ピースが粗いので、プファルツ領が大きくなった14世紀からプファルツに含める（要確認）"}
+
+- id: pre1453_germersheim_m
+  name: "ゲルマースハイム・トリフェルス"
+  until: 1452
+  select:
+    pieces: [DEU-Germersheim, DEU-Sudliche_Weinstrae]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "imperial_domain", "overlord": "hre", "label": "帝国領（トリフェルス城）", "cause": "シュタウフェン家の帝国領（帝国の宝物を置いたトリフェルス城）"}
+    - {"from": 1330, "owner": "palatinate", "overlord": "hre", "cause": "皇帝ルートヴィヒ4世がゲルマースハイムなどの帝国領をプファルツに質入れ", "source": "https://de.wikipedia.org/wiki/Germersheim"}
+
+- id: pre1453_landau_m
+  name: "ランダウ"
+  until: 1452
+  select:
+    pieces: [DEU-Landau_in_der_Pfalz_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ランダウ", "note": "1291年に帝国都市。1324–1511年はシュパイアー司教への質"}
+
+- id: pre1453_lautern_m
+  name: "ラウテルン（カイザースラウテルン）"
+  until: 1452
+  select:
+    pieces: [DEU-Kaiserslautern_Kreisfreie_Stadt, DEU-Kaiserslautern_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1152, "owner": "imperial_domain", "overlord": "hre", "label": "ラウテルン（帝国領）", "cause": "フリードリヒ1世がラウテルンに王宮を建てる"}
+    - {"from": 1375, "owner": "palatinate", "overlord": "hre", "cause": "ラウテルンがプファルツに質入れされる", "source": "https://de.wikipedia.org/wiki/Kaiserslautern"}
+
+- id: pre1453_kusel_m
+  name: "クーゼル（フェルデンツ）"
+  until: 1452
+  select:
+    pieces: [DEU-Kusel]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "ザール地方の諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1112, "owner": "other_hre", "overlord": "hre", "label": "フェルデンツ伯領"}
+    - {"from": 1444, "owner": "zweibrucken", "overlord": "hre", "cause": "フェルデンツ伯家の断絶で、プファルツ＝ツヴァイブリュッケン公ルートヴィヒ1世が継ぐ", "source": "https://de.wikipedia.org/wiki/Grafschaft_Veldenz"}
+
+- id: pre1453_zweibrucken_m
+  name: "ツヴァイブリュッケン・ホンブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Zweibrucken_Kreisfreie_Stadt, DEU-Sudwestpfalz, DEU-Saarpfalz_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "ザール地方の諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1182, "owner": "other_hre", "overlord": "hre", "label": "ツヴァイブリュッケン伯領", "cause": "ザールブリュッケン伯家からツヴァイブリュッケン伯家が分かれる"}
+    - {"from": 1385, "owner": "palatinate", "overlord": "hre", "cause": "ツヴァイブリュッケン伯がプファルツ選帝侯に伯領の半分を売る", "source": "https://de.wikipedia.org/wiki/Grafschaft_Zweibrücken"}
+    - {"from": 1410, "owner": "zweibrucken", "overlord": "hre", "cause": "ルプレヒト王の遺領の分割で、シュテファンがプファルツ＝ジンメルン＝ツヴァイブリュッケンを得る", "source": "https://de.wikipedia.org/wiki/Pfalz-Zweibrücken"}
+
+- id: pre1453_pirmasens_m
+  name: "ピルマゼンス（ビッチュ）"
+  until: 1452
+  select:
+    pieces: [DEU-Pirmasens_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "ザール地方の諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1182, "owner": "other_hre", "overlord": "hre", "label": "ツヴァイブリュッケン伯領", "cause": "ザールブリュッケン伯家からツヴァイブリュッケン伯家が分かれる"}
+    - {"from": 1286, "owner": "other_hre", "overlord": "hre", "label": "ツヴァイブリュッケン＝ビッチュ伯領", "cause": "ツヴァイブリュッケン伯家の分割"}
+
+- id: pre1453_kreuznach_m
+  name: "クロイツナッハ（スポンハイム前部伯領）"
+  until: 1452
+  select:
+    pieces: [DEU-Bad_Kreuznach]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1100, "owner": "other_hre", "overlord": "hre", "label": "スポンハイム伯領"}
+    - {"from": 1437, "owner": "palatinate", "overlord": "hre", "cause": "スポンハイム伯家の断絶。前部伯領はプファルツ・バーデンの共同領に", "source": "https://de.wikipedia.org/wiki/Grafschaft_Sponheim"}
+
+- id: pre1453_birkenfeld_m
+  name: "ビルケンフェルト（スポンハイム後部伯領）"
+  until: 1452
+  select:
+    pieces: [DEU-Birkenfeld]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "ザール地方の諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1100, "owner": "other_hre", "overlord": "hre", "label": "スポンハイム伯領"}
+    - {"from": 1437, "owner": "other_hre", "overlord": "hre", "label": "スポンハイム後部伯領（バーデンとフェルデンツの共同領）", "cause": "スポンハイム伯家の断絶", "source": "https://de.wikipedia.org/wiki/Grafschaft_Sponheim"}
+
+- id: pre1453_hunsruck_m
+  name: "バッハラッハ・ジンメルン（フンスリュック）"
+  until: 1452
+  select:
+    pieces: [DEU-Rhein_Hunsruck_Kreis]
+  note: "宮中伯の初期の本拠（シュターレック城・バッハラッハ）"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1156, "owner": "palatinate", "overlord": "hre", "cause": "コンラート（フリードリヒ1世の異母弟）がライン宮中伯となり、ライン中流の宮中伯領（プファルツ）が生まれる", "source": "https://ja.wikipedia.org/wiki/プファルツ選帝侯"}
+
+- id: pre1453_rheinlahn_m
+  name: "ザンクト・ゴアール（カッツェンエルンボーゲン下伯領）"
+  until: 1452
+  select:
+    pieces: [DEU-Rhein_Lahn_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "katzenelnbogen", "overlord": "hre", "cause": "カッツェンエルンボーゲン伯家（ラインフェルス城 1245）", "source": "https://de.wikipedia.org/wiki/Grafschaft_Katzenelnbogen"}
+
+- id: pre1453_koblenz_m
+  name: "コブレンツ・モンタバウア"
+  until: 1452
+  select:
+    pieces: [DEU-Koblenz_Kreisfreie_Stadt, DEU-Mayen_Koblenz, DEU-Westerwaldkreis]
+  timeline:
+    - {"from": 1000, "owner": "imperial_domain", "overlord": "hre", "label": "コブレンツ（王領）"}
+    - {"from": 1018, "owner": "trier", "overlord": "hre", "cause": "皇帝ハインリヒ2世がコブレンツをトリーア大司教に与える", "source": "https://ja.wikipedia.org/wiki/コブレンツ"}
+
+- id: pre1453_neuwied_m
+  name: "ヴィート"
+  until: 1452
+  select:
+    pieces: [DEU-Neuwied]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ヴィート伯領"}
+
+- id: pre1453_altenkirchen_m
+  name: "ザイン"
+  until: 1452
+  select:
+    pieces: [DEU-Altenkirchen_Westerwald]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ザイン伯領"}
+
+- id: pre1453_ahr_m
+  name: "アール川流域"
+  until: 1452
+  select:
+    pieces: [DEU-Ahrweiler]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "下ロートリンゲン（諸伯・帝国教会領）", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国", "note": "下ロートリンゲン公の名目的な支配のもとの伯領・帝国教会領（ライン下流のロートリンゲン）"}
+    - {"from": 1106, "owner": "other_hre", "overlord": "hre", "label": "アール伯領・ノイエンアール伯領", "cause": "下ロートリンゲン公位がルーヴェン伯（のちのブラバント公）に移り、ライン下流は諸伯とケルン大司教に分かれる", "source": "https://ja.wikipedia.org/wiki/下ロートリンゲン公国"}
+    - {"from": 1246, "owner": "cologne", "overlord": "hre", "cause": "ケルン大司教がアール伯領を得る"}
+
+- id: pre1453_cochem_m
+  name: "コッヘム"
+  until: 1452
+  select:
+    pieces: [DEU-Cochem_Zell]
+  timeline:
+    - {"from": 1000, "owner": "other_hre", "overlord": "hre", "label": "ロートリンゲン宮中伯領（エッツォ家）"}
+    - {"from": 1151, "owner": "imperial_domain", "overlord": "hre", "label": "コッヘム（帝国領）", "cause": "ロートリンゲン宮中伯の領地が帝国領となる"}
+    - {"from": 1294, "owner": "trier", "overlord": "hre", "cause": "国王アドルフがコッヘムをトリーア大司教に質入れ", "source": "https://de.wikipedia.org/wiki/Cochem"}
+
+- id: pre1453_trier_m
+  name: "トリーア・モーゼル"
+  until: 1452
+  select:
+    pieces: [DEU-Trier_Kreisfreie_Stadt, DEU-Trier_Saarburg, DEU-Bernkastel_Wittlich]
+  timeline:
+    - {"from": 1000, "owner": "trier", "overlord": "hre", "note": "トリーア大司教の都と、モーゼル川沿いの大司教領"}
+
+- id: pre1453_eifel_m
+  name: "アイフェル（ダウン）"
+  until: 1452
+  select:
+    pieces: [DEU-Vulkaneifel]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "アイフェルの諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1350, "owner": "trier", "overlord": "hre", "cause": "トリーア大司教バルドゥインらがダウンなどアイフェルの領地を集める（14世紀）"}
+
+- id: pre1453_bitburg_m
+  name: "ビットブルク・プリュム"
+  until: 1452
+  select:
+    pieces: [DEU-Eifelkreis_Bitburg_Prum]
+  timeline:
+    - {"from": 1000, "owner": "luxembourg", "overlord": "hre", "note": "ルクセンブルク伯領（963年–）。北部のプリュム帝国修道院を含む"}
+    - {"from": 1443, "owner": "burgundy", "overlord": "hre", "cause": "ブルゴーニュ公フィリップ（善良公）がルクセンブルクを占領する", "source": "https://ja.wikipedia.org/wiki/ルクセンブルク公国"}
+
+- id: pre1453_saarbrucken_m
+  name: "ザールブリュッケン"
+  until: 1452
+  select:
+    pieces: [DEU-Regionalverband_Saarbrucken, DEU-Neunkirchen]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "ザール地方の諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1080, "owner": "other_hre", "overlord": "hre", "label": "ザールブリュッケン伯領"}
+    - {"from": 1381, "owner": "nassau", "overlord": "hre", "cause": "ナッサウ＝ヴァイルブルク家がザールブリュッケン伯領を継ぐ（ナッサウ＝ザールブリュッケン）", "source": "https://de.wikipedia.org/wiki/Grafschaft_Saarbrücken"}
+
+- id: pre1453_saarlouis_m
+  name: "ヴァラーファンゲン（ロレーヌ公領）"
+  until: 1452
+  select:
+    pieces: [DEU-Saarlouis]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国（1048年からロレーヌ公国）のドイツ語地域（ヴァラーファンゲン）"}
+
+- id: pre1453_merzig_m
+  name: "メルツィヒ・ザンクト・ヴェンデル"
+  until: 1452
+  select:
+    pieces: [DEU-Merzig_Wadern, DEU-St_Wendel]
+  timeline:
+    - {"from": 1000, "owner": "lorraine", "overlord": "hre", "note": "上ロートリンゲン公国"}
+    - {"from": 1048, "owner": "other_hre", "overlord": "hre", "label": "ザール地方の諸伯", "cause": "上ロートリンゲン公位がアルザス家（ゲルハルト）に移り、公の支配はロレーヌ本領に限られる。ザール地方は諸伯に分かれる", "source": "https://ja.wikipedia.org/wiki/ロレーヌ公国"}
+    - {"from": 1328, "owner": "trier", "overlord": "hre", "cause": "トリーア大司教バルドゥインがザンクト・ヴェンデルを買う（メルツィヒはロレーヌとの共同領）"}
+
+- id: pre1453_wurzburg_m
+  name: "ヴュルツブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Wurzburg_Kreisfreie_Stadt, DEU-Wurzburg_Landkreis, DEU-Kitzingen]
+  timeline:
+    - {"from": 1000, "owner": "wurzburg", "overlord": "hre", "note": "ヴュルツブルク司教の都と周りの司教領"}
+
+- id: pre1453_mainfranken_m
+  name: "マイン川流域・グラープフェルト"
+  until: 1452
+  select:
+    pieces: [DEU-Main_Spessart, DEU-Bad_Kissingen, DEU-Rhon_Grabfeld, DEU-Haberge, DEU-Schweinfurt_Landkreis]
+  note: "リーネック伯領・ヘンネベルク伯領の一部を含む"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1168, "owner": "wurzburg", "overlord": "hre", "cause": "ヴュルツブルク司教がフランケン大公の権限を認められる（1168）", "source": "https://ja.wikipedia.org/wiki/ヴュルツブルク司教領"}
+
+- id: pre1453_schweinfurt_m
+  name: "シュヴァインフルト"
+  until: 1452
+  select:
+    pieces: [DEU-Schweinfurt_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "帝国都市シュヴァインフルト"}
+
+- id: pre1453_aschaffenburg_m
+  name: "アシャッフェンブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Aschaffenburg_Kreisfreie_Stadt, DEU-Aschaffenburg_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "mainz", "overlord": "hre", "note": "982年からマインツ大司教領"}
+
+- id: pre1453_miltenberg_m
+  name: "ミルテンベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Miltenberg]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "mainz", "overlord": "hre", "cause": "マインツ大司教の領地（ミルテンベルク・アモールバッハ）"}
+
+- id: pre1453_bamberg_m
+  name: "バンベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Bamberg_Kreisfreie_Stadt, DEU-Bamberg_Landkreis, DEU-Forchheim, DEU-Erlangen_Hochstadt, DEU-Kronach]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1007, "owner": "bamberg", "overlord": "hre", "cause": "皇帝ハインリヒ2世がバンベルク司教座を置く", "source": "https://ja.wikipedia.org/wiki/バンベルク司教領"}
+
+- id: pre1453_lichtenfels_m
+  name: "リヒテンフェルス"
+  until: 1452
+  select:
+    pieces: [DEU-Lichtenfels]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "andechs", "overlord": "hre", "cause": "アンデックス家（メラーン公）の領地に"}
+    - {"from": 1248, "owner": "bamberg", "overlord": "hre", "cause": "アンデックス家の断絶で遺領の一部がバンベルク司教のものに"}
+
+- id: pre1453_bayreuth_m
+  name: "バイロイト"
+  until: 1452
+  select:
+    pieces: [DEU-Bayreuth_Kreisfreie_Stadt, DEU-Bayreuth_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "andechs", "overlord": "hre", "cause": "アンデックス家（1180年からメラーン公）の領地に", "source": "https://de.wikipedia.org/wiki/Andechs_(Adelsgeschlecht)"}
+    - {"from": 1248, "owner": "other_hre", "overlord": "hre", "label": "オルラミュンデ伯領など（アンデックス家の遺領）", "cause": "アンデックス家の断絶"}
+    - {"from": 1260, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯（ホーエンツォレルン家）のものに（バイロイト）"}
+    - {"from": 1440, "owner": "bayreuth", "overlord": "hre", "cause": "ニュルンベルク城伯家（ホーエンツォレルン家）の分割。バイロイト（クルムバッハ）系が分かれる"}
+
+- id: pre1453_kulmbach_m
+  name: "クルムバッハ（プラッセンブルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Kulmbach]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "andechs", "overlord": "hre", "cause": "アンデックス家（1180年からメラーン公）の領地に", "source": "https://de.wikipedia.org/wiki/Andechs_(Adelsgeschlecht)"}
+    - {"from": 1248, "owner": "other_hre", "overlord": "hre", "label": "オルラミュンデ伯領", "cause": "アンデックス家の断絶"}
+    - {"from": 1340, "owner": "ansbach", "overlord": "hre", "cause": "オルラミュンデ伯家の断絶でニュルンベルク城伯がプラッセンブルクを継ぐ"}
+    - {"from": 1440, "owner": "bayreuth", "overlord": "hre", "cause": "ニュルンベルク城伯家（ホーエンツォレルン家）の分割。バイロイト（クルムバッハ）系が分かれる"}
+
+- id: pre1453_hof_m
+  name: "ホーフ（レグニッツラント）"
+  until: 1452
+  select:
+    pieces: [DEU-Hof_Kreisfreie_Stadt, DEU-Hof_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre", "note": "バイエルンの北ガウ（ノルトガウ）"}
+    - {"from": 1146, "owner": "imperial_domain", "overlord": "hre", "label": "エーガーラント（帝国領）", "cause": "国王コンラート3世がエーガーラント（エーガー・ノルトガウの北部）を帝国領とする", "source": "https://de.wikipedia.org/wiki/Egerland"}
+    - {"from": 1230, "owner": "reuss", "overlord": "hre", "cause": "ヴァイダのフォークトがレグニッツラント（ホーフ）を得る"}
+    - {"from": 1373, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯がホーフ（レグニッツラント）を買う"}
+    - {"from": 1440, "owner": "bayreuth", "overlord": "hre", "cause": "ニュルンベルク城伯家（ホーエンツォレルン家）の分割。バイロイト（クルムバッハ）系が分かれる"}
+
+- id: pre1453_wunsiedel_m
+  name: "ヴンジーデル（六つの郡）"
+  until: 1452
+  select:
+    pieces: [DEU-Wunsiedel_i_Fichtelgebirge]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre", "note": "バイエルンの北ガウ（ノルトガウ）"}
+    - {"from": 1146, "owner": "imperial_domain", "overlord": "hre", "label": "エーガーラント（帝国領）", "cause": "国王コンラート3世がエーガーラント（エーガー・ノルトガウの北部）を帝国領とする", "source": "https://de.wikipedia.org/wiki/Egerland"}
+    - {"from": 1285, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯がフィヒテル山地の領地を集める（13世紀末–14世紀。要確認）"}
+    - {"from": 1440, "owner": "bayreuth", "overlord": "hre", "cause": "ニュルンベルク城伯家（ホーエンツォレルン家）の分割。バイロイト（クルムバッハ）系が分かれる"}
+
+- id: pre1453_erlangen_m
+  name: "エアランゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Erlangen_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1017, "owner": "bamberg", "overlord": "hre", "cause": "エアランゲンがバンベルク司教のものに"}
+    - {"from": 1361, "owner": "bohemia", "overlord": "hre", "cause": "皇帝カール4世が買い、「新ボヘミア」の一部とする"}
+    - {"from": 1402, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯がボヘミア王ヴェンツェルから買う"}
+    - {"from": 1440, "owner": "bayreuth", "overlord": "hre", "cause": "ニュルンベルク城伯家（ホーエンツォレルン家）の分割。バイロイト（クルムバッハ）系が分かれる"}
+
+- id: pre1453_neustadt_aisch_m
+  name: "ノイシュタット・アン・デア・アイシュ"
+  until: 1452
+  select:
+    pieces: [DEU-Neustadt_a_d_Aisch_Bad_Windsheim]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "アイシュ川流域の諸侯・帝国都市ヴィンツハイム"}
+    - {"from": 1400, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯がノイシュタットなどアイシュ川流域を得る（14世紀。要確認）"}
+    - {"from": 1440, "owner": "bayreuth", "overlord": "hre", "cause": "ニュルンベルク城伯家（ホーエンツォレルン家）の分割。バイロイト（クルムバッハ）系が分かれる"}
+
+- id: pre1453_ansbach_m
+  name: "アンスバッハ"
+  until: 1452
+  select:
+    pieces: [DEU-Ansbach_Kreisfreie_Stadt, DEU-Ansbach_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "アンスバッハ（エッティンゲン伯領など）"}
+    - {"from": 1331, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯フリードリヒ4世がエッティンゲン伯からアンスバッハを買う", "source": "https://de.wikipedia.org/wiki/Fürstentum_Ansbach"}
+
+- id: pre1453_mfr_s_m
+  name: "シュヴァーバッハ・ロート・グンツェンハウゼン"
+  until: 1452
+  select:
+    pieces: [DEU-Roth, DEU-Schwabach_Kreisfreie_Stadt, DEU-Weienburg_Gunzenhausen, DEU-Furth_Kreisfreie_Stadt, DEU-Furth_Landkreis]
+  note: "帝国都市ヴァイセンブルク、フュルトの三者共同領（バンベルク・ニュルンベルク・城伯）を含む"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1156, "owner": "imperial_domain", "overlord": "hre", "label": "ニュルンベルク周辺（帝国領）", "cause": "シュタウフェン家がニュルンベルクの周りに帝国領を固める"}
+    - {"from": 1254, "owner": "other_hre", "overlord": "hre", "label": "中部フランケンの諸侯・帝国都市", "cause": "シュタウフェン朝の滅亡（大空位時代）。王領が諸侯・都市に分かれる"}
+    - {"from": 1364, "owner": "ansbach", "overlord": "hre", "cause": "ニュルンベルク城伯がシュヴァーバッハ（1364）・グンツェンハウゼン（1368）などを得る"}
+
+- id: pre1453_nuremberg_m
+  name: "ニュルンベルク"
+  until: 1452
+  select:
+    pieces: [DEU-Nurnberg_Kreisfreie_Stadt]
+  note: "ニュルンベルク城伯（1192年からホーエンツォレルン家）が城を守った"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1050, "owner": "imperial_domain", "overlord": "hre", "label": "ニュルンベルク（王城）", "cause": "ハインリヒ3世の時代にニュルンベルクの王城が築かれる"}
+    - {"from": 1219, "owner": "nuremberg", "overlord": "hre", "cause": "皇帝フリードリヒ2世の大特許状で帝国都市に", "source": "https://ja.wikipedia.org/wiki/ニュルンベルク"}
+
+- id: pre1453_nuremberg_land_m
+  name: "ラウフ・ヘルスブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Nurnberger_Land]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre", "note": "バイエルンの北ガウ（ノルトガウ）"}
+    - {"from": 1156, "owner": "imperial_domain", "overlord": "hre", "label": "ニュルンベルク周辺（帝国領）", "cause": "シュタウフェン家がニュルンベルクの周りに帝国領を固める"}
+    - {"from": 1268, "owner": "bavaria", "overlord": "hre", "cause": "コンラーディンの遺領（ノルトガウのシュタウフェン家領）がバイエルン公のものに", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1329, "owner": "palatinate", "overlord": "hre", "cause": "パヴィア条約でノルトガウ（オーバープファルツ）がプファルツ系のものに", "source": "https://de.wikipedia.org/wiki/Hausvertrag_von_Pavia"}
+    - {"from": 1353, "owner": "bohemia", "overlord": "hre", "cause": "皇帝カール4世がプファルツ宮中伯ルドルフ2世から買い、「新ボヘミア」とする", "source": "https://de.wikipedia.org/wiki/Neuböhmen"}
+    - {"from": 1373, "owner": "bavaria_landshut", "overlord": "hre", "cause": "フュルステンヴァルデ条約。新ボヘミアの一部がバイエルン公に質入れされる", "source": "https://de.wikipedia.org/wiki/Neuböhmen"}
+
+- id: pre1453_upper_palatinate_m
+  name: "オーバープファルツ（アンベルク・ナープブルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Amberg_Kreisfreie_Stadt, DEU-Neumarkt_i_d_OPf, DEU-Schwandorf, DEU-Neustadt_a_d_Waldnaab, DEU-Weiden_i_d_Opf_Kreisfreie_Stadt, DEU-Regensburg_Landkreis]
+  note: "12世紀はノルトガウの辺境伯（ディーポルト家）・ズルツバッハ伯・シュタウフェン家などの領地が入り組んでいた"
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1329, "owner": "palatinate", "overlord": "hre", "cause": "パヴィア条約でノルトガウ（オーバープファルツ）がプファルツ系のものに", "source": "https://de.wikipedia.org/wiki/Hausvertrag_von_Pavia"}
+
+- id: pre1453_sulzbach_m
+  name: "ズルツバッハ"
+  until: 1452
+  select:
+    pieces: [DEU-Amberg_Sulzbach]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1188, "owner": "imperial_domain", "overlord": "hre", "label": "ズルツバッハ（シュタウフェン家領）", "cause": "ズルツバッハ伯家の断絶でシュタウフェン家のものに"}
+    - {"from": 1268, "owner": "bavaria", "overlord": "hre", "cause": "コンラーディンの遺領がバイエルン公のものに", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1329, "owner": "palatinate", "overlord": "hre", "cause": "パヴィア条約でノルトガウ（オーバープファルツ）がプファルツ系のものに", "source": "https://de.wikipedia.org/wiki/Hausvertrag_von_Pavia"}
+    - {"from": 1353, "owner": "bohemia", "overlord": "hre", "cause": "皇帝カール4世が買い、「新ボヘミア」の中心とする", "source": "https://de.wikipedia.org/wiki/Neuböhmen"}
+    - {"from": 1373, "owner": "palatinate", "overlord": "hre", "cause": "フュルステンヴァルデ条約で新ボヘミアがヴィッテルスバッハ家に戻る", "note": "ズルツバッハはバイエルン＝ランツフート領、アンベルクはプファルツ領。郡が粗いのでプファルツとする"}
+
+- id: pre1453_cham_m
+  name: "カム"
+  until: 1452
+  select:
+    pieces: [DEU-Cham]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria_landshut", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1340, "owner": "bavaria", "overlord": "hre", "cause": "下バイエルン系の断絶で皇帝ルートヴィヒ4世がバイエルンを再統一"}
+    - {"from": 1349, "owner": "bavaria_landshut", "overlord": "hre", "cause": "ランツベルクの分割（ルートヴィヒ4世の子らが上下バイエルンを分ける）"}
+    - {"from": 1352, "owner": "palatinate", "overlord": "hre", "cause": "カムがプファルツに質入れされる"}
+
+- id: pre1453_waldsassen_m
+  name: "ヴァルトザッセン（ティルシェンロイト）"
+  until: 1452
+  select:
+    pieces: [DEU-Tirschenreuth]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ヴァルトザッセン帝国修道院"}
+    - {"from": 1411, "owner": "palatinate", "overlord": "hre", "cause": "プファルツ選帝侯がヴァルトザッセン修道院の保護権を得る"}
+
+- id: pre1453_munich_m
+  name: "上バイエルン（ミュンヘン）"
+  until: 1452
+  select:
+    pieces: [DEU-Munchen_Kreisfreie_Stadt, DEU-Munchen_Landkreis, DEU-Dachau, DEU-Furstenfeldbruck, DEU-Starnberg, DEU-Weilheim_Schongau, DEU-Bad_Tolz_Wolfratshausen, DEU-Miesbach, DEU-Ebersberg, DEU-Landsberg_am_Lech, DEU-Freising]
+  note: "フライジング司教領を含む。ミュンヘンは1158年にハインリヒ獅子公が建設"
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1340, "owner": "bavaria", "overlord": "hre", "cause": "下バイエルン系の断絶で皇帝ルートヴィヒ4世がバイエルンを再統一"}
+    - {"from": 1349, "owner": "bavaria", "overlord": "hre", "cause": "ランツベルクの分割（ルートヴィヒ4世の子らが上下バイエルンを分ける）"}
+    - {"from": 1363, "owner": "bavaria_landshut", "overlord": "hre", "cause": "上バイエルンがランツフート系のシュテファン2世のものに"}
+    - {"from": 1392, "owner": "bavaria", "overlord": "hre", "cause": "バイエルンの第3次分割（ミュンヘン・インゴルシュタット・ランツフートの3系統）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+
+- id: pre1453_werdenfels_m
+  name: "ヴェルデンフェルス（ガルミッシュ）"
+  until: 1452
+  select:
+    pieces: [DEU-Garmisch_Partenkirchen]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1294, "owner": "freising", "overlord": "hre", "cause": "フライジング司教がヴェルデンフェルス伯領を買う", "source": "https://de.wikipedia.org/wiki/Grafschaft_Werdenfels"}
+
+- id: pre1453_straubing_m
+  name: "シュトラウビング・ケルハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Straubing_Bogen, DEU-Straubing_Kreisfreie_Stadt, DEU-Kelheim]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria_landshut", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1340, "owner": "bavaria", "overlord": "hre", "cause": "下バイエルン系の断絶で皇帝ルートヴィヒ4世がバイエルンを再統一"}
+    - {"from": 1349, "owner": "bavaria_landshut", "overlord": "hre", "cause": "ランツベルクの分割（ルートヴィヒ4世の子らが上下バイエルンを分ける）"}
+    - {"from": 1353, "owner": "bavaria_straubing", "overlord": "hre", "cause": "下バイエルンがランツフート系とシュトラウビング＝ホラント系に分かれる", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1429, "owner": "bavaria", "overlord": "hre", "cause": "シュトラウビング系の断絶（1425）。プレスブルクの裁定でミュンヘン・インゴルシュタット・ランツフートが分け合う", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+
+- id: pre1453_deggendorf_m
+  name: "デッゲンドルフ・ディンゴルフィング"
+  until: 1452
+  select:
+    pieces: [DEU-Deggendorf, DEU-Dingolfing_Landau, DEU-Regen]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria_landshut", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1340, "owner": "bavaria", "overlord": "hre", "cause": "下バイエルン系の断絶で皇帝ルートヴィヒ4世がバイエルンを再統一"}
+    - {"from": 1349, "owner": "bavaria_landshut", "overlord": "hre", "cause": "ランツベルクの分割（ルートヴィヒ4世の子らが上下バイエルンを分ける）"}
+    - {"from": 1353, "owner": "bavaria_straubing", "overlord": "hre", "cause": "下バイエルンがランツフート系とシュトラウビング＝ホラント系に分かれる", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1429, "owner": "bavaria_landshut", "overlord": "hre", "cause": "シュトラウビング系の断絶（1425）。プレスブルクの裁定でミュンヘン・インゴルシュタット・ランツフートが分け合う", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+
+- id: pre1453_landshut_m
+  name: "下バイエルン（ランツフート・ブルクハウゼン）"
+  until: 1452
+  select:
+    pieces: [DEU-Landshut_Kreisfreie_Stadt, DEU-Landshut_Landkreis, DEU-Passau_Landkreis, DEU-Rottal_Inn, DEU-Altotting, DEU-Traunstein, DEU-Muhldorf_a_Inn, DEU-Erding]
+  note: "ミュールドルフ・ルペルティヴィンケル（トラウンシュタイン郡の北東部）はザルツブルク大司教領"
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria_landshut", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1340, "owner": "bavaria", "overlord": "hre", "cause": "下バイエルン系の断絶で皇帝ルートヴィヒ4世がバイエルンを再統一"}
+    - {"from": 1349, "owner": "bavaria_landshut", "overlord": "hre", "cause": "ランツベルクの分割（ルートヴィヒ4世の子らが上下バイエルンを分ける）"}
+
+- id: pre1453_ingolstadt_m
+  name: "インゴルシュタット・ローゼンハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Ingolstadt_Kreisfreie_Stadt, DEU-Pfaffenhofen_a_d_Ilm, DEU-Aichach_Friedberg, DEU-Neuburg_Schrobenhausen, DEU-Rosenheim_Kreisfreie_Stadt, DEU-Rosenheim_Landkreis]
+  note: "アイヒャッハの近くにヴィッテルスバッハ家の名の起こりの城があった"
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "bavaria", "overlord": "hre", "cause": "ヴィッテルスバッハ家のオットー1世がバイエルン公に", "source": "https://ja.wikipedia.org/wiki/オットー1世_(バイエルン公)"}
+    - {"from": 1255, "owner": "bavaria", "overlord": "hre", "cause": "バイエルン公国の第1次分割（上バイエルンと下バイエルン）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1340, "owner": "bavaria", "overlord": "hre", "cause": "下バイエルン系の断絶で皇帝ルートヴィヒ4世がバイエルンを再統一"}
+    - {"from": 1349, "owner": "bavaria", "overlord": "hre", "cause": "ランツベルクの分割（ルートヴィヒ4世の子らが上下バイエルンを分ける）"}
+    - {"from": 1363, "owner": "bavaria_landshut", "overlord": "hre", "cause": "上バイエルンがランツフート系のシュテファン2世のものに"}
+    - {"from": 1392, "owner": "bavaria_ingolstadt", "overlord": "hre", "cause": "バイエルンの第3次分割（ミュンヘン・インゴルシュタット・ランツフートの3系統）", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+    - {"from": 1447, "owner": "bavaria_landshut", "overlord": "hre", "cause": "インゴルシュタット系の断絶でランツフート系が継ぐ", "source": "https://de.wikipedia.org/wiki/Landesteilungen_Bayerns"}
+
+- id: pre1453_passau_m
+  name: "パッサウ"
+  until: 1452
+  select:
+    pieces: [DEU-Passau_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "passau", "overlord": "hre", "note": "パッサウ司教の都"}
+
+- id: pre1453_abteiland_m
+  name: "アプタイラント"
+  until: 1452
+  select:
+    pieces: [DEU-Freyung_Grafenau]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1161, "owner": "passau", "overlord": "hre", "cause": "皇帝フリードリヒ1世がニーダーンブルク修道院とその領地（アプタイラント）をパッサウ司教に与える"}
+
+- id: pre1453_berchtesgaden_m
+  name: "ベルヒテスガーデン"
+  until: 1452
+  select:
+    pieces: [DEU-Berchtesgadener_Land]
+  note: "バート・ライヒェンハル（バイエルン公領）、ラウフェン（ザルツブルク大司教領）を含む"
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1156, "owner": "berchtesgaden", "overlord": "hre", "cause": "皇帝フリードリヒ1世の特許状で、ベルヒテスガーデン修道院（1102年創建）が帝国に直属", "source": "https://de.wikipedia.org/wiki/Fürstpropstei_Berchtesgaden"}
+
+- id: pre1453_eichstatt_m
+  name: "アイヒシュテット"
+  until: 1452
+  select:
+    pieces: [DEU-Eichstatt]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ヒルシュベルク伯領・アイヒシュテット司教"}
+    - {"from": 1305, "owner": "eichstatt", "overlord": "hre", "cause": "ヒルシュベルク伯家の断絶で遺領がアイヒシュテット司教領に", "source": "https://de.wikipedia.org/wiki/Hochstift_Eichstätt"}
+
+- id: pre1453_regensburg_m
+  name: "レーゲンスブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Regensburg_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "bavaria", "overlord": "hre", "note": "バイエルン大公の都。司教座"}
+    - {"from": 1245, "owner": "other_hre", "overlord": "hre", "label": "帝国都市レーゲンスブルク", "cause": "皇帝フリードリヒ2世の特許状で帝国都市に"}
+
+- id: pre1453_augsburg_c_m
+  name: "アウクスブルク"
+  until: 1452
+  select:
+    pieces: [DEU-Augsburg_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "augsburg_bishopric", "overlord": "hre", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1276, "owner": "other_hre", "overlord": "hre", "label": "帝国都市アウクスブルク", "cause": "国王ルドルフ1世の特許状で帝国都市に"}
+
+- id: pre1453_augsburg_b_m
+  name: "アウクスブルク司教領（フュッセン）"
+  until: 1452
+  select:
+    pieces: [DEU-Augsburg_Landkreis, DEU-Ostallgau]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "augsburg_bishopric", "overlord": "hre", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_dillingen_m
+  name: "ディリンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Dillingen_a_d_Donau]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1258, "owner": "augsburg_bishopric", "overlord": "hre", "cause": "ディリンゲン伯ハルトマン（アウクスブルク司教）が伯領を司教座に寄進"}
+
+- id: pre1453_ries_m
+  name: "リース（ネルトリンゲン・エッティンゲン）"
+  until: 1452
+  select:
+    pieces: [DEU-Donau_Ries]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "エッティンゲン伯領・帝国都市ネルトリンゲン", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_burgau_m
+  name: "ブルガウ"
+  until: 1452
+  select:
+    pieces: [DEU-Gunzburg, DEU-Neu_Ulm]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "ブルガウ辺境伯領", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1301, "owner": "habsburg", "overlord": "hre", "cause": "ハプスブルク家がブルガウ辺境伯領を得る", "source": "https://de.wikipedia.org/wiki/Markgrafschaft_Burgau"}
+
+- id: pre1453_kempten_m
+  name: "ケンプテン"
+  until: 1452
+  select:
+    pieces: [DEU-Kempten_Allgau_Kreisfreie_Stadt, DEU-Oberallgau]
+  note: "帝国都市ケンプテンを含む"
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1213, "owner": "kempten", "overlord": "hre", "cause": "皇帝フリードリヒ2世がケンプテン修道院長を帝国諸侯とする"}
+
+- id: pre1453_lindau_m
+  name: "リンダウ・西アルゴイ"
+  until: 1452
+  select:
+    pieces: [DEU-Lindau_Bodensee]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "帝国都市リンダウ・ブレゲンツ伯領", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1451, "owner": "habsburg", "overlord": "hre", "cause": "ハプスブルク家がブレゲンツ伯領の半分（西アルゴイを含む）を買う"}
+
+- id: pre1453_swabian_cities_m
+  name: "メミンゲン・カウフボイレン"
+  until: 1452
+  select:
+    pieces: [DEU-Memmingen_Kreisfreie_Stadt, DEU-Kaufbeuren_Kreisfreie_Stadt]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "帝国都市メミンゲン・カウフボイレン", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_unterallgau_m
+  name: "ミンデルハイム（ウンターアルゴイ）"
+  until: 1452
+  select:
+    pieces: [DEU-Unterallgau]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "ミンデルハイム領主領など", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_breisgau_m
+  name: "ブライスガウ（フライブルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Breisgau_Hochschwarzwald, DEU-Freiburg_im_Breisgau_Stadtkreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1098, "owner": "zahringen", "overlord": "hre", "cause": "ベルトルト2世がシュヴァーベン大公位を放棄し、ツェーリンゲン公の称号とブライスガウなどの家領を保つ", "source": "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {"from": 1218, "owner": "other_hre", "overlord": "hre", "label": "フライブルク伯領（ウラハ家）", "cause": "ツェーリンゲン家の断絶（ベルトルト5世の死）"}
+    - {"from": 1368, "owner": "habsburg", "overlord": "hre", "cause": "フライブルク市が伯から自由を買い、ハプスブルク家に従う", "source": "https://de.wikipedia.org/wiki/Breisgau"}
+
+- id: pre1453_hachberg_m
+  name: "ハッハベルク（エメンディンゲン）"
+  until: 1452
+  select:
+    pieces: [DEU-Emmendingen]
+  note: "1212–1415年はバーデン＝ハッハベルク家の分家"
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1098, "owner": "zahringen", "overlord": "hre", "cause": "ベルトルト2世がシュヴァーベン大公位を放棄し、ツェーリンゲン公の称号とブライスガウなどの家領を保つ", "source": "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {"from": 1112, "owner": "baden", "overlord": "hre", "cause": "ツェーリンゲン家の分家ヘルマン2世がバーデン辺境伯を名のる（ハッハベルクはその家領）", "source": "https://ja.wikipedia.org/wiki/バーデン辺境伯領"}
+
+- id: pre1453_lorrach_m
+  name: "レッテルン（レラハ）"
+  until: 1452
+  select:
+    pieces: [DEU-Lorrach]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1098, "owner": "zahringen", "overlord": "hre", "cause": "ベルトルト2世がシュヴァーベン大公位を放棄し、ツェーリンゲン公の称号とブライスガウなどの家領を保つ", "source": "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {"from": 1218, "owner": "other_hre", "overlord": "hre", "label": "レッテルン領主領", "cause": "ツェーリンゲン家の断絶（ベルトルト5世の死）"}
+    - {"from": 1315, "owner": "other_hre", "overlord": "hre", "label": "ハッハベルク＝ザウゼンベルク辺境伯領", "cause": "レッテルン領主領がハッハベルク＝ザウゼンベルク辺境伯のものに"}
+
+- id: pre1453_waldshut_m
+  name: "ヴァルツフート・ザンクト・ブラジエン"
+  until: 1452
+  select:
+    pieces: [DEU-Waldshut]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1250, "owner": "habsburg", "overlord": "hre", "cause": "ハプスブルク家がヴァルツフートなどライン川の森林都市を築き、ハウエンシュタインを治める"}
+
+- id: pre1453_konstanz_m
+  name: "コンスタンツ・ヘーガウ"
+  until: 1465   # 1453–1464 年は 1452 年と同じ（1466 年からは breisgau）
+  select:
+    pieces: [DEU-Konstanz]
+  note: "ライヒェナウ修道院を含む。ハプスブルク家はラドルフツェル（1298）などを得たが、ネレンブルク方伯領は1465年"
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "コンスタンツ司教領・帝国都市コンスタンツ・ヘーガウの諸伯", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1465, "owner": "habsburg", "overlord": "hre", "cause": "ハプスブルク家がヘーガウのネレンブルク方伯領を買い取る（前方オーストリア。帝国都市コンスタンツは1548年まで帝国直属）", "source": "https://de.wikipedia.org/wiki/Landgrafschaft_Nellenburg"}
+
+- id: pre1453_ortenau_m
+  name: "オルテナウ"
+  until: 1452
+  select:
+    pieces: [DEU-Ortenaukreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1098, "owner": "zahringen", "overlord": "hre", "cause": "ベルトルト2世がシュヴァーベン大公位を放棄し、ツェーリンゲン公の称号とブライスガウなどの家領を保つ", "source": "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {"from": 1218, "owner": "imperial_domain", "overlord": "hre", "label": "オルテナウ（帝国領）", "cause": "ツェーリンゲン家の断絶（ベルトルト5世の死）。オッフェンブルクなどはシュタウフェン家の帝国領に"}
+    - {"from": 1254, "owner": "other_hre", "overlord": "hre", "label": "オルテナウの帝国都市・諸侯", "cause": "シュタウフェン朝の滅亡（大空位時代）。王領が諸侯・都市に分かれる"}
+
+- id: pre1453_baar_m
+  name: "バール（フィリンゲン）"
+  until: 1452
+  select:
+    pieces: [DEU-Schwarzwald_Baar_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1098, "owner": "zahringen", "overlord": "hre", "cause": "ベルトルト2世がシュヴァーベン大公位を放棄し、ツェーリンゲン公の称号とブライスガウなどの家領を保つ", "source": "https://ja.wikipedia.org/wiki/ツェーリンゲン家"}
+    - {"from": 1218, "owner": "other_hre", "overlord": "hre", "label": "フュルステンベルク伯領", "cause": "ツェーリンゲン家の断絶（ベルトルト5世の死）"}
+
+- id: pre1453_rottweil_m
+  name: "ロットヴァイル"
+  until: 1452
+  select:
+    pieces: [DEU-Rottweil]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "帝国都市ロットヴァイル", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_tuttlingen_m
+  name: "トゥットリンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Tuttlingen]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "ヘーガウ・バールの諸伯", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1377, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がトゥットリンゲンを得る（要確認）"}
+    - {"from": 1442, "owner": "wurttemberg_urach", "overlord": "hre", "cause": "ニュルティンゲン条約でヴュルテンベルクがウラハ系とシュトゥットガルト系に分かれる", "source": "https://de.wikipedia.org/wiki/Nürtinger_Vertrag"}
+
+- id: pre1453_baden_m
+  name: "バーデン（ウーフガウ）"
+  until: 1452
+  select:
+    pieces: [DEU-Baden_Baden_Stadtkreis, DEU-Rastatt]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1112, "owner": "baden", "overlord": "hre", "cause": "ヘルマン2世がバーデン城を本拠にバーデン辺境伯を名のる", "source": "https://ja.wikipedia.org/wiki/バーデン辺境伯領"}
+
+- id: pre1453_pforzheim_m
+  name: "ドゥルラハ・プフォルツハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Karlsruhe_Landkreis, DEU-Karlsruhe_Stadtkreis, DEU-Pforzheim_Stadtkreis]
+  note: "ブルッフザール（シュパイアー司教領）を含む"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1219, "owner": "baden", "overlord": "hre", "cause": "バーデン辺境伯ヘルマン5世がプフォルツハイム・ドゥルラハなどを得る", "source": "https://ja.wikipedia.org/wiki/バーデン辺境伯領"}
+
+- id: pre1453_enz_m
+  name: "ファイヒンゲン・マウルブロン"
+  until: 1452
+  select:
+    pieces: [DEU-Enzkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ファイヒンゲン伯領・マウルブロン修道院"}
+    - {"from": 1356, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がファイヒンゲン伯領を得る（1339/56）"}
+
+- id: pre1453_calw_m
+  name: "カルフ"
+  until: 1452
+  select:
+    pieces: [DEU-Calw]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "カルフ伯領", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1345, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がカルフ伯領の大部分を得る"}
+    - {"from": 1442, "owner": "wurttemberg_urach", "overlord": "hre", "cause": "ニュルティンゲン条約でヴュルテンベルクがウラハ系とシュトゥットガルト系に分かれる", "source": "https://de.wikipedia.org/wiki/Nürtinger_Vertrag"}
+
+- id: pre1453_freudenstadt_m
+  name: "ドルンシュテッテン（フロイデンシュタット）"
+  until: 1452
+  select:
+    pieces: [DEU-Freudenstadt]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "シュヴァルツヴァルトの諸領主", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1320, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がドルンシュテッテンなどを得る（要確認）"}
+    - {"from": 1442, "owner": "wurttemberg_urach", "overlord": "hre", "cause": "ニュルティンゲン条約でヴュルテンベルクがウラハ系とシュトゥットガルト系に分かれる", "source": "https://de.wikipedia.org/wiki/Nürtinger_Vertrag"}
+
+- id: pre1453_tubingen_m
+  name: "テュービンゲン・ベーブリンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Tubingen_Landkreis, DEU-Boblingen]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "テュービンゲン宮中伯領", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1342, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯ウルリヒ3世がテュービンゲン宮中伯からテュービンゲンを買う", "source": "https://de.wikipedia.org/wiki/Pfalzgrafschaft_Tübingen"}
+    - {"from": 1442, "owner": "wurttemberg_urach", "overlord": "hre", "cause": "ニュルティンゲン条約でヴュルテンベルクがウラハ系とシュトゥットガルト系に分かれる", "source": "https://de.wikipedia.org/wiki/Nürtinger_Vertrag"}
+
+- id: pre1453_urach_m
+  name: "ウラハ（ロイトリンゲン）"
+  until: 1452
+  select:
+    pieces: [DEU-Reutlingen]
+  note: "帝国都市ロイトリンゲンを含む"
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1265, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がウラハ伯領を得る"}
+    - {"from": 1442, "owner": "wurttemberg_urach", "overlord": "hre", "cause": "ニュルティンゲン条約でヴュルテンベルクがウラハ系とシュトゥットガルト系に分かれる", "source": "https://de.wikipedia.org/wiki/Nürtinger_Vertrag"}
+
+- id: pre1453_zollern_m
+  name: "ツォレルン・バーリンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Zollernalbkreis]
+  note: "ホーエンツォレルン城のあたり（ヘヒンゲン）はツォレルン伯領のまま"
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "hohenzollern", "overlord": "hre", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1403, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がツォレルン＝シャルクスブルク家からバーリンゲンを買う"}
+    - {"from": 1442, "owner": "wurttemberg_urach", "overlord": "hre", "cause": "ニュルティンゲン条約でヴュルテンベルクがウラハ系とシュトゥットガルト系に分かれる", "source": "https://de.wikipedia.org/wiki/Nürtinger_Vertrag"}
+
+- id: pre1453_sigmaringen_m
+  name: "ジグマリンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Sigmaringen]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "ジグマリンゲン伯領・ヴェルデンベルク伯領", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_wurttemberg_m
+  name: "ヴュルテンベルク（シュトゥットガルト・レムス谷）"
+  until: 1452
+  select:
+    pieces: [DEU-Stuttgart_Stadtkreis, DEU-Rems_Murr_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1250, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯ウルリヒ1世がシュタウフェン家から離れ、シュトゥットガルトなどに勢力を広げる", "source": "https://ja.wikipedia.org/wiki/ヴュルテンベルク伯領"}
+
+- id: pre1453_goppingen_m
+  name: "ゲッピンゲン（ホーエンシュタウフェン）"
+  until: 1452
+  select:
+    pieces: [DEU-Goppingen]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "wurttemberg", "overlord": "hre", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる。シュタウフェン家の本拠の地はヴュルテンベルク伯のものに", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_esslingen_m
+  name: "エスリンゲン・テック"
+  until: 1452
+  select:
+    pieces: [DEU-Esslingen]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "テック公領・帝国都市エスリンゲン", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1381, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がテック公からキルヒハイムなどを買う"}
+
+- id: pre1453_ludwigsburg_m
+  name: "アスペルク・グレーニンゲン"
+  until: 1452
+  select:
+    pieces: [DEU-Ludwigsburg]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "アスペルク伯領・グレーニンゲン", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1308, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がアスペルク伯領などを得る"}
+
+- id: pre1453_heilbronn_lk_m
+  name: "ネッカー下流（ラウフェン・ヴァインスベルク）"
+  until: 1452
+  select:
+    pieces: [DEU-Heilbronn_Landkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ヴァインスベルク領主領など"}
+    - {"from": 1360, "owner": "wurttemberg", "overlord": "hre", "cause": "ヴュルテンベルク伯がネッカー下流の領地を集める（14世紀。要確認）"}
+
+- id: pre1453_heilbronn_m
+  name: "ハイルブロン"
+  until: 1452
+  select:
+    pieces: [DEU-Heilbronn_Stadtkreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "帝国都市ハイルブロン"}
+
+- id: pre1453_hohenlohe_m
+  name: "ホーエンローエ"
+  until: 1452
+  select:
+    pieces: [DEU-Hohenlohekreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ホーエンローエ家領"}
+
+- id: pre1453_main_tauber_m
+  name: "タウバー川流域（ヴェルトハイム）"
+  until: 1452
+  select:
+    pieces: [DEU-Main_Tauber_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ヴェルトハイム伯領・マインツとヴュルツブルクの領地"}
+
+- id: pre1453_hall_m
+  name: "シュヴェービッシュ・ハル"
+  until: 1452
+  select:
+    pieces: [DEU-Schwabisch_Hall]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "帝国都市ハル・リンプルク領主領"}
+
+- id: pre1453_ostalb_m
+  name: "エルヴァンゲン・グミュント"
+  until: 1452
+  select:
+    pieces: [DEU-Ostalbkreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "エルヴァンゲン修道院・帝国都市グミュント", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_heidenheim_m
+  name: "ハイデンハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Heidenheim]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "ヘルフェンシュタイン伯領", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+    - {"from": 1450, "owner": "bavaria_landshut", "overlord": "hre", "cause": "ヘルフェンシュタイン伯がハイデンハイムを手放し、ヴュルテンベルクを経てバイエルン＝ランツフート公のものに（1448/50）"}
+
+- id: pre1453_ulm_m
+  name: "ウルム"
+  until: 1452
+  select:
+    pieces: [DEU-Ulm_Stadtkreis, DEU-Alb_Donau_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "帝国都市ウルム", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_upper_swabia_m
+  name: "上シュヴァーベン（ラーフェンスブルク・ビーベラッハ）"
+  until: 1452
+  select:
+    pieces: [DEU-Biberach, DEU-Ravensburg]
+  note: "ラーフェンスブルク・ヴァインガルテンは1179年までヴェルフ家（ヴェルフ6世）の本領"
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "上シュヴァーベンの帝国都市・修道院", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_bodensee_m
+  name: "ボーデン湖北岸"
+  until: 1452
+  select:
+    pieces: [DEU-Bodenseekreis]
+  timeline:
+    - {"from": 1000, "owner": "swabia", "overlord": "hre"}
+    - {"from": 1268, "owner": "other_hre", "overlord": "hre", "label": "ボーデン湖北岸の諸伯・修道院", "cause": "シュタウフェン家のコンラーディンの処刑（1268）でシュヴァーベン大公領が消え、諸侯・帝国都市・修道院に分かれる", "source": "https://ja.wikipedia.org/wiki/コンラーディン"}
+
+- id: pre1453_heidelberg_m
+  name: "ハイデルベルク・マンハイム"
+  until: 1452
+  select:
+    pieces: [DEU-Heidelberg_Stadtkreis, DEU-Mannheim_Stadtkreis, DEU-Rhein_Neckar_Kreis]
+  note: "ハイデルベルクは13世紀から宮中伯の都"
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1156, "owner": "palatinate", "overlord": "hre", "cause": "コンラート（フリードリヒ1世の異母弟）がライン宮中伯となり、ライン中流の宮中伯領（プファルツ）が生まれる", "source": "https://ja.wikipedia.org/wiki/プファルツ選帝侯"}
+
+- id: pre1453_mosbach_m
+  name: "モースバッハ・オーデンヴァルト"
+  until: 1452
+  select:
+    pieces: [DEU-Neckar_Odenwald_Kreis]
+  timeline:
+    - {"from": 1000, "owner": "franconia", "overlord": "hre"}
+    - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "マインツ・ヴュルツブルクの領地・帝国都市モースバッハ"}
+    - {"from": 1330, "owner": "palatinate", "overlord": "hre", "cause": "帝国都市モースバッハなどがプファルツに質入れされる（14世紀）"}
