@@ -675,10 +675,13 @@
       minor: hindu
       note: ケダ（ブジャン渓谷）などの港市にはヒンドゥー教・仏教の寺院があり、シュリーヴィジャヤやチョーラ朝（1025 年の遠征）と結びついた。内陸の人々は精霊の信仰。
     - from: 1420
-      main: sunni
-      minor: other
-      note: マラッカ王国の改宗（15 世紀前半）とともに、半島の港市にイスラームが広まった。
+      main: other
+      minor: sunni
+      note: マラッカ王国の改宗（15 世紀前半）とともに、半島の港市にイスラームが広まった。クダ・パハン・クランタンなどの住民の改宗は15世紀後半から。
     - from: 1453
+      main: other
+      minor: sunni
+    - from: 1470
       main: sunni
       minor: hindu
       note: マラッカ王国の王が 15 世紀前半にイスラームに改宗し、ムザッファル・シャー（在位 1445–59）が国の宗教とした。マラッカの支配・交易とともに、パハン・クダ（1474 年ごろ）・クランタンなど半島のマレー人の間にイスラームが広まった。ヒンドゥー教・仏教の名残も残った。
@@ -690,6 +693,21 @@
       main: sunni
       note: マレー人はムスリム（シャーフィイー派）。各州のスルタンがイスラームの長。
       source: "https://ja.wikipedia.org/wiki/マレーシアのイスラム教"
+
+- id: rel_malacca_town_pre
+  name: マラッカ（1000–1469）
+  until: 1469
+  select:
+    pieces: [MYS-Malacca]
+  timeline:
+    - from: 1000
+      main: other
+      minor: hindu
+    - from: 1420
+      main: sunni
+      minor: other
+      note: マラッカ王国の王の改宗（15 世紀前半）。港町はムスリム商人の町になった。
+
 - id: rel_malaya_west
   name: マレー半島西海岸（ヌグリ・スンビラン・マラッカ・ジョホール・パハン・ペラ）
   select:
@@ -2407,9 +2425,6 @@
       main: other
       minor: sunni
       note: トレンガヌ碑文（1303 年ごろ）にマレー語でイスラームの法が刻まれた。
-    - from: 1420
-      main: sunni
-      minor: other
 
 - id: rel_aceh_pre
   name: アチェ（1000–1452）
