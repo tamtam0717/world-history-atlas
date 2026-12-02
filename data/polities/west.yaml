@@ -24,6 +24,7 @@
   color: "#9db7e0"
   kind: 王国
   rulers:
+    - {name: "ユーグ・カペー", title: "フランス王", from: 987, to: 996, note: "カペー朝を開いた。", source: "https://ja.wikipedia.org/wiki/ユーグ・カペー"}
     - {name: "ロベール2世（敬虔王）", title: "フランス王", from: 996, to: 1031, source: "https://ja.wikipedia.org/wiki/ロベール2世_(フランス王)"}
     - {name: "アンリ1世", title: "フランス王", from: 1031, to: 1060, source: "https://ja.wikipedia.org/wiki/アンリ1世_(フランス王)"}
     - {name: "フィリップ1世", title: "フランス王", from: 1060, to: 1108, note: フランス側のヴェクサン・ガティネ・ブールジュを王領に加えた。, source: "https://ja.wikipedia.org/wiki/フィリップ1世_(フランス王)"}
@@ -172,6 +173,7 @@
     - {name: フランソワ・オランド, title: 大統領, from: 2012, to: 2017, source: "https://en.wikipedia.org/wiki/François_Hollande"}
     - {name: エマニュエル・マクロン, title: 大統領, from: 2017, source: "https://en.wikipedia.org/wiki/Emmanuel_Macron"}
   periods:
+    - {from: 987, to: 999, text: "ロベール家のユーグ・カペーが王に選ばれ、カペー朝が始まった。王が直接治めたのはパリ・オルレアン周辺の王領だけで、王国の大部分は諸侯の領地だった（地図では王国の外枠の中に諸侯を描く）。", source: "https://ja.wikipedia.org/wiki/カペー朝"}
     - from: 1000
       to: 1107
       text: "カペー朝の王が直接治めたのはパリ・オルレアン周辺だけで、ノルマンディー公・アキテーヌ公・トゥールーズ伯・フランドル伯などの大諸侯が王と並ぶ力をもった（封建社会）。"
@@ -269,6 +271,7 @@
   name: ロレーヌ公国
   short: ロレーヌ
   names:
+    - {to: 958, name: "ロートリンゲン公国", short: "ロートリンゲン"}
     - {to: 1047, name: 上ロートリンゲン公国, short: 上ロートリンゲン}   # 959 年にロートリンゲンが上下に分かれる。1048 年からアルザス家（ロレーヌ家）
   color: "#b8d8a8"
   kind: 公国
@@ -727,6 +730,7 @@
   name: イングランド王国
   home_iso: [GBR, {iso: IRL, to: 1921}]   # 本国（潮流の spread が既定で光らせる範囲。docs/movements-format.md）。インド・マルタなどの植民地は含めない
   names:
+    - {to: 926, name: "ウェセックス王国", short: "ウェセックス", kind: "王国（七王国の一つ）"}
     - {to: 1065, name: イングランド王国（アングロ＝サクソン）, short: イングランド}
     - {from: 1066, to: 1648, name: イングランド王国, short: イングランド}
     - {from: 1649, to: 1659, name: イングランド共和国（コモンウェルス）, short: イングランド, kind: 共和国}
@@ -738,6 +742,23 @@
   color: "#eba2a2"
   kind: 王国
   rulers:
+    - {name: "セルディック", title: "ウェセックス王", from: 519, to: 534, note: "伝承上の建国者。", source: "https://ja.wikipedia.org/wiki/セルディック"}
+    - {name: "キンリックからケアウリンまでの王", title: "ウェセックス王", from: 534, to: 592, note: "ケアウリン（560–592）はディラムの戦い（577）でブリトン人を破った。", source: "https://ja.wikipedia.org/wiki/ウェセックス王国"}
+    - {name: "歴代の王", title: "ウェセックス王", from: 592, to: 685, source: "https://ja.wikipedia.org/wiki/ウェセックス王国"}
+    - {name: "カドワラ", title: "ウェセックス王", from: 685, to: 688, source: "https://en.wikipedia.org/wiki/C%C3%A6dwalla"}
+    - {name: "イネ", title: "ウェセックス王", from: 688, to: 726, note: "法典を定め、デヴォンに進出した。", source: "https://en.wikipedia.org/wiki/Ine_of_Wessex"}
+    - {name: "歴代の王", title: "ウェセックス王", from: 726, to: 802, note: "マーシアの覇権の下にあった。", source: "https://ja.wikipedia.org/wiki/ウェセックス王国"}
+    - {name: "エグバート", title: "ウェセックス王", from: 802, to: 839, note: "エレンダンの戦い（825）でマーシアを破り、829年にマーシアも従えて七王国の覇者となった（「イングランドの統一」）。", source: "https://ja.wikipedia.org/wiki/エグバート_(ウェセックス王)"}
+    - {name: "エゼルウルフ", title: "ウェセックス王", from: 839, to: 858, source: "https://en.wikipedia.org/wiki/%C3%86thelwulf"}
+    - {name: "エゼルバルド・エゼルベルト・エゼルレッド1世", title: "ウェセックス王（兄弟が順に）", from: 858, to: 871, source: "https://ja.wikipedia.org/wiki/ウェセックス王国"}
+    - {name: "アルフレッド大王", title: "ウェセックス王（アングロ＝サクソン人の王）", from: 871, to: 899, note: "エディントンの戦い（878）でデーン人を破り、城塞都市（バラ）・海軍を整え、学問を復興した。", source: "https://ja.wikipedia.org/wiki/アルフレッド大王"}
+    - {name: "エドワード長兄王", title: "アングロ＝サクソン人の王", from: 899, to: 924, note: "デーンローの南部を征服した。", source: "https://en.wikipedia.org/wiki/Edward_the_Elder"}
+    - {name: "エゼルスタン", title: "イングランド王", from: 924, to: 939, note: "927年にヨークを取り、最初のイングランド王となった。ブルナンブルの戦い（937）で勝った。", source: "https://ja.wikipedia.org/wiki/エゼルスタン"}
+    - {name: "エドマンド1世", title: "イングランド王", from: 939, to: 946, source: "https://en.wikipedia.org/wiki/Edmund_I"}
+    - {name: "エアドレッド", title: "イングランド王", from: 946, to: 955, source: "https://en.wikipedia.org/wiki/Eadred"}
+    - {name: "エアドウィ", title: "イングランド王", from: 955, to: 959, source: "https://en.wikipedia.org/wiki/Eadwig"}
+    - {name: "エドガー（平和王）", title: "イングランド王", from: 959, to: 975, source: "https://ja.wikipedia.org/wiki/エドガー_(イングランド王)"}
+    - {name: "エドワード殉教王", title: "イングランド王", from: 975, to: 978, source: "https://en.wikipedia.org/wiki/Edward_the_Martyr"}
     - {name: "エゼルレッド2世（無思慮王）", title: "イングランド王", from: 978, to: 1016, note: デーン人の侵入に苦しみ、デーンゲルド（貢納金）を払った。1013–14年はデンマーク王スヴェンに国を追われた。, source: "https://ja.wikipedia.org/wiki/エゼルレッド2世"}
     - {name: "スヴェン1世（双叉髭王）", title: "イングランド王", from: 1013, to: 1014, note: デンマーク王。, source: "https://ja.wikipedia.org/wiki/スヴェン1世_(デンマーク王)"}
     - {name: "エドマンド2世（剛勇王）", title: "イングランド王", from: 1016, to: 1016, source: "https://ja.wikipedia.org/wiki/エドマンド2世_(イングランド王)"}
@@ -823,6 +844,9 @@
     - {name: リシ・スナク, title: 首相, from: 2022, to: 2024, source: "https://en.wikipedia.org/wiki/Rishi_Sunak"}
     - {name: キア・スターマー, title: 首相, from: 2024, note: 労働党。, source: "https://en.wikipedia.org/wiki/Keir_Starmer"}
   periods:
+    - {from: 519, to: 824, text: "サクソン人のウェセックス王国。ブリトン人の地を西へ広げ（ディラム 577、デヴォン 710）、8世紀はマーシアの覇権に従った。", source: "https://ja.wikipedia.org/wiki/ウェセックス王国"}
+    - {from: 825, to: 926, text: "エグバートがマーシアを破って七王国の覇者となった。デーン人の大侵入に対し、アルフレッド大王がウェセックスを守り、その子孫がデーンローを取り戻した。", source: "https://ja.wikipedia.org/wiki/アルフレッド大王"}
+    - {from: 927, to: 999, text: "エゼルスタンがヨークを取り、イングランド王国が生まれた。エドガーの時代に修道院改革が進んだが、980年代からデーン人の襲撃が再び激しくなり、デーンゲルド（退去料）を払った。", source: "https://ja.wikipedia.org/wiki/イングランド王国"}
     - from: 1000
       to: 1065
       text: "デーン人の侵入が続き、1016年にデンマーク王子クヌートが王となった（北海帝国）。1042年にアングロ＝サクソンの王家が戻った。"
@@ -908,7 +932,20 @@
   short: スコットランド
   color: "#c7b5e3"
   kind: 王国
+  names:
+    - {to: 899, name: "アルバ王国（スコット人とピクト人の王国）", short: "アルバ"}
   rulers:
+    - {name: "ケネス1世（ケネス・マカルピン）", title: "ピクト人とスコット人の王", from: 843, to: 858, source: "https://ja.wikipedia.org/wiki/ケネス1世_(スコットランド王)"}
+    - {name: "ドナルド1世", title: "アルバ王", from: 858, to: 862, source: "https://ja.wikipedia.org/wiki/ドナルド1世_(スコットランド王)"}
+    - {name: "コンスタンティン1世", title: "アルバ王", from: 862, to: 877, source: "https://ja.wikipedia.org/wiki/コンスタンティン1世_(スコットランド王)"}
+    - {name: "アエドとギリック", title: "アルバ王", from: 877, to: 889, source: "https://en.wikipedia.org/wiki/Giric"}
+    - {name: "ドナルド2世", title: "アルバ王", from: 889, to: 900, source: "https://ja.wikipedia.org/wiki/ドナルド2世_(スコットランド王)"}
+    - {name: "コンスタンティン2世", title: "スコットランド王", from: 900, to: 943, note: "ブルナンブルの戦い（937）でエゼルスタンに敗れた。", source: "https://ja.wikipedia.org/wiki/コンスタンティン2世_(スコットランド王)"}
+    - {name: "マルカム1世", title: "スコットランド王", from: 943, to: 954, source: "https://ja.wikipedia.org/wiki/マルカム1世_(スコットランド王)"}
+    - {name: "インダルフ", title: "スコットランド王", from: 954, to: 962, note: "エディンバラを得た。", source: "https://en.wikipedia.org/wiki/Indulf"}
+    - {name: "ダフ・クレン", title: "スコットランド王", from: 962, to: 971, source: "https://en.wikipedia.org/wiki/Dub_mac_Ma%C3%ADl_Choluim"}
+    - {name: "ケネス2世", title: "スコットランド王", from: 971, to: 995, source: "https://ja.wikipedia.org/wiki/ケネス2世_(スコットランド王)"}
+    - {name: "コンスタンティン3世", title: "スコットランド王", from: 995, to: 997, source: "https://ja.wikipedia.org/wiki/コンスタンティン3世_(スコットランド王)"}
     - {name: "ケネス3世", title: "スコットランド王", from: 997, to: 1005, source: "https://ja.wikipedia.org/wiki/ケネス3世_(スコットランド王)"}
     - {name: "マルカム2世", title: "スコットランド王", from: 1005, to: 1034, note: カラムの戦い（1018）でロージアンを得た。, source: "https://ja.wikipedia.org/wiki/マルカム2世_(スコットランド王)"}
     - {name: "ダンカン1世", title: "スコットランド王", from: 1034, to: 1040, source: "https://ja.wikipedia.org/wiki/ダンカン1世_(スコットランド王)"}
@@ -944,6 +981,7 @@
     - {name: メアリ2世, title: スコットランド女王, from: 1689, to: 1694, source: "ja.wikipedia: メアリー2世 (イングランド女王)"}
     - {name: アン, title: スコットランド女王, from: 1702, to: 1707, source: "ja.wikipedia: アン (イギリス女王)"}
   periods:
+    - {from: 843, to: 999, text: "ダルリアダのケネス・マカルピンがピクト人の王を兼ね、スコットランド（アルバ）王国が始まった。ヴァイキングの侵入を受けながら、10世紀にエディンバラ・ロージアンへ進んだ。", source: "https://ja.wikipedia.org/wiki/スコットランド王国"}
     - from: 1000
       to: 1285
       text: "スコット人とピクト人のアルバ王国が、南のロージアン・ストラスクライドを合わせ、デイヴィッド1世のころから封建制を取り入れた。"
@@ -1817,6 +1855,10 @@
   color: "#f2c08a"
   kind: 王国
   rulers:
+    - {name: "ロドリーゴ", title: "カスティリャ伯", from: 850, to: 873, source: "https://en.wikipedia.org/wiki/Rodrigo_of_Castile"}
+    - {name: "ディエゴ・ロドリゲス（ポルセロス）", title: "カスティリャ伯", from: 873, to: 885, note: "ブルゴスを建てた（884）。", source: "https://en.wikipedia.org/wiki/Diego_Rodr%C3%ADguez_Porcelos"}
+    - {name: "フェルナン・ゴンサレス", title: "カスティリャ伯", from: 931, to: 970, note: "諸伯領をまとめ、レオン王から事実上独立した。", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
+    - {name: "ガルシア・フェルナンデス", title: "カスティリャ伯", from: 970, to: 995, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_Fern%C3%A1ndez_of_Castile"}
     - {name: "サンチョ・ガルシア", title: "カスティリャ伯", from: 995, to: 1017, source: "https://ja.wikipedia.org/wiki/サンチョ・ガルシア"}
     - {name: "ガルシア・サンチェス", title: "カスティリャ伯", from: 1017, to: 1029, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_of_Castile"}
     - {name: "フェルナンド1世", title: "カスティリャ伯（1035年から王。1037年からレオン王）", from: 1029, to: 1065, source: "https://ja.wikipedia.org/wiki/フェルナンド1世_(カスティーリャ王)"}
@@ -1843,6 +1885,7 @@
     - {name: フアナ, title: カスティリャ女王, from: 1504, to: 1516, note: 精神を病んだとされ、夫フェリペ1世（1506年）、ついで父フェルナンド（摂政、1507–16年）が統治した。1555年に没するまで名目上は女王。, source: "ja.wikipedia: フアナ (カスティーリャ女王)"}
     - {name: フェリペ1世, title: カスティリャ王（フアナの夫）, from: 1506, to: 1506, note: ハプスブルク家（皇帝マクシミリアン1世の子、「美公」）。即位の年に死去した。, source: "ja.wikipedia: フェリペ1世 (カスティーリャ王)"}
   periods:
+    - {from: 932, to: 999, text: "レオン王国の東の辺境の伯領（城の国）。フェルナン・ゴンサレスがまとめ、事実上独立した。", source: "https://ja.wikipedia.org/wiki/カスティーリャ伯"}
     - from: 1000
       to: 1229
       text: "カスティリャ伯領から王国となり、トレド征服（1085）でタホ川まで進んだ。ムラービト朝・ムワッヒド朝と戦い、ラス・ナバス・デ・トロサの戦い（1212）で勝った。"
@@ -1919,7 +1962,15 @@
   short: ナバラ
   color: "#dbb3e9"
   kind: 王国
+  names:
+    - {to: 999, name: "パンプローナ王国（ナバラ）", short: "パンプローナ"}
   rulers:
+    - {name: "イニゴ・アリスタ", title: "パンプローナ王", from: 824, to: 851, source: "https://en.wikipedia.org/wiki/%C3%8D%C3%B1igo_Arista"}
+    - {name: "ガルシア・イニゲス", title: "パンプローナ王", from: 851, to: 882, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_%C3%8D%C3%B1iguez_of_Pamplona"}
+    - {name: "フォルトゥン・ガルセス", title: "パンプローナ王", from: 882, to: 905, source: "https://en.wikipedia.org/wiki/Fort%C3%BAn_Garc%C3%A9s_of_Pamplona"}
+    - {name: "サンチョ・ガルセス1世", title: "パンプローナ王", from: 905, to: 925, note: "ヒメノ家の王。ナヘラ（リオハ）を取った。", source: "https://en.wikipedia.org/wiki/Sancho_I_of_Pamplona"}
+    - {name: "ガルシア・サンチェス1世", title: "パンプローナ王", from: 925, to: 970, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_I_of_Pamplona"}
+    - {name: "サンチョ・ガルセス2世", title: "パンプローナ王", from: 970, to: 994, source: "https://en.wikipedia.org/wiki/Sancho_II_of_Pamplona"}
     - {name: "ガルシア・サンチェス2世", title: "パンプローナ王", from: 994, to: 1004, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_II_of_Pamplona"}
     - {name: "サンチョ3世（大王）", title: "パンプローナ王", from: 1004, to: 1035, note: アラゴン・カスティリャも治め、キリスト教諸国の最大の王となった。, source: "https://ja.wikipedia.org/wiki/サンチョ3世_(ナバラ王)"}
     - {name: "ガルシア・サンチェス3世", title: "ナバラ王", from: 1035, to: 1054, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_S%C3%A1nchez_III_of_Pamplona"}
@@ -1950,6 +2001,7 @@
     - {name: エンリケ3世（アンリ・ド・ブルボン）, title: ナバラ王, from: 1572, to: 1610, note: 1589年からフランス王アンリ4世。, source: "ja.wikipedia: アンリ4世 (フランス王)"}
     - {name: ルイス2世（フランス王ルイ13世）, title: ナバラ王, from: 1610, to: 1620, note: 1620年にナバラとベアルンをフランス王国に統合した。, source: "ja.wikipedia: ルイ13世 (フランス王)"}
   periods:
+    - {from: 824, to: 999, text: "バスク人の王国。イスラーム側のバヌー・カシー家と婚姻で結び、10世紀にリオハ・アラゴン伯領に広げた。", source: "https://ja.wikipedia.org/wiki/ナバラ王国"}
     - from: 1000
       to: 1134
       text: "パンプローナ王サンチョ3世（大王）がキリスト教諸国の大半を治めたが、死後に分かれた。1076–1134年はアラゴン王が兼ねた。"
@@ -2029,6 +2081,10 @@
   color: "#d9c6f2"
   kind: 公国
   rulers:
+    - {name: "リシャール（司法公）", title: "オータン伯・ブルゴーニュ公", from: 880, to: 921, source: "https://en.wikipedia.org/wiki/Richard,_Duke_of_Burgundy"}
+    - {name: "ラウール", title: "ブルゴーニュ公（923年から西フランク王）", from: 921, to: 923, source: "https://ja.wikipedia.org/wiki/ラウール_(西フランク王)"}
+    - {name: "ユーグ（黒公）・ジルベール", title: "ブルゴーニュ公", from: 923, to: 956, source: "https://en.wikipedia.org/wiki/Hugh_the_Black"}
+    - {name: "オトン", title: "ブルゴーニュ公（ロベール家）", from: 956, to: 965, source: "https://en.wikipedia.org/wiki/Otto,_Duke_of_Burgundy"}
     - {name: "アンリ（尊者）", title: "ブルゴーニュ公", from: 965, to: 1002, source: "https://en.wikipedia.org/wiki/Henry_I,_Duke_of_Burgundy"}
     - {name: "ロベール1世", title: "ブルゴーニュ公", from: 1032, to: 1076, note: フランス王アンリ1世の弟。カペー家のブルゴーニュ公家の祖。, source: "https://ja.wikipedia.org/wiki/ロベール1世_(ブルゴーニュ公)"}
     - {name: "ユーグ1世", title: "ブルゴーニュ公", from: 1076, to: 1079, source: "https://en.wikipedia.org/wiki/Hugh_I,_Duke_of_Burgundy"}
@@ -2070,7 +2126,16 @@
   short: ブルターニュ
   color: "#dfd3a2"
   kind: 公国
+  names:
+    - {to: 850, name: "ブルターニュ（ブリトン人の諸侯）", short: "ブルターニュ", kind: "諸侯国"}
+    - {from: 851, to: 906, name: "ブルターニュ王国", short: "ブルターニュ", kind: "王国"}
   rulers:
+    - {name: "ノミノエ", title: "ブルターニュの支配者", from: 845, to: 851, note: "831年に皇帝の代理となり、845年にシャルル2世を破って自立した。", source: "https://ja.wikipedia.org/wiki/ノミノエ"}
+    - {name: "エリスポエ", title: "ブルターニュ王", from: 851, to: 857, source: "https://en.wikipedia.org/wiki/Erispoe"}
+    - {name: "サロモン", title: "ブルターニュ王", from: 857, to: 874, source: "https://en.wikipedia.org/wiki/Salomon,_King_of_Brittany"}
+    - {name: "アラン1世（大王）", title: "ブルターニュ王", from: 888, to: 907, source: "https://en.wikipedia.org/wiki/Alan_I,_King_of_Brittany"}
+    - {name: "アラン2世（バルブトルト）", title: "ブルターニュ公", from: 937, to: 952, note: "ヴァイキングを追い出した。", source: "https://en.wikipedia.org/wiki/Alan_II,_Duke_of_Brittany"}
+    - {name: "コナン1世", title: "ブルターニュ公", from: 990, to: 992, source: "https://en.wikipedia.org/wiki/Conan_I_of_Rennes"}
     - {name: "ジョフロワ1世", title: "ブルターニュ公", from: 992, to: 1008, source: "https://en.wikipedia.org/wiki/Geoffrey_I,_Duke_of_Brittany"}
     - {name: "アラン3世", title: "ブルターニュ公", from: 1008, to: 1040, source: "https://en.wikipedia.org/wiki/Alan_III,_Duke_of_Brittany"}
     - {name: "コナン2世", title: "ブルターニュ公", from: 1040, to: 1066, source: "https://en.wikipedia.org/wiki/Conan_II,_Duke_of_Brittany"}
@@ -2095,6 +2160,9 @@
     - {name: クロード, title: ブルターニュ女公, from: 1514, to: 1524, note: フランス王フランソワ1世の妃。, source: "ja.wikipedia: クロード・ド・フランス"}
     - {name: フランソワ3世, title: ブルターニュ公（フランス王太子）, from: 1524, to: 1536, note: 実権は父フランソワ1世。1532年にブルターニュはフランスに統合された。, source: "ja.wikipedia: フランソワ (王太子)"}
   periods:
+    - {from: 476, to: 844, text: "ブリテン島から移ってきたブリトン人の小王国の地。フランク王国の支配はゆるかった。", source: "https://ja.wikipedia.org/wiki/ブルターニュ"}
+    - {from: 845, to: 918, text: "ノミノエがフランクから自立し、子のエリスポエ・サロモンが王を名のった。", source: "https://ja.wikipedia.org/wiki/ブルターニュ公国"}
+    - {from: 919, to: 999, text: "ヴァイキングの占領（919–936）の後、アラン2世が公国を立て直した。", source: "https://ja.wikipedia.org/wiki/ブルターニュ公国"}
     - from: 1000
       to: 1340
       text: "ブルトン人の公国。フランス王とイングランド王（アンジュー家）の間で揺れながら半ば独立を保った。"
@@ -2307,12 +2375,16 @@
   color: "#e8875a"
   kind: 公国（フランス王の封臣）
   rulers:
+    - {name: "ロロ", title: "ルーアン伯（ノルマンディーの支配者）", from: 911, to: 927, note: "ヴァイキングの首領。シャルル3世から土地を与えられ、洗礼を受けた。", source: "https://ja.wikipedia.org/wiki/ロロ"}
+    - {name: "ギヨーム1世（長剣公）", title: "ルーアン伯", from: 927, to: 942, source: "https://en.wikipedia.org/wiki/William_I_Longsword"}
+    - {name: "リシャール1世（無畏公）", title: "ルーアン伯・ノルマンディー公", from: 942, to: 996, source: "https://ja.wikipedia.org/wiki/リシャール1世_(ノルマンディー公)"}
     - {name: リシャール2世, title: ノルマンディー公, from: 996, to: 1026, source: "ja.wikipedia: リシャール2世 (ノルマンディー公)"}
     - {name: リシャール3世, title: ノルマンディー公, from: 1026, to: 1027, source: "ja.wikipedia: リシャール3世 (ノルマンディー公)"}
     - {name: ロベール1世, title: ノルマンディー公, from: 1027, to: 1035, source: "ja.wikipedia: ロベール1世 (ノルマンディー公)"}
     - {name: ギヨーム2世, title: ノルマンディー公, from: 1035, to: 1087, note: 1066年にイングランド王ウィリアム1世（征服王）となる。, source: "ja.wikipedia: ウィリアム1世 (イングランド王)"}
     - {name: ロベール2世（短袴公）, title: ノルマンディー公, from: 1087, to: 1106, note: 征服王の長男。第1回十字軍に加わった。タンシュブレーの戦いで弟ヘンリ1世に敗れ、捕らえられた。, source: "https://en.wikipedia.org/wiki/Robert_Curthose"}
   periods:
+    - {from: 911, to: 999, text: "ヴァイキングの首領ロロがシャルル3世から与えられた地（ノルマン人の国）。人々はしだいにフランス語を話すキリスト教徒になった。", source: "https://ja.wikipedia.org/wiki/ノルマンディー公国"}
     - from: 1000
       to: 1066
       text: ヴァイキングの子孫のノルマンディー公が、フランス王の封臣として強い公国を築いた。南イタリア・シチリアに渡ったノルマン人もいた。
@@ -2330,6 +2402,13 @@
   color: "#a8d99e"
   kind: 公国（フランス王の封臣）
   rulers:
+    - {name: "ウード（エウド）", title: "アキテーヌ公", from: 700, to: 735, note: "在位の始まりは要確認。トゥールーズの戦い（721）でイスラーム軍を破った。", source: "https://en.wikipedia.org/wiki/Odo_the_Great"}
+    - {name: "フナルド1世", title: "アキテーヌ公", from: 735, to: 745, source: "https://en.wikipedia.org/wiki/Hunald_I"}
+    - {name: "ワイファリウス（ワイフェール）", title: "アキテーヌ公", from: 745, to: 768, note: "ピピン3世と戦って殺された。", source: "https://en.wikipedia.org/wiki/Waiofar"}
+    - {name: "ラムヌルフ2世", title: "ポワティエ伯・アキテーヌ公", from: 887, to: 890, source: "https://en.wikipedia.org/wiki/Ramnulf_II,_Duke_of_Aquitaine"}
+    - {name: "ギヨーム1世（敬虔公）", title: "アキテーヌ公・オーヴェルニュ伯", from: 893, to: 918, note: "クリュニー修道院を建てた（910）。", source: "https://en.wikipedia.org/wiki/William_I,_Duke_of_Aquitaine"}
+    - {name: "ポワティエ伯家の公たち", title: "ポワティエ伯（アキテーヌ公）", from: 918, to: 963, note: "アキテーヌ公の位はトゥールーズ伯と争った。ギヨーム3世（麻くず頭公）の時代に確定した。", source: "https://ja.wikipedia.org/wiki/アキテーヌ公"}
+    - {name: "ギヨーム4世（鉄腕公）", title: "アキテーヌ公", from: 963, to: 995, source: "https://en.wikipedia.org/wiki/William_IV,_Duke_of_Aquitaine"}
     - {name: ギヨーム5世（大公）, title: アキテーヌ公・ポワティエ伯, from: 995, to: 1030, source: "https://en.wikipedia.org/wiki/William_V,_Duke_of_Aquitaine"}
     - {name: ギヨーム6世, title: アキテーヌ公, from: 1030, to: 1038, source: "https://en.wikipedia.org/wiki/William_VI,_Duke_of_Aquitaine"}
     - {name: ウード, title: アキテーヌ公・ガスコーニュ公, from: 1038, to: 1039, source: "https://en.wikipedia.org/wiki/Odo,_Duke_of_Gascony"}
@@ -2339,6 +2418,8 @@
     - {name: ギヨーム10世, title: アキテーヌ公, from: 1126, to: 1137, source: "ja.wikipedia: ギヨーム10世 (アキテーヌ公)"}
     - {name: アリエノール, title: アキテーヌ女公, from: 1137, to: 1204, note: フランス王ルイ7世（1137–52）、ついでイングランド王ヘンリ2世（1152–）と結婚した。, source: "ja.wikipedia: アリエノール・ダキテーヌ"}
   periods:
+    - {from: 700, to: 768, text: "メロヴィング朝の衰えに乗じて自立したアキテーヌ公国。ピピン3世に征服された。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 888, to: 999, text: "ポワティエ伯・オーヴェルニュ伯がアキテーヌ公を名のり、西フランク王国の大諸侯となった。", source: "https://ja.wikipedia.org/wiki/アキテーヌ公"}
     - from: 1000
       to: 1136
       text: ポワティエ伯がアキテーヌ公を兼ね、フランス南西部の大部分を治めた。南フランスの宮廷ではトルバドゥールの叙情詩が生まれた。
@@ -2351,7 +2432,12 @@
   short: ガスコーニュ
   color: "#d8b890"
   kind: 公国
+  periods:
+    - {from: 660, to: 999, text: "ピレネー山脈の北のバスク人（ヴァスコン人）の公国。フランク王の支配はゆるかった。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
   rulers:
+    - {name: "ルプス1世", title: "ヴァスコニア公", from: 670, to: 676, note: "在位年は推定（要確認）。", source: "https://en.wikipedia.org/wiki/Lupus_I_of_Aquitaine"}
+    - {name: "ギヨーム・サンシュ", title: "ガスコーニュ公", from: 961, to: 996, source: "https://en.wikipedia.org/wiki/William_II_Sánchez_of_Gascony"}
+    - {name: "ベルナール・ギヨーム", title: "ガスコーニュ公", from: 996, to: 1009, source: "https://en.wikipedia.org/wiki/Bernard_William_of_Gascony"}
     - {name: サンシュ6世ギヨーム, title: ガスコーニュ公, from: 1009, to: 1032, note: 最後のガスコーニュ公家の当主。, source: "https://en.wikipedia.org/wiki/Sancho_VI_William_of_Gascony"}
   note: 1032年に公家が絶え、公領はアキテーヌ公（ポワティエ伯）の手に移った（1063年に確定）。
   source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"
@@ -2437,6 +2523,9 @@
   color: "#f2d36e"
   kind: 伯領（フランス王の封臣）
   rulers:
+    - {name: "ウード", title: "トゥールーズ伯", from: 886, to: 918, source: "https://en.wikipedia.org/wiki/Odo_of_Toulouse"}
+    - {name: "レーモン2世", title: "トゥールーズ伯", from: 918, to: 924, source: "https://en.wikipedia.org/wiki/Raymond_II,_Count_of_Toulouse"}
+    - {name: "レーモン3世ポンス", title: "トゥールーズ伯・ゴティア辺境伯", from: 924, to: 950, source: "https://en.wikipedia.org/wiki/Raymond_III_Pons,_Count_of_Toulouse"}
     - {name: ギヨーム3世（タイユフェール）, title: トゥールーズ伯, from: 950, to: 1037, source: "https://en.wikipedia.org/wiki/William_III,_Count_of_Toulouse"}
     - {name: ポンス, title: トゥールーズ伯, from: 1037, to: 1060, source: "https://en.wikipedia.org/wiki/Pons,_Count_of_Toulouse"}
     - {name: ギヨーム4世, title: トゥールーズ伯, from: 1061, to: 1094, source: "https://en.wikipedia.org/wiki/William_IV,_Count_of_Toulouse"}
@@ -2510,7 +2599,24 @@
   short: レオン
   color: "#e5a0b4"
   kind: 王国
+  names:
+    - {to: 909, name: "アストゥリアス王国", short: "アストゥリアス"}
   rulers:
+    - {name: "ペラーヨ", title: "アストゥリアス王", from: 718, to: 737, note: "コバドンガの戦いでイスラーム軍を破った（レコンキスタの始まりとされる）。", source: "https://ja.wikipedia.org/wiki/ペラーヨ"}
+    - {name: "ファフィラ", title: "アストゥリアス王", from: 737, to: 739, source: "https://en.wikipedia.org/wiki/Favila_of_Asturias"}
+    - {name: "アルフォンソ1世", title: "アストゥリアス王", from: 739, to: 757, note: "ガリシア・カンタブリアを合わせた。", source: "https://en.wikipedia.org/wiki/Alfonso_I_of_Asturias"}
+    - {name: "フルエラ1世からベルムード1世までの王", title: "アストゥリアス王", from: 757, to: 791, note: "フルエラ1世（757–768）・アウレリオ・シロ・マウレガト・ベルムード1世。", source: "https://en.wikipedia.org/wiki/List_of_Asturian_monarchs"}
+    - {name: "アルフォンソ2世（貞潔王）", title: "アストゥリアス王", from: 791, to: 842, note: "オビエドを都とし、サンティアゴの聖ヤコブの墓の発見を支えた。", source: "https://en.wikipedia.org/wiki/Alfonso_II_of_Asturias"}
+    - {name: "ラミロ1世", title: "アストゥリアス王", from: 842, to: 850, source: "https://en.wikipedia.org/wiki/Ramiro_I_of_Asturias"}
+    - {name: "オルドーニョ1世", title: "アストゥリアス王", from: 850, to: 866, source: "https://en.wikipedia.org/wiki/Ordo%C3%B1o_I_of_Asturias"}
+    - {name: "アルフォンソ3世（大王）", title: "アストゥリアス王", from: 866, to: 910, note: "ドゥエロ川まで入植を進めた。", source: "https://en.wikipedia.org/wiki/Alfonso_III_of_Asturias"}
+    - {name: "ガルシア1世", title: "レオン王", from: 910, to: 914, note: "都をレオンに移した。", source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_I_of_Le%C3%B3n"}
+    - {name: "オルドーニョ2世", title: "レオン王", from: 914, to: 924, source: "https://en.wikipedia.org/wiki/Ordo%C3%B1o_II_of_Le%C3%B3n"}
+    - {name: "フルエラ2世・アルフォンソ4世", title: "レオン王", from: 924, to: 931, source: "https://en.wikipedia.org/wiki/Alfonso_IV_of_Le%C3%B3n"}
+    - {name: "ラミロ2世", title: "レオン王", from: 931, to: 951, note: "シマンカスの戦い（939）でアブド・アッラフマーン3世を破った。", source: "https://en.wikipedia.org/wiki/Ramiro_II_of_Le%C3%B3n"}
+    - {name: "オルドーニョ3世・サンチョ1世・オルドーニョ4世", title: "レオン王", from: 951, to: 966, source: "https://en.wikipedia.org/wiki/Sancho_I_of_Le%C3%B3n"}
+    - {name: "ラミロ3世", title: "レオン王", from: 966, to: 985, source: "https://en.wikipedia.org/wiki/Ramiro_III_of_Le%C3%B3n"}
+    - {name: "ベルムード2世", title: "レオン王", from: 985, to: 999, note: "マンスールの遠征に苦しんだ（997年のサンティアゴ略奪）。", source: "https://en.wikipedia.org/wiki/Bermudo_II_of_Le%C3%B3n"}
     - {name: アルフォンソ5世, title: レオン王, from: 999, to: 1028, source: "https://en.wikipedia.org/wiki/Alfonso_V_of_Le%C3%B3n"}
     - {name: ベルムード3世, title: レオン王, from: 1028, to: 1037, source: "https://en.wikipedia.org/wiki/Bermudo_III_of_Le%C3%B3n"}
     - {name: フェルナンド1世, title: レオン王・カスティリャ王, from: 1037, to: 1065, source: "ja.wikipedia: フェルナンド1世 (カスティーリャ王)"}
@@ -2520,6 +2626,8 @@
     - {name: フェルナンド2世, title: レオン王, from: 1157, to: 1188, source: "https://en.wikipedia.org/wiki/Ferdinand_II_of_Le%C3%B3n"}
     - {name: アルフォンソ9世, title: レオン王, from: 1188, to: 1230, note: 1188年にレオンの議会（コルテス）を開いた（ヨーロッパの身分制議会の早い例）。, source: "https://en.wikipedia.org/wiki/Alfonso_IX_of_Le%C3%B3n"}
   periods:
+    - {from: 718, to: 909, text: "コバドンガの戦いの後、アストゥリアスの山地に生まれたキリスト教徒の王国。ベルベル人の反乱（740）の後ガリシアを合わせ、9世紀にドゥエロ川の北へ入植を進めた（レコンキスタの始まり）。", source: "https://ja.wikipedia.org/wiki/アストゥリアス王国"}
+    - {from: 910, to: 999, text: "都をレオンに移した。カスティリャ伯が自立し、後ウマイヤ朝のマンスール（アルマンゾル）の遠征に苦しんだ。", source: "https://ja.wikipedia.org/wiki/レオン王国"}
     - from: 1000
       to: 1037
       text: アストゥリアス王国を継ぐレオン王国。後ウマイヤ朝の宰相マンスールの遠征に苦しんだ。
@@ -2536,7 +2644,13 @@
   short: バルセロナ
   color: "#faa696"
   kind: 伯領
+  periods:
+    - {from: 878, to: 999, text: "フランク王国のヒスパニア辺境伯領から生まれたカタルーニャの伯領。988年からフランク王に従わなくなった。", source: "https://ja.wikipedia.org/wiki/バルセロナ伯"}
   rulers:
+    - {name: "ギフレ1世（毛深伯）", title: "バルセロナ伯", from: 878, to: 897, note: "カタルーニャの諸伯領をまとめ、伯の地位を世襲にした。", source: "https://ja.wikipedia.org/wiki/ギフレ1世"}
+    - {name: "ギフレ2世ボレイ", title: "バルセロナ伯", from: 897, to: 911, source: "https://en.wikipedia.org/wiki/Wilfred_II_Borrell,_Count_of_Barcelona"}
+    - {name: "スニェル", title: "バルセロナ伯", from: 911, to: 947, source: "https://en.wikipedia.org/wiki/Sunyer,_Count_of_Barcelona"}
+    - {name: "ボレイ2世", title: "バルセロナ伯", from: 947, to: 992, note: "マンスールのバルセロナ略奪（985）の後、フランク王への臣従を更新しなかった。", source: "https://en.wikipedia.org/wiki/Borrell_II,_Count_of_Barcelona"}
     - {name: ラモン・ボレイ, title: バルセロナ伯, from: 992, to: 1017, source: "https://en.wikipedia.org/wiki/Ramon_Borrell,_Count_of_Barcelona"}
     - {name: ベレンゲール・ラモン1世, title: バルセロナ伯, from: 1017, to: 1035, source: "https://en.wikipedia.org/wiki/Berenguer_Ramon_I,_Count_of_Barcelona"}
     - {name: ラモン・ベレンゲール1世, title: バルセロナ伯, from: 1035, to: 1076, note: 慣習法「ウザッジェス」をまとめさせた。, source: "https://en.wikipedia.org/wiki/Ramon_Berenguer_I,_Count_of_Barcelona"}
@@ -2552,12 +2666,24 @@
   short: 後ウマイヤ朝
   color: "#9fd49a"
   kind: カリフ国
+  names:
+    - {to: 928, name: "後ウマイヤ朝（コルドバのアミール国）", kind: "アミール国"}
   rulers:
+    - {name: "アブド・アッラフマーン1世", title: "アミール", from: 756, to: 788, note: "アッバース朝の虐殺を逃れたウマイヤ家の生き残り。コルドバの大モスク（メスキータ）を建て始めた。", source: "https://ja.wikipedia.org/wiki/アブド・アッラフマーン1世"}
+    - {name: "ヒシャーム1世", title: "アミール", from: 788, to: 796, source: "https://en.wikipedia.org/wiki/Hisham_I_of_C%C3%B3rdoba"}
+    - {name: "ハカム1世", title: "アミール", from: 796, to: 822, source: "https://en.wikipedia.org/wiki/Al-Hakam_I"}
+    - {name: "アブド・アッラフマーン2世", title: "アミール", from: 822, to: 852, note: "宮廷の文化が栄えた。", source: "https://en.wikipedia.org/wiki/Abd_al-Rahman_II"}
+    - {name: "ムハンマド1世", title: "アミール", from: 852, to: 886, source: "https://en.wikipedia.org/wiki/Muhammad_I_of_C%C3%B3rdoba"}
+    - {name: "ムンズィル・アブドゥッラー", title: "アミール", from: 886, to: 912, note: "各地で反乱が起き、国が乱れた。", source: "https://en.wikipedia.org/wiki/Abdullah_ibn_Muhammad_al-Umawi"}
+    - {name: "アブド・アッラフマーン3世", title: "アミール（929年からカリフ）", from: 912, to: 961, note: "反乱を平定し、929年にカリフを名のった。マディーナ・アッザフラーを建てた。", source: "https://ja.wikipedia.org/wiki/アブド・アッラフマーン3世"}
+    - {name: "ハカム2世", title: "カリフ", from: 961, to: 976, note: "大きな図書館を築いた。", source: "https://ja.wikipedia.org/wiki/ハカム2世"}
     - {name: ヒシャーム2世, title: カリフ, from: 976, to: 1009, note: 実権は宰相マンスール（アルマンゾル、978–1002）とその子アブドゥルマリク（1002–08）が握った。1010–13年にも復位した。, source: "https://en.wikipedia.org/wiki/Hisham_II"}
     - {name: ムハンマド2世, title: カリフ, from: 1009, to: 1010, source: "https://en.wikipedia.org/wiki/Muhammad_II_of_C%C3%B3rdoba"}
     - {name: スライマーン, title: カリフ, from: 1013, to: 1016, note: ベルベル人の軍に担がれ、1009–10年にも位にあった。, source: "https://en.wikipedia.org/wiki/Sulayman_ibn_al-Hakam"}
     - {name: ヒシャーム3世, title: カリフ, from: 1027, to: 1031, note: 最後のカリフ。1031年に廃され、カリフ位は廃止された。1016–27年はハンムード家と後ウマイヤ家の者が位を争った。, source: "https://en.wikipedia.org/wiki/Hisham_III_of_C%C3%B3rdoba"}
   periods:
+    - {from: 756, to: 928, text: "アッバース朝に滅ぼされたウマイヤ家の生き残りがコルドバに建てたアミール国。改宗者（ムワッラド）や地方の豪族の反乱にたびたび苦しんだ。", source: "https://ja.wikipedia.org/wiki/後ウマイヤ朝"}
+    - {from: 929, to: 999, text: "アブド・アッラフマーン3世がカリフを名のり、コルドバは西ヨーロッパ最大の都市として栄えた。宰相マンスール（アルマンゾル、978–1002）がキリスト教諸国に遠征を重ねた。", source: "https://ja.wikipedia.org/wiki/後ウマイヤ朝"}
     - from: 1000
       to: 1008
       text: 宰相マンスールとその子が北のキリスト教諸国に遠征を重ね、コルドバは西ヨーロッパ最大の都市として栄えた。
@@ -2786,6 +2912,8 @@
   color: "#e8d29a"
   kind: 王朝（ファーティマ朝の総督、1049年から独立）
   rulers:
+    - {name: "ブルッギーン・イブン・ズィーリー", title: "アミール（ファーティマ朝の総督）", from: 972, to: 984, source: "https://en.wikipedia.org/wiki/Buluggin_ibn_Ziri"}
+    - {name: "マンスール", title: "アミール", from: 984, to: 996, source: "https://en.wikipedia.org/wiki/Al-Mansur_ibn_Buluggin"}
     - {name: バーディース, title: アミール, from: 996, to: 1016, source: "https://en.wikipedia.org/wiki/Badis_ibn_Mansur"}
     - {name: ムイッズ・イブン・バーディース, title: アミール, from: 1016, to: 1062, note: ファーティマ朝から離れてスンナ派に戻った（1049）。, source: "https://en.wikipedia.org/wiki/Al-Mu%27izz_ibn_Badis"}
     - {name: タミーム, title: アミール, from: 1062, to: 1108, source: "https://en.wikipedia.org/wiki/Tamim_ibn_al-Mu%27izz"}
@@ -2793,6 +2921,7 @@
     - {name: アリー, title: アミール, from: 1116, to: 1121, source: "https://en.wikipedia.org/wiki/Ali_ibn_Yahya"}
     - {name: ハサン, title: アミール, from: 1121, to: 1148, note: シチリア王国にマフディーヤを奪われた。, source: "https://en.wikipedia.org/wiki/Al-Hasan_ibn_Ali"}
   periods:
+    - {from: 972, to: 999, text: "ファーティマ朝がエジプトに移った後、サンハージャ族のズィーリー家がイフリーキヤとマグリブ中部を治めた。", source: "https://ja.wikipedia.org/wiki/ズィール朝"}
     - from: 1000
       to: 1048
       text: ファーティマ朝がカイロに移った後、イフリーキヤ（チュニジア）を治めた総督の王朝。都はカイラワーン。
@@ -2899,6 +3028,13 @@
   names:
     - {from: 1267, name: ウェールズ大公国（グウィネズ）, short: ウェールズ}
   rulers:
+    - {name: "マエルグン", title: "グウィネズ王", from: 520, to: 547, note: "在位年は推定。", source: "https://en.wikipedia.org/wiki/Maelgwn_Gwynedd"}
+    - {name: "カドワロン", title: "グウィネズ王", from: 625, to: 634, note: "マーシアのペンダと結んでノーサンブリア王エドウィンを倒した（633）。", source: "https://en.wikipedia.org/wiki/Cadwallon_ap_Cadfan"}
+    - {name: "メルヴィン・ヴリッフ", title: "グウィネズ王", from: 825, to: 844, source: "https://en.wikipedia.org/wiki/Merfyn_Frych"}
+    - {name: "ロドリ・マウル（大王）", title: "グウィネズ王・ポウィス王", from: 844, to: 878, note: "ウェールズの大半をまとめ、ヴァイキングと戦った。", source: "https://ja.wikipedia.org/wiki/ロドリ・マウル"}
+    - {name: "アナラウド", title: "グウィネズ王", from: 878, to: 916, source: "https://en.wikipedia.org/wiki/Anarawd_ap_Rhodri"}
+    - {name: "イドワル・フォエル", title: "グウィネズ王", from: 916, to: 942, source: "https://en.wikipedia.org/wiki/Idwal_Foel"}
+    - {name: "ヒウェル・ザ（善良王）", title: "デヘイバース王・グウィネズ王", from: 942, to: 950, note: "ウェールズの法を定めたとされる。", source: "https://ja.wikipedia.org/wiki/ヒウェル・ザ"}
     - {name: グリフィズ・アプ・ルウェリン, title: グウィネズ王（1055年からウェールズ王）, from: 1039, to: 1063, note: ウェールズ全土を統一した唯一の王。, source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
     - {name: グリフィズ・アプ・カナン, title: グウィネズ王, from: 1081, to: 1137, source: "https://en.wikipedia.org/wiki/Gruffudd_ap_Cynan"}
     - {name: オワイン・グウィネズ, title: グウィネズ王, from: 1137, to: 1170, source: "https://en.wikipedia.org/wiki/Owain_Gwynedd"}
@@ -3011,7 +3147,13 @@
   short: ダブリン
   color: "#d0a0b8"
   kind: 王国（ノルウェー系ゲール人）
+  periods:
+    - {from: 841, to: 999, text: "ヴァイキングがリフィー川の河口に築いた基地から生まれた王国。アイルランドの交易の中心となった。", source: "https://ja.wikipedia.org/wiki/ダブリン王国"}
   rulers:
+    - {name: "オーラヴ（アムライーブ）", title: "ダブリン王", from: 853, to: 871, source: "https://en.wikipedia.org/wiki/Amla%C3%ADb_Conung"}
+    - {name: "イーヴァル家の王たち", title: "ダブリン王", from: 871, to: 902, source: "https://ja.wikipedia.org/wiki/ダブリン王国"}
+    - {name: "シトリック・カエフ・ラグナルなど", title: "ダブリン王", from: 917, to: 980, note: "ヨーク王も兼ねた。", source: "https://ja.wikipedia.org/wiki/ダブリン王国"}
+    - {name: "オーラヴ・シトリックソン（クアラン）", title: "ダブリン王", from: 945, to: 980, note: "タラの戦い（980）で敗れた。", source: "https://en.wikipedia.org/wiki/Amla%C3%ADb_Cuar%C3%A1n"}
     - {name: シトリック（絹髭王）, title: ダブリン王, from: 989, to: 1036, note: クロンターフの戦い（1014）でブライアン・ボルーと戦った。, source: "https://en.wikipedia.org/wiki/Sihtric_Silkbeard"}
   note: 君主は主な人だけ書いた。
   source: "ja.wikipedia: ダブリン王国"
@@ -3040,3 +3182,534 @@
       text: 985年ごろ赤毛のエイリークが開いた入植地。1000年ごろ、その子レイフ・エイリークソンが北アメリカ（ヴィンランド）に渡った。
       source: "ja.wikipedia: ノース人のグリーンランド植民"
   source: "ja.wikipedia: ノース人のグリーンランド植民"
+# ---------------------------------------------------------------- 476–999（担当 A1）
+- id: frankish_kingdom
+  name: フランク王国
+  names:
+    - {to: 750, name: フランク王国（メロヴィング朝）}
+    - {from: 751, to: 799, name: フランク王国（カロリング朝）}
+    - {from: 800, name: フランク王国（カール大帝の帝国）, kind: 帝国（王国）}
+  short: フランク王国
+  color: "#8fb2dc"
+  kind: 王国
+  home_iso: [FRA]
+  rulers:
+    - {name: キルデリク1世, title: サリ＝フランクの王, from: 476, to: 481, note: 在位の始まりは457年ごろ。トゥルネーに墓が見つかった。, source: "https://ja.wikipedia.org/wiki/キルデリク1世"}
+    - {name: クローヴィス1世, title: フランク王, from: 481, to: 511, note: メロヴィング朝の建国者。496年ごろアタナシウス派（カトリック）に改宗した。, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {name: メロヴィング家の諸王（分国）, title: フランク王, from: 511, to: 558, note: クローヴィスの4人の子（テウデリク1世・クロドメール・キルデベルト1世・クロタール1世）が王国を分けた。, source: "https://ja.wikipedia.org/wiki/メロヴィング朝"}
+    - {name: クロタール1世, title: フランク王（単独）, from: 558, to: 561, source: "https://ja.wikipedia.org/wiki/クロタール1世"}
+    - {name: メロヴィング家の諸王（分国）, title: フランク王, from: 561, to: 613, note: アウストラシア・ネウストリア・ブルグントに分かれ、ブルンヒルドとフレデグンドの争いが続いた。, source: "https://ja.wikipedia.org/wiki/メロヴィング朝"}
+    - {name: クロタール2世, title: フランク王（単独）, from: 613, to: 629, note: 614年のパリ勅令で貴族の力を認めた。, source: "https://ja.wikipedia.org/wiki/クロタール2世"}
+    - {name: ダゴベルト1世, title: フランク王, from: 629, to: 639, note: メロヴィング朝の最後の有力な王。, source: "https://ja.wikipedia.org/wiki/ダゴベルト1世"}
+    - {name: メロヴィング家の諸王（「無為王」）, title: フランク王, from: 639, to: 751, note: 実権は宮宰が握った。とくにピピン2世（中ピピン、宮宰 680–714）・カール・マルテル（宮宰 718–741）・ピピン3世（宮宰 741–751）。最後の王はキルデリク3世（743–751）。, source: "https://ja.wikipedia.org/wiki/宮宰"}
+    - {name: ピピン3世（小ピピン）, title: フランク王, from: 751, to: 768, note: カロリング朝を開いた。756年にラヴェンナ地方を教皇に寄進した（ピピンの寄進）。, source: "https://ja.wikipedia.org/wiki/ピピン3世"}
+    - {name: カールマン, title: フランク王（共同）, from: 768, to: 771, source: "https://ja.wikipedia.org/wiki/カールマン_(フランク王)"}
+    - {name: カール大帝（シャルルマーニュ）, title: フランク王（800年から西ローマ皇帝）, from: 768, to: 814, note: ランゴバルド王国・ザクセン・アヴァールを征服し、800年に教皇レオ3世から帝冠を受けた。, source: "https://ja.wikipedia.org/wiki/カール大帝"}
+    - {name: ルートヴィヒ1世（敬虔帝）, title: 皇帝・フランク王, from: 814, to: 840, note: 子どもたちの反乱で帝国が乱れた。, source: "https://ja.wikipedia.org/wiki/ルートヴィヒ1世_(フランク王)"}
+    - {name: ロタール1世, title: 皇帝, from: 840, to: 843, note: 弟のルートヴィヒ（ドイツ人王）・シャルル（禿頭王）と争い、ヴェルダン条約（843）で帝国を3分した。, source: "https://ja.wikipedia.org/wiki/ロタール1世"}
+  periods:
+    - {from: 476, to: 510, text: サリ＝フランク人の王クローヴィスがソワソン管区（486）・アラマンニ人（496）・西ゴート王国のアキテーヌ（507）を従え、ガリアの大半を統一した。アタナシウス派に改宗し、ローマ系住民や教会と協力した。, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 511, to: 638, text: 分割相続のため、王国はたびたび分国（アウストラシア・ネウストリア・ブルグント）に分かれた。534年にブルグンド王国を、536年にプロヴァンスを併せた。, source: "https://ja.wikipedia.org/wiki/メロヴィング朝"}
+    - {from: 639, to: 750, text: 王は名ばかりとなり、宮宰が実権を握った。アウストラシアの宮宰カロリング家のカール・マルテルがトゥール・ポワティエ間の戦い（732）でイスラーム軍を退けた。アキテーヌ・ヴァスコニアは自立した。, source: "https://ja.wikipedia.org/wiki/宮宰"}
+    - {from: 751, to: 799, text: ピピン3世が教皇の支持を得て王となり（カロリング朝）、アキテーヌ・セプティマニアを征服した。カール大帝はランゴバルド・ザクセン・アヴァールを征服し、西ヨーロッパの大半を統一した。, source: "https://ja.wikipedia.org/wiki/カロリング朝"}
+    - {from: 800, to: 842, text: カール大帝が西ローマ皇帝として戴冠し、ローマ＝カトリック教会と結んだ西ヨーロッパの世界が生まれた（カロリング＝ルネサンス）。敬虔帝の死後、子たちが争った。, source: "https://ja.wikipedia.org/wiki/カール大帝"}
+  note: 地図では王国の分国（アウストラシア・ネウストリア・ブルグント・アキテーヌ王国など）は分けず、一つの色で描く。
+  source: "ja.wikipedia: フランク王国"
+
+- id: west_francia
+  frame: {from: 888}   # 諸侯が自立した後の王国の外枠（中に王領と諸侯）
+  name: 西フランク王国
+  short: 西フランク
+  color: "#9db7e0"
+  kind: 王国
+  home_iso: [FRA]
+  rulers:
+    - {name: シャルル2世（禿頭王）, title: 西フランク王（875年から皇帝）, from: 843, to: 877, source: "https://ja.wikipedia.org/wiki/シャルル2世_(西フランク王)"}
+    - {name: ルイ2世（吃音王）, title: 西フランク王, from: 877, to: 879, source: "https://ja.wikipedia.org/wiki/ルイ2世_(西フランク王)"}
+    - {name: ルイ3世とカルロマン2世, title: 西フランク王（兄弟で共同）, from: 879, to: 884, note: ルイ3世は882年、カルロマン2世は884年に死んだ。, source: "https://ja.wikipedia.org/wiki/ルイ3世_(西フランク王)"}
+    - {name: カール3世（肥満王）, title: 皇帝・西フランク王, from: 884, to: 887, note: フランク王国を最後に一つにまとめたが、ヴァイキングのパリ包囲（885–886）に対処できず廃された。, source: "https://ja.wikipedia.org/wiki/カール3世_(フランク王)"}
+    - {name: ウード, title: 西フランク王（ロベール家）, from: 888, to: 898, note: パリ伯としてヴァイキングの包囲からパリを守った。, source: "https://ja.wikipedia.org/wiki/ウード_(西フランク王)"}
+    - {name: シャルル3世（単純王）, title: 西フランク王, from: 898, to: 922, note: 911年にロロにノルマンディーを与えた。922年に廃され、929年に獄死。, source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {name: ロベール1世, title: 西フランク王（ロベール家）, from: 922, to: 923, source: "https://ja.wikipedia.org/wiki/ロベール1世_(西フランク王)"}
+    - {name: ラウール, title: 西フランク王（ブルゴーニュ公）, from: 923, to: 936, source: "https://ja.wikipedia.org/wiki/ラウール_(西フランク王)"}
+    - {name: ルイ4世（渡海王）, title: 西フランク王, from: 936, to: 954, note: イングランドから迎えられた。, source: "https://ja.wikipedia.org/wiki/ルイ4世_(西フランク王)"}
+    - {name: ロテール, title: 西フランク王, from: 954, to: 986, source: "https://ja.wikipedia.org/wiki/ロテール_(西フランク王)"}
+    - {name: ルイ5世（無為王）, title: 西フランク王, from: 986, to: 987, note: 西フランクのカロリング家の最後の王。, source: "https://ja.wikipedia.org/wiki/ルイ5世_(西フランク王)"}
+  periods:
+    - {from: 843, to: 887, text: ヴェルダン条約（843）で生まれた、のちのフランスにあたる王国。メルセン条約（870）でロタリンギアの西半分を得た。ヴァイキングの侵入に苦しみ、キエルジー勅令（877）で伯の地位の世襲が進んだ。, source: "https://ja.wikipedia.org/wiki/西フランク王国"}
+    - {from: 888, to: 986, text: カロリング家とロベール家が王位を争い、王の力はランなどわずかな王領にとどまった。ノルマンディー（911）・フランドル・アキテーヌ・ブルゴーニュなどの諸侯が自立した（地図では王国の外枠の中に諸侯を描く）。, source: "https://ja.wikipedia.org/wiki/西フランク王国"}
+  note: 987年にユーグ・カペーが王となってからはフランス王国（france）として描く。
+  source: "ja.wikipedia: 西フランク王国"
+
+- id: robertians
+  name: ロベール家の領地（フランク人の公）
+  short: ロベール家
+  color: "#c9d97a"
+  kind: 侯領（ネウストリア辺境伯・フランク人の公）
+  rulers:
+    - {name: ウード, title: パリ伯（888年から西フランク王）, from: 882, to: 888, source: "https://ja.wikipedia.org/wiki/ウード_(西フランク王)"}
+    - {name: ロベール, title: ネウストリア辺境伯（922年に王）, from: 888, to: 923, source: "https://ja.wikipedia.org/wiki/ロベール1世_(西フランク王)"}
+    - {name: ユーグ大公, title: フランク人の公, from: 923, to: 956, note: 王を立てたり廃したりする実力者だった。, source: "https://ja.wikipedia.org/wiki/ユーグ大公"}
+    - {name: ユーグ・カペー, title: フランク人の公（987年からフランス王）, from: 956, to: 987, source: "https://ja.wikipedia.org/wiki/ユーグ・カペー"}
+  periods:
+    - {from: 888, to: 986, text: ロベール豪胆公の子孫。パリ・オルレアンを本拠にセーヌ川とロワール川の間を治め、ウード・ロベール1世が王位に就いた。987年にユーグ・カペーが王となり、その領地がフランスの王領となった。, source: "https://ja.wikipedia.org/wiki/ロベール家"}
+  source: "ja.wikipedia: ロベール家"
+
+- id: soissons_domain
+  name: ソワソン管区（シアグリウスの王国）
+  short: ソワソン管区
+  color: "#e3c99c"
+  kind: ローマの軍管区
+  rulers:
+    - {name: シアグリウス, title: ローマの将軍（「ローマ人の王」）, from: 476, to: 486, note: 父アエギディウスの跡を継いだ。ソワソンの戦いでクローヴィスに敗れ、西ゴートに逃れたが引き渡されて殺された。, source: "https://ja.wikipedia.org/wiki/シアグリウス"}
+  periods:
+    - {from: 476, to: 486, text: 西ローマ帝国が滅んだ後も、北ガリアに残ったローマの将軍の勢力。, source: "https://ja.wikipedia.org/wiki/ソワソン管区"}
+  source: "ja.wikipedia: ソワソン管区"
+
+- id: visigoths
+  name: 西ゴート王国
+  short: 西ゴート
+  color: "#eaa678"
+  kind: 王国
+  home_iso: [ESP]
+  rulers:
+    - {name: エウリック, title: 西ゴート王, from: 476, to: 484, note: 466年に即位。西ローマ帝国から独立し、ガリア南部とヒスパニアの大半を治めた。エウリック法典。, source: "https://ja.wikipedia.org/wiki/エウリック"}
+    - {name: アラリック2世, title: 西ゴート王, from: 484, to: 507, note: ヴイエの戦いでクローヴィスに敗れて戦死した。, source: "https://ja.wikipedia.org/wiki/アラリック2世"}
+    - {name: ゲサレイク, title: 西ゴート王, from: 507, to: 511, source: "https://en.wikipedia.org/wiki/Gesalec"}
+    - {name: アマラリック, title: 西ゴート王, from: 511, to: 531, note: 526年まで祖父の東ゴート王テオドリックが後見した。, source: "https://en.wikipedia.org/wiki/Amalaric"}
+    - {name: テウディス, title: 西ゴート王, from: 531, to: 548, source: "https://en.wikipedia.org/wiki/Theudis"}
+    - {name: テウディギセル, title: 西ゴート王, from: 548, to: 549, source: "https://en.wikipedia.org/wiki/Theudigisel"}
+    - {name: アギラ1世, title: 西ゴート王, from: 549, to: 554, source: "https://en.wikipedia.org/wiki/Agila_I"}
+    - {name: アタナギルド, title: 西ゴート王, from: 554, to: 567, note: アギラに背くためビザンツの援軍を招き、南東の沿岸を奪われた。, source: "https://en.wikipedia.org/wiki/Athanagild"}
+    - {name: リウヴァ1世, title: 西ゴート王, from: 567, to: 572, source: "https://en.wikipedia.org/wiki/Liuva_I"}
+    - {name: レオヴィギルド, title: 西ゴート王, from: 568, to: 586, note: スエヴィ王国を併合し（585）、都をトレドに定めた。, source: "https://ja.wikipedia.org/wiki/レオヴィギルド"}
+    - {name: レカレド1世, title: 西ゴート王, from: 586, to: 601, note: 第3回トレド公会議（589）でアリウス派からカトリックに改宗した。, source: "https://ja.wikipedia.org/wiki/レカレド1世"}
+    - {name: リウヴァ2世からスインティラまでの王, title: 西ゴート王, from: 601, to: 631, note: ウィテリック（603–610）・グンデマール（610–612）・シセブート（612–621）・レカレド2世（621）・スインティラ（621–631。ビザンツ勢力を追い出した）。, source: "https://en.wikipedia.org/wiki/List_of_Visigothic_kings"}
+    - {name: シセナンドからトゥルガまでの王, title: 西ゴート王, from: 631, to: 642, note: シセナンド（631–636）・キンティラ（636–639）・トゥルガ（639–642）。, source: "https://en.wikipedia.org/wiki/List_of_Visigothic_kings"}
+    - {name: キンダスウィント, title: 西ゴート王, from: 642, to: 653, source: "https://en.wikipedia.org/wiki/Chindasuinth"}
+    - {name: レケスウィント, title: 西ゴート王, from: 649, to: 672, note: ゴート人とローマ人に共通の法典（西ゴート統一法典）を定めた（654年）。, source: "https://en.wikipedia.org/wiki/Recceswinth"}
+    - {name: ワンバ, title: 西ゴート王, from: 672, to: 680, source: "https://en.wikipedia.org/wiki/Wamba_(king)"}
+    - {name: エルウィグ, title: 西ゴート王, from: 680, to: 687, source: "https://en.wikipedia.org/wiki/Erwig"}
+    - {name: エギカ, title: 西ゴート王, from: 687, to: 702, source: "https://en.wikipedia.org/wiki/Egica"}
+    - {name: ウィティザ, title: 西ゴート王, from: 694, to: 710, source: "https://en.wikipedia.org/wiki/Wittiza"}
+    - {name: ロドリーゴ, title: 西ゴート王, from: 710, to: 711, note: グアダレーテの戦いでターリクに敗れて死んだ。, source: "https://ja.wikipedia.org/wiki/ロドリーゴ"}
+    - {name: アギラ2世・アルド, title: 西ゴート王（北東部とセプティマニア）, from: 711, to: 720, note: 在位年は推定（要確認）。, source: "https://en.wikipedia.org/wiki/Ardo"}
+  periods:
+    - {from: 476, to: 507, text: トゥールーズを都に、ロワール川の南のガリアとヒスパニアの大半を治めた。王と貴族はアリウス派で、カトリックのローマ系住民とは別の法で治めた。, source: "https://ja.wikipedia.org/wiki/西ゴート王国"}
+    - {from: 508, to: 585, text: ヴイエの戦い（507）でガリアの大半を失い、ヒスパニアとセプティマニアの王国となった。552年にビザンツ帝国が南東の沿岸を取った。レオヴィギルドが国を立て直した。, source: "https://ja.wikipedia.org/wiki/西ゴート王国"}
+    - {from: 586, to: 710, text: レカレド1世がカトリックに改宗し（589）、トレドの公会議と王が結びついて国を治めた。王位をめぐる争いがたえなかった。, source: "https://ja.wikipedia.org/wiki/西ゴート王国"}
+    - {from: 711, to: 720, text: ウマイヤ朝の軍に敗れて王国が滅び、北東部とセプティマニアに残った王たちも720年ごろまでに倒された。, source: "https://ja.wikipedia.org/wiki/ウマイヤ朝のヒスパニア征服"}
+  source: "ja.wikipedia: 西ゴート王国"
+
+- id: suebi
+  name: スエヴィ王国
+  short: スエヴィ
+  color: "#9fd0b1"
+  kind: 王国
+  rulers:
+    - {name: 歴代の王, title: スエヴィ王, from: 476, to: 558, note: 5世紀後半から6世紀半ばの王はほとんどわからない。, source: "https://ja.wikipedia.org/wiki/スエビ王国"}
+    - {name: テオデミール, title: スエヴィ王, from: 559, to: 570, note: カトリックに改宗したとされる（ブラガの聖マルティヌスの布教）。, source: "https://en.wikipedia.org/wiki/Theodemar"}
+    - {name: ミロ, title: スエヴィ王, from: 570, to: 583, source: "https://en.wikipedia.org/wiki/Miro_of_Galicia"}
+    - {name: エボリクとアンデカ, title: スエヴィ王, from: 583, to: 585, note: 585年に西ゴート王レオヴィギルドに併合された。, source: "https://en.wikipedia.org/wiki/Andeca"}
+  periods:
+    - {from: 476, to: 585, text: 409年にイベリア半島に入ったゲルマン人のスエヴィ人が、ガラエキア（いまのガリシアとポルトガル北部）を治めた王国。都はブラガ。, source: "https://ja.wikipedia.org/wiki/スエビ王国"}
+  source: "ja.wikipedia: スエビ王国"
+
+- id: burgundians
+  name: ブルグンド王国
+  short: ブルグンド
+  color: "#c7a2d8"
+  kind: 王国
+  rulers:
+    - {name: グンドバト, title: ブルグンド王, from: 476, to: 516, note: 兄弟と分け合って治め、500年ごろから単独の王。ブルグンド法典（グンドバト法典）を定めた。, source: "https://en.wikipedia.org/wiki/Gundobad"}
+    - {name: ジギスムント, title: ブルグンド王, from: 516, to: 524, note: カトリックに改宗した。フランク人に捕らえられて殺された。, source: "https://en.wikipedia.org/wiki/Sigismund_of_Burgundy"}
+    - {name: ゴドマール, title: ブルグンド王, from: 524, to: 534, source: "https://en.wikipedia.org/wiki/Godomar"}
+  periods:
+    - {from: 476, to: 534, text: 443年にローマがサパウディア（サヴォワ）に住まわせたゲルマン人のブルグンド人が、ローヌ川・ソーヌ川流域に広げた王国。534年にフランク王国に併合された（名は「ブルゴーニュ」として残る）。, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+  source: "ja.wikipedia: ブルグント王国"
+
+- id: vandal_kingdom
+  name: ヴァンダル王国
+  short: ヴァンダル
+  color: "#c9b06a"
+  kind: 王国
+  home_iso: [TUN]
+  rulers:
+    - {name: ガイセリック, title: ヴァンダル王, from: 476, to: 477, note: 428年に即位。439年にカルタゴを取り、455年にローマを略奪した。, source: "https://ja.wikipedia.org/wiki/ガイセリック"}
+    - {name: フネリック, title: ヴァンダル王, from: 477, to: 484, note: カトリックを迫害した。, source: "https://en.wikipedia.org/wiki/Huneric"}
+    - {name: グンタムント, title: ヴァンダル王, from: 484, to: 496, source: "https://en.wikipedia.org/wiki/Gunthamund"}
+    - {name: トラサムント, title: ヴァンダル王, from: 496, to: 523, source: "https://en.wikipedia.org/wiki/Thrasamund"}
+    - {name: ヒルデリック, title: ヴァンダル王, from: 523, to: 530, source: "https://en.wikipedia.org/wiki/Hilderic"}
+    - {name: ゲリメル, title: ヴァンダル王, from: 530, to: 534, note: ヒルデリックを廃したことがユスティニアヌスの介入の口実になった。, source: "https://en.wikipedia.org/wiki/Gelimer"}
+  periods:
+    - {from: 476, to: 534, text: 429年に北アフリカに渡ったヴァンダル人がカルタゴを都に建てた王国。地中海の島々（サルデーニャ・コルシカ・バレアレス）も治めた。アリウス派で、内陸ではベルベル人がしだいに自立した。533–534年にビザンツ帝国に滅ぼされた。, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+  source: "ja.wikipedia: ヴァンダル王国"
+
+- id: berbers
+  name: ベルベル人の諸勢力
+  short: ベルベル人
+  color: "#d8c3a1"
+  kind: 部族・小王国の集まり
+  rulers:
+    - {name: クサイラ, title: アウラバ族の首長, from: 683, to: 688, source: "https://en.wikipedia.org/wiki/Kusaila"}
+    - {name: カーヒナ, title: オーレス山地の女王, from: 695, to: 701, note: 在位年は推定（要確認）。, source: "https://ja.wikipedia.org/wiki/カーヒナ"}
+  periods:
+    - {from: 476, to: 669, text: ヴァンダル王国・ビザンツ帝国の支配の外で、ベルベル人（マウリ人）の小王国が分立した（アルタウァの「マウリ人とローマ人の王国」、オーレス山地の王国など）。, source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 670, to: 739, text: アラブ軍の征服に対し、クサイラ・カーヒナが抵抗した。征服の後、多くのベルベル人がイスラームを受け入れ、ヒスパニアの征服にも加わった。, source: "https://ja.wikipedia.org/wiki/イスラーム教徒のマグリブ征服"}
+    - {from: 740, to: 999, text: アラブの支配層の差別に対し、ハワーリジュ派の教えに従うベルベル人が大反乱を起こし（740）、マグリブ西部はカリフの支配から離れた。, source: "https://ja.wikipedia.org/wiki/ベルベル人の反乱"}
+  note: 部族ごとの違いは描き分けず、一つの色で描く（斜線）。
+  source: "ja.wikipedia: ベルベル人"
+
+- id: vascones
+  name: バスク人（ヴァスコン人）
+  short: バスク人
+  color: "#cdd6a4"
+  kind: 部族
+  periods:
+    - {from: 476, to: 823, text: ピレネー山脈の西部に住んだバスク人。西ゴート王・フランク王・イスラーム勢力に何度も攻められたが、山地では自立を保った。778年にはロンスヴォーでカール大帝の軍の後衛を破った。, source: "https://ja.wikipedia.org/wiki/バスク人"}
+  source: "ja.wikipedia: バスク人"
+
+- id: provence_kingdom
+  name: プロヴァンス王国（下ブルグント王国）
+  short: プロヴァンス王国
+  color: "#f2a77e"
+  kind: 王国
+  rulers:
+    - {name: シャルル, title: プロヴァンス王, from: 855, to: 863, note: ロタール1世の子。, source: "https://en.wikipedia.org/wiki/Charles_of_Provence"}
+    - {name: ボゾ, title: プロヴァンス王（下ブルグント王）, from: 879, to: 887, note: カロリング家以外で初めて王を名のった。, source: "https://ja.wikipedia.org/wiki/ボゾ_(プロヴァンス王)"}
+    - {name: ルイ（盲目王）, title: プロヴァンス王（901年から皇帝）, from: 890, to: 928, note: イタリアで目をつぶされた（905）。実権はアルルのユーグが握った。, source: "https://ja.wikipedia.org/wiki/ルイ3世_(西ローマ皇帝)"}
+    - {name: ユーグ（アルルのユーグ）, title: プロヴァンスの実力者（926年からイタリア王）, from: 928, to: 933, source: "https://ja.wikipedia.org/wiki/ウーゴ_(イタリア王)"}
+  periods:
+    - {from: 855, to: 862, text: ロタール1世の死後の分割（プリュム条約）で、末子シャルルが得たプロヴァンス・リヨン・ヴィエンヌの王国。, source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 879, to: 932, text: ボゾが建てたローヌ川流域の王国（下ブルグント）。933年に上ブルグントと合わさりブルグント王国（アルル王国）となった。, source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"
+
+- id: fraxinetum
+  name: フラクシネトゥム（イスラーム勢力の拠点）
+  short: フラクシネトゥム
+  color: "#9ccf8e"
+  kind: 砦（アンダルスの戦士の集団）
+  periods:
+    - {from: 889, to: 972, text: アンダルスから来たイスラーム教徒の一団が、プロヴァンスの山中（ラ・ガルド＝フレネ）に砦を築き、アルプスの峠やプロヴァンス・北イタリアを襲った。972年にクリュニー修道院長マイユールを捕らえたことから討伐され、973年に追い出された。, source: "https://ja.wikipedia.org/wiki/フラクシネトゥム"}
+  source: "ja.wikipedia: フラクシネトゥム"
+
+- id: loire_vikings
+  name: ロワール川のヴァイキング（ブルターニュの占領）
+  short: ヴァイキング
+  color: "#c8a1a5"
+  kind: ヴァイキングの勢力
+  periods:
+    - {from: 919, to: 936, text: ロワール川の河口を拠点にしたヴァイキングがブルターニュを支配し、ブルトン人の貴族や修道士はイングランドやフランク王国に逃れた。, source: "https://en.wikipedia.org/wiki/Viking_occupation_of_Brittany"}
+  source: "https://en.wikipedia.org/wiki/Viking_occupation_of_Brittany"
+
+- id: banu_qasi
+  name: バヌー・カシー家（エブロ川流域）
+  short: バヌー・カシー
+  color: "#d7a1a3"
+  kind: 改宗した西ゴート系の家の領地
+  rulers:
+    - {name: ムーサー・イブン・ムーサー, title: トゥデラの領主（「イスパニアの第三の王」）, from: 842, to: 862, source: "https://en.wikipedia.org/wiki/Musa_ibn_Musa_al-Qasawi"}
+    - {name: ムーサーの子たち, title: サラゴサ・トゥデラの領主, from: 872, to: 907, source: "https://en.wikipedia.org/wiki/Banu_Qasi"}
+  periods:
+    - {from: 842, to: 922, text: イスラームに改宗した西ゴート貴族カシウスの子孫。エブロ川流域で後ウマイヤ朝から半ば自立し、パンプローナ王家と婚姻で結んだ。, source: "https://en.wikipedia.org/wiki/Banu_Qasi"}
+  source: "https://en.wikipedia.org/wiki/Banu_Qasi"
+
+- id: bobastro
+  name: イブン・ハフスーンの反乱（ボバストロ）
+  short: イブン・ハフスーン
+  color: "#b9a3d3"
+  kind: 反乱勢力
+  rulers:
+    - {name: ウマル・イブン・ハフスーン, title: ボバストロの首領, from: 884, to: 917, note: 899年ごろキリスト教に改宗した。, source: "https://en.wikipedia.org/wiki/Umar_ibn_Hafsun"}
+    - {name: ウマルの子たち, title: ボバストロの首領, from: 917, to: 928, source: "https://en.wikipedia.org/wiki/Umar_ibn_Hafsun"}
+  periods:
+    - {from: 884, to: 927, text: 改宗者（ムワッラド）のウマル・イブン・ハフスーンがマラガの山地の城ボバストロに拠り、後ウマイヤ朝に背いた。アブド・アッラフマーン3世が平定した。, source: "https://en.wikipedia.org/wiki/Umar_ibn_Hafsun"}
+  source: "https://en.wikipedia.org/wiki/Umar_ibn_Hafsun"
+
+- id: britons
+  name: ブリトン人の諸王国
+  short: ブリトン人
+  color: "#a6d0bf"
+  kind: 小王国の集まり
+  periods:
+    - {from: 476, to: 699, text: ローマ軍が去った後のブリテン島で、ケルト系のブリトン人が多くの小王国を立てた。アングロ＝サクソン人の進出に抵抗した（ベイドン山の戦い、アーサー王の伝説）。, source: "https://ja.wikipedia.org/wiki/ローマ帝国以後のブリテン島"}
+  note: 小王国ごとの違いは描き分けない。ウェールズ・コーンウォール・北部の主な王国は別の政体で描く。
+  source: "ja.wikipedia: ブリトン人"
+
+- id: anglo_saxons
+  name: アングロ＝サクソン人の定住地
+  short: アングロ＝サクソン
+  color: "#f0c19d"
+  kind: 部族（王国の形成前）
+  periods:
+    - {from: 476, to: 699, text: 5世紀に大陸から渡ってきたアングル人・サクソン人・ジュート人の定住地。6世紀から7世紀にかけて、いくつもの王国（七王国）にまとまっていった。, source: "https://ja.wikipedia.org/wiki/アングロ・サクソン人"}
+  source: "ja.wikipedia: アングロ・サクソン人"
+
+- id: kent
+  name: ケント王国
+  short: ケント
+  color: "#f5c66e"
+  kind: 王国（七王国の一つ）
+  rulers:
+    - {name: エゼルベルト, title: ケント王, from: 589, to: 616, note: 在位の始まりは要確認。597年にアウグスティヌスを迎えて改宗し、最初の成文法を定めた。, source: "https://ja.wikipedia.org/wiki/エゼルベルト_(ケント王)"}
+  periods:
+    - {from: 476, to: 824, text: ジュート人の王国。大陸に近く、アウグスティヌスの布教（597）でカンタベリーがイングランドの教会の中心となった。8世紀後半からマーシア、825年からウェセックスに従った。, source: "https://ja.wikipedia.org/wiki/ケント王国"}
+  source: "ja.wikipedia: ケント王国"
+
+- id: essex
+  name: エセックス王国
+  short: エセックス
+  color: "#a8c1ea"
+  kind: 王国（七王国の一つ）
+  periods:
+    - {from: 527, to: 824, text: 東サクソン人の王国。ロンドンを含んだが、7世紀からロンドンはマーシアのものとなり、王国もマーシア、のちウェセックスに従った。, source: "https://ja.wikipedia.org/wiki/エセックス王国"}
+  source: "ja.wikipedia: エセックス王国"
+
+- id: sussex
+  name: サセックス王国
+  short: サセックス
+  color: "#c3dd9e"
+  kind: 王国（七王国の一つ）
+  periods:
+    - {from: 477, to: 824, text: 南サクソン人の王国。7世紀末にウェセックス、8世紀後半にマーシアに従い、825年にウェセックスに組み込まれた。, source: "https://ja.wikipedia.org/wiki/サセックス王国"}
+  source: "ja.wikipedia: サセックス王国"
+
+- id: east_anglia
+  name: イースト・アングリア王国
+  short: イースト・アングリア
+  color: "#dfb3e8"
+  kind: 王国（七王国の一つ）
+  rulers:
+    - {name: レドワルド, title: イースト・アングリア王, from: 600, to: 624, note: 在位年は推定。サットン・フーの船葬墓の主とされる。, source: "https://ja.wikipedia.org/wiki/レドワルド"}
+    - {name: エドマンド（殉教王）, title: イースト・アングリア王, from: 855, to: 869, note: デーン人に殺され、聖人とされた。, source: "https://ja.wikipedia.org/wiki/エドマンド_(イースト・アングリア王)"}
+  periods:
+    - {from: 520, to: 868, text: アングル人の王国。7世紀初めのレドワルドは七王国の覇者（ブレトワルダ）だった。869年にデーン人に滅ぼされた。, source: "https://ja.wikipedia.org/wiki/イースト・アングリア王国"}
+  source: "ja.wikipedia: イースト・アングリア王国"
+
+- id: mercia
+  name: マーシア王国
+  short: マーシア
+  color: "#8ec7b2"
+  kind: 王国（七王国の一つ）
+  rulers:
+    - {name: ペンダ, title: マーシア王, from: 626, to: 655, note: 異教の王として周りの王国を攻めた。, source: "https://ja.wikipedia.org/wiki/ペンダ"}
+    - {name: ウルフヘレ, title: マーシア王, from: 658, to: 675, source: "https://en.wikipedia.org/wiki/Wulfhere_of_Mercia"}
+    - {name: エゼルレッド, title: マーシア王, from: 675, to: 704, source: "https://en.wikipedia.org/wiki/%C3%86thelred_of_Mercia"}
+    - {name: エゼルバルド, title: マーシア王, from: 716, to: 757, source: "https://en.wikipedia.org/wiki/%C3%86thelbald_of_Mercia"}
+    - {name: オファ, title: マーシア王, from: 757, to: 796, note: ウェールズとの境にオファの防塁を築き、カール大帝と対等の交渉をした。, source: "https://ja.wikipedia.org/wiki/オファ"}
+    - {name: コエンウルフ, title: マーシア王, from: 796, to: 821, source: "https://en.wikipedia.org/wiki/Coenwulf_of_Mercia"}
+    - {name: ブルグレッド, title: マーシア王, from: 852, to: 874, note: デーン人に追われてローマに逃れた。, source: "https://en.wikipedia.org/wiki/Burgred_of_Mercia"}
+    - {name: ケオルウルフ2世, title: マーシア王（西半分）, from: 874, to: 879, source: "https://en.wikipedia.org/wiki/Ceolwulf_II_of_Mercia"}
+    - {name: エゼルレッド, title: マーシアの太守（アルフレッド大王に従う）, from: 881, to: 911, source: "https://en.wikipedia.org/wiki/%C3%86thelred,_Lord_of_the_Mercians"}
+    - {name: エゼルフレッド, title: マーシア人の貴婦人, from: 911, to: 918, note: アルフレッド大王の娘。弟のエドワード長兄王と協力してデーンローを取り戻した。, source: "https://ja.wikipedia.org/wiki/エゼルフレッド"}
+  periods:
+    - {from: 600, to: 824, text: イングランド中部のアングル人の王国。8世紀のエゼルバルド・オファの時代にテムズ川以南を除くイングランドの大半を従えた。825年にエレンダンの戦いでウェセックスに敗れた。, source: "https://ja.wikipedia.org/wiki/マーシア王国"}
+    - {from: 825, to: 918, text: デーン人の侵入で東半分を失い（877）、西半分はアルフレッド大王の宗主権の下で太守が治めた。918年にウェセックスに合わされた。, source: "https://ja.wikipedia.org/wiki/マーシア王国"}
+  source: "ja.wikipedia: マーシア王国"
+
+- id: northumbria
+  name: ノーサンブリア王国
+  names:
+    - {to: 603, name: バーニシア王国とデイラ王国, short: ノーサンブリア}
+  short: ノーサンブリア
+  color: "#e9d48b"
+  kind: 王国（七王国の一つ）
+  rulers:
+    - {name: エゼルフリス, title: バーニシア王（604年ごろからデイラも）, from: 593, to: 616, source: "https://en.wikipedia.org/wiki/%C3%86thelfrith_of_Northumbria"}
+    - {name: エドウィン, title: ノーサンブリア王, from: 616, to: 633, note: 627年にキリスト教に改宗した。, source: "https://ja.wikipedia.org/wiki/エドウィン_(ノーサンブリア王)"}
+    - {name: オズワルド, title: ノーサンブリア王, from: 634, to: 642, note: アイオナの修道士エイダンを招き、リンディスファーン修道院を建てさせた。, source: "https://ja.wikipedia.org/wiki/オズワルド_(ノーサンブリア王)"}
+    - {name: オズウィ, title: ノーサンブリア王, from: 642, to: 670, note: ウィットビー教会会議（664）でローマ式の教会に従うことを決めた。, source: "https://en.wikipedia.org/wiki/Oswiu"}
+    - {name: エクグフリス, title: ノーサンブリア王, from: 670, to: 685, note: ネクタンズミアの戦いでピクト人に敗れて戦死した。, source: "https://en.wikipedia.org/wiki/Ecgfrith_of_Northumbria"}
+    - {name: 歴代の王, title: ノーサンブリア王, from: 685, to: 867, note: 8世紀から王位をめぐる争いが続いた。最後の王たち（オズベルト・エラ）は867年にデーン人に殺された。, source: "https://ja.wikipedia.org/wiki/ノーサンブリア王国"}
+  periods:
+    - {from: 560, to: 685, text: バーニシアとデイラの二つのアングル人の王国が一つになり、7世紀にはフォース湾までの北イングランドを治めて七王国の覇者となった。, source: "https://ja.wikipedia.org/wiki/ノーサンブリア王国"}
+    - {from: 686, to: 866, text: リンディスファーン・ジャロウなどの修道院で学問が栄えた（ベーダ、リンディスファーンの福音書）。793年にヴァイキングがリンディスファーンを襲った。, source: "https://ja.wikipedia.org/wiki/ノーサンブリア王国"}
+    - {from: 867, to: 953, text: デーン人がヨークを取り（ヨーク王国）、ティーズ川の北はバンバラのイングランド人の太守が治めた。, source: "https://ja.wikipedia.org/wiki/ノーサンブリア王国"}
+  source: "ja.wikipedia: ノーサンブリア王国"
+
+- id: lindsey
+  name: リンジー王国
+  short: リンジー
+  color: "#d4bfa8"
+  kind: 王国
+  periods:
+    - {from: 600, to: 678, text: リンカン周辺のアングル人の小王国。ノーサンブリアとマーシアが奪い合い、679年からマーシアのものとなった。, source: "https://en.wikipedia.org/wiki/Kingdom_of_Lindsey"}
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Lindsey"
+
+- id: york_vikings
+  name: ヨーク王国（ヴァイキング）
+  short: ヨーク王国
+  color: "#d3a3d1"
+  kind: 王国（デーン人・ノルウェー人）
+  rulers:
+    - {name: ハールヴダン, title: ヨークのデーン人の王, from: 875, to: 877, source: "https://en.wikipedia.org/wiki/Halfdan_Ragnarsson"}
+    - {name: グスフリス, title: ヨーク王, from: 883, to: 895, source: "https://en.wikipedia.org/wiki/Guthfrith_of_York"}
+    - {name: ラグナル（ウア・イーマル家）, title: ヨーク王, from: 918, to: 921, source: "https://en.wikipedia.org/wiki/Ragnall_ua_%C3%8Dmair"}
+    - {name: シトリック・カエフ, title: ヨーク王, from: 921, to: 927, source: "https://en.wikipedia.org/wiki/Sitric_C%C3%A1ech"}
+    - {name: オーラヴ・グスフリスソン, title: ヨーク王・ダブリン王, from: 939, to: 941, source: "https://en.wikipedia.org/wiki/Olaf_Guthfrithson"}
+    - {name: エーリク血斧王, title: ヨーク王, from: 947, to: 954, note: 948–952年はダブリン王オーラヴ・シトリックソンがヨーク王だった。, source: "https://ja.wikipedia.org/wiki/エイリーク1世"}
+  periods:
+    - {from: 867, to: 954, text: デーン人の大軍が奪ったヨークに建てた王国。10世紀にはダブリンのノルウェー系の王たちも王となり、イングランド王と争った。954年にエーリク血斧王が追われて終わった。, source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+  source: "https://en.wikipedia.org/wiki/Scandinavian_York"
+
+- id: danelaw
+  name: デーンロー（デーン人の諸王国）
+  short: デーンロー
+  color: "#9c9bd8"
+  kind: デーン人の王国・軍団の地
+  rulers:
+    - {name: グスルム（アゼルスタン）, title: イースト・アングリアのデーン人の王, from: 880, to: 890, note: エディントンの戦い（878）でアルフレッド大王に敗れて洗礼を受け、協定を結んだ。, source: "https://ja.wikipedia.org/wiki/グスルム"}
+  periods:
+    - {from: 869, to: 917, text: デーン人の大軍が征服し、定住したイングランド東部（イースト・アングリア・五城市・エセックス）。デーン人の法と慣習が行われた。917–918年にエドワード長兄王が征服した。, source: "https://ja.wikipedia.org/wiki/デーンロウ"}
+  source: "ja.wikipedia: デーンロウ"
+
+- id: dumnonia
+  name: ドゥムノニア王国
+  names:
+    - {from: 710, name: コーンウォール王国, short: コーンウォール}
+  short: ドゥムノニア
+  color: "#9bcd8c"
+  kind: 王国（ブリトン人）
+  rulers:
+    - {name: ゲライント, title: ドゥムノニア王, from: 700, to: 710, note: 在位年は推定（要確認）。, source: "https://en.wikipedia.org/wiki/Geraint_of_Dumnonia"}
+  periods:
+    - {from: 476, to: 709, text: ブリテン島南西部（デヴォン・コーンウォール）のブリトン人の王国。ウェセックスに押されて西へ縮んだ。, source: "https://ja.wikipedia.org/wiki/ドゥムノニア"}
+    - {from: 710, to: 935, text: コーンウォールに残ったブリトン人の王国。838年からウェセックスに従い、10世紀前半にイングランドに組み込まれた。, source: "https://ja.wikipedia.org/wiki/コーンウォール"}
+  source: "ja.wikipedia: ドゥムノニア"
+
+- id: picts
+  name: ピクト人の王国
+  short: ピクト人
+  color: "#b2c99d"
+  kind: 王国
+  rulers:
+    - {name: ブリデイ・マク・マイルホン, title: ピクト王, from: 554, to: 584, note: 聖コルンバが訪れたとされる。, source: "https://en.wikipedia.org/wiki/Bridei_I_of_the_Picts"}
+    - {name: ブリデイ・マク・ビーリ, title: ピクト王, from: 671, to: 693, note: ネクタンズミアの戦い（685）でノーサンブリアを破った。, source: "https://en.wikipedia.org/wiki/Bridei_III"}
+    - {name: オェングス1世, title: ピクト王, from: 729, to: 761, note: ダルリアダを従えた。, source: "https://en.wikipedia.org/wiki/%C3%93engus_I"}
+  periods:
+    - {from: 476, to: 842, text: フォース湾の北に住んだピクト人の王国。6世紀からキリスト教が広まった。9世紀にヴァイキングに打撃を受け、843年ごろダルリアダのケネス・マカルピンが王を兼ねた。, source: "https://ja.wikipedia.org/wiki/ピクト人"}
+  source: "ja.wikipedia: ピクト人"
+
+- id: dal_riata
+  name: ダルリアダ王国
+  short: ダルリアダ
+  color: "#e8bd9d"
+  kind: 王国（ゲール人＝スコット人）
+  rulers:
+    - {name: アイダン・マク・ガブリン, title: ダルリアダ王, from: 574, to: 608, source: "https://en.wikipedia.org/wiki/%C3%81ed%C3%A1n_mac_Gabr%C3%A1in"}
+  periods:
+    - {from: 500, to: 842, text: アイルランド北東部（アントリム）からスコットランド西部（アーガイル）にまたがるゲール人（スコット人）の王国。アイオナ修道院（563）がキリスト教の布教の中心となった。843年ごろピクト人の王国と合わさった（スコットランド王国の始まり）。, source: "https://ja.wikipedia.org/wiki/ダルリアダ王国"}
+  source: "ja.wikipedia: ダルリアダ王国"
+
+- id: gododdin
+  name: ゴドジン王国
+  short: ゴドジン
+  color: "#bfd7ea"
+  kind: 王国（ブリトン人）
+  periods:
+    - {from: 476, to: 637, text: フォース湾の南（ロージアン）のブリトン人の王国。都はディン・エイディン（エディンバラ）。カトラエスの戦いを歌う詩『ゴドジン』が残る。638年ごろノーサンブリアに従った。, source: "https://en.wikipedia.org/wiki/Gododdin"}
+  source: "https://en.wikipedia.org/wiki/Gododdin"
+
+- id: rheged
+  name: レゲド王国
+  short: レゲド
+  color: "#d6cf9c"
+  kind: 王国（ブリトン人）
+  rulers:
+    - {name: ユリエン, title: レゲド王, from: 570, to: 590, note: 在位年は推定（要確認）。アングル人と戦った英雄として詩に歌われる。, source: "https://en.wikipedia.org/wiki/Urien_Rheged"}
+  periods:
+    - {from: 476, to: 637, text: ブリテン島北西部（カンブリア・ギャロウェイ）のブリトン人の王国。7世紀前半にノーサンブリアに組み込まれた。, source: "https://en.wikipedia.org/wiki/Rheged"}
+  source: "https://en.wikipedia.org/wiki/Rheged"
+
+- id: dyfed
+  name: ダヴェド王国
+  short: ダヴェド
+  color: "#e2a9b8"
+  kind: 王国（ウェールズ）
+  periods:
+    - {from: 476, to: 919, text: ウェールズ南西部の王国。920年ごろヒウェル・ザ（善良王）がセイシルウグと合わせてデヘイバース王国とした。, source: "https://en.wikipedia.org/wiki/Kingdom_of_Dyfed"}
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Dyfed"
+
+- id: ceredigion
+  name: ケレディギオン王国（セイシルウグ）
+  short: ケレディギオン
+  color: "#f0d39b"
+  kind: 王国（ウェールズ）
+  periods:
+    - {from: 476, to: 919, text: ウェールズ西部の王国。8世紀にイストラド・ティウィを合わせてセイシルウグと呼ばれた。, source: "https://en.wikipedia.org/wiki/Kingdom_of_Ceredigion"}
+  source: "https://en.wikipedia.org/wiki/Kingdom_of_Ceredigion"
+
+- id: garamantes
+  name: ガラマンテス
+  short: ガラマンテス
+  color: "#d2b38a"
+  kind: 王国
+  periods:
+    - {from: 476, to: 668, text: フェザーンのオアシスに地下水路（フォガラ）を築いて栄えた人々の王国（都ガラマ）。サハラ交易を担ったが、5世紀以後は衰えていた。, source: "https://ja.wikipedia.org/wiki/ガラマンテス"}
+  source: "ja.wikipedia: ガラマンテス"
+
+- id: nekor
+  name: ネコール王国
+  short: ネコール
+  color: "#a7d3c1"
+  kind: 王国（アミール国）
+  rulers:
+    - {name: サーリフ・イブン・マンスール, title: ネコールのアミール, from: 710, to: 749, note: 在位年は推定（要確認）。, source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"}
+  periods:
+    - {from: 710, to: 999, text: モロッコ北部のリーフ地方に、アラブ人のサーリフ家が建てた小さなイスラーム国家。ヴァイキングの襲撃（859）やファーティマ朝の攻撃（917）を受けた。, source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"}
+  source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"
+
+- id: idrisid
+  name: イドリース朝
+  short: イドリース朝
+  color: "#e7b2a3"
+  kind: 王朝（シーア派系、カリフを認めない）
+  home_iso: [MAR]
+  rulers:
+    - {name: イドリース1世, title: イマーム, from: 789, to: 791, note: ムハンマドの子孫（アリーの家系）。アッバース朝に背いて逃れ、ベルベル人のアウラバ族に迎えられた。アッバース朝の刺客に毒殺されたとされる。, source: "https://ja.wikipedia.org/wiki/イドリース1世"}
+    - {name: イドリース2世, title: イマーム, from: 791, to: 828, note: 父の死後に生まれ、803年ごろから自ら治めた。フェズを都として整えた。, source: "https://ja.wikipedia.org/wiki/イドリース2世"}
+    - {name: ムハンマド・イブン・イドリース, title: イマーム, from: 828, to: 836, note: 兄弟たちに国を分け与えた。, source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Idris"}
+    - {name: 歴代のイマーム, title: イマーム, from: 836, to: 985, note: 917年からファーティマ朝・後ウマイヤ朝の争いに巻き込まれ、最後のハサン2世が985年に殺された。, source: "https://ja.wikipedia.org/wiki/イドリース朝"}
+  periods:
+    - {from: 789, to: 921, text: モロッコ北部を治めた最初のイスラーム王朝。フェズにカラウィーイーン・モスク（859）が建てられ、ベルベル人のイスラーム化が進んだ。, source: "https://ja.wikipedia.org/wiki/イドリース朝"}
+    - {from: 922, to: 985, text: ファーティマ朝と後ウマイヤ朝の争いの中で領地を失い、リーフ山地の小勢力となって滅んだ。, source: "https://ja.wikipedia.org/wiki/イドリース朝"}
+  source: "ja.wikipedia: イドリース朝"
+
+- id: rustamid
+  name: ルスタム朝
+  short: ルスタム朝
+  color: "#c9c189"
+  kind: イマーム国（イバード派）
+  rulers:
+    - {name: アブドゥッラフマーン・イブン・ルスタム, title: イマーム, from: 777, to: 784, note: ペルシア系。767年ごろターハルトを建てた。, source: "https://ja.wikipedia.org/wiki/ルスタム朝"}
+    - {name: アブドゥルワッハーブ, title: イマーム, from: 784, to: 823, source: "https://en.wikipedia.org/wiki/Abd_al-Wahhab_ibn_Abd_al-Rahman"}
+    - {name: 歴代のイマーム, title: イマーム, from: 823, to: 909, source: "https://ja.wikipedia.org/wiki/ルスタム朝"}
+  periods:
+    - {from: 767, to: 909, text: ハワーリジュ派の一派イバード派のイマーム国。都ターハルトはサハラ交易の拠点として栄え、多くの学者・商人が集まった。909年にファーティマ朝に滅ぼされた。, source: "https://ja.wikipedia.org/wiki/ルスタム朝"}
+  source: "ja.wikipedia: ルスタム朝"
+
+- id: midrarid
+  name: ミドラール朝（シジルマサ）
+  short: シジルマサ
+  color: "#d49fb1"
+  kind: 王朝（スフリー派）
+  periods:
+    - {from: 757, to: 976, text: ハワーリジュ派のスフリー派のミクナーサ族が建てたシジルマサの王朝。サハラ縦断交易（ガーナ王国の金）の北の拠点として栄えた。, source: "https://en.wikipedia.org/wiki/Midrarid_dynasty"}
+  source: "https://en.wikipedia.org/wiki/Midrarid_dynasty"
+
+- id: aghlabid
+  name: アグラブ朝
+  short: アグラブ朝
+  color: "#a8c3e6"
+  kind: 王朝（アッバース朝の地方政権）
+  home_iso: [TUN]
+  rulers:
+    - {name: イブラーヒーム1世, title: アミール, from: 800, to: 812, source: "https://ja.wikipedia.org/wiki/イブラーヒーム・イブン・アル＝アグラブ"}
+    - {name: アブドゥッラー1世, title: アミール, from: 812, to: 817, source: "https://en.wikipedia.org/wiki/Abdallah_I_ibn_Ibrahim"}
+    - {name: ズィヤーダトゥッラー1世, title: アミール, from: 817, to: 838, note: 827年にシチリアの征服を始めた。, source: "https://en.wikipedia.org/wiki/Ziyadat_Allah_I_of_Ifriqiya"}
+    - {name: 歴代のアミール, title: アミール, from: 838, to: 875, note: アブー・イカール・アグラブ、ムハンマド1世、アフマド（カイラワーンの大モスクの拡張）、ズィヤーダトゥッラー2世、ムハンマド2世。, source: "https://ja.wikipedia.org/wiki/アグラブ朝"}
+    - {name: イブラーヒーム2世, title: アミール, from: 875, to: 902, source: "https://en.wikipedia.org/wiki/Ibrahim_II_of_Ifriqiya"}
+    - {name: アブドゥッラー2世・ズィヤーダトゥッラー3世, title: アミール, from: 902, to: 909, note: 909年にファーティマ朝に追われてエジプトに逃れた。, source: "https://en.wikipedia.org/wiki/Ziyadat_Allah_III_of_Ifriqiya"}
+  periods:
+    - {from: 800, to: 909, text: アッバース朝のカリフに世襲の総督の地位を認められ、カイラワーンを都にイフリーキヤ（チュニジア）を治めた。シチリア征服（827–902）・南イタリアへの遠征を行った。, source: "https://ja.wikipedia.org/wiki/アグラブ朝"}
+  source: "ja.wikipedia: アグラブ朝"
