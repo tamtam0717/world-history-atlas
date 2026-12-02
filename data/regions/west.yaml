@@ -8692,6 +8692,7 @@
     regions: [m_fr_roussillon]
   timeline:
     - {from: 888, owner: "barcelona", overlord: "west_francia", note: "ギフレ1世（毛深伯）の一族の伯領。", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 987, owner: "barcelona", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
     - {from: 988, owner: "barcelona", cause: "バルセロナ伯ボレイ2世が、ユーグ・カペーへの臣従を更新せず、事実上フランク王から独立する", source: "ja.wikipedia: バルセロナ伯"}
 
 - id: e9_fr_burgundy
@@ -9012,7 +9013,8 @@
     - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
     - {from: 711, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
     - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
-    - {from: 940, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがセプルベダに入植させる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 940, owner: "castile", overlord: "leon", certainty: "uncertain", cause: "フェルナン・ゴンサレスがセプルベダに入植させる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 961, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャを事実上独立させる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
 
 - id: e_es_soria
   name: "ソリア"
@@ -9024,7 +9026,9 @@
     - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
     - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
     - {from: 756, owner: "cordoba_caliphate", certainty: "uncertain", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
-    - {from: 912, owner: "castile", certainty: "uncertain", cause: "カスティリャの諸伯がオスマ・サン・エステバン・デ・ゴルマスに城を築く（後ウマイヤ朝とのせめぎ合い）", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 912, owner: "leon", certainty: "uncertain", label: "カスティリャ伯領", cause: "レオン王に仕えるカスティリャの諸伯がオスマ・サン・エステバン・デ・ゴルマスに城を築く（後ウマイヤ朝とのせめぎ合い）", source: "https://ja.wikipedia.org/wiki/カスティーリャ伯"}
+    - {from: 932, owner: "castile", overlord: "leon", certainty: "uncertain", cause: "フェルナン・ゴンサレスがカスティリャ伯となり、諸伯領をまとめる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
+    - {from: 961, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャを事実上独立させる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
 
 - id: e_es_rioja
   name: "ラ・リオハ"
@@ -9057,6 +9061,7 @@
     - {from: 476, owner: "vascones", certainty: "uncertain", note: "バスク人の地。", source: "ja.wikipedia: バスク人"}
     - {from: 760, owner: "leon", certainty: "uncertain", cause: "アストゥリアス王フルエラ1世がアラバの人々を従える（自治が続いた）", source: "ja.wikipedia: アストゥリアス王国"}
     - {from: 932, owner: "castile", overlord: "leon", certainty: "uncertain", cause: "フェルナン・ゴンサレスがアラバ伯を兼ねる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 961, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャ（アラバを含む）を事実上独立させる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
 
 - id: e_es_gipuzkoa
   name: "ギプスコア"
@@ -10230,7 +10235,7 @@
   timeline:
     - {from: 476, owner: "vandal_kingdom", note: "ヴァンダル王国の都カルタゴ。", source: "ja.wikipedia: ヴァンダル王国"}
     - {from: 533, owner: "byzantine", cause: "ユスティニアヌスの将軍ベリサリウスがヴァンダル王国を滅ぼす（534年に王ゲリメルが降伏）", source: "ja.wikipedia: ヴァンダル王国"}
-    - {from: 591, owner: "byzantine", label: "アフリカ総督府", cause: "マウリキオス帝がカルタゴにアフリカ総督府を置く", source: "ja.wikipedia: アフリカ総督府"}
+    - {from: 591, owner: "byzantine", label: "アフリカ総督府", cause: "マウリキウス帝がカルタゴにアフリカ総督府を置く", source: "ja.wikipedia: アフリカ総督府"}
     - {from: 698, owner: "umayyad", cause: "ハッサーン・イブン・アンヌウマーンがカルタゴを落とす（695年に一度落とし、697年にビザンツが奪回）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
     - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
     - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
@@ -10576,7 +10581,7 @@
     regions: [m_eg_egypt]
   timeline:
     - {from: 476, owner: "byzantine", note: "東ローマ（ビザンツ）帝国の穀倉。コプト教会（単性論）が広まっていた。", source: "ja.wikipedia: エジプトの歴史"}
-    - {from: 619, owner: "sasanian", cause: "ホスロー2世のササン朝軍がアレクサンドリアを落とし、エジプトを占領する（618–619年）", source: "ja.wikipedia: ササン朝によるエジプト征服"}
+    - {from: 619, owner: "sasanian", certainty: "occupied", cause: "ホスロー2世のササン朝軍がアレクサンドリアを落とし、エジプトを占領する（618–619年）", source: "ja.wikipedia: ササン朝によるエジプト征服"}
     - {from: 629, owner: "byzantine", cause: "ヘラクレイオスがササン朝を破り、エジプトを取り戻す", source: "ja.wikipedia: ヘラクレイオス"}
     - {from: 641, owner: "rashidun", cause: "アムル・イブン・アルアースがバビロン城塞を落とし、アレクサンドリアが降伏する（フスタートの建設）", source: "ja.wikipedia: イスラーム教徒のエジプト征服"}
     - {from: 661, owner: "umayyad", cause: "ウマイヤ朝の成立", source: "ja.wikipedia: ウマイヤ朝"}
@@ -10593,7 +10598,7 @@
     regions: [m_eg_west]
   timeline:
     - {from: 476, owner: "byzantine", certainty: "nominal", source: "ja.wikipedia: エジプトの歴史"}
-    - {from: 619, owner: "sasanian", certainty: "nominal", cause: "ホスロー2世のササン朝軍がアレクサンドリアを落とし、エジプトを占領する（618–619年）", source: "ja.wikipedia: ササン朝によるエジプト征服"}
+    - {from: 619, owner: "sasanian", certainty: "occupied", cause: "ホスロー2世のササン朝軍がアレクサンドリアを落とし、エジプトを占領する（618–619年）", source: "ja.wikipedia: ササン朝によるエジプト征服"}
     - {from: 629, owner: "byzantine", certainty: "nominal", cause: "ヘラクレイオスがササン朝を破り、エジプトを取り戻す", source: "ja.wikipedia: ヘラクレイオス"}
     - {from: 641, owner: "rashidun", certainty: "nominal", cause: "アムル・イブン・アルアースがバビロン城塞を落とし、アレクサンドリアが降伏する（フスタートの建設）", source: "ja.wikipedia: イスラーム教徒のエジプト征服"}
     - {from: 661, owner: "umayyad", certainty: "nominal", cause: "ウマイヤ朝の成立", source: "ja.wikipedia: ウマイヤ朝"}

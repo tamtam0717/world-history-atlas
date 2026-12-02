@@ -5,6 +5,8 @@
 # ================================================================ 基本：オスマン帝国の本土
 - id: ottoman_core
   name: オスマン帝国の本土（バルカン・アナトリア・東地中海・イラク）
+  names:
+    - {to: 999, name: "アナトリア・バルカン・東地中海・イラク"}
   select:
     iso: [BIH, SRB, XKX, MNE, ALB, MKD, GRC, BGR, TUR, CYP, SYR, LBN, ISR, JOR, IRQ]
     pieces: [118-Gaza_Strip, 124-No_Man_s_Land, 126-Sanafir_Tiran_Is, 129-West_Bank]
@@ -75,6 +77,8 @@
 
 - id: braila
   name: ブライラ（オスマン帝国の直轄地）
+  names:
+    - {to: 999, name: "ブライラ（ドナウ川下流）"}
   select:
     adm1: [ROU/BRAILA]
   timeline:
@@ -248,6 +252,7 @@
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "byzantine", note: "スキュティア州"}
     - {from: 681, owner: "first_bulgaria", cause: "アスパルフのブルガール人がドナウ川を越え、ビザンツ帝国に認めさせてブルガリアを建てる（681）", source: "https://ja.wikipedia.org/wiki/第一次ブルガリア帝国"}
+    - {from: 969, owner: "kievan_rus", certainty: "occupied", label: "キエフ公スヴャトスラフの占領", cause: "キエフ公スヴャトスラフ1世がブルガリアに攻め込み（968）、ドナウ下流のペレヤスラヴェツを都にしようとし、プレスラフも押さえる（969）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
     - {from: 971, owner: "byzantine", cause: "ヨハネス1世ツィミスケスがキエフ公スヴャトスラフを破り（ドロストロンの戦い）、ブルガリアの東部を併合する", source: "https://ja.wikipedia.org/wiki/ヨハネス1世ツィミスケス"}
     # ---- 1000–1452（担当M5・生成） ----
     - {from: 1000, owner: "byzantine", note: "パリストリオン（パラドゥナヴォン）のテマ"}
@@ -308,6 +313,8 @@
 
 - id: budjak_bender
   name: ブジャク・ベンデル（オスマン帝国の直轄地）
+  names:
+    - {to: 999, name: "ブジャク・ベンデル（ドニエストル川下流）"}
   select:
     pieces: [MDA-Bender, MDA-Causeni, MDA-Stefan_Voda, MDA-Basarabeasca, MDA-Taraclia, MDA-Gagauzia]
   timeline:
@@ -809,6 +816,8 @@
 
 - id: belgrade_pashalik
   name: ベオグラード州（北セルビア）
+  names:
+    - {to: 999, name: "ベオグラード（シンギドゥヌム）・北セルビア"}
   select:
     adm1: [SRB/Belgrade, SRB/Macva District, SRB/Kolubara District, SRB/Sumadija District, SRB/Pomoravlje District, SRB/Podunavlje District, SRB/Branicevo District, SRB/Bor District, SRB/Moravica District]
   timeline:
@@ -1056,6 +1065,8 @@
 
 - id: venetian_albania
   name: ヴェネツィア領アルバニア（コトル湾・ブドヴァ）
+  names:
+    - {to: 999, name: "コトル湾・ブドヴァ（アドリア海南部の沿岸）"}
   select:
     pieces: [MNE-Kotor_Municipality, MNE-Tivat_Municipality, MNE-Budva_Municipality]
   timeline:
@@ -1921,6 +1932,8 @@
 # ================================================================ カフカース
 - id: armenia_erivan
   name: エレバン・ハン国（アルメニア中部）とイグドゥル
+  names:
+    - {to: 999, name: "アルメニア中部（アララト平原）とイグドゥル"}
   select:
     pieces: [ARM-Aragatsotn, ARM-Ararat, ARM-Armavir, ARM-Gegharkunik, ARM-Kotayk, ARM-Yerevan, ARM-Vayots_Dzor, TUR-I_d_r]
   timeline:
@@ -1991,6 +2004,7 @@
   timeline:
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "sasanian", label: "アルメニア（ペルシア領）"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
@@ -2413,6 +2427,8 @@
 
 - id: samtskhe_adjara
   name: アジャリア（バトゥミ）とサムツヘ（1829年まで）
+  names:
+    - {to: 999, name: "アジャリア（バトゥミ）とサムツヘ"}
   select:
     pieces: [GEO-Samtskhe_Javakheti, GEO-Adjara]
   timeline:
@@ -2531,6 +2547,8 @@
 
 - id: iran_azerbaijan_1725
   name: イラン領アゼルバイジャン東部（タブリーズ・アルダビール・ザンジャーン）
+  names:
+    - {to: 999, name: "アゼルバイジャン地方東部（タブリーズ・アルダビール・ザンジャーン）"}
   select:
     pieces: [IRN-East_Azerbaijan, IRN-Ardabil, IRN-Zanjan]
   timeline:
@@ -2684,6 +2702,8 @@
 
 - id: tehran_qajar
   name: テヘラン・アルボルズ
+  names:
+    - {to: 999, name: "レイ周辺（のちのテヘラン）・アルボルズ"}
   select:
     pieces: [IRN-Tehran, IRN-Alborz]
   timeline:
@@ -3301,6 +3321,17 @@
     - from: 1648
       owner: null
   note: テケ、ヨムートなどトルクメン諸部族の遊牧地。ヒヴァやペルシアが一時的に支配を及ぼした。
+
+- id: i476_kopetdag_oases
+  name: コペト山脈の北のオアシス（ニサー・アビーヴァルド・サラフス）
+  until: 1039
+  select:
+    pieces: [TKM-Ak_Bugday, TKM-Gokdepe, TKM-Baherden, TKM-Kaka, TKM-Tejen, TKM-Babadayhan, TKM-Serakhs]
+  timeline:
+    - {from: 990, owner: "samanid", overlord: "abbasid", cause: "サーマーン朝が衰え、オグズ人がオアシスの周りに入るが、ニサー・アビーヴァルド・サラフスの町はホラーサーンの一部としてサーマーン朝が治める", source: "https://en.wikipedia.org/wiki/Nisa,_Turkmenistan"}
+    - {from: 999, owner: "ghaznavid", cause: "ガズナ朝のマフムードがサーマーン朝からホラーサーンを奪う（999）。ニサー・アビーヴァルド・サラフスもガズナ朝の町となる", source: "https://ja.wikipedia.org/wiki/ガズナ朝"}
+    - {from: 1035, owner: "seljuk", certainty: "uncertain", cause: "ガズナ朝のマスウード1世が、セルジューク家のトゥグリル・ベグらにニサー・ファラーワ・デヒスターンを与える（1035）", source: "https://ja.wikipedia.org/wiki/セルジューク朝"}
+  note: 1040年（ダンダーンカーンの戦い）からは「トルクメン諸部族の地」（turkmen）の記述に戻す。
 
 - id: kazakh_west
   name: カザフスタン西部
@@ -6369,6 +6400,7 @@
     - {from: 900, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain", cause: "ズィヤード朝の支配が弱まり、高地はユウフィル朝やザイド派と争う", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     # ---- 1000–1452（担当M5・生成） ----
     - {from: 1000, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain"}
+    - {from: 1019, owner: null, certainty: "uncertain", label: "在地の首長", cause: "ズィヤード朝の王統が絶える（1018年ごろ）。高地とアデンは在地の首長（アデンのマアン家など）が治める", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1047, owner: "sulayhid", cause: "イスマーイール派のアリー・アッ＝スライヒーがイエメンを統一し、ファーティマ朝カリフに従う", source: "https://en.wikipedia.org/wiki/Sulayhid_dynasty"}
     - {from: 1083, owner: "zurayid", overlord: "sulayhid", cause: "ズライ家がアデンを治める（スライフ朝に従う）", source: "https://en.wikipedia.org/wiki/Zurayids"}
     - {from: 1138, owner: "zurayid", cause: "女王アルワーの死でスライフ朝が倒れ、ズライ朝が自立", source: "https://en.wikipedia.org/wiki/Zurayids"}
@@ -6480,6 +6512,7 @@
     - {from: 900, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain", cause: "ズィヤード朝の支配が弱まり、高地はユウフィル朝やザイド派と争う", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     # ---- 1000–1452（担当M5・生成） ----
     - {from: 1000, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain"}
+    - {from: 1019, owner: null, certainty: "uncertain", label: "在地の首長", cause: "ズィヤード朝の王統が絶える（1018年ごろ）。高地とアデンは在地の首長（アデンのマアン家など）が治める", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1047, owner: "sulayhid", cause: "イスマーイール派のアリー・アッ＝スライヒーがイエメンを統一し、ファーティマ朝カリフに従う", source: "https://en.wikipedia.org/wiki/Sulayhid_dynasty"}
     - {from: 1083, owner: "zurayid", overlord: "sulayhid", cause: "ズライ家がアデンを治める（スライフ朝に従う）", source: "https://en.wikipedia.org/wiki/Zurayids"}
     - {from: 1138, owner: "zurayid", cause: "女王アルワーの死でスライフ朝が倒れ、ズライ朝が自立", source: "https://en.wikipedia.org/wiki/Zurayids"}
@@ -6503,6 +6536,8 @@
 
 - id: aden_protectorate_west
   name: "アデン保護領西部（ダーリウ・アビヤン・シャブワ）"
+  names:
+    - {to: 999, name: "イエメン南部（ダーリウ・アビヤン・シャブワ）"}
   select:
     pieces: [YEM-Ad_Dali_Governorate, YEM-Abyan_Governorate, YEM-Shabwah_Governorate]
   timeline:
@@ -6518,6 +6553,7 @@
     - {from: 900, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain", cause: "ズィヤード朝の支配が弱まり、高地はユウフィル朝やザイド派と争う", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     # ---- 1000–1452（担当M5・生成） ----
     - {from: 1000, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain"}
+    - {from: 1019, owner: null, certainty: "uncertain", label: "在地の首長", cause: "ズィヤード朝の王統が絶える（1018年ごろ）。高地とアデンは在地の首長（アデンのマアン家など）が治める", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1047, owner: "sulayhid", cause: "イスマーイール派のアリー・アッ＝スライヒーがイエメンを統一し、ファーティマ朝カリフに従う", source: "https://en.wikipedia.org/wiki/Sulayhid_dynasty"}
     - {from: 1083, owner: "zurayid", overlord: "sulayhid", cause: "ズライ家がアデンを治める（スライフ朝に従う）", source: "https://en.wikipedia.org/wiki/Zurayids"}
     - {from: 1138, owner: "zurayid", cause: "女王アルワーの死でスライフ朝が倒れ、ズライ朝が自立", source: "https://en.wikipedia.org/wiki/Zurayids"}
@@ -6555,6 +6591,7 @@
     - {from: 900, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain", cause: "ズィヤード朝の支配が弱まり、高地はユウフィル朝やザイド派と争う", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     # ---- 1000–1452（担当M5・生成） ----
     - {from: 1000, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain"}
+    - {from: 1019, owner: null, certainty: "uncertain", label: "在地の首長", cause: "ズィヤード朝の王統が絶える（1018年ごろ）。高地とアデンは在地の首長（アデンのマアン家など）が治める", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1047, owner: "sulayhid", cause: "イスマーイール派のアリー・アッ＝スライヒーがイエメンを統一し、ファーティマ朝カリフに従う", source: "https://en.wikipedia.org/wiki/Sulayhid_dynasty"}
     - {from: 1083, owner: "zurayid", overlord: "sulayhid", cause: "ズライ家がアデンを治める（スライフ朝に従う）", source: "https://en.wikipedia.org/wiki/Zurayids"}
     - {from: 1138, owner: "zurayid", cause: "女王アルワーの死でスライフ朝が倒れ、ズライ朝が自立", source: "https://en.wikipedia.org/wiki/Zurayids"}
@@ -7422,6 +7459,8 @@
 
 - id: pre_mamluk_levant
   name: "マムルーク朝のシリア・パレスチナ"
+  names:
+    - {to: 999, name: "シリア・パレスチナ"}
   until: 1647
   select:
     pieces: [118-Gaza_Strip, 124-No_Man_s_Land, 126-Sanafir_Tiran_Is, 129-West_Bank, ISR-Central_District, ISR-Jerusalem_District, ISR-Southern_District, ISR-Tel_Aviv, JOR-Ajloun, JOR-Amman, JOR-Aqaba, JOR-Balqa, JOR-Irbid, JOR-Jerash, JOR-Karak, JOR-Ma_an, JOR-Madaba, JOR-Mafraq, JOR-Tafilah, JOR-Zarqa, LBN-Aakkar, LBN-Liban_Nord, SYR-Aleppo, SYR-Ar_Raqqa, SYR-As_Sweida, SYR-Damascus, SYR-Dar_a, SYR-Deir_ez_Zor, SYR-Hama, SYR-Homs, SYR-Idleb, SYR-Lattakia, SYR-Quneitra, SYR-Rural_Damascus, SYR-Tartous]
@@ -7449,6 +7488,8 @@
 
 - id: pre_albania_league
   name: "スカンデルベグのアルバニア"
+  names:
+    - {to: 999, name: "アルバニア中部（クルヤ）"}
   until: 1647
   select:
     pieces: [ALB-Bulqize, ALB-Diber, ALB-Kruje, ALB-Kurbin, ALB-Mat, ALB-Mirdite, ALB-Puke, ALB-Tirane]
@@ -7479,6 +7520,8 @@
 
 - id: pre_durazzo
   name: "ドゥラッツォ（ヴェネツィア領）"
+  names:
+    - {to: 999, name: "デュラキオン（ドゥラス）"}
   until: 1647
   select:
     pieces: [ALB-Durres]
@@ -7501,6 +7544,8 @@
 
 - id: pre_venetian_scutari
   name: "スクタリ・アレッシオ（ヴェネツィア領）"
+  names:
+    - {to: 999, name: "スクタリ・アレッシオ（シュコドラ・レジャ）"}
   until: 1647
   select:
     pieces: [ALB-Lezhe, ALB-Malesi_e_Madhe, ALB-Shkoder]
@@ -7594,6 +7639,8 @@
 
 - id: pre_herzegovina
   name: "ヘルツェゴヴィナ（聖サヴァ公領）"
+  names:
+    - {to: 999, name: "フム（ザフムリェ。のちのヘルツェゴヴィナ）"}
   until: 1647
   select:
     pieces: [BIH-Bosnian_Podrinje_Canton_Gora_de, BIH-Herzegovina_Neretva_Canton, MNE-Nik_i_Municipality, MNE-Pljevlja_Municipality, MNE-Plu_ine_Municipality, MNE-abljak_Municipality, MNE-avnik_Municipality, SRB-Nova_Varos_Municipality, SRB-Priboj_Municipality, SRB-Prijepolje_Municipality]
@@ -7627,6 +7674,8 @@
 
 - id: pre_srebrenik
   name: "スレブレニク・バナト（ハンガリー領）"
+  names:
+    - {to: 999, name: "スレブレニク（ボスニア北東部）"}
   until: 1647
   select:
     pieces: [BIH-Brcko_District]
@@ -7660,6 +7709,8 @@
 
 - id: pre_jajce
   name: "ヤイツェ・バナト（ハンガリー領）"
+  names:
+    - {to: 999, name: "ヤイツェ（ボスニア中部）"}
   until: 1647
   select:
     pieces: [BIH-Central_Bosnia_Canton]
@@ -7692,6 +7743,8 @@
 
 - id: pre_bosnia_kingdom
   name: "ボスニア王国"
+  names:
+    - {to: 999, name: "ボスニア（地域）"}
   until: 1647
   select:
     pieces: [BIH-Canton_10, BIH-Republika_Srpska, BIH-Zenica_Doboj_Canton]
@@ -7724,6 +7777,8 @@
 
 - id: pre_srebrenik_2
   name: "スレブレニク・バナト（ハンガリー領）"
+  names:
+    - {to: 999, name: "スレブレニク（ボスニア北東部）"}
   until: 1647
   select:
     pieces: [BIH-Tuzla_Canton]
@@ -7757,6 +7812,8 @@
 
 - id: pre_bihac
   name: "ビハチ（クロアチア＝ハンガリー領）"
+  names:
+    - {to: 999, name: "ビハチ（ボスニア北西部）"}
   until: 1647
   select:
     pieces: [BIH-Una_Sana_Canton]
@@ -7783,6 +7840,8 @@
 
 - id: pre_herzegovina_west
   name: "ヘルツェゴヴィナ西部"
+  names:
+    - {to: 999, name: "フム西部（のちのヘルツェゴヴィナ西部）"}
   until: 1647
   select:
     pieces: [BIH-West_Herzegovina_Canton]
@@ -7835,6 +7894,8 @@
 
 - id: pre_cyprus
   name: "キプロス王国"
+  names:
+    - {to: 999, name: "キプロス"}
   until: 1647
   select:
     pieces: [CYP-Kyrenia, CYP-Larnaca, CYP-Limassol, CYP-Nicosia, CYP-Paphos]
@@ -8036,6 +8097,8 @@
 
 - id: pre_argos
   name: "アルゴス（ヴェネツィア領）"
+  names:
+    - {to: 999, name: "アルゴス"}
   until: 1647
   select:
     pieces: [GRC-Argos_Mykines]
@@ -8211,6 +8274,8 @@
 
 - id: pre_nauplia
   name: "ナフプリオ（ヴェネツィア領）"
+  names:
+    - {to: 999, name: "ナフプリオ（ナウプリア）"}
   until: 1647
   select:
     pieces: [GRC-Nafplio]
@@ -8229,6 +8294,8 @@
 
 - id: pre_modon_coron
   name: "モドン・コロン・ナヴァリノ（ヴェネツィア領）"
+  names:
+    - {to: 999, name: "モドン・コロン・ナヴァリノ（メッシニア南部）"}
   until: 1647
   select:
     pieces: [GRC-Pylos_Nestoras]
@@ -8386,6 +8453,8 @@
 
 - id: pre_khuzestan
   name: "フーゼスターン（ムシャアシャア朝）"
+  names:
+    - {to: 999, name: "フーゼスターン"}
   until: 1647
   select:
     pieces: [IRN-Khuzestan]
@@ -8446,6 +8515,8 @@
 
 - id: pre_tabriz_ott
   name: "タブリーズ（オスマン領 1585–1603）"
+  names:
+    - {to: 999, name: "タブリーズ"}
   until: 1647
   select:
     pieces: [IRN-East_Azerbaijan, IRN-West_Azerbaijan]
@@ -8599,6 +8670,8 @@
 
 - id: pre_abulkhair
   name: "ウズベク（アブル＝ハイル＝ハン国）の草原"
+  names:
+    - {to: 999, name: "カザフ草原中部（シル川の北）"}
   until: 1647
   select:
     pieces: [KAZ-Kostanay_Region]
@@ -8703,6 +8776,8 @@
 
 - id: pre_fakhr
   name: "ファフル・アッディーン2世の領地（サイダ・ベイルート・サファド）"
+  names:
+    - {to: 999, name: "サイダ・ベイルート・サファド"}
   until: 1647
   select:
     pieces: [LBN-Beyrouth, LBN-Liban_Sud, LBN-Nabatiye]
@@ -8734,6 +8809,8 @@
 
 - id: pre_venetian_bar
   name: "バール・ウルツィニ（ヴェネツィア領）"
+  names:
+    - {to: 999, name: "バール・ウルツィニ"}
   until: 1647
   select:
     pieces: [MNE-Bar_Municipality, MNE-Ulcinj_Municipality]
@@ -8757,6 +8834,8 @@
 
 - id: pre_oman_interior
   name: "オマーン内陸（ナブハーン朝・イバード派）"
+  names:
+    - {to: 999, name: "オマーン内陸"}
   until: 1647
   select:
     pieces: [OMN-Ad_Dakhiliyah, OMN-Al_Wusta, OMN-Az_Zahirah]
@@ -8799,6 +8878,8 @@
 
 - id: pre_muscat_pt
   name: "マスカット（ポルトガル領）"
+  names:
+    - {to: 999, name: "マスカット"}
   until: 1650
   select:
     pieces: [OMN-Muscat]
@@ -8826,6 +8907,8 @@
 
 - id: pre_serbia_despotate
   name: "セルビア専制公国"
+  names:
+    - {to: 999, name: "セルビア（モラヴァ川流域）"}
   until: 1647
   select:
     pieces: [SRB-Aleksandrovac_Municipality, SRB-Arilje_Municipality, SRB-Bajina_Basta_Municipality, SRB-Brus_Municipality, SRB-Cajetina_Municipality, SRB-Cicevac_Municipality, SRB-Kosjeric_Municipality, SRB-Kraljevo_City, SRB-Krusevac_City, SRB-Pozega_Municipality, SRB-Raska_Municipality, SRB-Trstenik_Municipality, SRB-Uzice_City, SRB-Varvarin_Municipality, SRB-Vrnjacka_Banja_Municipality]
@@ -8853,6 +8936,8 @@
 
 - id: pre_belgrade_hungary
   name: "ベオグラード（ハンガリー領）"
+  names:
+    - {to: 999, name: "ベオグラード"}
   until: 1647
   select:
     pieces: [SRB-Belgrade]
@@ -8907,6 +8992,8 @@
 
 - id: pre_serbia_despotate_south
   name: "セルビア専制公国（南部・コソヴォ）"
+  names:
+    - {to: 999, name: "セルビア南部・コソヴォ"}
   until: 1647
   select:
     pieces: [SRB-Novi_Pazar_City, SRB-Sjenica_Municipality, SRB-Tutin_Municipality, XKX-Municipality_of_Decan, XKX-Municipality_of_Dragash, XKX-Municipality_of_Drenas, XKX-Municipality_of_Ferizaj, XKX-Municipality_of_Fushe_Kosove, XKX-Municipality_of_Gjakova, XKX-Municipality_of_Gjilan, XKX-Municipality_of_Gracanica, XKX-Municipality_of_Han_i_Elezit, XKX-Municipality_of_Istog, XKX-Municipality_of_Junik, XKX-Municipality_of_Kacanik, XKX-Municipality_of_Kamenica, XKX-Municipality_of_Klina, XKX-Municipality_of_Kllokot, XKX-Municipality_of_Leposaviq, XKX-Municipality_of_Lipjan, XKX-Municipality_of_Malisheva, XKX-Municipality_of_Mamusha, XKX-Municipality_of_Mitrovica, XKX-Municipality_of_North_Mitrovica, XKX-Municipality_of_Novoberde, XKX-Municipality_of_Obiliq, XKX-Municipality_of_Partesh, XKX-Municipality_of_Peja, XKX-Municipality_of_Podujeva, XKX-Municipality_of_Pristina, XKX-Municipality_of_Prizren, XKX-Municipality_of_Rahovec, XKX-Municipality_of_Ranillug, XKX-Municipality_of_Shterpce, XKX-Municipality_of_Shtime, XKX-Municipality_of_Skenderaj, XKX-Municipality_of_Suhareka, XKX-Municipality_of_Viti, XKX-Municipality_of_Vushtrri, XKX-Municipality_of_Zubin_Potok, XKX-Municipality_of_Zvecan]
@@ -8934,6 +9021,8 @@
 
 - id: pre_sabac
   name: "シャバツ（ハンガリー領 1476–1521）"
+  names:
+    - {to: 999, name: "シャバツ（マチヴァ）"}
   until: 1647
   select:
     pieces: [SRB-Sabac_City]
@@ -9024,6 +9113,8 @@
 
 - id: pre_ramadan
   name: "ラマザン侯国（アダナ）"
+  names:
+    - {to: 999, name: "キリキア平野（アダナ・タルソス）"}
   until: 1647
   select:
     pieces: [TUR-Adana, TUR-Osmaniye]
@@ -9100,6 +9191,8 @@
 
 - id: pre_aq_core
   name: "白羊朝の本拠（ディヤルバクル）"
+  names:
+    - {to: 999, name: "ディヤル・バクル（アーミド）"}
   until: 1647
   select:
     pieces: [TUR-Batman, TUR-Diyarbak_r, TUR-Elaz, TUR-Siirt]
@@ -9160,6 +9253,8 @@
 
 - id: pre_qq_east
   name: "黒羊朝の西部（エルズルム・ヴァン）"
+  names:
+    - {to: 999, name: "アルメニア高原西部（エルズルム・ヴァン）"}
   until: 1647
   select:
     pieces: [TUR-Bitlis, TUR-Erzurum, TUR-Mu]
@@ -9193,6 +9288,8 @@
 
 - id: pre_mamluk_anatolia
   name: "マラティヤ・アンテップ・アンティオキア（マムルーク朝）"
+  names:
+    - {to: 999, name: "マラティヤ・アンテップ・アンティオキア"}
   until: 1647
   select:
     pieces: [TUR-Gaziantep, TUR-Hatay, TUR-Kilis, TUR-Malatya]
@@ -9236,6 +9333,8 @@
 
 - id: pre_dulkadir
   name: "ドゥルカディル侯国（マラシュ）"
+  names:
+    - {to: 999, name: "マラシュ（ゲルマニケイア）・エルビスタン"}
   until: 1647
   select:
     pieces: [TUR-Ad_yaman, TUR-Kahramanmara]
@@ -9329,6 +9428,8 @@
 
 - id: pre_karaman_tasili
   name: "カラマン侯国（タシュエリ山地）"
+  names:
+    - {to: 999, name: "イサウリア（タシュエリ山地）"}
   until: 1647
   select:
     pieces: [TUR-Mersin]
@@ -9436,6 +9537,8 @@
 
 - id: m5_palestine
   name: "パレスチナ（イェルサレム王国）"
+  names:
+    - {to: 999, name: "パレスチナ"}
   until: 1452
   select:
     pieces: [124-No_Man_s_Land, 129-West_Bank, ISR-Jerusalem_District]
@@ -9548,6 +9651,7 @@
   timeline:
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "sasanian", label: "アルメニア（ペルシア領）"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
@@ -9579,6 +9683,7 @@
   timeline:
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "sasanian", label: "アルメニア（ペルシア領）", source: "https://ja.wikipedia.org/wiki/アルメニア_(古代)"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
@@ -9600,6 +9705,7 @@
   timeline:
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "sasanian", label: "シュニク（ペルシア領アルメニア）"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
@@ -9661,6 +9767,7 @@
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "byzantine"}
     - {from: 681, owner: "first_bulgaria", cause: "アスパルフのブルガール人がドナウ川を越え、ビザンツ帝国に認めさせてブルガリアを建てる（681）", source: "https://ja.wikipedia.org/wiki/第一次ブルガリア帝国"}
+    - {from: 969, owner: "kievan_rus", certainty: "occupied", label: "キエフ公スヴャトスラフの占領", cause: "キエフ公スヴャトスラフ1世がブルガリアに攻め込み（968）、ドナウ下流のペレヤスラヴェツを都にしようとし、プレスラフも押さえる（969）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
     - {from: 971, owner: "byzantine", cause: "ヨハネス1世ツィミスケスがキエフ公スヴャトスラフを破り（ドロストロンの戦い）、ブルガリアの東部を併合する", source: "https://ja.wikipedia.org/wiki/ヨハネス1世ツィミスケス"}
     - {from: 1000, owner: "byzantine"}
     - {from: 1201, owner: "second_bulgaria", cause: "カロヤンがヴァルナを攻め落とす", source: "https://ja.wikipedia.org/wiki/カロヤン"}
@@ -9676,6 +9783,7 @@
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "byzantine"}
     - {from: 681, owner: "first_bulgaria", cause: "アスパルフのブルガール人がドナウ川を越え、ビザンツ帝国に認めさせてブルガリアを建てる（681）", source: "https://ja.wikipedia.org/wiki/第一次ブルガリア帝国"}
+    - {from: 969, owner: "kievan_rus", certainty: "occupied", label: "キエフ公スヴャトスラフの占領", cause: "キエフ公スヴャトスラフ1世がブルガリアに攻め込み（968）、ドナウ下流のペレヤスラヴェツを都にしようとし、プレスラフも押さえる（969）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
     - {from: 971, owner: "byzantine", cause: "ヨハネス1世ツィミスケスがキエフ公スヴャトスラフを破り（ドロストロンの戦い）、ブルガリアの東部を併合する", source: "https://ja.wikipedia.org/wiki/ヨハネス1世ツィミスケス"}
     - {from: 986, owner: "first_bulgaria", cause: "サムイルがブルガリアの東部を取り戻す（プレスラフ・プリスカ。トラヤヌスの門の戦い 986）", source: "https://ja.wikipedia.org/wiki/サムイル"}
     - {from: 1000, owner: "byzantine", cause: "バシレイオス2世がプリスカ・プレスラフを奪う（1000年）", source: "https://en.wikipedia.org/wiki/Byzantine_conquest_of_Bulgaria"}
@@ -9701,6 +9809,8 @@
 
 - id: m5_bg_pleven_1000
   name: "プレヴェン・ロヴェチ（1000年）"
+  names:
+    - {to: 999, name: "プレヴェン・ロヴェチ"}
   until: 1452
   select:
     pieces: [BGR-Lovech, BGR-Pleven]
@@ -9756,6 +9866,7 @@
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "byzantine"}
     - {from: 681, owner: "first_bulgaria", cause: "アスパルフのブルガール人がドナウ川を越え、ビザンツ帝国に認めさせてブルガリアを建てる（681）", source: "https://ja.wikipedia.org/wiki/第一次ブルガリア帝国"}
+    - {from: 969, owner: "kievan_rus", certainty: "occupied", label: "キエフ公スヴャトスラフの占領", cause: "キエフ公スヴャトスラフ1世がブルガリアに攻め込み（968）、ドナウ下流のペレヤスラヴェツを都にしようとし、プレスラフも押さえる（969）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
     - {from: 971, owner: "byzantine", cause: "ヨハネス1世ツィミスケスがキエフ公スヴャトスラフを破り（ドロストロンの戦い）、ブルガリアの東部を併合する", source: "https://ja.wikipedia.org/wiki/ヨハネス1世ツィミスケス"}
     - {from: 986, owner: "first_bulgaria", cause: "サムイルがブルガリアの東部を取り戻す（プレスラフ・プリスカ。トラヤヌスの門の戦い 986）", source: "https://ja.wikipedia.org/wiki/サムイル"}
     - {from: 1000, owner: "byzantine", cause: "バシレイオス2世がプリスカ・プレスラフを奪う（1000年）", source: "https://en.wikipedia.org/wiki/Byzantine_conquest_of_Bulgaria"}
@@ -9772,6 +9883,7 @@
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "byzantine"}
     - {from: 681, owner: "first_bulgaria", cause: "アスパルフのブルガール人がドナウ川を越え、ビザンツ帝国に認めさせてブルガリアを建てる（681）", source: "https://ja.wikipedia.org/wiki/第一次ブルガリア帝国"}
+    - {from: 969, owner: "kievan_rus", certainty: "occupied", label: "キエフ公スヴャトスラフの占領", cause: "キエフ公スヴャトスラフ1世がブルガリアに攻め込み（968）、ドナウ下流のペレヤスラヴェツを都にしようとし、プレスラフも押さえる（969）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
     - {from: 971, owner: "byzantine", cause: "ヨハネス1世ツィミスケスがキエフ公スヴャトスラフを破り（ドロストロンの戦い）、ブルガリアの東部を併合する", source: "https://ja.wikipedia.org/wiki/ヨハネス1世ツィミスケス"}
     - {from: 1000, owner: "byzantine"}
     - {from: 1186, owner: "second_bulgaria", cause: "アセンとペタルの兄弟がビザンツ帝国に背き、タルノヴォを都に第二次ブルガリア帝国を建てる（1185–86）", source: "https://ja.wikipedia.org/wiki/第二次ブルガリア帝国"}
@@ -10183,6 +10295,8 @@
 
 - id: m5_gr_neopatras_2
   name: "テッサリア南部・フティオティス（ネオパトラス公国）"
+  names:
+    - {to: 999, name: "テッサリア南部・フティオティス"}
   until: 1452
   select:
     pieces: [GRC-Almyros, GRC-Farsala, GRC-Lamia, GRC-Makrakomi, GRC-Stylida]
@@ -10276,6 +10390,8 @@
 
 - id: m5_jibal_qq
   name: "イラン西部（黒羊朝 1410）"
+  names:
+    - {to: 999, name: "イラン西部（ジバール）"}
   until: 1452
   select:
     pieces: [IRN-Hamadan]
@@ -10332,6 +10448,8 @@
 
 - id: m5_rayy_qq
   name: "レイ・コム（1452）"
+  names:
+    - {to: 999, name: "レイ・コム"}
   until: 1452
   select:
     pieces: [IRN-Markazi, IRN-Qom]
@@ -10361,6 +10479,8 @@
 
 - id: m5_qazvin_qq
   name: "カズヴィーン・ザンジャーン（1447）"
+  names:
+    - {to: 999, name: "カズヴィーン・ザンジャーン"}
   until: 1452
   select:
     pieces: [IRN-Qazvin]
@@ -10415,6 +10535,8 @@
 
 - id: m5_zanjan_tim
   name: "ザンジャーン（スルターニーヤ）"
+  names:
+    - {to: 999, name: "ザンジャーン"}
   until: 1452
   select:
     pieces: [IRN-Zanjan]
@@ -10499,6 +10621,8 @@
 
 - id: m5_jaffa_coast
   name: "ヤッファ・アッコン（十字軍の沿岸）"
+  names:
+    - {to: 999, name: "ヤッファ・アッコン（パレスチナの沿岸）"}
   until: 1452
   select:
     pieces: [ISR-Central_District, ISR-Tel_Aviv]
@@ -10549,6 +10673,8 @@
 
 - id: m5_tripoli
   name: "トリポリ伯国（レバノン北部・タルトゥース）"
+  names:
+    - {to: 999, name: "トリポリ（レバノン北部・タルトゥース）"}
   until: 1452
   select:
     pieces: [LBN-Aakkar, LBN-Liban_Nord]
@@ -10571,6 +10697,8 @@
 
 - id: m5_tripoli_2
   name: "トリポリ伯国（レバノン北部・タルトゥース）"
+  names:
+    - {to: 999, name: "トリポリ（レバノン北部・タルトゥース）"}
   until: 1452
   select:
     pieces: [LBN-Keserwan_Jbeil]
@@ -10593,6 +10721,8 @@
 
 - id: m5_tyre_pre
   name: "ティルス（1110年まで）"
+  names:
+    - {to: 999, name: "ティルス"}
   until: 1452
   select:
     pieces: [LBN-Liban_Sud]
@@ -10734,6 +10864,8 @@
 
 - id: m5_budva_1442
   name: "ブドヴァ"
+  names:
+    - {to: 999, name: "ブドヴァ"}
   until: 1452
   select:
     pieces: [MNE-Budva_Municipality]
@@ -10806,6 +10938,8 @@
 
 - id: m5_transylvania_label
   name: "トランシルヴァニア（ヴォイヴォダ領）"
+  names:
+    - {to: 999, name: "トランシルヴァニア"}
   until: 1452
   select:
     pieces: [ROU-HARGHITA, ROU-SIBIU]
@@ -10821,6 +10955,8 @@
 
 - id: m5_transylvania_label_2
   name: "トランシルヴァニア（ヴォイヴォダ領）"
+  names:
+    - {to: 999, name: "トランシルヴァニア"}
   until: 1452
   select:
     pieces: [ROU-MARAMURES]
@@ -11132,6 +11268,8 @@
 
 - id: m5_hama_ayy
   name: "ハマー（アイユーブ家）"
+  names:
+    - {to: 999, name: "ハマー"}
   until: 1452
   select:
     pieces: [SYR-Hama]
@@ -11187,6 +11325,8 @@
 
 - id: m5_idleb_antioch
   name: "イドリブ西部（アンティオキア公国）"
+  names:
+    - {to: 999, name: "イドリブ西部（アンティオキアの東）"}
   until: 1452
   select:
     pieces: [SYR-Idleb]
@@ -11241,6 +11381,8 @@
 
 - id: m5_levant_fatimid
   name: "南シリア・パレスチナ（ファーティマ朝）"
+  names:
+    - {to: 999, name: "南シリア・パレスチナ"}
   until: 1452
   select:
     pieces: [SYR-As_Sweida, SYR-Damascus, SYR-Dar_a, SYR-Quneitra, SYR-Rural_Damascus]
@@ -11714,6 +11856,7 @@
   timeline:
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "sasanian", label: "アルメニア（ペルシア領）", source: "https://ja.wikipedia.org/wiki/アルメニア_(古代)"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
@@ -11942,6 +12085,8 @@
 
 - id: m5_cilicia_mts
   name: "キリキアの山地（ルーベン家）"
+  names:
+    - {to: 999, name: "キリキアの山地（タウロス山脈）"}
   until: 1452
   select:
     pieces: [TUR-Osmaniye]
@@ -12036,6 +12181,7 @@
   timeline:
     # ---- 476–999（担当A5・生成） ----
     - {from: 476, owner: "sasanian", label: "アルメニア（ペルシア領）", source: "https://ja.wikipedia.org/wiki/アルメニア_(古代)", note: "387年のアルメニア分割でペルシア領となった地域（ペルサルメニア）"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
@@ -12171,6 +12317,7 @@
     - {from: 819, owner: "ziyadid", overlord: "abbasid", cause: "カリフのマームーンが送ったムハンマド・イブン＝ズィヤードがザビードを都に自立する（819）", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 900, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain", cause: "ズィヤード朝の支配が弱まり、高地はユウフィル朝やザイド派と争う", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1000, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain"}
+    - {from: 1019, owner: null, certainty: "uncertain", label: "在地の首長", cause: "ズィヤード朝の王統が絶える（1018年ごろ）。高地とアデンは在地の首長（アデンのマアン家など）が治める", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1047, owner: "sulayhid", cause: "イスマーイール派のアリー・アッ＝スライヒーがイエメンを統一し、ファーティマ朝カリフに従う", source: "https://en.wikipedia.org/wiki/Sulayhid_dynasty"}
     - {from: 1083, owner: "zurayid", overlord: "sulayhid", cause: "ズライ家がアデンを治める（スライフ朝に従う）", source: "https://en.wikipedia.org/wiki/Zurayids"}
     - {from: 1138, owner: "zurayid", cause: "女王アルワーの死でスライフ朝が倒れ、ズライ朝が自立", source: "https://en.wikipedia.org/wiki/Zurayids"}
@@ -12180,6 +12327,8 @@
 
 - id: m5_yemen_tahir_late
   name: "イエメン南部（1440年代）"
+  names:
+    - {to: 999, name: "イエメン南部"}
   until: 1452
   select:
     pieces: [YEM-Al_Mahwit_Governorate, YEM-Raymah_Governorate]
@@ -12205,6 +12354,8 @@
 
 - id: m5_yemen_tahir_late_2
   name: "イエメン南部（1440年代）"
+  names:
+    - {to: 999, name: "イエメン南部"}
   until: 1452
   select:
     pieces: [YEM-Ibb_Governorate]
@@ -12220,6 +12371,7 @@
     - {from: 819, owner: "ziyadid", overlord: "abbasid", cause: "カリフのマームーンが送ったムハンマド・イブン＝ズィヤードがザビードを都に自立する（819）", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 900, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain", cause: "ズィヤード朝の支配が弱まり、高地はユウフィル朝やザイド派と争う", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1000, owner: "ziyadid", overlord: "abbasid", certainty: "uncertain"}
+    - {from: 1019, owner: null, certainty: "uncertain", label: "在地の首長", cause: "ズィヤード朝の王統が絶える（1018年ごろ）。高地とアデンは在地の首長（アデンのマアン家など）が治める", source: "https://en.wikipedia.org/wiki/Ziyadid_dynasty"}
     - {from: 1047, owner: "sulayhid"}
     - {from: 1138, owner: "zurayid", certainty: "uncertain"}
     - {from: 1174, owner: "ayyubid", cause: "サラディンの兄トゥーラーン・シャーがイエメンを征服", source: "https://en.wikipedia.org/wiki/Ayyubid_conquest_of_Yemen"}
@@ -12285,6 +12437,7 @@
     pieces: [ARM-Gegharkunik]
   timeline:
     - {from: 476, owner: "sasanian", label: "アルメニア（ペルシア領）", source: "https://ja.wikipedia.org/wiki/アルメニア_(古代)"}
+    - {from: 652, owner: null, certainty: "uncertain", label: "アルメニア諸侯（テオドロス・ルシュトゥニ）", cause: "ササン朝の滅亡（651）。アルメニアの諸侯はテオドロス・ルシュトゥニの下で、ビザンツ帝国とアラブの間に立つ", source: "https://en.wikipedia.org/wiki/Theodore_Rshtuni"}
     - {from: 654, owner: "rashidun", certainty: "indirect", label: "アルメニア（アラブの支配。アルメニア人諸侯の自治）", cause: "アルメニアの諸侯テオドロス・ルシュトゥニがアラブに従い（653）、アラブ軍がアルメニアを征服する", source: "https://en.wikipedia.org/wiki/Arab_conquest_of_Armenia"}
     - {from: 661, owner: "umayyad", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アリーが暗殺され、ムアーウィヤがダマスクスを都にウマイヤ朝を開く", source: "https://ja.wikipedia.org/wiki/ウマイヤ朝"}
     - {from: 750, owner: "abbasid", certainty: "indirect", label: "アルメニア（アルミニヤ州）", cause: "アッバース革命でウマイヤ朝が倒れ、アッバース朝が成立する", source: "https://ja.wikipedia.org/wiki/アッバース朝"}
