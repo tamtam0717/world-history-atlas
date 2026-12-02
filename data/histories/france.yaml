@@ -1,0 +1,10 @@
+# フランス史（476–999 の整合で追加）。封建国家の外枠（west_francia 888–、france –1452）の下では王領が狭く、
+# 自動の当事者（舞台の 30% 以上）では 888–1203 年に当事者がいなくなるため、王国を overlord の土地でも数える当事者として書く。
+- id: france
+  name: フランス史
+  stage: { iso: [FRA, MCO] }
+  mode: add
+  members:
+    - { polity: frankish_kingdom, from: 481, to: 842 } # フランク王国（メロヴィング朝・カロリング朝）
+    - { polity: west_francia, from: 843, to: 986 }     # 西フランク王国（888 年からは諸侯を囲む外枠）
+    - { polity: france, from: 987 }                    # フランス王国（カペー朝から。1452 年までは外枠）
