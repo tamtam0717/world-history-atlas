@@ -1,4 +1,5 @@
 # 宗教の分布：東アジア（中国・台湾・日本・朝鮮・モンゴル）とシベリア・極東（1648–2025）
+# 476–999 は 2026-12-02 に A14 が追加（各地域の timeline の先頭の 476 年からの項目と、末尾の until: 999 の地域）。1000 年以後の値は変えていない。
 # 1000–1452 は 2026-11-29 に M14 が追加（各地域の timeline の先頭の 1000 年からの項目と、末尾の until: 1452 の地域）。1453 年以後の値は変えていない。
 # 形式は docs/religion-format.md（「東アジア」の節に塗り分けの方針）。main = 住民の多数派、minor = 2〜3割以上の少数派。
 # 東アジアの宗教は重層的なので、中国の漢人は chinese_folk（儒・仏・道の民間信仰）、日本の和人は shinbutsu（神道・仏教）、
@@ -10,6 +11,18 @@
   select:
     iso: [CHN]
   timeline:
+    - from: 476
+      main: chinese_folk
+      note: 南北朝の時代。北魏は仏教を保護して雲崗・竜門の石窟寺院を造り、南朝の梁の武帝は仏教に深く帰依した。道教は北魏の寇謙之が教団を整えた。民衆は祖先祭祀・仏教・道教と民間の神々をあわせて信仰した。
+      source: "https://ja.wikipedia.org/wiki/南北朝_(中国)"
+    - from: 618
+      main: chinese_folk
+      note: 唐の時代。玄奘がインドから経典を持ち帰り（645）、禅宗・浄土宗・天台宗・華厳宗などの宗派が栄えた。皇室は道教を重んじた。長安には祆教（ゾロアスター教）・景教（ネストリウス派キリスト教）・マニ教の寺院もあった（三夷教）。
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 845
+      main: chinese_folk
+      note: 会昌の廃仏（845）。武宗が寺院を壊し、僧尼を還俗させ、三夷教も禁じた。その後も禅宗と浄土信仰は民衆の間に残った。
+      source: "https://ja.wikipedia.org/wiki/会昌の廃仏"
     - from: 1000
       main: chinese_folk
       note: 北宋の時代。科挙で選ばれた官僚（士大夫）が儒教の教養を担い、民衆は祖先祭祀・仏教・道教と民間の神々をあわせて信仰した。11 世紀に周敦頤・程顥・程頤が宋学を始め、南宋の朱熹（朱子、1130–1200）が朱子学として大成した。仏教では禅宗と浄土信仰が広まった。
@@ -53,6 +66,18 @@
     adm1: ["CHN/Tibet Autonomous Region"]
     pieces: [CHN-Yushu, CHN-Guoluo, CHN-Huangnan, CHN-Hainanzhou, CHN-Haibei, CHN-Ganzi, CHN-Aba, CHN-Gannan, CHN-Diqing]
   timeline:
+    - from: 476
+      main: other
+      note: 古来のボン教（ポン教）の地。7 世紀にソンツェン＝ガンポが吐蕃を統一した。
+    - from: 779
+      main: other
+      minor: tibetan_buddhism
+      note: ティソン＝デツェン王がサムイェー寺を建て（779 年ごろ）、仏教を国の教えとした。インドの僧シャーンタラクシタ・パドマサンバヴァが招かれた（前伝期）。民衆の多くはなおボン教の信仰。
+      source: "https://ja.wikipedia.org/wiki/サムイェー寺"
+    - from: 842
+      main: other
+      minor: tibetan_buddhism
+      note: ランダルマ王の仏教弾圧（9 世紀半ば）と吐蕃の崩壊。仏教は在家の行者の間で細々と続いた。
     - from: 1000
       main: tibetan_buddhism
       note: 吐蕃の崩壊（9 世紀半ば）の後の分裂の時代。10 世紀末から西チベット（グゲ）と東チベットで仏教が再び盛んになり（後伝期）、インドの僧アティーシャ（1042 年に入蔵）が教えを広めた。カダム派・サキャ派（1073）・カギュ派が生まれた。ボン教も続いた。
@@ -106,6 +131,9 @@
   select:
     pieces: [CHN-Haixi, CHN-Geermu]
   timeline:
+    - from: 476
+      main: other
+      note: 吐谷渾（鮮卑系の王族が羌などを治めた国）の地。663 年に吐蕃に滅ぼされた。
     - from: 1000
       main: tibetan_buddhism
       note: 吐谷渾の故地。チベット人の牧地
@@ -123,6 +151,14 @@
   select:
     pieces: [CHN-Xining, CHN-Haidong]
   timeline:
+    - from: 476
+      main: chinese_folk
+      minor: other
+      note: 湟水の谷（鄯州）。漢人の農民と羌・吐谷渾の牧民が住んだ。
+    - from: 763
+      main: other
+      minor: chinese_folk
+      note: 安史の乱の後、吐蕃が河西・隴右を奪った（763 年ごろ）。
     - from: 1000
       main: tibetan_buddhism
       minor: chinese_folk
@@ -148,6 +184,14 @@
   select:
     pieces: [CHN-Linxia]
   timeline:
+    - from: 476
+      main: chinese_folk
+      minor: other
+      note: 河州（枹罕）。漢人と羌の境の地。
+    - from: 763
+      main: other
+      minor: chinese_folk
+      note: 吐蕃の支配（763 年ごろから）。
     - from: 1000
       main: tibetan_buddhism
       minor: chinese_folk
@@ -173,6 +217,9 @@
   select:
     adm1: ["CHN/Ningxia Ningxia Hui Autonomous Region"]
   timeline:
+    - from: 476
+      main: chinese_folk
+      note: 霊州。北朝・隋・唐の北の守り（朔方節度使）の地。
     - from: 1000
       main: mahayana
       minor: chinese_folk
@@ -201,6 +248,10 @@
   select:
     pieces: [CHN-Kashi, CHN-Hetian, CHN-Akesu, CHN-Kezileisu, CHN-Tulufan, CHN-Hami, CHN-Bayinguoleng]
   timeline:
+    - from: 476
+      main: mahayana
+      note: タリム盆地のオアシス都市（ホータン・クチャ・カシュガルなど）は仏教の国々。ホータンは大乗、クチャは説一切有部（部派仏教）が盛んで、鳩摩羅什（クチャ出身）・玄奘も通った。地図では「仏教（大乗）」で示す。
+      source: "https://ja.wikipedia.org/wiki/西域"
     - from: 1000
       main: sunni
     - from: 1453
@@ -227,6 +278,9 @@
   select:
     pieces: [CHN-Hami]
   timeline:
+    - from: 476
+      main: mahayana
+      note: 伊吾（ハミ）。
     - from: 1000
       main: mahayana
       note: ハミ（伊州）は天山ウイグル王国（西ウイグル）の東部で、仏教が盛ん。
@@ -256,6 +310,12 @@
     pieces: [CHN-Tulufan]
   until: 1647
   timeline:
+    - from: 476
+      main: chinese_folk
+      note: 高昌（トゥルファン）。漢人の麴氏高昌国（498–640）。仏教が盛ん。640 年に唐が滅ぼして西州とした。
+    - from: 850
+      main: mahayana
+      note: 9 世紀半ばにモンゴル高原から移ったウイグル人が天山ウイグル王国（西ウイグル）を建てた。王族はマニ教を信じ、のちに仏教に移った。
     - from: 1000
       main: mahayana
       note: 天山ウイグル王国（高昌ウイグル）の都の高昌（カラ・ホージャ）。ウイグル人は 9 世紀後半にこの地に移り、マニ教から仏教に移った。ネストリウス派のキリスト教徒もいた。ベゼクリク石窟。
@@ -296,6 +356,8 @@
   select:
     pieces: [CHN-Yili, CHN-Tacheng, CHN-Aletai, CHN-Boertala]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -319,6 +381,9 @@
   select:
     pieces: [CHN-Yili]
   timeline:
+    - from: 476
+      main: other
+      note: 高車・突厥など遊牧民の地（テングリの信仰）。
     - from: 1000
       main: other
       minor: sunni
@@ -354,6 +419,8 @@
   select:
     pieces: [CHN-Tacheng]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -383,6 +450,8 @@
   select:
     pieces: [CHN-Aletai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: ナイマン部（12 世紀）などの遊牧民の地。ナイマンの王族にはネストリウス派のキリスト教徒が多かった。
@@ -412,6 +481,8 @@
   select:
     pieces: [CHN-Boertala]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -437,6 +508,13 @@
   select:
     pieces: [CHN-Wulumuqi, CHN-Changji]
   timeline:
+    - from: 476
+      main: other
+      note: 北庭（ビシュバリク）。遊牧民の地。唐は 702 年に北庭都護府を置いた。
+    - from: 850
+      main: mahayana
+      minor: other
+      note: 天山ウイグル王国の夏の都（ビシュバリク）。
     - from: 1000
       main: mahayana
       minor: other
@@ -463,6 +541,8 @@
   select:
     pieces: [CHN-Shihezi, CHN-Kelamayi]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -485,6 +565,8 @@
   select:
     adm1: ["CHN/Inner Mongolia Autonomous Region"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 遼（契丹）・西夏の北の草原。陰山の北にはオングト部（ネストリウス派のキリスト教徒が多い）が住んだ。
@@ -566,6 +648,8 @@
     pieces: [CHN-Tongliao, CHN-Xingan, CHN-Hulunbeier]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 室韋（モンゴル系）の諸部族の地。遼は辺境の城を置いた。
@@ -606,6 +690,14 @@
   select:
     pieces: [CHN-Chengde, CHN-Chaoyang, CHN-Fuxin]
   timeline:
+    - from: 476
+      main: chinese_folk
+      minor: other
+      note: 営州（朝陽、龍城）。北燕（–436）の都で、北魏の仏塔（朝陽北塔のもと）が建てられた。漢人と契丹・奚の境の地。
+    - from: 930
+      main: mahayana
+      minor: chinese_folk
+      note: 遼の時代。仏教が盛ん。
     - from: 1000
       main: mahayana
       minor: chinese_folk
@@ -640,6 +732,8 @@
   select:
     pieces: [CHN-Changchun, CHN-Jilin, CHN-Siping, CHN-Liaoyuan, CHN-Tonghua, CHN-Baishan]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 女真人の地。完顔部の阿骨打が金を建てた（1115）。女真人のシャーマニズム。
@@ -658,6 +752,8 @@
   select:
     pieces: [CHN-Baicheng, CHN-Songyuan]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 遼の長春州・泰州。契丹人と女真人の地
@@ -682,6 +778,8 @@
   select:
     pieces: [CHN-Yanbian]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -703,6 +801,8 @@
   select:
     adm1: ["CHN/Heilongjiang Province"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -718,6 +818,8 @@
   select:
     pieces: [CHN-Haerbin]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 金の上京会寧府（阿城）の近く。
@@ -738,6 +840,8 @@
   select:
     pieces: [CHN-Daxinganling, CHN-Heihe]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -754,6 +858,8 @@
   select:
     pieces: [CHN-Xishuangbanna]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: タイ・ルー人の地。1180 年にパヤー・チェンが景洪を中心にシップソーンパンナーを建てたと伝えられる。
@@ -778,6 +884,8 @@
   select:
     pieces: [CHN-Dehong]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1350
@@ -801,6 +909,8 @@
   select:
     pieces: [CHN-Panzhihua]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1382
@@ -821,6 +931,8 @@
   select:
     pieces: [CHN-Liangshan, CHN-Nujiang]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -836,6 +948,8 @@
   select:
     pieces: [CHN-Qiandongnan]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -853,6 +967,8 @@
   select:
     iso: [TWN]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -867,6 +983,8 @@
   select:
     pieces: [TWN-Penghu, TWN-Kinmen, TWN-Matsu_Islands]
   timeline:
+    - from: 476
+      main: chinese_folk
     - from: 1000
       main: chinese_folk
     - from: 1453
@@ -879,6 +997,8 @@
   select:
     pieces: [TWN-Tainan, TWN-Kaohsiung]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -974,6 +1094,16 @@
   select:
     iso: [JPN]
   timeline:
+    - from: 476
+      main: other
+      note: 古墳時代。古来の神々（カミ）の祭りと祖先の信仰。仏教は百済から伝えられた（公伝 538 年、552 年説もある）。
+    - from: 600
+      main: shinbutsu
+      note: 飛鳥時代。蘇我氏と聖徳太子（厩戸王）が仏教を広め、法隆寺・四天王寺が建てられた。律令国家は神祇官で神々を祭り、仏教で国を守ろうとした（鎮護国家）。聖武天皇の国分寺建立の詔（741）・東大寺の大仏（752）。
+      source: "https://ja.wikipedia.org/wiki/仏教公伝"
+    - from: 805
+      main: shinbutsu
+      note: 最澄（天台宗）・空海（真言宗）が唐から新しい仏教を伝えた。神仏習合が進んだ。10 世紀には空也が念仏を広めた。
     - from: 1000
       main: shinbutsu
       note: 平安時代。仏教と神々の信仰がとけあい（神仏習合・本地垂迹説）、藤原道長の時代に浄土信仰が貴族に広まった。1052 年から末法に入ると考えられ、平等院鳳凰堂（1053）が建てられた。
@@ -1011,6 +1141,10 @@
     pieces: [JPN-Nagasaki_Prefecture]
   until: 1647
   timeline:
+    - from: 476
+      main: other
+    - from: 600
+      main: shinbutsu
     - from: 1000
       main: shinbutsu
     - from: 1453
@@ -1029,6 +1163,8 @@
   select:
     pieces: [JPN-Hokkaido]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 擦文文化の人々（アイヌの祖先）と、北東部の海岸のオホーツク文化の人々（13 世紀ごろまで）の地。13 世紀ごろからアイヌ文化が成立した。
@@ -1053,6 +1189,9 @@
   select:
     pieces: [JPN-Okinawa_Prefecture]
   timeline:
+    - from: 476
+      main: other
+      note: 貝塚時代。
     - from: 1000
       main: other
       note: グスク時代（12 世紀ごろから）。祖先と御嶽（うたき）の神々をまつる信仰。尚巴志が三山を統一した（1429）。
@@ -1072,6 +1211,8 @@
   select:
     pieces: [JPN-Amami_Islands]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1094,6 +1235,18 @@
   select:
     iso: [KOR, PRK]
   timeline:
+    - from: 476
+      main: other
+      minor: mahayana
+      note: 三国時代。高句麗（372）・百済（384）は仏教を受け入れたが、民衆の信仰は巫俗（シャーマニズム）。新羅は 527 年（異次頓の殉教）に公認した。
+    - from: 600
+      main: mahayana
+      minor: other
+      note: 仏教が三国の国の教えになった。
+    - from: 676
+      main: mahayana
+      note: 統一新羅。仏教が盛んで、仏国寺・石窟庵（8 世紀）が建てられ、元暁・義湘が教えを広めた。9 世紀からは禅宗（九山禅門）が地方の豪族に広まった。
+      source: "https://ja.wikipedia.org/wiki/仏国寺"
     - from: 1000
       main: mahayana
       note: 高麗（918–1392）は仏教を国の教えとし、燃灯会・八関会を行った。『高麗版大蔵経』（初雕 1011–87 年、再雕 1236–51 年）。科挙（958）を通じて儒教も官僚の教養になった。
@@ -1180,6 +1333,12 @@
   select:
     iso: [MNG]
   timeline:
+    - from: 476
+      main: other
+      note: 柔然・突厥・ウイグルの本拠。テングリ（天）と祖先の信仰とシャーマニズム。
+    - from: 762
+      main: other
+      note: ウイグルの牟羽可汗がソグド人の僧に従ってマニ教を国の教えとした（762）が、信じたのは王族と貴族が中心だった。
     - from: 1000
       main: other
       note: ケレイト・ナイマン・メルキト・タタル・モンゴルなどの諸部族。天（テングリ）と祖霊をまつるシャーマニズム。ケレイト部は 1007 年ごろネストリウス派のキリスト教に改宗したと伝えられる。
@@ -1219,6 +1378,8 @@
     pieces: [MNG-Khovd, MNG-Uvs]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1260
@@ -1236,6 +1397,8 @@
   select:
     pieces: [MNG-Bayan_Olgii]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1260
@@ -1261,6 +1424,8 @@
   select:
     pieces: [RUS-Tyumen_Oblast]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: ウゴル系（マンシ・ハンティ）とトルコ系の諸部族の地。
@@ -1292,6 +1457,8 @@
   select:
     pieces: [RUS-Omsk_Oblast, RUS-Novosibirsk_Oblast]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: キメク・キプチャクなどトルコ系の遊牧民の地。
@@ -1312,6 +1479,8 @@
   select:
     pieces: [RUS-Tomsk_Oblast, RUS-Krasnoyarsk_Krai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1332,6 +1501,8 @@
   select:
     pieces: [RUS-Kemerovo_Oblast, RUS-Altai_Krai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1347,6 +1518,8 @@
   select:
     pieces: [RUS-Altai_Republic]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1364,6 +1537,8 @@
   select:
     pieces: [RUS-Khakassia]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1379,6 +1554,8 @@
   select:
     pieces: [RUS-Tuva]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1402,6 +1579,8 @@
   select:
     pieces: [RUS-Irkutsk_Oblast]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1417,6 +1596,8 @@
   select:
     pieces: [RUS-Buryatia]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1437,6 +1618,8 @@
   select:
     pieces: [RUS-Zabaykalsky_Krai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1455,6 +1638,8 @@
   select:
     pieces: [RUS-Sakha_Republic]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1474,6 +1659,8 @@
   select:
     pieces: [RUS-Amur_Oblast, RUS-Primorsky_Krai, RUS-Khabarovsk_Krai, RUS-Jewish_Autonomous_Oblast]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1490,6 +1677,8 @@
   select:
     pieces: [RUS-Magadan_Oblast]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1509,6 +1698,8 @@
   select:
     pieces: [RUS-Chukotka_Autonomous_Okrug]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1525,6 +1716,8 @@
   select:
     pieces: [RUS-Kamchatka_Krai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1541,6 +1734,8 @@
   select:
     pieces: [RUS-Yamalo_Nenets_Autonomous_Okrug]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1557,6 +1752,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1573,6 +1770,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1592,6 +1791,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_North_Kurils]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1613,6 +1814,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South_Kurils]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1639,6 +1842,8 @@
   select:
     pieces: [127-Senkakus, 123-Liancourt_Rocks, 125-Paracel_Is, 128-Spratly_Is]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1655,6 +1860,14 @@
     pieces: [CHN-Kashi, CHN-Kezileisu]
   until: 1452
   timeline:
+    - from: 476
+      main: mahayana
+      note: 疏勒（カシュガル）。仏教の国。
+    - from: 960
+      main: sunni
+      minor: mahayana
+      note: カラ＝ハン朝のサトゥク＝ボグラ＝ハンが改宗し（10 世紀半ば）、960 年には「20 万帳のトルコ人」がイスラームに改宗したと伝わる。トルコ人の最初のイスラーム王朝。
+      source: "https://ja.wikipedia.org/wiki/カラハン朝"
     - from: 1000
       main: sunni
       note: カラ＝ハン朝のサトゥク＝ボグラ＝ハンがイスラームに改宗し（10 世紀半ば）、カシュガルはトルコ人のイスラーム化の中心になった。マフムード＝カシュガリーが『トルコ語辞典』を著した（1070 年代）。
@@ -1666,6 +1879,9 @@
     pieces: [CHN-Hetian]
   until: 1452
   timeline:
+    - from: 476
+      main: mahayana
+      note: 于闐（ホータン）。大乗仏教の中心で、中国への仏教の伝来の道の要。
     - from: 1000
       main: mahayana
       note: ホータン（于闐）王国。大乗仏教の中心で、敦煌とも深く結びついた。
@@ -1682,6 +1898,9 @@
     pieces: [CHN-Akesu, CHN-Bayinguoleng]
   until: 1452
   timeline:
+    - from: 476
+      main: mahayana
+      note: 亀茲（クチャ）・焉耆（カラシャール）。説一切有部の仏教が盛ん（キジル石窟）。
     - from: 1000
       main: mahayana
       note: クチャ（亀茲）・カラシャール（焉耆）は天山ウイグル王国の西部で、仏教（キジル石窟など）が栄えた。
@@ -1700,6 +1919,13 @@
     pieces: [CHN-Chifeng]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      note: シラ＝ムレン流域の契丹・庫莫奚（奚）の地（シャーマニズム）。
+    - from: 930
+      main: other
+      minor: mahayana
+      note: 耶律阿保機が契丹国（遼）を建て（916）、上京臨潢府（918）に仏寺を建てた。
     - from: 1000
       main: mahayana
       minor: other
@@ -1716,6 +1942,9 @@
     pieces: [CHN-Tongliao, CHN-Xingan]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      note: 契丹・室韋などの遊牧・狩猟民の地。
     - from: 1000
       main: mahayana
       minor: other
@@ -1730,6 +1959,9 @@
     pieces: [CHN-Eerduosi, CHN-Wuhai, CHN-Alashan, CHN-Bayannaoer]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      note: オルドスと河套。遊牧民（鮮卑・突厥・タングートなど）の地。
     - from: 1000
       main: mahayana
       minor: other
@@ -1747,6 +1979,14 @@
     pieces: [CHN-Wuwei, CHN-Jinchang, CHN-Zhangye, CHN-Jiuquan, CHN-Jiayuguan]
   until: 1452
   timeline:
+    - from: 476
+      main: chinese_folk
+      note: 河西回廊（涼州・甘州・粛州・瓜州・沙州）。敦煌の莫高窟は 4 世紀から造られた。
+      source: "https://ja.wikipedia.org/wiki/莫高窟"
+    - from: 890
+      main: mahayana
+      minor: chinese_folk
+      note: 甘州ウイグル（9 世紀末–1028）と沙州の帰義軍（848–1036）。どちらも仏教が盛ん。
     - from: 1000
       main: mahayana
       minor: chinese_folk
@@ -1769,6 +2009,15 @@
     pieces: [CHN-Dali, CHN-Kunming, CHN-Chuxiong, CHN-Yuxi, CHN-Qujing, CHN-Baoshan]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: chinese_folk
+      note: 爨氏が治めた滇池・洱海の地。
+    - from: 738
+      main: other
+      minor: mahayana
+      note: 南詔（738 年に統一）。都の太和城・羊苴咩城（大理）に仏教が広まり、崇聖寺の三塔が建てられた（9 世紀）。
+      source: "https://ja.wikipedia.org/wiki/南詔"
     - from: 1000
       main: mahayana
       minor: other
@@ -1785,6 +2034,8 @@
     pieces: [CHN-Honghe, CHN-Simao, CHN-Lincang, CHN-Wenshan, CHN-Zhaotong, CHN-Lijiang]
   until: 1452
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       minor: mahayana
@@ -1800,6 +2051,9 @@
     pieces: [CHN-Guiyang, CHN-Anshun, CHN-Liupanshui, CHN-Bijie, CHN-Qiannan, CHN-Qianxinan, CHN-Tongren]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: chinese_folk
     - from: 1000
       main: other
       minor: chinese_folk
@@ -1815,6 +2069,8 @@
     pieces: [JPN-Hokkaido_Wajinchi]
   until: 1452
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: 擦文文化の人々の地。
@@ -1832,6 +2088,9 @@
     pieces: [JPN-Aomori]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      note: 蝦夷（えみし）の地。
     - from: 1000
       main: shinbutsu
       minor: other
@@ -1846,6 +2105,8 @@
     pieces: [JPN-Ogasawara_Islands]
   until: 1829   # 無人島。1830 年に欧米人とハワイの人々が父島に住みはじめる（それからは日本の値）
   timeline:
+    - from: 476
+      main: none
     - from: 1000
       main: none
       note: 無人島（人が住みはじめたのは 1830 年）。
@@ -1856,6 +2117,9 @@
     pieces: [PRK-North_Hamgyong, PRK-Ryanggang, PRK-Jagang]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      note: 高句麗の北東部と沃沮・靺鞨の地。
     - from: 1000
       main: other
       note: 女真人の地（高麗の北の境の外）。尹瓘が東北に九城を築いた（1107–09）が、まもなく返した。
@@ -1871,6 +2135,10 @@
     pieces: [PRK-South_Hamgyong]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: mahayana
+      note: 高句麗の東部（東沃沮の地）、のち渤海。
     - from: 1000
       main: other
       minor: mahayana
@@ -1882,3 +2150,19 @@
     - from: 1392
       main: mahayana
       minor: confucian
+
+# ---- 476–999 年だけの区分け（until: 999。1000 年以後は上の地域の記述が効く。A14、2026-12-02）----
+
+- id: rel_tohoku_pre
+  name: 東北地方（陸奥・出羽、476–999）
+  select:
+    pieces: [JPN-Miyagi, JPN-Yamagata, JPN-Iwate, JPN-Akita]
+  until: 999
+  timeline:
+    - from: 476
+      main: other
+      note: 蝦夷（えみし）の地。律令国家は多賀城（724）・秋田城（733）・胆沢城（802）を築き、坂上田村麻呂の遠征で北へ広げた。
+    - from: 800
+      main: shinbutsu
+      minor: other
+      note: 陸奥国分寺（仙台）など、国府・城柵の周りに仏教が広まった。北上川上流・米代川流域の蝦夷（俘囚）の信仰は古来のもの。

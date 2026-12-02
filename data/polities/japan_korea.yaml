@@ -5,6 +5,12 @@
   name: 日本
   home_iso: [JPN]   # 本国（内地）。台湾・朝鮮・樺太・占領地は含めない
   names:
+    - {from: 476, to: 591, name: 倭（ヤマト政権・古墳時代）, short: 倭, kind: 大王を中心とする豪族の連合政権（ヤマト政権）}
+    - {from: 592, to: 700, name: 倭（飛鳥時代）, short: 倭, kind: 大王（天皇）を中心とする中央集権国家への移行期（大化の改新・律令の整備）}
+    - {from: 701, to: 709, name: 日本（飛鳥時代・律令国家）, short: 日本, kind: 律令国家（大宝律令。国号を「日本」とする）}
+    - {from: 710, to: 793, name: 日本（奈良時代）, short: 日本, kind: 律令国家（天皇と太政官。都は平城京）}
+    - {from: 794, to: 968, name: 日本（平安時代）, short: 日本, kind: 律令国家（都は平安京。9世紀後半から藤原北家が摂政・関白として力を伸ばす）}
+    - {from: 969, to: 999, name: 日本（平安時代・摂関政治）, short: 日本, kind: 天皇と朝廷の国家（藤原氏が摂政・関白として実権を握る）}
     - {to: 1085, name: 日本（平安時代・摂関政治）, short: 日本, kind: 天皇と朝廷の国家（藤原氏が摂政・関白として実権を握る）}
     - {from: 1086, to: 1166, name: 日本（院政）, short: 日本, kind: 上皇（院）が実権を握る朝廷}
     - {from: 1167, to: 1182, name: 日本（平氏政権）, short: 日本, kind: 平清盛の一門が朝廷の実権を握る}
@@ -24,8 +30,31 @@
   color: "#d97a9a"
   kind: 国
   rulers:
+    # ---- 476–999：実権を握った人（大臣・大連、摂政の皇子、太政官の首班、摂政・関白）を先に、大王・天皇を後に並べる ----
+    - {name: 蘇我稲目, title: 大臣, from: 536, to: 570, note: 宣化天皇のもとで大臣となり、娘を欽明天皇の妃として蘇我氏の勢力を築いた。百済から伝わった仏教の受け入れを主張し、物部尾輿と争った（崇仏論争）, source: "https://ja.wikipedia.org/wiki/蘇我稲目"}
+    - {name: 蘇我馬子, title: 大臣, from: 572, to: 626, note: 稲目の子。587年に大連の物部守屋を滅ぼし（丁未の乱）、592年に崇峻天皇を暗殺させて姪の推古天皇を立てた。厩戸王とともに政治を行い、飛鳥寺を建てた, source: "https://ja.wikipedia.org/wiki/蘇我馬子"}
+    - {name: 物部守屋, title: 大連, from: 572, to: 587, note: 仏教の受け入れに反対して蘇我馬子と争い、587年に滅ぼされた, source: "https://ja.wikipedia.org/wiki/物部守屋"}
+    - {name: 厩戸王（聖徳太子）, title: 推古天皇の摂政（皇太子）, from: 593, to: 622, note: 蘇我馬子とともに推古天皇を助け、冠位十二階（603）・憲法十七条（604）を定め、小野妹子を隋に送った（607）。法隆寺を建てた。摂政の地位や事績には後世の脚色もあるとされる, source: "https://ja.wikipedia.org/wiki/聖徳太子"}
+    - {name: 蘇我蝦夷, title: 大臣, from: 626, to: 645, note: 馬子の子。子の入鹿（643年に山背大兄王を滅ぼした）とともに権勢をふるったが、645年に中大兄皇子・中臣鎌足に入鹿を殺され（乙巳の変）、自害した, source: "https://ja.wikipedia.org/wiki/蘇我蝦夷"}
+    - {name: 中大兄皇子, title: 皇太子（661–67年は称制）, from: 645, to: 667, note: 中臣鎌足とともに蘇我氏を倒し（乙巳の変）、孝徳天皇・斉明天皇のもとで大化の改新を進めた。663年に白村江の戦いで唐・新羅に敗れ、水城・山城を築いた。668年に即位して天智天皇となった, source: "https://ja.wikipedia.org/wiki/天智天皇"}
+    - {name: 藤原不比等, title: 右大臣, from: 708, to: 720, note: 中臣（藤原）鎌足の子。大宝律令・養老律令の編纂を主導し、娘の宮子を文武天皇の、光明子を聖武天皇の后とした, source: "https://ja.wikipedia.org/wiki/藤原不比等"}
+    - {name: 長屋王, title: 右大臣（724年から左大臣）, from: 721, to: 729, note: 天武天皇の孫。三世一身法（723）を出したが、729年に藤原四子に謀反の疑いをかけられて自害した（長屋王の変）, source: "https://ja.wikipedia.org/wiki/長屋王"}
+    - {name: 藤原四子（武智麻呂・房前・宇合・麻呂）, title: 太政官の中心, from: 729, to: 737, note: 不比等の4人の子。妹の光明子を皇后とした（光明皇后）が、737年の天然痘の流行で4人とも死んだ, source: "https://ja.wikipedia.org/wiki/藤原四子"}
+    - {name: 橘諸兄, title: 右大臣（743年から左大臣）, from: 737, to: 756, note: 唐から帰った吉備真備・玄昉を用いた。これに反発した藤原広嗣が九州で反乱を起こした（740）, source: "https://ja.wikipedia.org/wiki/橘諸兄"}
+    - {name: 藤原仲麻呂（恵美押勝）, title: 紫微令・大保（太政大臣）, from: 757, to: 764, note: 光明皇太后の信任を得て淳仁天皇を立て、権力を握ったが、孝謙上皇と道鏡に対抗して乱を起こし、敗れて殺された（恵美押勝の乱、764）, source: "https://ja.wikipedia.org/wiki/藤原仲麻呂"}
+    - {name: 道鏡, title: 太政大臣禅師、のち法王, from: 765, to: 770, note: 称徳天皇（孝謙の重祚）に重く用いられ、皇位につこうとしたとされる（宇佐八幡宮神託事件、769）。天皇の死後、下野の薬師寺に追われた, source: "https://ja.wikipedia.org/wiki/道鏡"}
+    - {name: 藤原良房, title: 太政大臣・摂政, from: 858, to: 872, note: 承和の変（842）で伴健岑・橘逸勢を退け、幼い外孫の清和天皇を即位させて（858）事実上の摂政となった。応天門の変（866）の後、皇族以外で初めて正式に摂政に任じられた, source: "https://ja.wikipedia.org/wiki/藤原良房"}
+    - {name: 藤原基経, title: 摂政・関白, from: 872, to: 891, note: 良房の養子。陽成天皇を退位させて光孝天皇を立て、初めて関白となった（884年に実質、887年に正式）。宇多天皇との阿衡の紛議（887–88）で力を示した, source: "https://ja.wikipedia.org/wiki/藤原基経"}
+    - {name: 藤原時平, title: 左大臣, from: 899, to: 909, note: 基経の子。右大臣の菅原道真を大宰府に左遷させた（901）。延喜の荘園整理令（902）を出した, source: "https://ja.wikipedia.org/wiki/藤原時平"}
+    - {name: 藤原忠平, title: 摂政・関白, from: 930, to: 949, note: 時平の弟。朱雀天皇の摂政（930）、関白（941）。在任中に承平・天慶の乱（平将門・藤原純友）が起こった, source: "https://ja.wikipedia.org/wiki/藤原忠平"}
+    - {name: 藤原実頼, title: 関白・摂政, from: 967, to: 970, note: 忠平の子。冷泉天皇の関白（967）。安和の変（969）の後は摂政・関白がほぼ常に置かれた, source: "https://ja.wikipedia.org/wiki/藤原実頼"}
+    - {name: 藤原伊尹, title: 摂政, from: 970, to: 972, source: "https://ja.wikipedia.org/wiki/藤原伊尹"}
+    - {name: 藤原兼通, title: 関白, from: 972, to: 977, note: 弟の兼家と激しく争った, source: "https://ja.wikipedia.org/wiki/藤原兼通"}
+    - {name: 藤原頼忠, title: 関白, from: 977, to: 986, source: "https://ja.wikipedia.org/wiki/藤原頼忠"}
+    - {name: 藤原兼家, title: 摂政・関白, from: 986, to: 990, note: 花山天皇を出家させて外孫の一条天皇を即位させ、摂政となった（寛和の変）, source: "https://ja.wikipedia.org/wiki/藤原兼家"}
+    - {name: 藤原道隆, title: 関白・摂政, from: 990, to: 995, note: 兼家の子。娘の定子を一条天皇の后とした。995年に病死し、弟の道長が内覧となった, source: "https://ja.wikipedia.org/wiki/藤原道隆"}
     # ---- 1000–1452：実権を握った人（摂関・院・平清盛・鎌倉殿・執権・将軍）を先に、天皇を後に並べる（カードの先頭に実権者が出る） ----
-    - {name: 藤原道長, title: 内覧・左大臣（1016–17年は摂政）, from: 1000, to: 1017, note: 4人の娘を天皇の后とし、天皇の外祖父として権力を握った（摂関政治の全盛）。内覧には995年から。1017年に摂政を子の頼通に譲った後も1027年の死まで実権を持った, source: "https://ja.wikipedia.org/wiki/藤原道長"}
+    - {name: 藤原道長, title: 内覧・左大臣（1016–17年は摂政）, from: 995, to: 1017, note: 4人の娘を天皇の后とし、天皇の外祖父として権力を握った（摂関政治の全盛）。内覧には995年から。1017年に摂政を子の頼通に譲った後も1027年の死まで実権を持った, source: "https://ja.wikipedia.org/wiki/藤原道長"}
     - {name: 藤原頼通, title: 摂政・関白, from: 1017, to: 1067, note: 道長の子。約50年にわたって摂政・関白をつとめ、宇治に平等院鳳凰堂を建てた（1053）, source: "https://ja.wikipedia.org/wiki/藤原頼通"}
     - {name: 後三条天皇, title: 天皇（親政）, from: 1068, to: 1072, note: 藤原氏を外戚としない天皇として親政を行い、記録荘園券契所を置いて荘園を整理した（延久の荘園整理令、1069）, source: "https://ja.wikipedia.org/wiki/後三条天皇"}
     - {name: 白河天皇（白河上皇）, title: 天皇（1073–86）、上皇として院政（1086–1129）, from: 1073, to: 1129, note: 1086年に堀河天皇に位を譲り、上皇（院）として政治を行った（院政の始まり）。「賀茂川の水、双六の賽、山法師、是ぞ我が心にかなわぬもの」, source: "https://ja.wikipedia.org/wiki/白河天皇"}
@@ -68,6 +97,49 @@
     - {name: 足利義量, title: 室町幕府5代将軍, from: 1423, to: 1425, note: 実権は父の義持にあった。19歳で死去, source: "https://ja.wikipedia.org/wiki/足利義量"}
     - {name: 足利義教, title: 室町幕府6代将軍, from: 1429, to: 1441, note: くじ引きで将軍に選ばれた。勘合貿易を再開し（1432）、永享の乱（1438–39）で鎌倉公方足利持氏を滅ぼすなど専制的な政治を行ったが、1441年に赤松満祐に殺された（嘉吉の乱）, source: "https://ja.wikipedia.org/wiki/足利義教"}
     - {name: 足利義勝, title: 室町幕府7代将軍, from: 1442, to: 1443, note: 9歳で将軍となり、翌年死去。その後、弟の義政が将軍となる1449年まで、管領（畠山持国・細川勝元）が政治をとった, source: "https://ja.wikipedia.org/wiki/足利義勝"}
+    # 大王・天皇（476–999。継体天皇より前と6世紀の在位年は『日本書紀』の紀年によるもので、確かではない。天武天皇のころから「天皇」の称号が使われた）
+    - {name: 雄略天皇（ワカタケル大王・倭王武）, title: 大王, from: 476, to: 479, note: 稲荷山古墳（埼玉）の鉄剣と江田船山古墳（熊本）の鉄刀の「獲加多支鹵大王」とされ、関東から九州中部まで勢力が及んだことを示す。478年に宋（南朝）の順帝に上表文を送った倭王武とされる。年は『日本書紀』による, source: "https://ja.wikipedia.org/wiki/雄略天皇"}
+    - {name: 歴代の大王（清寧・顕宗・仁賢・武烈天皇）, title: 大王, from: 480, to: 506, note: 『日本書紀』の伝える大王たち。年代や事績は確かではない。武烈天皇に跡継ぎがなく、越前（または近江）から継体天皇が迎えられた, source: "https://ja.wikipedia.org/wiki/武烈天皇"}
+    - {name: 継体天皇（男大迹王）, title: 大王, from: 507, to: 531, note: 応神天皇の5世の孫とされ、越前から迎えられた。大和に入ったのは即位から約20年後とされる。527年に筑紫国造磐井の乱が起こった, source: "https://ja.wikipedia.org/wiki/継体天皇"}
+    - {name: 安閑天皇, title: 大王, from: 531, to: 535, note: 在位年は諸説ある。各地に屯倉を置いたと伝えられる, source: "https://ja.wikipedia.org/wiki/安閑天皇"}
+    - {name: 宣化天皇, title: 大王, from: 535, to: 539, note: 在位年は諸説ある, source: "https://ja.wikipedia.org/wiki/宣化天皇"}
+    - {name: 欽明天皇, title: 大王, from: 539, to: 571, note: 在位中に百済の聖明王（聖王）から仏像・経典が伝えられた（仏教公伝。538年説と552年説がある）。562年に加耶が新羅に滅ぼされた, source: "https://ja.wikipedia.org/wiki/欽明天皇"}
+    - {name: 敏達天皇, title: 大王, from: 572, to: 585, source: "https://ja.wikipedia.org/wiki/敏達天皇"}
+    - {name: 用明天皇, title: 大王, from: 585, to: 587, note: 厩戸王（聖徳太子）の父, source: "https://ja.wikipedia.org/wiki/用明天皇"}
+    - {name: 崇峻天皇, title: 大王, from: 587, to: 592, note: 蘇我馬子に暗殺された, source: "https://ja.wikipedia.org/wiki/崇峻天皇"}
+    - {name: 推古天皇, title: 大王（最初の女性の大王）, from: 592, to: 628, note: 厩戸王（聖徳太子）と蘇我馬子が政治を助けた。都は飛鳥の豊浦宮・小墾田宮, source: "https://ja.wikipedia.org/wiki/推古天皇"}
+    - {name: 舒明天皇, title: 大王, from: 629, to: 641, note: 630年に最初の遣唐使（犬上御田鍬）を送った, source: "https://ja.wikipedia.org/wiki/舒明天皇"}
+    - {name: 皇極天皇, title: 大王, from: 642, to: 645, note: 乙巳の変（645）の後、弟の孝徳天皇に位を譲った。のち斉明天皇として再び即位, source: "https://ja.wikipedia.org/wiki/皇極天皇"}
+    - {name: 孝徳天皇, title: 大王, from: 645, to: 654, note: 難波（長柄豊碕宮）に都を移し、改新の詔（646）を出した。実権は中大兄皇子にあった, source: "https://ja.wikipedia.org/wiki/孝徳天皇"}
+    - {name: 斉明天皇, title: 大王, from: 655, to: 661, note: 皇極天皇の重祚。阿倍比羅夫を北方に送った（658–60）。百済を救う軍を送るため筑紫に移り、朝倉宮で死去した, source: "https://ja.wikipedia.org/wiki/斉明天皇"}
+    - {name: 天智天皇, title: 大王（天皇）, from: 668, to: 671, note: 中大兄皇子。661–67年は即位せずに政治をとった（称制）。667年に近江大津宮に都を移し、668年に即位。最初の全国的な戸籍（庚午年籍、670）をつくった, source: "https://ja.wikipedia.org/wiki/天智天皇"}
+    - {name: 弘文天皇（大友皇子）, title: 大王（天皇）, from: 671, to: 672, note: 天智天皇の子。壬申の乱で叔父の大海人皇子に敗れて自害した。即位したかどうかは議論があり、1870年に天皇の代に加えられた, source: "https://ja.wikipedia.org/wiki/弘文天皇"}
+    - {name: 天武天皇, title: 天皇, from: 673, to: 686, note: 大海人皇子。壬申の乱（672）に勝って飛鳥浄御原宮で即位し、天皇の権威を高めた（八色の姓、684）。律令・国史の編纂を命じ、富本銭をつくらせた, source: "https://ja.wikipedia.org/wiki/天武天皇"}
+    - {name: 持統天皇, title: 天皇, from: 686, to: 697, note: 天武天皇の皇后。686–89年は称制、690年に即位。飛鳥浄御原令を施行し（689）、藤原京に都を移した（694）, source: "https://ja.wikipedia.org/wiki/持統天皇"}
+    - {name: 文武天皇, title: 天皇, from: 697, to: 707, note: 大宝律令（701）を定めた, source: "https://ja.wikipedia.org/wiki/文武天皇"}
+    - {name: 元明天皇, title: 天皇, from: 707, to: 715, note: 平城京に都を移した（710）。和同開珎（708）、『古事記』（712）, source: "https://ja.wikipedia.org/wiki/元明天皇"}
+    - {name: 元正天皇, title: 天皇, from: 715, to: 724, note: 『日本書紀』（720）、養老律令（718）, source: "https://ja.wikipedia.org/wiki/元正天皇"}
+    - {name: 聖武天皇, title: 天皇, from: 724, to: 749, note: 疫病や藤原広嗣の乱で社会が揺れるなか、仏教で国を守ろうとして国分寺建立の詔（741）・大仏造立の詔（743）を出し、都を恭仁・難波・紫香楽と移した。墾田永年私財法（743）, source: "https://ja.wikipedia.org/wiki/聖武天皇"}
+    - {name: 孝謙天皇, title: 天皇, from: 749, to: 758, note: 聖武天皇の娘。752年に東大寺の大仏の開眼供養が行われた, source: "https://ja.wikipedia.org/wiki/孝謙天皇"}
+    - {name: 淳仁天皇, title: 天皇, from: 758, to: 764, note: 藤原仲麻呂に立てられ、恵美押勝の乱の後に淡路に流された, source: "https://ja.wikipedia.org/wiki/淳仁天皇"}
+    - {name: 称徳天皇, title: 天皇, from: 764, to: 770, note: 孝謙天皇の重祚。道鏡を重く用いた, source: "https://ja.wikipedia.org/wiki/称徳天皇"}
+    - {name: 光仁天皇, title: 天皇, from: 770, to: 781, note: 天智天皇の孫。藤原百川らに立てられ、政治の立て直しを図った, source: "https://ja.wikipedia.org/wiki/光仁天皇"}
+    - {name: 桓武天皇, title: 天皇, from: 781, to: 806, note: 長岡京（784）、平安京（794）に都を移した。坂上田村麻呂を征夷大将軍として蝦夷を討たせ、勘解由使を置き、健児の制で軍団を廃した, source: "https://ja.wikipedia.org/wiki/桓武天皇"}
+    - {name: 平城天皇, title: 天皇, from: 806, to: 809, note: 譲位後、平城京への遷都を図って嵯峨天皇と争い、敗れた（薬子の変〈平城太上天皇の変〉、810）, source: "https://ja.wikipedia.org/wiki/平城天皇"}
+    - {name: 嵯峨天皇, title: 天皇, from: 809, to: 823, note: 蔵人頭（810）・検非違使を置き、弘仁格式を編ませた。唐風の文化を好んだ（弘仁・貞観文化）, source: "https://ja.wikipedia.org/wiki/嵯峨天皇"}
+    - {name: 淳和天皇, title: 天皇, from: 823, to: 833, source: "https://ja.wikipedia.org/wiki/淳和天皇"}
+    - {name: 仁明天皇, title: 天皇, from: 833, to: 850, note: 在位中に承和の変（842）が起こった。最後の遣唐使（838年出発）を送った, source: "https://ja.wikipedia.org/wiki/仁明天皇"}
+    - {name: 文徳天皇, title: 天皇, from: 850, to: 858, source: "https://ja.wikipedia.org/wiki/文徳天皇"}
+    - {name: 清和天皇, title: 天皇, from: 858, to: 876, note: 9歳で即位し、外祖父の藤原良房が政治をとった, source: "https://ja.wikipedia.org/wiki/清和天皇"}
+    - {name: 陽成天皇, title: 天皇, from: 876, to: 884, note: 藤原基経に退位させられた, source: "https://ja.wikipedia.org/wiki/陽成天皇"}
+    - {name: 光孝天皇, title: 天皇, from: 884, to: 887, source: "https://ja.wikipedia.org/wiki/光孝天皇"}
+    - {name: 宇多天皇, title: 天皇, from: 887, to: 897, note: 基経の死後は関白を置かず、菅原道真を重く用いた。894年に道真の建議で遣唐使の派遣を停止した, source: "https://ja.wikipedia.org/wiki/宇多天皇"}
+    - {name: 醍醐天皇, title: 天皇, from: 897, to: 930, note: 摂政・関白を置かずに親政を行った（延喜の治）。延喜の荘園整理令（902）、『古今和歌集』（905）, source: "https://ja.wikipedia.org/wiki/醍醐天皇"}
+    - {name: 朱雀天皇, title: 天皇, from: 930, to: 946, note: 在位中に承平・天慶の乱が起こった, source: "https://ja.wikipedia.org/wiki/朱雀天皇"}
+    - {name: 村上天皇, title: 天皇, from: 946, to: 967, note: 忠平の死後、関白を置かずに親政を行った（天暦の治）, source: "https://ja.wikipedia.org/wiki/村上天皇"}
+    - {name: 冷泉天皇, title: 天皇, from: 967, to: 969, source: "https://ja.wikipedia.org/wiki/冷泉天皇"}
+    - {name: 円融天皇, title: 天皇, from: 969, to: 984, note: 安和の変（969）で源高明が左遷された後に即位した, source: "https://ja.wikipedia.org/wiki/円融天皇"}
+    - {name: 花山天皇, title: 天皇, from: 984, to: 986, note: 藤原兼家にだまされて出家し、退位した（寛和の変）, source: "https://ja.wikipedia.org/wiki/花山天皇"}
     # 天皇（1000–1452。後三条・白河・鳥羽・後白河・後鳥羽・後醍醐は上の実権者の項目に含めた。1336–92年は北朝の天皇。南朝の天皇は southern_court）
     - {name: 一条天皇, title: 天皇, from: 986, to: 1011, note: 后の定子（藤原道隆の娘）に清少納言、彰子（道長の娘）に紫式部が仕えた, source: "https://ja.wikipedia.org/wiki/一条天皇"}
     - {name: 三条天皇, title: 天皇, from: 1011, to: 1016, source: "https://ja.wikipedia.org/wiki/三条天皇"}
@@ -137,6 +209,34 @@
     - {name: 明仁（平成の天皇。現在の上皇）, title: 天皇, from: 1989, to: 2019, note: 2019年に退位, source: "https://ja.wikipedia.org/wiki/明仁"}
     - {name: 徳仁, title: 天皇, from: 2019, to: 2025, source: "https://ja.wikipedia.org/wiki/徳仁"}
   periods:
+    - from: 476
+      to: 586
+      text: 古墳時代の後期。大和の大王を中心に各地の豪族が連合するヤマト政権で、豪族は氏・姓を与えられ（氏姓制度）、地方の豪族は国造として従った。5世紀には倭の五王が中国の南朝に使いを送り、6世紀には筑紫国造磐井の乱（527）を抑えて九州にも支配を広げた。朝鮮半島の加耶と深く結んで鉄を得たが、562年に加耶が新羅に滅ぼされた。百済から儒教や仏教（538年または552年）が伝わった。
+      source: "https://ja.wikipedia.org/wiki/ヤマト王権"
+    - from: 587
+      to: 644
+      text: 物部氏を滅ぼした蘇我馬子と厩戸王（聖徳太子）が推古天皇を助け、冠位十二階・憲法十七条で大王を中心とする国家づくりを進めた。遣隋使（600・607）を送って中国との対等な外交を求め、仏教を中心とする飛鳥文化（法隆寺）が栄えた。のち蘇我蝦夷・入鹿の父子が権勢をふるった。
+      source: "https://ja.wikipedia.org/wiki/飛鳥時代"
+    - from: 645
+      to: 709
+      text: 乙巳の変（645）で蘇我氏が倒れ、中大兄皇子と中臣鎌足が大化の改新を始めた。百済を救う軍を送ったが白村江の戦い（663）で唐・新羅に敗れ、国防と国内の整備を急いだ。壬申の乱（672）に勝った天武天皇とその皇后の持統天皇が天皇の権威を高め、大宝律令（701）で律令国家が完成し、国号を「日本」とした。
+      source: "https://ja.wikipedia.org/wiki/大化の改新"
+    - from: 710
+      to: 793
+      text: 奈良時代。唐の長安にならった平城京を都に、律令にもとづいて全国を国・郡・里に分けて治め、班田収授を行った。遣唐使が唐の文化を伝え、聖武天皇は国分寺と東大寺の大仏をつくらせた（天平文化）。墾田永年私財法（743）で開墾地の私有が認められ、のちの荘園のもととなった。皇族と藤原氏の争いが続き、東北では蝦夷との戦いが激しくなった（伊治呰麻呂の乱、780）。
+      source: "https://ja.wikipedia.org/wiki/奈良時代"
+    - from: 794
+      to: 886
+      text: 平安時代の前期。桓武天皇が平安京に都を移し、坂上田村麻呂に蝦夷を討たせて胆沢城を築いた（802）。嵯峨天皇は蔵人頭・検非違使を置いて律令の外の官職で政治を整えた。最澄（天台宗）・空海（真言宗）が新しい仏教を伝えた。藤原北家の良房・基経が承和の変（842）・応天門の変（866）で他の氏族を退け、摂政・関白となった。
+      source: "https://ja.wikipedia.org/wiki/平安時代"
+    - from: 887
+      to: 968
+      text: 宇多・醍醐・村上天皇は摂政・関白を置かない時期もあった（延喜・天暦の治）。菅原道真の建議で遣唐使を停止し（894）、かな文字が広まって国風文化が育った（『古今和歌集』）。律令の班田は行われなくなり、国司が地方の政治を任された。東国の平将門と瀬戸内海の藤原純友が反乱を起こし（承平・天慶の乱、939–41）、武士の力が知られるようになった。
+      source: "https://ja.wikipedia.org/wiki/承平天慶の乱"
+    - from: 969
+      to: 999
+      text: 安和の変（969）で源高明が退けられた後、摂政・関白がほぼ常に置かれ（摂関政治）、藤原氏の中で兼通・兼家らが地位を争った。995年に藤原道長が内覧となり、権力を握り始めた。源信の『往生要集』（985）で浄土教が広まり、宮廷では清少納言らのかな文学が花開いた。
+      source: "https://ja.wikipedia.org/wiki/摂関政治"
     - from: 1000
       to: 1085
       text: 平安時代の中ごろ。藤原道長・頼通の父子が娘を天皇の后とし、摂政・関白として朝廷の実権を握った（摂関政治）。地方の政治は国司（受領）に任され、各地に荘園が広がり、武士が力をつけた。かな文字による国風文化が栄え（『源氏物語』『枕草子』）、浄土教が広まった。
@@ -201,6 +301,8 @@
       to: 2025
       text: バブル経済の崩壊後、長い経済の停滞と少子高齢化に直面した。
   note: >-
+    476–999年は、大臣・大連、摂政の皇子、太政官の首班、摂政・関白を実権者として先に、大王・天皇を後に並べた。7世紀までの国号は倭で、地図のラベルも「倭」とする（大宝律令の701年から「日本」）。
+    倭の五王が南朝（宋）から受けた称号や、遣隋使・遣唐使は宗主国の帯にしない（倭王武の478年の遣使の後、冊封は受けていない）。
     1000–1452年は、実権を握った人（摂政・関白、院政の上皇、平清盛、鎌倉殿、執権、将軍）を先に、天皇を後に並べた。
     源平の争乱（1180–84）では源頼朝・源義仲・都落ちした平氏を別の政体で描き、1185年から日本（鎌倉幕府）にまとめる。奥州藤原氏（1087–1189）も別の政体（日本の帯）。
     南北朝時代（1336–92）は、日本を北朝・室町幕府とし、南朝を別の政体（southern_court）で本拠と九州などに描く。
@@ -502,6 +604,7 @@
 - id: goryeo
   name: 高麗
   names:
+    - {from: 918, to: 935, name: 高麗, kind: 王国（後三国の一つ。新羅・後百済と争う）}
     - {to: 1169, name: 高麗, kind: 王国（文臣の貴族による政治）}
     - {from: 1170, to: 1269, name: 高麗（武臣政権）, kind: 王国（武臣が実権を握る。1196–1258年は崔氏政権）}
     - {from: 1270, to: 1355, name: 高麗（元の駙馬国）, kind: 王国（国王が元の皇女と結婚し、元に従う）}
@@ -510,6 +613,12 @@
   color: "#7fbfb0"
   kind: 王国
   rulers:
+    - {name: 太祖（王建）, title: 高麗国王（初代）, from: 918, to: 943, note: 松岳（開城）の豪族の出身で、泰封の弓裔に仕えて後百済と戦った。918年に弓裔を倒して即位し、翌年都を開京（開城）に移した。新羅を併せ（935）、後百済を滅ぼして（936）朝鮮半島を統一した。各地の豪族と婚姻を結び、渤海の遺民を受け入れ、西京（平壌）を拠点に北へ進んだ（北進政策）。「訓要十条」を残した, source: "https://ja.wikipedia.org/wiki/王建"}
+    - {name: 恵宗, title: 高麗国王（2代）, from: 943, to: 945, source: "https://ja.wikipedia.org/wiki/恵宗_(高麗王)"}
+    - {name: 定宗, title: 高麗国王（3代）, from: 945, to: 949, note: 契丹に備えて光軍を組織した, source: "https://ja.wikipedia.org/wiki/定宗_(高麗王)"}
+    - {name: 光宗, title: 高麗国王（4代）, from: 949, to: 975, note: 奴婢按検法（956）で豪族の奴婢を解放させ、後周から来た双冀の献策で科挙を始めた（958）。豪族を抑えて王権を強めた, source: "https://ja.wikipedia.org/wiki/光宗_(高麗王)"}
+    - {name: 景宗, title: 高麗国王（5代）, from: 975, to: 981, note: 田柴科を始めた（976）, source: "https://ja.wikipedia.org/wiki/景宗_(高麗王)"}
+    - {name: 成宗, title: 高麗国王（6代）, from: 981, to: 997, note: 崔承老の時務28条を受けて儒教にもとづく中央集権の制度を整え、地方に12牧を置いた（983）。993年に契丹（遼）が侵入し、徐熙の談判で江東六州を得て遼の冊封を受けた（994）, source: "https://ja.wikipedia.org/wiki/成宗_(高麗王)"}
     - {name: 穆宗, title: 高麗国王（7代）, from: 997, to: 1009, note: 康兆の政変で廃され、殺された。これが遼の第2次侵入（1010）の口実となった, source: "https://ja.wikipedia.org/wiki/穆宗_(高麗王)"}
     - {name: 顕宗, title: 高麗国王（8代）, from: 1009, to: 1031, note: 遼（契丹）の第2次・第3次侵入を受け、一時は開京を捨てて羅州まで逃れたが、1019年に姜邯賛が亀州で遼軍を破った。初雕大蔵経の彫造を始めた, source: "https://ja.wikipedia.org/wiki/顕宗_(高麗王)"}
     - {name: 徳宗, title: 高麗国王（9代）, from: 1031, to: 1034, note: 遼・女真に備えて千里長城の築造を始めた（1033–44）, source: "https://ja.wikipedia.org/wiki/徳宗_(高麗王)"}
@@ -543,6 +652,10 @@
     - {name: 昌王, title: 高麗国王（33代）, from: 1388, to: 1389, source: "https://ja.wikipedia.org/wiki/昌王"}
     - {name: 恭譲王, title: 高麗国王（34代、最後の王）, from: 1389, to: 1392, note: 李成桂らに立てられ、1392年に廃された, source: "https://ja.wikipedia.org/wiki/恭譲王"}
   periods:
+    - from: 918
+      to: 999
+      text: 泰封の武将の王建（太祖）が918年に建てた王朝で、都は開京（開城）。新羅を併せ（935）、後百済を滅ぼして（936）後三国を統一した。契丹に滅ぼされた渤海（926）の遺民を受け入れ、高句麗の後継を名のって西京（平壌）から北へ進んだ。光宗が奴婢按検法・科挙で王権を強め、成宗が儒教にもとづく制度を整えた。993年に契丹（遼）が侵入し、翌年から遼の冊封を受けた。
+      source: "https://ja.wikipedia.org/wiki/高麗"
     - from: 1000
       to: 1169
       text: 王建が建てた王朝（918–）で、都は開京（開城）。科挙で選ばれた文臣の貴族（門閥貴族）が政治を行い、仏教を厚く保護した。遼（契丹）の侵入を3度受けたが退け（1019 亀州の戦い）、遼、のち金に臣従しながら宋とも交わった。高麗青磁や大蔵経の彫造など、貴族文化が栄えた。
@@ -556,6 +669,7 @@
       to: 1392
       text: 恭愍王が元の衰えに乗じて反元改革を行い、双城総管府の地を取り戻した。紅巾軍や倭寇の侵入に苦しみ、その撃退で名を上げた李成桂が、威化島回軍（1388）で実権を握って、1392年に朝鮮王朝を開いた。
   note: >-
+    918–993年は、五代の諸王朝（後唐・後晋・後周）や宋の冊封を受けたが、宋との関係と同じく帯にしない。
     地図では、遼（994–1009・1020–1115）・金（1126–1215）・モンゴル帝国（1259）・元（1260–1355）・明（1370–）の宗主権の帯をつける。
     遼との戦争（1010–19）、金の衰えから元に降るまで（1216–58）、反元改革から明に従うまで（1356–69）は帯なし。宋との朝貢関係（–994、1071–）は帯にしない。
     1377–78年に北元の年号を使った時期も、帯は明のまま（要確認）。年はいずれも冊封・年号の使用の始まりと終わりで決めた
@@ -567,8 +681,13 @@
   color: "#e2c48a"
   kind: 島の王国（星主が治める）
   rulers:
+    - {name: 歴代の耽羅国主, title: 耽羅の君主, from: 476, to: 999, note: 百済（476年に朝貢）、新羅（662年に降る）、高麗（938年に太子の末老が来朝）に順に従った。661年には倭にも使いを送った, source: "https://ja.wikipedia.org/wiki/耽羅"}
     - {name: 歴代の星主, title: 耽羅の君主（星主・王子）, from: 1000, to: 1104, note: 高麗から星主・王子の称号を与えられた在地の首長。1105年に高麗の郡となった後も、星主の称号は朝鮮時代の初め（1404）まで残った, source: "https://ja.wikipedia.org/wiki/耽羅"}
   periods:
+    - from: 476
+      to: 999
+      text: 済州島の王国。百済に朝貢し（476–）、百済の滅亡後は新羅（662–）、ついで高麗（938–）に従った。倭や唐にも使いを送った。
+      source: "https://ja.wikipedia.org/wiki/耽羅"
     - from: 1000
       to: 1104
       text: 済州島の王国で、高麗に朝貢して従った。1105年に高麗の耽羅郡となった。
@@ -602,3 +721,209 @@
       text: 金の将軍の蒲鮮万奴が建てた国。モンゴルと金の間で揺れ動き、朝鮮半島の東北部から沿海州にかけての女真を従えたが、1233年にオゴデイの子グユクの軍に滅ぼされた。
   note: M8（朝鮮東北部）で定義した。中国東北部・沿海州の範囲は M7 の担当
   source: "https://ja.wikipedia.org/wiki/東夏"
+
+# ======================================================================
+# A8：476–999 の政体（朝鮮の三国・加耶・後三国、平将門）
+# 他の担当の政体を参照する：sui（隋）・tang（唐）・balhae（渤海）・liao（遼）
+# 冊封は独自の色＋宗主国の帯（隋 581/594–617、唐 624–、統一新羅は 676–907）。南北朝（北魏・宋・梁など）からの称号は帯にしない
+# ======================================================================
+
+- id: goguryeo
+  name: 高句麗
+  short: 高句麗
+  color: "#c58b6a"
+  kind: 王国
+  rulers:
+    - {name: 長寿王, title: 高句麗王（20代）, from: 413, to: 491, note: 427年に都を国内城から平壌に移し、475年に百済の都の漢城を落として蓋鹵王を殺した。高句麗の最盛期を築き、北魏と南朝の両方に使いを送った, source: "https://ja.wikipedia.org/wiki/長寿王"}
+    - {name: 文咨明王, title: 高句麗王（21代）, from: 491, to: 519, note: 494年に扶余（北扶余）を併合した, source: "https://ja.wikipedia.org/wiki/文咨明王"}
+    - {name: 安臧王, title: 高句麗王（22代）, from: 519, to: 531, source: "https://ja.wikipedia.org/wiki/安臧王"}
+    - {name: 安原王, title: 高句麗王（23代）, from: 531, to: 545, note: 晩年に王位をめぐる貴族の争いが起こった, source: "https://ja.wikipedia.org/wiki/安原王"}
+    - {name: 陽原王, title: 高句麗王（24代）, from: 545, to: 559, note: 551年に百済・新羅に漢江流域を奪われた, source: "https://ja.wikipedia.org/wiki/陽原王"}
+    - {name: 平原王, title: 高句麗王（25代）, from: 559, to: 590, note: 581年に隋から冊封を受けた。586年に長安城（平壌城）に移った, source: "https://ja.wikipedia.org/wiki/平原王"}
+    - {name: 嬰陽王, title: 高句麗王（26代）, from: 590, to: 618, note: 隋の文帝（598）・煬帝（612・613・614）の遠征を退けた。612年には乙支文徳が薩水（清川江）で隋軍を大破した, source: "https://ja.wikipedia.org/wiki/嬰陽王"}
+    - {name: 栄留王, title: 高句麗王（27代）, from: 618, to: 642, note: 唐に従い（624年に冊封）、唐に備えて千里長城を築かせた（631–）。642年に淵蓋蘇文に殺された, source: "https://ja.wikipedia.org/wiki/栄留王"}
+    - {name: 淵蓋蘇文（泉蓋蘇文）, title: 大莫離支（実権者）, from: 642, to: 665, note: 642年にクーデターで栄留王と反対派の貴族を殺し、宝蔵王を立てて独裁を行った。唐の太宗の遠征（645）を安市城などで退けた。死後、子たちの争いで高句麗は弱まった（死去は666年とも）, source: "https://ja.wikipedia.org/wiki/淵蓋蘇文"}
+    - {name: 宝蔵王, title: 高句麗王（28代、最後の王）, from: 642, to: 668, note: 668年に唐・新羅の連合軍に平壌を落とされ、唐に連れ去られた, source: "https://ja.wikipedia.org/wiki/宝蔵王"}
+  periods:
+    - from: 476
+      to: 588
+      text: 長寿王が都を平壌に移し（427）、475年に百済の都の漢城を落として漢江の流域まで南に広げた最盛期。中国の北朝・南朝の両方に使いを送った。6世紀の半ばには王位をめぐる貴族の争いで弱まり、551年に漢江の流域を百済・新羅に奪われた。
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 589
+      to: 641
+      text: 中国を統一した隋の冊封を受けたが、遼西に進出して対立し、文帝（598）・煬帝（612–14）の大遠征を退けた（薩水の戦い）。隋はこの遠征の失敗で滅んだ。唐にも従ったが、国境に千里長城を築いて備えた。
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 642
+      to: 668
+      text: 淵蓋蘇文が実権を握り、百済と結んで新羅を攻めた。唐の太宗の遠征（645）を安市城などで退けたが、淵蓋蘇文の死後に子たちが争い、668年に唐・新羅の連合軍に平壌を落とされて滅んだ。
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+  note: 地図では、隋（581–611）・唐（624–643）の冊封を受けた時期に宗主国の帯をつける（北魏・南朝からの称号は帯にしない）。遼東・満洲の高句麗の地は A7（中国・内陸アジア）の担当
+  source: "https://ja.wikipedia.org/wiki/高句麗"
+
+- id: baekje
+  name: 百済
+  short: 百済
+  color: "#8fb0e0"
+  kind: 王国
+  rulers:
+    - {name: 文周王, title: 百済王（22代）, from: 475, to: 477, note: 475年に漢城が高句麗に落とされた後、熊津（公州）に都を移した。家臣に殺された, source: "https://ja.wikipedia.org/wiki/文周王"}
+    - {name: 三斤王, title: 百済王（23代）, from: 477, to: 479, source: "https://ja.wikipedia.org/wiki/三斤王"}
+    - {name: 東城王, title: 百済王（24代）, from: 479, to: 501, note: 新羅と婚姻で結んで高句麗に備え、耽羅を従えた（498）, source: "https://ja.wikipedia.org/wiki/東城王"}
+    - {name: 武寧王, title: 百済王（25代）, from: 501, to: 523, note: 南朝の梁から冊封を受けた。公州の武寧王陵（1971年に発見）は南朝の様式の塼築墳で、墓誌が見つかった, source: "https://ja.wikipedia.org/wiki/武寧王"}
+    - {name: 聖王（聖明王）, title: 百済王（26代）, from: 523, to: 554, note: 538年に泗沘（扶余）に都を移し、倭に仏教を伝えた。551年に漢江下流を取り戻したが新羅に奪われ（553）、554年に管山城の戦いで戦死した, source: "https://ja.wikipedia.org/wiki/聖王_(百済)"}
+    - {name: 威徳王, title: 百済王（27代）, from: 554, to: 598, note: 581年に隋から冊封を受けた, source: "https://ja.wikipedia.org/wiki/威徳王"}
+    - {name: 恵王, title: 百済王（28代）, from: 598, to: 599, source: "https://ja.wikipedia.org/wiki/恵王"}
+    - {name: 法王, title: 百済王（29代）, from: 599, to: 600, source: "https://ja.wikipedia.org/wiki/法王_(百済)"}
+    - {name: 武王, title: 百済王（30代）, from: 600, to: 641, note: 新羅とたびたび戦った。益山に弥勒寺を建てた, source: "https://ja.wikipedia.org/wiki/武王_(百済)"}
+    - {name: 義慈王, title: 百済王（31代、最後の王）, from: 641, to: 660, note: 642年に新羅の大耶城など40余城を奪ったが、660年に唐・新羅の連合軍に泗沘を落とされ、唐に連れ去られた, source: "https://ja.wikipedia.org/wiki/義慈王"}
+  periods:
+    - from: 476
+      to: 553
+      text: 475年に高句麗に都の漢城を奪われ、熊津（公州）に移って再建した。武寧王は南朝の梁と結び、聖王は泗沘（扶余）に都を移して（538）制度を整え、倭に五経博士や仏教を伝えた。551年に新羅と結んで漢江の下流を取り戻したが、553年に新羅に奪われた。
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 554
+      to: 660
+      text: 管山城の戦い（554）で聖王が戦死した後、新羅と争い続け、7世紀には高句麗・倭と結んで新羅を攻めた。660年、唐の蘇定方と新羅の金庾信の連合軍に泗沘を落とされて滅んだ。遺臣の鬼室福信らは倭にいた王子の扶余豊を迎えて復興を図ったが、663年の白村江の戦いで倭の救援軍とともに敗れた。
+      source: "https://ja.wikipedia.org/wiki/百済"
+  note: 地図では、隋（581–617）・唐（624–660）の冊封を受けた時期に宗主国の帯をつける（南朝・北朝からの称号は帯にしない）。660年の滅亡後、旧領は唐の熊津都督府（671年まで）として描く
+  source: "https://ja.wikipedia.org/wiki/百済"
+
+- id: silla
+  name: 新羅
+  names:
+    - {to: 675, name: 新羅, kind: 王国（骨品制の貴族国家）}
+    - {from: 676, to: 935, name: 新羅（統一新羅）, kind: 王国（朝鮮半島の大同江より南を統一した骨品制の貴族国家）}
+  short: 新羅
+  color: "#b5d36a"
+  kind: 王国
+  rulers:
+    - {name: 慈悲麻立干, title: 麻立干（新羅の王）, from: 458, to: 479, source: "https://ja.wikipedia.org/wiki/慈悲麻立干"}
+    - {name: 炤知麻立干, title: 麻立干, from: 479, to: 500, source: "https://ja.wikipedia.org/wiki/炤知麻立干"}
+    - {name: 智証王, title: 麻立干（503年から王）, from: 500, to: 514, note: 国号を新羅と定め、中国風の「王」の称号を使い始めた（503）。512年に異斯夫に于山国（鬱陵島）を従えさせた, source: "https://ja.wikipedia.org/wiki/智証麻立干"}
+    - {name: 法興王, title: 新羅王（23代）, from: 514, to: 540, note: 律令を定め（520）、仏教を公認した（528。異次頓の殉教）。532年に金官加耶を併合した, source: "https://ja.wikipedia.org/wiki/法興王"}
+    - {name: 真興王, title: 新羅王（24代）, from: 540, to: 576, note: 漢江流域（551–53）・大加耶（562）を取り、東海岸を北に進んで領土を大きく広げた（巡狩碑）。花郎の制度を整えた, source: "https://ja.wikipedia.org/wiki/真興王"}
+    - {name: 真智王, title: 新羅王（25代）, from: 576, to: 579, source: "https://ja.wikipedia.org/wiki/真智王"}
+    - {name: 真平王, title: 新羅王（26代）, from: 579, to: 632, note: 594年に隋から冊封を受け、唐にも使いを送った, source: "https://ja.wikipedia.org/wiki/真平王"}
+    - {name: 善徳女王, title: 新羅王（27代）, from: 632, to: 647, note: 最初の女王。瞻星台・皇龍寺九層塔を建てた。642年に百済に大耶城を奪われた, source: "https://ja.wikipedia.org/wiki/善徳女王"}
+    - {name: 真徳女王, title: 新羅王（28代）, from: 647, to: 654, note: 金春秋を唐に送って同盟を結び（648）、唐の年号・衣冠を取り入れた, source: "https://ja.wikipedia.org/wiki/真徳女王"}
+    - {name: 武烈王（金春秋）, title: 新羅王（29代）, from: 654, to: 661, note: 真骨から出た最初の王。唐と結んで百済を滅ぼした（660）, source: "https://ja.wikipedia.org/wiki/武烈王"}
+    - {name: 文武王, title: 新羅王（30代）, from: 661, to: 681, note: 唐とともに高句麗を滅ぼし（668）、その後は唐と戦って（670–676）朝鮮半島から唐の勢力を追い出した。死後は東海の大王岩に葬られたと伝えられる, source: "https://ja.wikipedia.org/wiki/文武王"}
+    - {name: 神文王, title: 新羅王（31代）, from: 681, to: 692, note: 9州5小京の地方制度を整え（685）、官僚に禄邑の代わりに官僚田を与えた（689年に禄邑を廃止）, source: "https://ja.wikipedia.org/wiki/神文王"}
+    - {name: 孝昭王, title: 新羅王（32代）, from: 692, to: 702, source: "https://ja.wikipedia.org/wiki/孝昭王"}
+    - {name: 聖徳王, title: 新羅王（33代）, from: 702, to: 737, note: 唐との関係を深めた。735年に唐から浿江（大同江）以南の領有を認められた, source: "https://ja.wikipedia.org/wiki/聖徳王"}
+    - {name: 孝成王, title: 新羅王（34代）, from: 737, to: 742, source: "https://ja.wikipedia.org/wiki/孝成王"}
+    - {name: 景徳王, title: 新羅王（35代）, from: 742, to: 765, note: 郡県の名を唐風に改めた（757）。仏国寺・石窟庵の造営が始まった（751）, source: "https://ja.wikipedia.org/wiki/景徳王"}
+    - {name: 恵恭王, title: 新羅王（36代）, from: 765, to: 780, note: 貴族の反乱が続き、780年に殺された。武烈王の直系の王統が絶えた, source: "https://ja.wikipedia.org/wiki/恵恭王"}
+    - {name: 宣徳王, title: 新羅王（37代）, from: 780, to: 785, source: "https://ja.wikipedia.org/wiki/宣徳王"}
+    - {name: 元聖王, title: 新羅王（38代）, from: 785, to: 798, note: 読書三品科（788）で官吏を選ぼうとした, source: "https://ja.wikipedia.org/wiki/元聖王"}
+    - {name: 昭聖王, title: 新羅王（39代）, from: 798, to: 800, source: "https://ja.wikipedia.org/wiki/昭聖王"}
+    - {name: 哀荘王, title: 新羅王（40代）, from: 800, to: 809, note: 叔父の金彦昇（憲徳王）に殺された, source: "https://ja.wikipedia.org/wiki/哀荘王"}
+    - {name: 憲徳王, title: 新羅王（41代）, from: 809, to: 826, note: 822年に熊川州都督の金憲昌が反乱を起こした, source: "https://ja.wikipedia.org/wiki/憲徳王"}
+    - {name: 興徳王, title: 新羅王（42代）, from: 826, to: 836, note: 828年に張保皐に清海鎮（莞島）を置かせた, source: "https://ja.wikipedia.org/wiki/興徳王"}
+    - {name: 僖康王, title: 新羅王（43代）, from: 836, to: 838, source: "https://ja.wikipedia.org/wiki/僖康王"}
+    - {name: 閔哀王, title: 新羅王（44代）, from: 838, to: 839, source: "https://ja.wikipedia.org/wiki/閔哀王"}
+    - {name: 神武王, title: 新羅王（45代）, from: 839, to: 839, note: 張保皐の兵の助けで閔哀王を倒して即位したが、半年で死去した, source: "https://ja.wikipedia.org/wiki/神武王"}
+    - {name: 文聖王, title: 新羅王（46代）, from: 839, to: 857, note: 846年に張保皐が殺され、851年に清海鎮が廃された, source: "https://ja.wikipedia.org/wiki/文聖王"}
+    - {name: 憲安王, title: 新羅王（47代）, from: 857, to: 861, source: "https://ja.wikipedia.org/wiki/憲安王"}
+    - {name: 景文王, title: 新羅王（48代）, from: 861, to: 875, source: "https://ja.wikipedia.org/wiki/景文王"}
+    - {name: 憲康王, title: 新羅王（49代）, from: 875, to: 886, source: "https://ja.wikipedia.org/wiki/憲康王"}
+    - {name: 定康王, title: 新羅王（50代）, from: 886, to: 887, source: "https://ja.wikipedia.org/wiki/定康王"}
+    - {name: 真聖女王, title: 新羅王（51代）, from: 887, to: 897, note: 889年に税の取り立てに反発して元宗・哀奴の乱が起こり、各地で反乱と豪族の自立が続いた, source: "https://ja.wikipedia.org/wiki/真聖女王"}
+    - {name: 孝恭王, title: 新羅王（52代）, from: 897, to: 912, source: "https://ja.wikipedia.org/wiki/孝恭王"}
+    - {name: 神徳王, title: 新羅王（53代）, from: 912, to: 917, note: 朴氏の王, source: "https://ja.wikipedia.org/wiki/神徳王"}
+    - {name: 景明王, title: 新羅王（54代）, from: 917, to: 924, source: "https://ja.wikipedia.org/wiki/景明王"}
+    - {name: 景哀王, title: 新羅王（55代）, from: 924, to: 927, note: 927年に後百済の甄萱に都の金城（慶州）を襲われ、自害させられた, source: "https://ja.wikipedia.org/wiki/景哀王"}
+    - {name: 敬順王, title: 新羅王（56代、最後の王）, from: 927, to: 935, note: 甄萱に立てられた。935年に高麗の王建に国を譲った, source: "https://ja.wikipedia.org/wiki/敬順王"}
+  periods:
+    - from: 476
+      to: 539
+      text: 慶州（金城）を都とする朝鮮半島の東南の国。6世紀の初めに国号を新羅、君主の称号を王と定め、法興王が律令（520）・仏教の公認（528）で国家の形を整え、金官加耶を併合した（532）。王族・貴族を血筋で分ける骨品制がとられた。
+      source: "https://ja.wikipedia.org/wiki/新羅"
+    - from: 540
+      to: 653
+      text: 真興王が漢江の流域（553）・大加耶（562）を取り、東海岸を北に進んで、中国と直接つながる黄海の出口を得た。花郎と呼ばれる貴族の青年の集団が国を支えた。7世紀には百済・高句麗に攻められ、金春秋が唐と同盟を結んだ（648）。
+      source: "https://ja.wikipedia.org/wiki/新羅"
+    - from: 654
+      to: 676
+      text: 武烈王（金春秋）と文武王が唐と結んで百済（660）・高句麗（668）を滅ぼした。その後、朝鮮半島を支配しようとした唐と戦い（670–76）、買肖城・伎伐浦の戦いに勝って唐の勢力を追い出し、大同江より南を統一した。
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 677
+      to: 779
+      text: 統一新羅の最盛期。唐の制度にならって中央の官制と9州5小京の地方制度を整え、唐の冊封を受けて留学生や僧を送った。仏教が栄え、慶州に仏国寺・石窟庵がつくられた。北の渤海とは対立した。
+      source: "https://ja.wikipedia.org/wiki/統一新羅"
+    - from: 780
+      to: 888
+      text: 恵恭王の死（780）の後、真骨の貴族が王位を争って王が次々に替わった。地方では豪族が力をつけ、海上では張保皐が清海鎮を拠点に唐・日本との交易を握った。禅宗が地方の豪族に広まった。
+      source: "https://ja.wikipedia.org/wiki/新羅"
+    - from: 889
+      to: 935
+      text: 真聖女王のとき各地で反乱が起こり（889）、豪族が自立した。甄萱の後百済、弓裔の後高句麗（泰封）が建ち、新羅は慶州のまわりを保つだけになった（後三国時代）。927年に甄萱に都を襲われ、935年に敬順王が高麗に降った。
+      source: "https://ja.wikipedia.org/wiki/後三国時代"
+  note: >-
+    地図では、隋（594–617）・唐（624–669、676–907）の冊封を受けた時期に宗主国の帯をつける。唐と戦った670–675年は帯なし。
+    889年からは地方の豪族が自立したので、新羅の領土を斜線（uncertain）で描く
+  source: "https://ja.wikipedia.org/wiki/新羅"
+
+- id: gaya
+  name: 加耶（加羅）諸国
+  short: 加耶
+  color: "#c39bd6"
+  kind: 小国の連合
+  rulers:
+    - {name: 歴代の王（金官加耶・大加耶など）, title: 加耶諸国の王, from: 476, to: 562, note: 金官加耶（金海）は最後の王の仇衡王が532年に新羅に降り、大加耶（高霊）は562年に新羅に滅ぼされた（最後の王は道設智王とされる）。王統の伝えは伝承の色が濃い, source: "https://ja.wikipedia.org/wiki/伽耶"}
+  periods:
+    - from: 476
+      to: 562
+      text: 洛東江の流域にあった小国の連合。鉄の産地で、倭と深く結んで鉄を輸出した。5世紀の後半からは高霊の大加耶が中心となり、479年に南朝の斉に使いを送った。百済と新羅に挟まれて領土を削られ、532年に金官加耶、562年に大加耶が新羅に併合された。
+      source: "https://ja.wikipedia.org/wiki/伽耶"
+  note: 『日本書紀』は「任那」と呼び、倭の拠点（任那日本府）があったとするが、倭が加耶を支配したとは考えられていない。地図ではピースの粒度のため、慶尚南道を加耶とする（大加耶の高霊は慶尚北道のピースに含まれ、新羅の色になる）
+  source: "https://ja.wikipedia.org/wiki/伽耶"
+
+- id: taebong
+  name: 後高句麗（泰封）
+  names:
+    - {to: 900, name: 弓裔の勢力, short: 弓裔, kind: 新羅の地方の反乱勢力}
+    - {from: 901, to: 903, name: 後高句麗, short: 後高句麗, kind: 王国（後三国の一つ）}
+    - {from: 904, to: 910, name: 摩震, short: 摩震, kind: 王国（後三国の一つ）}
+    - {from: 911, to: 918, name: 泰封, short: 泰封, kind: 王国（後三国の一つ）}
+  short: 泰封
+  color: "#d69ac0"
+  kind: 王国
+  rulers:
+    - {name: 弓裔, title: 王（901年に高麗王を称す。のち摩震・泰封）, from: 895, to: 918, note: 新羅の王族の出身とされる僧。北原（原州）の梁吉のもとから自立し、溟州・鉄円を取って（895）、松岳の豪族の王建を従えた。901年に高句麗の再興を掲げて王を称し、905年に都を鉄円（鉄原）に移した。弥勒仏を名のって専制を行い、918年に王建らに追われて殺された, source: "https://ja.wikipedia.org/wiki/弓裔"}
+  periods:
+    - from: 895
+      to: 918
+      text: 弓裔が新羅の北部の豪族をまとめて建てた国。高句麗の後継を名のり、松岳（開城）、のち鉄円（鉄原）を都に、漢江の流域から黄海道・忠清道の北部までを治めた。弓裔の専制に家臣が離れ、918年に王建が王に推されて高麗を開いた。
+      source: "https://ja.wikipedia.org/wiki/泰封"
+  source: "https://ja.wikipedia.org/wiki/泰封"
+
+- id: hubaekje
+  name: 後百済
+  short: 後百済
+  color: "#eba272"
+  kind: 王国（後三国の一つ）
+  rulers:
+    - {name: 甄萱, title: 後百済王, from: 892, to: 935, note: 新羅の西南の海岸を守る将校から挙兵し、武珍州（光州）を取った（892）。900年に完山州（全州）で百済の再興を掲げて王を称した。927年に新羅の都を襲い、公山で王建を破ったが、935年に子の神剣に金山寺に幽閉され、高麗に逃れた, source: "https://ja.wikipedia.org/wiki/甄萱"}
+    - {name: 神剣, title: 後百済王, from: 935, to: 936, note: 936年に一利川の戦いで高麗に敗れて降った, source: "https://ja.wikipedia.org/wiki/神剣"}
+  periods:
+    - from: 892
+      to: 936
+      text: 甄萱が旧百済の地（全羅道）に建てた国で、都は完山州（全州）。呉越や後唐、日本にも使いを送った。新羅の都を襲う（927）など一時は高麗より強かったが、古昌の戦い（930）で高麗に敗れ、王位争いで甄萱が高麗に逃れた後、936年に高麗に滅ぼされた。
+      source: "https://ja.wikipedia.org/wiki/後百済"
+  source: "https://ja.wikipedia.org/wiki/後百済"
+
+- id: taira_masakado
+  name: 平将門の勢力（新皇）
+  short: 平将門
+  color: "#9a8fd8"
+  kind: 反乱勢力（坂東を占めた）
+  rulers:
+    - {name: 平将門, title: 新皇（自称）, from: 939, to: 940, note: 下総の豪族。一族の争いから常陸の国府を襲い（939年11月）、下野・上野の国府も落として坂東（関東）の8か国を従え、「新皇」を名のった（12月）。940年2月、平貞盛・藤原秀郷に討たれた, source: "https://ja.wikipedia.org/wiki/平将門"}
+  periods:
+    - from: 939
+      to: 940
+      text: 平将門が関東の国府を次々に攻め落とし、新皇を名のって国司を任命した。朝廷に対する初めての大きな武士の反乱で、同じころ西の瀬戸内海でも藤原純友が反乱を起こした（承平・天慶の乱）。
+      source: "https://ja.wikipedia.org/wiki/平将門の乱"
+  note: 年末の状態で描くため、新皇を名のった939年だけ関東（茨城・栃木・群馬・埼玉・東京・神奈川・千葉）を将門の色で塗る（斜線）
+  source: "https://ja.wikipedia.org/wiki/平将門の乱"
