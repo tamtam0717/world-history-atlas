@@ -5644,7 +5644,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_bologna
   name: ボローニャ
@@ -5680,7 +5681,7 @@
     - {from: 788, owner: frankish_kingdom, cause: カール大帝がバイエルン大公タッシロ3世を廃し、バイエルンを直接治める, source: "https://ja.wikipedia.org/wiki/タッシロ3世"}
     - {from: 843, owner: east_francia, cause: ヴェルダン条約。バイエルンとともに東フランク王国（ルートヴィヒ2世）に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
     - {from: 907, owner: bavaria, overlord: east_francia, cause: アルヌルフ（悪公）がバイエルン大公となる, source: "https://ja.wikipedia.org/wiki/アルヌルフ_(バイエルン公)"}
-    - {from: 962, owner: trent, overlord: hre, certainty: uncertain, cause: 1000年のピース（ボルツァーノ県）の描き方に合わせる（実際はバイエルン大公・ケルンテン大公とトレント司教が分ける）, source: "https://ja.wikipedia.org/wiki/トレント司教領"}
+    - {from: 962, owner: "bavaria", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_brab
   name: ブラバント・エノー・ナミュール
@@ -5698,6 +5699,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_brab_1000_1
   name: ブラバント・エノー・ナミュール（hainaut）
@@ -5705,7 +5708,8 @@
   select:
     pieces: [BEL-Ath, BEL-Charleroi, BEL-Mons, BEL-Soignies, BEL-Thuin]
   timeline:
-    - {from: 962, owner: hainaut, overlord: hre, cause: オットー1世の皇帝戴冠。ブラバント・エノー・ナミュールの伯が力をつける（下ロートリンゲン）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 998, owner: "hainaut", overlord: "hre", cause: "エノー伯レニエ4世がモンスの伯領を取り戻す", source: "https://en.wikipedia.org/wiki/County_of_Hainaut"}
 
 - id: a3_brab_1000_2
   name: ブラバント・エノー・ナミュール（brabant）
@@ -5713,7 +5717,7 @@
   select:
     pieces: [BEL-Bruxelles_Capitale, BEL-Hal_Vilvorde, BEL-Louvain, BEL-Nivelles]
   timeline:
-    - {from: 962, owner: brabant, overlord: hre, cause: オットー1世の皇帝戴冠。ブラバント・エノー・ナミュールの伯が力をつける（下ロートリンゲン）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_brab_1000_3
   name: ブラバント・エノー・ナミュール（other_hre）
@@ -5721,7 +5725,7 @@
   select:
     pieces: [BEL-Anvers, BEL-Turnhout]
   timeline:
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。ブラバント・エノー・ナミュールの伯が力をつける（下ロートリンゲン）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_brab_1000_4
   name: ブラバント・エノー・ナミュール（liege）
@@ -5729,7 +5733,7 @@
   select:
     pieces: [BEL-Malines]
   timeline:
-    - {from: 962, owner: liege, overlord: hre, cause: オットー1世の皇帝戴冠。ブラバント・エノー・ナミュールの伯が力をつける（下ロートリンゲン）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_brab_1000_5
   name: ブラバント・エノー・ナミュール（namur）
@@ -5737,7 +5741,7 @@
   select:
     pieces: [BEL-Namur]
   timeline:
-    - {from: 962, owner: namur, overlord: hre, cause: オットー1世の皇帝戴冠。ブラバント・エノー・ナミュールの伯が力をつける（下ロートリンゲン）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_brindisi
   name: ブリンディジ
@@ -5910,7 +5914,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_emilia_pp
   name: エミリア
@@ -6001,7 +6006,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: flanders, overlord: hre, cause: オットー1世の皇帝戴冠。スヘルデ川の東は帝国（下ロートリンゲン）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_flw
   name: フランドル（スヘルデ川の西）
@@ -6066,7 +6072,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: frisia, overlord: hre, cause: オットー1世の皇帝戴冠。フリース人の地, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_friuli
   name: フリウリ
@@ -6086,7 +6093,8 @@
     - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
     - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
     - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
-    - {from: 962, owner: aquileia, overlord: hre, certainty: uncertain, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
 
 - id: a3_gron
   name: フローニンゲン（ラウエルス川の東）
@@ -6105,6 +6113,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_gron_1000_1
   name: フローニンゲン（ラウエルス川の東）（frisia）
@@ -6112,7 +6122,7 @@
   select:
     pieces: [NLD-Eemsdelta, NLD-Het_Hogeland, NLD-Midden_Groningen, NLD-Oldambt, NLD-Pekela, NLD-Stadskanaal, NLD-Veendam, NLD-Westerkwartier, NLD-Westerwolde]
   timeline:
-    - {from: 962, owner: frisia, overlord: hre, cause: オットー1世の皇帝戴冠。フリース人の地（ユトレヒト司教・ザクセンの伯）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_gron_1000_2
   name: フローニンゲン（ラウエルス川の東）（frisia）
@@ -6120,7 +6130,7 @@
   select:
     pieces: [NLD-Groningen]
   timeline:
-    - {from: 962, owner: frisia, overlord: hre, certainty: uncertain, cause: オットー1世の皇帝戴冠。フリース人の地（ユトレヒト司教・ザクセンの伯）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_holln
   name: ケネメルラント・西フリースラント
@@ -6143,6 +6153,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_holln_1000_1
   name: ケネメルラント・西フリースラント（holland）
@@ -6150,7 +6162,8 @@
   select:
     pieces: [NLD-Alkmaar, NLD-Bergen_NH, NLD-Beverwijk, NLD-Bloemendaal, NLD-Castricum, NLD-Dijk_en_Waard, NLD-Haarlem, NLD-Heemskerk, NLD-Heemstede, NLD-Heiloo, NLD-Hillegom, NLD-Lisse, NLD-Noordwijk, NLD-Teylingen, NLD-Uitgeest, NLD-Urk, NLD-Velsen, NLD-Wormerland, NLD-Zaanstad, NLD-Zandvoort]
   timeline:
-    - {from: 962, owner: holland, overlord: hre, cause: オットー1世の皇帝戴冠。ホラント伯（ディルク2世）・西フリース人の地, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 985, owner: "holland", overlord: "hre", cause: "皇帝オットー3世がホラント伯ディルク2世に、ライン川・マース川の河口の地を自由な所領として与える", source: "https://en.wikipedia.org/wiki/County_of_Holland"}
 
 - id: a3_holln_1000_2
   name: ケネメルラント・西フリースラント（frisia）
@@ -6158,7 +6171,7 @@
   select:
     pieces: [NLD-Den_Helder, NLD-Drechterland, NLD-Enkhuizen, NLD-Hoorn, NLD-Koggenland, NLD-Medemblik, NLD-Opmeer, NLD-Schagen, NLD-Stede_Broec, NLD-Texel]
   timeline:
-    - {from: 962, owner: frisia, overlord: hre, certainty: uncertain, cause: オットー1世の皇帝戴冠。ホラント伯（ディルク2世）・西フリース人の地, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_holln_1000_3
   name: ケネメルラント・西フリースラント（holland）
@@ -6166,7 +6179,8 @@
   select:
     pieces: [NLD-Edam_Volendam, NLD-Landsmeer, NLD-Oostzaan, NLD-Waterland]
   timeline:
-    - {from: 962, owner: holland, overlord: hre, certainty: uncertain, cause: オットー1世の皇帝戴冠。ホラント伯（ディルク2世）・西フリース人の地, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 985, owner: "holland", overlord: "hre", certainty: "uncertain", cause: "皇帝オットー3世がホラント伯ディルク2世に、ライン川・マース川の河口の地を自由な所領として与える", source: "https://en.wikipedia.org/wiki/County_of_Holland"}
 
 - id: a3_holls
   name: ホラント南部・ゼーラント
@@ -6185,6 +6199,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_holls_1000_1
   name: ホラント南部・ゼーラント（holland）
@@ -6192,7 +6208,8 @@
   select:
     pieces: [NLD-Alblasserdam, NLD-Albrandswaard, NLD-Alphen_aan_den_Rijn, NLD-Altena, NLD-Barendrecht, NLD-Bodegraven_Reeuwijk, NLD-Brielle, NLD-Capelle_aan_den_IJssel, NLD-Delft, NLD-Dordrecht, NLD-Geertruidenberg, NLD-Goeree_Overflakkee, NLD-Gorinchem, NLD-Gouda, NLD-Hardinxveld_Giessendam, NLD-Hellevoetsluis, NLD-Hendrik_Ido_Ambacht, NLD-Hoeksche_Waard, NLD-Kaag_en_Braassem, NLD-Katwijk, NLD-Krimpen_aan_den_IJssel, NLD-Krimpenerwaard, NLD-Lansingerland, NLD-Leiden, NLD-Leiderdorp, NLD-Leidschendam_Voorburg, NLD-Maassluis, NLD-Midden_Delfland, NLD-Molenlanden, NLD-Nieuwkoop, NLD-Nissewaard, NLD-Oegstgeest, NLD-Papendrecht, NLD-Pijnacker_Nootdorp, NLD-Ridderkerk, NLD-Rijswijk, NLD-Rotterdam, NLD-Schiedam, NLD-Sliedrecht, NLD-Vlaardingen, NLD-Voorschoten, NLD-Waddinxveen, NLD-Wassenaar, NLD-Westland, NLD-Westvoorne, NLD-Zoetermeer, NLD-Zoeterwoude, NLD-Zwijndrecht, NLD-s_Gravenhage]
   timeline:
-    - {from: 962, owner: holland, overlord: hre, cause: オットー1世の皇帝戴冠。ホラント伯（ディルク2世）・下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 985, owner: "holland", overlord: "hre", cause: "皇帝オットー3世がホラント伯ディルク2世に、ライン川・マース川の河口の地を自由な所領として与える", source: "https://en.wikipedia.org/wiki/County_of_Holland"}
 
 - id: a3_holls_1000_2
   name: ホラント南部・ゼーラント（other_hre）
@@ -6200,7 +6217,7 @@
   select:
     pieces: [NLD-Borsele, NLD-Goes, NLD-Kapelle, NLD-Middelburg, NLD-Noord_Beveland, NLD-Reimerswaal, NLD-Schouwen_Duiveland, NLD-Tholen, NLD-Veere, NLD-Vlissingen]
   timeline:
-    - {from: 962, owner: other_hre, overlord: hre, certainty: uncertain, cause: オットー1世の皇帝戴冠。ホラント伯（ディルク2世）・下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/ホラント伯"}
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_jura
   name: ジュラ（バーゼル司教領）
@@ -6244,7 +6261,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_liege_1000_1
   name: リエージュ・ローン（liege）
@@ -6313,7 +6331,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_lux_1000_1
   name: ルクセンブルク（アルデンヌ）（luxembourg）
@@ -6396,6 +6415,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_meuse_1000_1
   name: マース川中流（マーストリヒト・リンブルフ）（other_hre）
@@ -6403,7 +6424,7 @@
   select:
     pieces: [BEL-Verviers, NLD-Beek, NLD-Beekdaelen, NLD-Beesel, NLD-Bergen_L, NLD-Brunssum, NLD-Echt_Susteren, NLD-Eijsden_Margraten, NLD-Gennep, NLD-Gulpen_Wittem, NLD-Heerlen, NLD-Horst_aan_de_Maas, NLD-Kerkrade, NLD-Landgraaf, NLD-Maasgouw, NLD-Meerssen, NLD-Mook_en_Middelaar, NLD-Nederweert, NLD-Peel_en_Maas, NLD-Roerdalen, NLD-Roermond, NLD-Simpelveld, NLD-Sittard_Geleen, NLD-Stein, NLD-Vaals, NLD-Valkenburg_aan_de_Geul, NLD-Venlo, NLD-Venray, NLD-Voerendaal, NLD-Weert]
   timeline:
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_meuse_1000_2
   name: マース川中流（マーストリヒト・リンブルフ）（liege）
@@ -6411,7 +6432,7 @@
   select:
     pieces: [NLD-Leudal]
   timeline:
-    - {from: 962, owner: liege, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_meuse_1000_3
   name: マース川中流（マーストリヒト・リンブルフ）（liege）
@@ -6419,7 +6440,7 @@
   select:
     pieces: [NLD-Maastricht]
   timeline:
-    - {from: 962, owner: liege, overlord: hre, certainty: uncertain, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_napoli
   name: ナポリ
@@ -6454,7 +6475,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_oristano
   name: オリスターノ（アルボレア）
@@ -6485,7 +6507,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_padova
   name: パドヴァ・ポレージネ
@@ -6506,7 +6529,8 @@
     - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
     - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
     - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
-    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
 
 - id: a3_palermo
   name: パレルモ
@@ -6831,7 +6855,8 @@
     - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
     - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
     - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
-    - {from: 962, owner: trent, overlord: hre, certainty: uncertain, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
 
 - id: a3_trieste
   name: トリエステ（イストリアの入口）
@@ -6849,7 +6874,8 @@
     - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
     - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
     - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
-    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
 
 - id: a3_turin
   name: トリノ・クーネオ
@@ -6908,7 +6934,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: utrecht_bishopric, overlord: hre, cause: オットー1世の皇帝戴冠。ユトレヒト司教が皇帝から伯の権限を得ていく, source: "https://ja.wikipedia.org/wiki/ユトレヒト司教領"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_valais
   name: ヴァレー上部
@@ -6940,7 +6967,8 @@
     - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
     - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
     - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
-    - {from: 962, owner: other_hre, overlord: hre, cause: オットー1世の皇帝戴冠。下ロートリンゲン, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
 
 - id: a3_veneto
   name: ヴェネト内陸
@@ -6961,7 +6989,8 @@
     - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
     - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
     - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
-    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
 
 - id: a3_venezia
   name: ヴェネツィアの潟
@@ -6994,7 +7023,8 @@
     - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
     - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
     - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
-    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
 
 - id: a3_viterbo
   name: ヴィテルボ（トゥスキア）
