@@ -5,7 +5,7 @@
 // 結果（線の順番・座標）は topojson-client の mesh(topology, object, filter) とまったく同じになるようにしてある。
 
 import type { Topology } from "topojson-specification";
-import type { MultiLineString } from "geojson";
+import type { Feature, Geometry, MultiLineString } from "geojson";
 
 type Pt = [number, number];
 
@@ -115,12 +115,43 @@ export class FastMesh {
     this.last = Int32Array.from(used, (j) => last[j]);
   }
 
-  /** mesh(topology, object, filter) と同じ MultiLineString */
+  /**
+   * mesh(topology, object, filter) と同じ MultiLineString。選ばれた弧が前と同じなら、前に返したものと同じオブジェクトを返す
+   * （地図に渡すデータが変わっていないと分かるように）
+   */
   mesh(filter: (a: number, b: number) => boolean): MultiLineString {
     const arcs: number[] = [];
     const { first, last, signed } = this;
-    for (let k = 0; k < signed.length; k++) if (filter(first[k], last[k])) arcs.push(signed[k]);
-    return this.toGeometry(this.stitch(arcs));
+    let h1 = 0x811c9dc5;
+    let h2 = 0x01000193;
+    for (let k = 0; k < signed.length; k++)
+      if (filter(first[k], last[k])) {
+        arcs.push(signed[k]);
+        h1 = Math.imul(h1 ^ k, 16777619);
+        h2 = Math.imul(h2 ^ (k * 31 + arcs.length), 2246822519);
+      }
+    const key = `${arcs.length}|${h1 >>> 0}|${h2 >>> 0}`;
+    let g = this.results.get(key);
+    if (g) {
+      // 最近使ったものを後ろへ（古いものから捨てる）
+      this.results.delete(key);
+      this.results.set(key, g);
+      return g;
+    }
+    g = this.toGeometry(this.stitch(arcs));
+    if (this.results.size >= 64) this.results.delete(this.results.keys().next().value!);
+    this.results.set(key, g);
+    return g;
+  }
+  private results = new Map<string, MultiLineString>();
+
+  /** 弧ごとの情報（ArcLines 用）：使われている弧の番号と、最初・最後のピース */
+  get arcList(): { ids: Int32Array; first: Int32Array; last: Int32Array } {
+    return { ids: this.arcIds, first: this.first, last: this.last };
+  }
+  /** 弧の点の列 */
+  arcPoints(j: number): Pt[] {
+    return this.table.points(j);
   }
 
   /** topojson-client の stitch と同じ手順（端点のキーを前もって求めてあるだけ） */
@@ -214,5 +245,42 @@ export class FastMesh {
         return points;
       }),
     };
+  }
+}
+
+/**
+ * 弧を1本ずつ別の地物（id = 弧の番号）として地図のソースに渡し、年ごとには描く弧の増減だけを送るための道具
+ * （GeoJSONSource.updateData）。国境線のように、毎年ほとんど変わらない大きな線のデータを毎回送り直さないようにする。
+ * 線は弧ごとに分かれるが、描かれる線分は mesh と同じ
+ */
+export class ArcLines {
+  private on: Uint8Array;
+  private geo: (Geometry | null | undefined)[];
+  constructor(
+    topo: Topology,
+    /** 弧の線（1本の MultiLineString）を描く形に直す（日付変更線の見かけの線を除くなど）。何も残らなければ null */
+    private shape: (g: MultiLineString) => MultiLineString | null,
+  ) {
+    this.on = new Uint8Array(topo.arcs.length);
+    this.geo = new Array(topo.arcs.length);
+  }
+  /** filter に合う弧を描くようにするための差分（前に描いていた弧との違い） */
+  diff(fm: FastMesh, filter: (a: number, b: number) => boolean): { add: Feature[]; remove: number[] } | null {
+    const { ids, first, last } = fm.arcList;
+    const next = new Uint8Array(this.on.length);
+    for (let k = 0; k < ids.length; k++) if (filter(first[k], last[k])) next[ids[k]] = 1;
+    const add: Feature[] = [];
+    const remove: number[] = [];
+    for (let j = 0; j < next.length; j++) {
+      if (next[j] === this.on[j]) continue;
+      let g = this.geo[j];
+      if (g === undefined) g = this.geo[j] = this.shape({ type: "MultiLineString", coordinates: [fm.arcPoints(j)] });
+      if (g) {
+        if (next[j]) add.push({ type: "Feature", id: j, properties: {}, geometry: g });
+        else remove.push(j);
+      }
+    }
+    this.on = next;
+    return add.length || remove.length ? { add, remove } : null;
   }
 }

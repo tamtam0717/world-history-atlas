@@ -8,11 +8,11 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import polylabel from "polylabel";
 import { feature, merge, neighbors } from "topojson-client";
 import type { GeometryCollection, MultiPolygon, Polygon, Topology } from "topojson-specification";
-import type { Feature, FeatureCollection, Geometry, MultiPolygon as GeoMultiPolygon } from "geojson";
+import type { Feature, FeatureCollection, Geometry, MultiLineString, MultiPolygon as GeoMultiPolygon } from "geojson";
 import { AtlasIndex, cityCapitalOf, cityName, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type Polity, type ReligionEntry, type TimelineEntry } from "./data";
 import { assignColors, MODERN_NAMES, modernName } from "./modern";
 import { Colonies, labelName, type ColonyRef } from "./colonies";
-import { FastMesh } from "./mesh";
+import { ArcLines, FastMesh } from "./mesh";
 
 type PieceProps = { id: string; name: string; iso: string; adm1?: string; adm2?: string };
 type PieceGeom = (Polygon<PieceProps> | MultiPolygon<PieceProps>) & { id?: string };
@@ -995,21 +995,15 @@ export class AtlasMap {
         const geom = this.fastMesh(this.pending).mesh((i, j) => i !== j && own[i] === own[j] && subOf[i] !== subOf[j]);
         sb = { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: geom as Geometry }] };
       }
+      if (this.meshCache.size > 300) this.meshCache.clear();
       this.meshCache.set(subKey, sb);
     }
     this.setData("subunits", sb);
 
     // 国境線（所属の違うピースの間と、海岸線）
+    // 弧ごとの地物にして、前の年との増減だけを地図に送る（世界の国境線は大きく、毎年送り直すと重いため。src/mesh.ts の ArcLines）
     const own = this.ownerOf;
-    const key = hashInts(own);
-    let bd = this.meshCache.get(key);
-    if (!bd) {
-      const geom = this.fastMesh(this.pending).mesh((i, j) => i === j || own[i] !== own[j]);
-      bd = { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: dropArtificialEdges(geom as Geometry) }] };
-      if (this.meshCache.size > 300) this.meshCache.clear();
-      this.meshCache.set(key, bd);
-    }
-    this.setData("borders", bd);
+    this.updateArcs("borders", this.fastMesh(this.pending), (i, j) => i === j || own[i] !== own[j]);
 
     // 上位政体の外枠
     const frameOvs = new Set(Array.from(new Set(this.ovOf)).filter((o) => o >= 0 && isFrame(polities[o], year)));
@@ -1222,15 +1216,22 @@ export class AtlasMap {
 
     // 宗教・言語の境界（main の違うピースの間と、海岸線）
     const own = this.relMain;
-    const mkey = key + hashInts(own);
-    let bd = this.meshCache.get(mkey);
-    if (!bd) {
-      const geom = this.fastMesh(this.distPending[key]).mesh((i, j) => i === j || own[i] !== own[j]);
-      bd = { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: dropArtificialEdges(geom as Geometry) }] };
-      if (this.meshCache.size > 300) this.meshCache.clear();
-      this.meshCache.set(mkey, bd);
+    this.updateArcs("rel-borders", this.fastMesh(this.distPending[key]), (i, j) => i === j || own[i] !== own[j]);
+  }
+
+  /** 弧ごとの線のソース（国境線など）を、filter に合う弧だけにする（増減だけを送る） */
+  private arcLines = new Map<string, ArcLines>();
+  private updateArcs(source: string, fm: FastMesh, filter: (a: number, b: number) => boolean) {
+    let al = this.arcLines.get(source);
+    if (!al) {
+      al = new ArcLines(this.topo, (g) => {
+        const d = dropArtificialEdges(g) as MultiLineString;
+        return d.coordinates.length ? d : null;
+      });
+      this.arcLines.set(source, al);
     }
-    this.setData("rel-borders", bd);
+    const diff = al.diff(fm, filter);
+    if (diff) (this.map.getSource(source) as GeoJSONSource | undefined)?.updateData(diff);
   }
 
   /** 地図の主題（政治／宗教／言語）を切り替える */

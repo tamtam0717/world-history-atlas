@@ -189,11 +189,21 @@ async function main() {
     return left / m.width < bottom / m.height ? { left, bottom: 0 } : { left: 0, bottom };
   }
   // 出来事・国境の変化は、地図に映っている地域のものから先に並べる（地図を動かし終えたら並べ直す）
+  // 地図とシートの位置は、大きさが変わったときだけ測り直す（年を動かすたびにパネルを書き換えた直後に測ると、強制的なレイアウト計算で重くなる）
+  let probeRects: { mh: number; mtop: number; ptop: number } | null = null;
+  const probeRo = new ResizeObserver(() => (probeRects = null));
+  probeRo.observe($("#map"));
+  probeRo.observe($("#panel"));
+  window.addEventListener("resize", () => (probeRects = null));
   panel.viewProbe = () => {
     if (!mobile.matches) return map.viewProbe();
     // シートを大きく引き上げて読んでいるときに全部が「範囲の外」にならないよう、地図の上 4 割は見えているものとする
-    const m = $("#map").getBoundingClientRect();
-    return map.viewProbe(Math.max(m.height * 0.4, $("#panel").getBoundingClientRect().top - m.top));
+    if (!probeRects) {
+      const m = $("#map").getBoundingClientRect();
+      probeRects = { mh: m.height, mtop: m.top, ptop: $("#panel").getBoundingClientRect().top };
+    }
+    const r = probeRects;
+    return map.viewProbe(Math.max(r.mh * 0.4, r.ptop - r.mtop));
   };
   // 動かし終えた時点では新しい範囲のタイルがまだ描かれていないことがあるので、描画が落ち着いたときにもう一度並べる
   const arrange = () => panel.arrangeByView();
