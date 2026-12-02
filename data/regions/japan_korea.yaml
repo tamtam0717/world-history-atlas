@@ -1,4 +1,4 @@
-# G3・Z3・M8 日本・朝鮮（JPN KOR PRK、サハリン・千島）の地域と所属の変遷（1000–2025）
+# G3・Z3・M8・A8 日本・朝鮮（JPN KOR PRK、サハリン・千島）の地域と所属の変遷（476–2025）
 # 日本のピースは都道府県単位。北海道の和人地（渡島・檜山）、奄美群島・トカラ列島（鹿児島県）、小笠原諸島（東京都）は別のピース（2026-11-21 の分割）。大東諸島や先島諸島（沖縄県）は分けられないので note で示す。
 # サハリン・千島の4ピースは data/regions/north_east.yaml の sakhalin（adm1 全体）とも重なるが、こちらのほうが小さいので優先される。
 
@@ -1771,3 +1771,1438 @@
       owner: japan
       cause: 南朝の後亀山天皇が京都に戻り、南北朝が合一する（閏10月）
       source: "https://ja.wikipedia.org/wiki/明徳の和約"
+
+# ======================================================================
+# A8：476–999 だけの地域（until: 999）。1000 年以降は上の地域の記述が効く
+# ======================================================================
+
+- id: pre1000_kr_han
+  name: 漢江の下流（ソウル・京畿道・仁川）
+  until: 999
+  select:
+    pieces: [KOR-Seoul, KOR-Incheon, KOR-Gyeonggi, KOR-Gyeonggi_North_of_38th_parallel]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      note: 475年に高句麗の長寿王が百済の都の漢城（ソウル）を落とし、百済は熊津（公州）に移った。漢江の流域は高句麗の南の境となった
+      source: "https://ja.wikipedia.org/wiki/長寿王"
+    - from: 551
+      owner: baekje
+      cause: 百済の聖王が新羅と結んで高句麗から漢江の下流を取り戻す（新羅は上流を取った）
+      source: "https://ja.wikipedia.org/wiki/聖王_(百済)"
+    - from: 553
+      owner: silla
+      cause: 新羅の真興王が百済から漢江の下流を奪い、新州を置く。新羅は黄海に面して中国と直接結ばれた
+      source: "https://ja.wikipedia.org/wiki/真興王"
+    - from: 594
+      owner: silla
+      overlord: sui
+      cause: 隋の文帝が新羅の真平王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 618
+      owner: silla
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: silla
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 670
+      owner: silla
+      cause: 新羅が唐と戦い始める（唐・新羅戦争、670–76）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐が安東都護府を遼東に移し、新羅が大同江より南を統一する。新羅は唐の冊封を受け続けた
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 898
+      owner: taebong
+      cause: 弓裔が漢山州（漢江流域）の30余城を従え、松岳（開城）に都を置く（898）
+      source: "https://ja.wikipedia.org/wiki/弓裔"
+    - from: 918
+      owner: goryeo
+      cause: 王建が弓裔を倒して高麗を建てる（918）。翌年、都を開京（開城）に移した
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_gangwon
+  name: 江原道（韓国）
+  until: 999
+  select:
+    pieces: [KOR-Gangwon, KOR-Gangwon_North_of_38th_parallel]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      note: 高句麗が東海岸の悉直（三陟）まで南に広げていた（468）。北の鉄原（鉄円）は、のち泰封の都となった（905–18）
+      source: "https://ja.wikipedia.org/wiki/長寿王"
+    - from: 551
+      owner: silla
+      cause: 新羅の真興王が高句麗から漢江の上流の10郡を取る（551）。東海岸の何瑟羅（江陵）はすでに新羅領（512年に軍主を置いた）
+      source: "https://ja.wikipedia.org/wiki/真興王"
+    - from: 594
+      owner: silla
+      overlord: sui
+      cause: 隋の文帝が新羅の真平王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 618
+      owner: silla
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: silla
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 670
+      owner: silla
+      cause: 新羅が唐と戦い始める（唐・新羅戦争、670–76）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐が安東都護府を遼東に移し、新羅が大同江より南を統一する。新羅は唐の冊封を受け続けた
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 895
+      owner: taebong
+      cause: 弓裔が溟州（江陵）から鉄円（鉄原）に入り、自立する（895）
+      source: "https://ja.wikipedia.org/wiki/弓裔"
+    - from: 918
+      owner: goryeo
+      cause: 王建が弓裔を倒して高麗を建てる（918）。翌年、都を開京（開城）に移した
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_chungbuk
+  name: 忠清北道
+  until: 999
+  select:
+    pieces: [KOR-North_Chungcheong]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      certainty: uncertain
+      note: 北部の国原（忠州）は高句麗が治めた（忠州の中原高句麗碑）。南部の清州・報恩・沃川は百済・新羅と争った境目
+      source: "https://ja.wikipedia.org/wiki/中原高句麗碑"
+    - from: 551
+      owner: silla
+      cause: 新羅が漢江の上流を取り、国原を治める（557年に国原小京）
+      source: "https://ja.wikipedia.org/wiki/真興王"
+    - from: 594
+      owner: silla
+      overlord: sui
+      cause: 隋の文帝が新羅の真平王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 618
+      owner: silla
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: silla
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 670
+      owner: silla
+      cause: 新羅が唐と戦い始める（唐・新羅戦争、670–76）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐が安東都護府を遼東に移し、新羅が大同江より南を統一する。新羅は唐の冊封を受け続けた
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 900
+      owner: taebong
+      certainty: uncertain
+      cause: 弓裔が国原（忠州）・清州などの豪族を従える（年は「900年ごろ」）
+      note: 南部は後百済と争った
+      source: "https://ja.wikipedia.org/wiki/弓裔"
+    - from: 918
+      owner: goryeo
+      certainty: uncertain
+      cause: 王建が弓裔を倒して高麗を建てる（918）。翌年、都を開京（開城）に移した
+      note: 後百済と争った
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 936
+      owner: goryeo
+      cause: 高麗が一利川の戦いで後百済を滅ぼし、朝鮮半島を統一する（936）
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_chungnam
+  name: 忠清南道（熊津・泗沘）
+  until: 999
+  select:
+    pieces: [KOR-South_Chungcheong, KOR-Sejong, KOR-Daejeon]
+  timeline:
+    - from: 476
+      owner: baekje
+      note: 百済の都の熊津（公州、475–538）と泗沘（扶余、538–660）がある百済の中心
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 581
+      owner: baekje
+      overlord: sui
+      cause: 隋の文帝が百済の威徳王を冊封する
+      source: "https://ja.wikipedia.org/wiki/威徳王"
+    - from: 618
+      owner: baekje
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: baekje
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/武王_(百済)"
+    - from: 660
+      owner: tang
+      certainty: uncertain
+      label: 熊津都督府（唐）
+      cause: 唐・新羅の連合軍が泗沘を落とし、百済が滅ぶ（660）。唐は熊津都督府を置いた
+      note: 各地で百済の遺臣の復興運動が続いた（660–63。周留城・任存城）
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 671
+      owner: silla
+      certainty: uncertain
+      cause: 新羅が唐の熊津都督府の泗沘城を落とし、所夫里州を置く（671）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐・新羅戦争が終わり、新羅が旧百済の地を治める（熊州）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 900
+      owner: hubaekje
+      certainty: uncertain
+      cause: 甄萱が後百済を建てる（900）。熊州（公州）・運州（洪城）の豪族は後高句麗（泰封）と後百済の間で揺れた
+      source: "https://ja.wikipedia.org/wiki/甄萱"
+    - from: 934
+      owner: goryeo
+      certainty: uncertain
+      cause: 王建が運州の戦いで甄萱を破り、熊州より北の30余城が高麗に降る（934）
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 936
+      owner: goryeo
+      cause: 高麗が一利川の戦いで後百済を滅ぼし、朝鮮半島を統一する（936）
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_jeonbuk
+  name: 全羅北道（完山州）
+  until: 999
+  select:
+    pieces: [KOR-North_Jeolla]
+  timeline:
+    - from: 476
+      owner: baekje
+      note: 益山（金馬渚）には武王が弥勒寺を建てた
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 581
+      owner: baekje
+      overlord: sui
+      cause: 隋の文帝が百済の威徳王を冊封する
+      source: "https://ja.wikipedia.org/wiki/威徳王"
+    - from: 618
+      owner: baekje
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: baekje
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/武王_(百済)"
+    - from: 660
+      owner: tang
+      certainty: uncertain
+      label: 熊津都督府（唐）
+      cause: 唐・新羅の連合軍が泗沘を落とし、百済が滅ぶ（660）。唐は熊津都督府を置いた
+      note: 復興運動の拠点の周留城の場所は、扶安とも韓山（忠清南道）ともいう
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 671
+      owner: silla
+      certainty: uncertain
+      cause: 新羅が唐の熊津都督府の泗沘城を落とし、所夫里州を置く（671）
+      note: 新羅は高句麗の王族の安勝を金馬渚（益山）に住まわせ、報徳王とした（674–84）
+      source: "https://ja.wikipedia.org/wiki/報徳国"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐・新羅戦争が終わり、新羅が旧百済の地を治める（全州）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 900
+      owner: hubaekje
+      cause: 甄萱が完山州（全州）に都を置き、百済の再興を掲げて後百済王を称する（900）
+      source: "https://ja.wikipedia.org/wiki/甄萱"
+    - from: 936
+      owner: goryeo
+      cause: 高麗が一利川の戦いで後百済を滅ぼし、朝鮮半島を統一する（936）
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_jeonnam
+  name: 全羅南道・光州
+  until: 999
+  select:
+    pieces: [KOR-South_Jeolla, KOR-Gwangju]
+  timeline:
+    - from: 476
+      owner: baekje
+      certainty: uncertain
+      note: 栄山江の流域には甕棺墓や前方後円墳をつくる在地の勢力（馬韓の残り）がいて、百済の支配はゆるかった
+      source: "https://ja.wikipedia.org/wiki/栄山江流域の前方後円墳"
+    - from: 538
+      owner: baekje
+      cause: 百済の聖王が泗沘に都を移して地方の制度（五方）を整え、栄山江の流域まで治める（年は「6世紀の前半」）
+      source: "https://ja.wikipedia.org/wiki/聖王_(百済)"
+    - from: 581
+      owner: baekje
+      overlord: sui
+      cause: 隋の文帝が百済の威徳王を冊封する
+      source: "https://ja.wikipedia.org/wiki/威徳王"
+    - from: 618
+      owner: baekje
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: baekje
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/武王_(百済)"
+    - from: 660
+      owner: tang
+      certainty: uncertain
+      label: 熊津都督府（唐）
+      cause: 唐・新羅の連合軍が泗沘を落とし、百済が滅ぶ（660）。唐は熊津都督府を置いた
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 671
+      owner: silla
+      certainty: uncertain
+      cause: 新羅が唐の熊津都督府の泗沘城を落とし、所夫里州を置く（671）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐・新羅戦争が終わり、新羅が旧百済の地を治める（武州）
+      note: 828年に張保皐が莞島に清海鎮を置き、唐・日本との海上交易を握った（851年に廃止）
+      source: "https://ja.wikipedia.org/wiki/張保皐"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 892
+      owner: hubaekje
+      certainty: uncertain
+      cause: 新羅の将校の甄萱が挙兵して武珍州（光州）を取る（892）
+      source: "https://ja.wikipedia.org/wiki/甄萱"
+    - from: 900
+      owner: hubaekje
+      cause: 甄萱が後百済王を称する（900）
+      note: 西南の羅州は903年に弓裔の部将の王建に取られ、高麗（泰封）の海からの拠点となった（ピースが粗いので塗り分けない）
+      source: "https://ja.wikipedia.org/wiki/甄萱"
+    - from: 936
+      owner: goryeo
+      cause: 高麗が一利川の戦いで後百済を滅ぼし、朝鮮半島を統一する（936）
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_gyeongbuk
+  name: 慶尚北道・大邱・蔚山・釜山（新羅の本拠）
+  until: 999
+  select:
+    pieces: [KOR-North_Gyeongsang, KOR-Daegu, KOR-Ulsan, KOR-Busan]
+  timeline:
+    - from: 476
+      owner: silla
+      note: 都は金城（慶州）。西南の高霊（大加耶）は562年まで加耶（ピースが粗いので塗り分けない）
+      source: "https://ja.wikipedia.org/wiki/新羅"
+    - from: 594
+      owner: silla
+      overlord: sui
+      cause: 隋の文帝が新羅の真平王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 618
+      owner: silla
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: silla
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 670
+      owner: silla
+      cause: 新羅が唐と戦い始める（唐・新羅戦争、670–76）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐が安東都護府を遼東に移し、新羅が大同江より南を統一する。新羅は唐の冊封を受け続けた
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      note: 北部の安東・尚州などの豪族は930年の古昌の戦いの後、高麗に従った。927年に甄萱が都の金城を襲い、景哀王を自害させた
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 907
+      owner: silla
+      certainty: uncertain
+      cause: 唐が滅ぶ（新羅は五代の後梁・後唐にも使いを送った）
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 935
+      owner: goryeo
+      cause: 新羅の敬順王が高麗に降る（935）
+      source: "https://ja.wikipedia.org/wiki/敬順王"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_gyeongnam
+  name: 慶尚南道（加耶）
+  until: 999
+  select:
+    pieces: [KOR-South_Gyeongsang]
+  timeline:
+    - from: 476
+      owner: gaya
+      note: 金官加耶（金海）・安羅（咸安）・小加耶（固城）などの加耶諸国
+      source: "https://ja.wikipedia.org/wiki/伽耶"
+    - from: 562
+      owner: silla
+      cause: 新羅が大加耶を滅ぼし、加耶の全域を併せる（562）。金官加耶はすでに532年に新羅に降った
+      source: "https://ja.wikipedia.org/wiki/伽耶"
+    - from: 594
+      owner: silla
+      overlord: sui
+      cause: 隋の文帝が新羅の真平王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 618
+      owner: silla
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: silla
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 642
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 百済の義慈王が大耶城（陜川）など新羅の西部の40余城を奪う（642）
+      source: "https://ja.wikipedia.org/wiki/義慈王"
+    - from: 660
+      owner: silla
+      overlord: tang
+      cause: 唐・新羅の連合軍が泗沘を落とし、百済が滅ぶ（660）。唐は熊津都督府を置いた
+      source: "https://ja.wikipedia.org/wiki/百済"
+    - from: 670
+      owner: silla
+      cause: 新羅が唐と戦い始める（唐・新羅戦争、670–76）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐が安東都護府を遼東に移し、新羅が大同江より南を統一する。新羅は唐の冊封を受け続けた
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 907
+      owner: silla
+      certainty: uncertain
+      cause: 唐が滅ぶ（新羅は五代の後梁・後唐にも使いを送った）
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 920
+      owner: hubaekje
+      certainty: uncertain
+      cause: 後百済の甄萱が大耶城（陜川）を落とし、西部の康州（晋州）などに進出する（920）
+      note: 康州などの豪族は高麗と後百済の間で揺れた
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 936
+      owner: goryeo
+      cause: 高麗が一利川の戦いで後百済を滅ぼし、朝鮮半島を統一する（936）
+      source: "https://ja.wikipedia.org/wiki/後百済"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_jeju
+  name: 済州島（耽羅）
+  until: 999
+  select:
+    pieces: [KOR-Jeju]
+  timeline:
+    - from: 476
+      owner: tamna
+      overlord: baekje
+      note: 耽羅国。476年に百済に朝貢し、498年に百済の東城王に服属を迫られた
+      source: "https://ja.wikipedia.org/wiki/耽羅"
+    - from: 660
+      owner: tamna
+      cause: 百済が滅ぶ（660）。耽羅は倭（661）や唐にも使いを送った
+      source: "https://ja.wikipedia.org/wiki/耽羅"
+    - from: 662
+      owner: tamna
+      overlord: silla
+      cause: 耽羅国主が新羅に降る（662）
+      source: "https://ja.wikipedia.org/wiki/耽羅"
+    - from: 935
+      owner: tamna
+      cause: 新羅が高麗に降る（935）
+      source: "https://ja.wikipedia.org/wiki/耽羅"
+    - from: 938
+      owner: tamna
+      overlord: goryeo
+      cause: 耽羅の太子の末老が高麗に来朝し、高麗に従う（938）
+      source: "https://ja.wikipedia.org/wiki/耽羅"
+
+- id: pre1000_kr_kaesong
+  name: 開城・甕津（黄海道の南端）
+  until: 999
+  select:
+    pieces: [PRK-North_Hwanghae_South_of_38th_parallel, PRK-South_Hwanghae_South_of_38th_parallel]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: uncertain
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      note: 高句麗の遺民の復興運動が起こり、新羅と唐が争った
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 唐・新羅戦争に勝った新羅が、臨津江・礼成江の流域を治める（676）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 898
+      owner: taebong
+      cause: 弓裔が松岳（開城）に都を置く（898。905年に鉄円へ移る）
+      note: 松岳は王建の一族の本拠
+      source: "https://ja.wikipedia.org/wiki/弓裔"
+    - from: 918
+      owner: goryeo
+      cause: 王建が弓裔を倒して高麗を建てる（918）。翌年、都を開京（開城）に移した
+      note: 都の開京（開城）
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_hwanghae
+  name: 黄海道
+  until: 999
+  select:
+    pieces: [PRK-North_Hwanghae, PRK-South_Hwanghae]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: uncertain
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      note: 670年に剣牟岑らが高句麗の復興を掲げて漢城（載寧）で挙兵した
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 唐・新羅戦争の後、大同江と礼成江の間は、新羅・唐どちらの支配もはっきりしない地となった
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 735
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 唐が新羅に浿江（大同江）以南の領有を認める（735）
+      source: "https://ja.wikipedia.org/wiki/聖徳王"
+    - from: 782
+      owner: silla
+      overlord: tang
+      cause: 新羅が浿江鎮（平山）を置き、黄海道を治める（782）
+      source: "https://ja.wikipedia.org/wiki/統一新羅"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 898
+      owner: taebong
+      cause: 弓裔が浿西道（黄海道）と漢山州の30余城を従える（898）
+      source: "https://ja.wikipedia.org/wiki/弓裔"
+    - from: 918
+      owner: goryeo
+      cause: 王建が弓裔を倒して高麗を建てる（918）。翌年、都を開京（開城）に移した
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_pyongyang
+  name: 平壌・南浦
+  until: 999
+  select:
+    pieces: [PRK-Pyongyang, PRK-Nampo]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      note: 高句麗の都の平壌（427–668）
+      source: "https://ja.wikipedia.org/wiki/平壌"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: uncertain
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 大同江より北は住む人が少なくなり、新羅・唐・渤海のどの支配もはっきりしない地となった
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 918
+      owner: goryeo
+      cause: 高麗の太祖（王建）が荒れていた平壌を再建し、西京とする（918–19）
+      note: 高句麗の後継を名のる高麗の、北へ進む拠点となった
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_spyongan
+  name: 平安南道
+  until: 999
+  select:
+    pieces: [PRK-South_Pyongan]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: uncertain
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 大同江より北は、新羅・唐・渤海のどの支配もはっきりしない地となった
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 918
+      owner: goryeo
+      certainty: uncertain
+      cause: 高麗が西京（平壌）を拠点に北へ進み始める
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 930
+      owner: goryeo
+      cause: 高麗が清川江のほとりの安州に安北府を置く（930）
+      source: "https://ja.wikipedia.org/wiki/高麗"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_kr_npyongan
+  name: 平安北道
+  until: 999
+  select:
+    pieces: [PRK-North_Pyongan]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: uncertain
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 720
+      owner: balhae
+      overlord: tang
+      certainty: uncertain
+      cause: 渤海の武王（719–37）が領土を広げ、朝鮮半島の東北部までを治める（年は「8世紀の前半」で、要確認）
+      note: 鴨緑江の下流は渤海から唐へ向かう朝貢の道（鴨緑道）だった
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+    - from: 907
+      owner: balhae
+      certainty: uncertain
+      cause: 唐が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 926
+      owner: null
+      certainty: uncertain
+      cause: 契丹（遼）の耶律阿保機が渤海を滅ぼす（926）
+      note: 女真の諸部族の地となった（西女真）
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で鴨緑江の東の女真の地（江東六州）を得て城を築き、遼の冊封を受ける（994–96）
+      source: "https://ja.wikipedia.org/wiki/徐熙"
+
+- id: pre1000_kr_jagang
+  name: 鴨緑江の上流（慈江道）
+  until: 999
+  select:
+    pieces: [PRK-Jagang]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      note: 鴨緑江の対岸の国内城（集安）は、427年まで高句麗の都だった
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: nominal
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 高句麗の遺民と靺鞨の地
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 720
+      owner: balhae
+      overlord: tang
+      certainty: uncertain
+      cause: 渤海の武王（719–37）が領土を広げ、朝鮮半島の東北部までを治める（年は「8世紀の前半」で、要確認）
+      note: 鴨緑江の上流には渤海の西京鴨緑府（臨江）があった
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+    - from: 907
+      owner: balhae
+      certainty: uncertain
+      cause: 唐が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 926
+      owner: null
+      certainty: uncertain
+      cause: 契丹（遼）の耶律阿保機が渤海を滅ぼす（926）
+      note: 女真の諸部族の地となった
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+
+- id: pre1000_kr_ryanggang
+  name: 白頭山の周辺（両江道）
+  until: 999
+  select:
+    pieces: [PRK-Ryanggang]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      certainty: uncertain
+      note: 白山靺鞨などの靺鞨の諸部族が高句麗に従った
+      source: "https://ja.wikipedia.org/wiki/靺鞨"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      certainty: uncertain
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      certainty: uncertain
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      certainty: uncertain
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      certainty: uncertain
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: nominal
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 靺鞨の諸部族の地
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 720
+      owner: balhae
+      overlord: tang
+      certainty: uncertain
+      cause: 渤海の武王（719–37）が領土を広げ、朝鮮半島の東北部までを治める（年は「8世紀の前半」で、要確認）
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+    - from: 907
+      owner: balhae
+      certainty: uncertain
+      cause: 唐が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 926
+      owner: null
+      certainty: uncertain
+      cause: 契丹（遼）の耶律阿保機が渤海を滅ぼす（926）
+      note: 女真の諸部族の地となった
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+
+- id: pre1000_kr_nhamgyong
+  name: 咸鏡北道
+  until: 999
+  select:
+    pieces: [PRK-North_Hamgyong]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      certainty: uncertain
+      note: 北沃沮の地。高句麗は豆満江の流域に柵城（琿春）を置いた
+      source: "https://ja.wikipedia.org/wiki/沃沮"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      certainty: uncertain
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      certainty: uncertain
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      certainty: uncertain
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      certainty: uncertain
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: nominal
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 靺鞨と高句麗の遺民の地
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 698
+      owner: balhae
+      certainty: uncertain
+      cause: 大祚栄が豆満江の北の東牟山（敦化）で国を建てる（698）。豆満江の流域の靺鞨はその下に入る
+      source: "https://ja.wikipedia.org/wiki/大祚栄"
+    - from: 713
+      owner: balhae
+      overlord: tang
+      certainty: uncertain
+      cause: 唐が大祚栄を渤海郡王に封じる
+      source: "https://ja.wikipedia.org/wiki/大祚栄"
+    - from: 720
+      owner: balhae
+      overlord: tang
+      cause: 渤海の武王（719–37）が領土を広げ、朝鮮半島の東北部までを治める（年は「8世紀の前半」で、要確認）
+      note: 豆満江の北の東京龍原府（琿春）を中心とする渤海の地。渤海から日本への使い（727–919、34回）は、この沿岸から日本海を渡った
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+    - from: 907
+      owner: balhae
+      cause: 唐が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 926
+      owner: null
+      certainty: uncertain
+      cause: 契丹（遼）の耶律阿保機が渤海を滅ぼす（926）
+      note: 女真の諸部族の地となった（東女真）
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+
+- id: pre1000_kr_shamgyong
+  name: 咸鏡南道
+  until: 999
+  select:
+    pieces: [PRK-South_Hamgyong]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      note: 東沃沮の地。568年に新羅の真興王が東海岸を北に進み、黄草嶺・磨雲嶺（咸興の北）に巡狩碑を立てたが、長くは保てなかった
+      source: "https://ja.wikipedia.org/wiki/真興王"
+    - from: 581
+      owner: goguryeo
+      overlord: sui
+      cause: 隋の文帝が高句麗の平原王を冊封する
+      source: "https://ja.wikipedia.org/wiki/平原王"
+    - from: 612
+      owner: goguryeo
+      cause: 隋の煬帝が高句麗に大軍を送る（612–14）
+      source: "https://ja.wikipedia.org/wiki/隋の高句麗遠征"
+    - from: 624
+      owner: goguryeo
+      overlord: tang
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/栄留王"
+    - from: 644
+      owner: goguryeo
+      cause: 唐の太宗が高句麗の討伐を決め、翌年みずから遠征する
+      source: "https://ja.wikipedia.org/wiki/唐の高句麗出兵"
+    - from: 668
+      owner: tang
+      certainty: nominal
+      label: 安東都護府（唐）
+      cause: 唐・新羅の連合軍が平壌を落とし、高句麗が滅ぶ（668）。唐は平壌に安東都護府を置いた
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 676
+      owner: null
+      certainty: uncertain
+      cause: 唐が安東都護府を遼東に移し、朝鮮半島から退く（676）
+      note: 靺鞨と高句麗の遺民の地
+      source: "https://ja.wikipedia.org/wiki/安東都護府"
+    - from: 720
+      owner: balhae
+      overlord: tang
+      cause: 渤海の武王（719–37）が領土を広げ、朝鮮半島の東北部までを治める（年は「8世紀の前半」で、要確認）
+      note: 渤海の南京南海府（北青）があり、新羅の泉井郡（徳源）との間を新羅道が結んだ
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+    - from: 907
+      owner: balhae
+      cause: 唐が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/唐"
+    - from: 926
+      owner: null
+      certainty: uncertain
+      cause: 契丹（遼）の耶律阿保機が渤海を滅ぼす（926）
+      note: 女真の諸部族の地となった（東女真）
+      source: "https://ja.wikipedia.org/wiki/渤海_(国)"
+
+- id: pre1000_kr_kangwon_n
+  name: 江原道（北朝鮮。元山・高城）
+  until: 999
+  select:
+    pieces: [PRK-Kangwon]
+  timeline:
+    - from: 476
+      owner: goguryeo
+      note: 東濊の地
+      source: "https://ja.wikipedia.org/wiki/高句麗"
+    - from: 556
+      owner: silla
+      certainty: uncertain
+      cause: 新羅の真興王が東海岸を北に進み、比列忽州（安辺）を置く（556）
+      note: 568年に比列忽州を廃して南の達忽州（高城）に移すなど、高句麗と争った
+      source: "https://ja.wikipedia.org/wiki/真興王"
+    - from: 594
+      owner: silla
+      overlord: sui
+      certainty: uncertain
+      cause: 隋の文帝が新羅の真平王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 618
+      owner: silla
+      certainty: uncertain
+      cause: 隋が滅ぶ
+      source: "https://ja.wikipedia.org/wiki/隋"
+    - from: 624
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 唐の高祖が高句麗・百済・新羅の王を冊封する
+      source: "https://ja.wikipedia.org/wiki/真平王"
+    - from: 670
+      owner: silla
+      certainty: uncertain
+      cause: 新羅が唐と戦い始める（唐・新羅戦争、670–76）
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 676
+      owner: silla
+      overlord: tang
+      cause: 新羅が大同江から元山湾までの南を統一する（676）
+      note: 北の渤海とは泥河を境とした
+      source: "https://ja.wikipedia.org/wiki/唐・新羅戦争"
+    - from: 889
+      owner: silla
+      overlord: tang
+      certainty: uncertain
+      cause: 新羅の真聖女王のとき、税の取り立てに反発した元宗・哀奴の乱（889）が起こり、各地で豪族が自立する
+      source: "https://ja.wikipedia.org/wiki/真聖女王"
+    - from: 895
+      owner: taebong
+      cause: 弓裔が溟州から鉄円に入り、東北部を従える（895）
+      source: "https://ja.wikipedia.org/wiki/弓裔"
+    - from: 918
+      owner: goryeo
+      cause: 王建が弓裔を倒して高麗を建てる（918）。翌年、都を開京（開城）に移した
+      source: "https://ja.wikipedia.org/wiki/王建"
+    - from: 994
+      owner: goryeo
+      overlord: liao
+      cause: 遼（契丹）の第1次侵入（993）の後、徐熙の談判で江東六州を得て、遼の冊封を受ける
+      source: "https://ja.wikipedia.org/wiki/高麗"
+
+- id: pre1000_japan
+  name: 日本（倭）の中心（畿内・瀬戸内）
+  until: 999
+  select:
+    iso_all: [JPN]
+  timeline:
+    - from: 476
+      owner: japan
+      note: 大王を中心とするヤマト政権の中心（畿内と瀬戸内）。各地の豪族が連合し、前方後円墳をつくった
+      source: "https://ja.wikipedia.org/wiki/ヤマト王権"
+
+- id: pre1000_jp_periphery
+  name: 倭の東国・北陸・山陰・南海
+  until: 999
+  select:
+    pieces: [JPN-Aichi_Prefecture, JPN-Gifu_Prefecture, JPN-Shizuoka, JPN-Yamanashi, JPN-Nagano, JPN-Fukui_Prefecture, JPN-Ishikawa_Prefecture, JPN-Toyama, JPN-Shimane, JPN-Tottori_Prefecture, JPN-Kochi_Prefecture, JPN-Fukushima]
+  timeline:
+    - from: 476
+      owner: japan
+      certainty: uncertain
+      note: 各地の豪族（出雲・吉備・毛野など）が大王に従ったが、独自の力も強かった
+      source: "https://ja.wikipedia.org/wiki/ヤマト王権"
+    - from: 535
+      owner: japan
+      cause: 6世紀の前半、各地に大王の直轄地（屯倉）や部民が置かれ、地方の豪族は国造として従う（年は『日本書紀』の安閑天皇の屯倉の記事による目安）
+      source: "https://ja.wikipedia.org/wiki/国造"
+
+- id: pre1000_jp_kanto
+  name: 関東（坂東）
+  until: 999
+  select:
+    pieces: [JPN-Ibaraki, JPN-Tochigi, JPN-Gunma, JPN-Saitama, JPN-Tokyo, JPN-Kanagawa, JPN-Chiba]
+  timeline:
+    - from: 476
+      owner: japan
+      certainty: uncertain
+      note: 稲荷山古墳（埼玉）の鉄剣の銘（471）から、ワカタケル大王（雄略天皇）に仕えた豪族がいたことがわかる。毛野（群馬・栃木）には大きな古墳が多い
+      source: "https://ja.wikipedia.org/wiki/稲荷山古墳"
+    - from: 535
+      owner: japan
+      cause: 武蔵国造の争いに大王が介入し、屯倉が置かれる（534。『日本書紀』）
+      source: "https://ja.wikipedia.org/wiki/武蔵国造の乱"
+    - from: 939
+      owner: taira_masakado
+      certainty: uncertain
+      cause: 平将門が常陸・下野・上野の国府を落とし、新皇を名のって坂東の国司を任命する（11–12月）
+      source: "https://ja.wikipedia.org/wiki/平将門の乱"
+    - from: 940
+      owner: japan
+      cause: 平貞盛・藤原秀郷が平将門を討つ（2月）
+      source: "https://ja.wikipedia.org/wiki/平将門の乱"
+
+- id: pre1000_jp_kyushu
+  name: 九州（南部を除く）
+  until: 999
+  select:
+    pieces: [JPN-Fukuoka_Prefecture, JPN-Saga_Prefecture, JPN-Nagasaki_Prefecture, JPN-Oita, JPN-Kumamoto, JPN-Miyazaki_Prefecture]
+  timeline:
+    - from: 476
+      owner: japan
+      certainty: uncertain
+      note: 江田船山古墳（熊本）の鉄刀の銘にワカタケル大王（雄略天皇）が見える。筑紫・火（肥）・日向の豪族は大王に従いながら独自の力を持った
+      source: "https://ja.wikipedia.org/wiki/江田船山古墳"
+    - from: 528
+      owner: japan
+      cause: 筑紫国造磐井の乱（527–28）を物部麁鹿火が抑え、北九州に屯倉が置かれる
+      note: のち大宰府が置かれ（7世紀後半）、西海道の諸国と外交・防衛を担った
+      source: "https://ja.wikipedia.org/wiki/磐井の乱"
+
+- id: pre1000_jp_satsuma
+  name: 南九州（薩摩・大隅。隼人の地）
+  until: 999
+  select:
+    pieces: [JPN-Kagoshima_Prefecture, JPN-Tokara_Islands]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 隼人と呼ばれた人々の地。ヤマト政権に朝貢したが、支配の外にあった
+      source: "https://ja.wikipedia.org/wiki/隼人"
+    - from: 702
+      owner: japan
+      certainty: uncertain
+      cause: 薩摩国（唱更国）を置き、多褹嶋（種子島・屋久島）も置く（702）。713年に大隅国
+      note: 720年に隼人が大隅守を殺して反乱を起こし、大伴旅人が鎮めた（721）
+      source: "https://ja.wikipedia.org/wiki/隼人の反乱"
+    - from: 800
+      owner: japan
+      cause: 大隅・薩摩にも班田収授が行われ、隼人の特別な扱いが終わる（800）
+      source: "https://ja.wikipedia.org/wiki/隼人"
+
+- id: pre1000_jp_niigata
+  name: 越後（新潟県）
+  until: 999
+  select:
+    pieces: [JPN-Niigata]
+  timeline:
+    - from: 476
+      owner: japan
+      certainty: uncertain
+      note: 南部の頸城などには古墳があり、北部は蝦夷の地
+      source: "https://ja.wikipedia.org/wiki/越国"
+    - from: 648
+      owner: japan
+      cause: 渟足柵（647）・磐舟柵（648）を築いて越の北部を治め、蝦夷に備える
+      source: "https://ja.wikipedia.org/wiki/磐舟柵"
+
+- id: pre1000_jp_miyagi
+  name: 陸奥の中部（宮城県）
+  until: 999
+  select:
+    pieces: [JPN-Miyagi]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 南部の仙台平野には古墳があったが、大部分は蝦夷（えみし）と呼ばれた人々の地
+      source: "https://ja.wikipedia.org/wiki/蝦夷"
+    - from: 650
+      owner: japan
+      certainty: uncertain
+      cause: 仙台平野に城柵と役所（郡山遺跡）が置かれ、陸奥国の支配が北に広がる（年は「7世紀の中ごろ」）
+      source: "https://ja.wikipedia.org/wiki/郡山遺跡"
+    - from: 724
+      owner: japan
+      cause: 陸奥国府と鎮守府を兼ねる多賀城を築く（724）
+      note: 780年に伊治呰麻呂の乱で多賀城が焼かれ、「三十八年戦争」（774–811）と呼ばれる蝦夷との戦いが続いた
+      source: "https://ja.wikipedia.org/wiki/多賀城"
+
+- id: pre1000_jp_yamagata
+  name: 出羽の南部（山形県）
+  until: 999
+  select:
+    pieces: [JPN-Yamagata]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 南部の置賜には古墳があったが、大部分は蝦夷の地
+      source: "https://ja.wikipedia.org/wiki/蝦夷"
+    - from: 708
+      owner: japan
+      certainty: uncertain
+      cause: 越後国に出羽郡を置く（708）
+      source: "https://ja.wikipedia.org/wiki/出羽国"
+    - from: 712
+      owner: japan
+      cause: 出羽国を置き、陸奥国から最上・置賜の2郡を移す（712）
+      source: "https://ja.wikipedia.org/wiki/出羽国"
+
+- id: pre1000_jp_akita
+  name: 出羽の北部（秋田県）
+  until: 999
+  select:
+    pieces: [JPN-Akita]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 蝦夷の地。658年に阿倍比羅夫が水軍を率いて齶田（秋田）・渟代（能代）の蝦夷を従えた
+      source: "https://ja.wikipedia.org/wiki/阿倍比羅夫"
+    - from: 733
+      owner: japan
+      certainty: uncertain
+      cause: 出羽柵を秋田村高清水岡に移す（733。のち秋田城）
+      note: 北部の米代川の流域はなお蝦夷の地。878年に秋田城の北の俘囚が反乱を起こした（元慶の乱）
+      source: "https://ja.wikipedia.org/wiki/秋田城"
+    - from: 880
+      owner: japan
+      cause: 藤原保則・小野春風が元慶の乱（878）を鎮め、秋田城の北の村々も国府の支配に戻る
+      source: "https://ja.wikipedia.org/wiki/元慶の乱"
+
+- id: pre1000_jp_iwate
+  name: 陸奥の北部（岩手県）
+  until: 999
+  select:
+    pieces: [JPN-Iwate]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 蝦夷の地。789年に胆沢の阿弖流為が朝廷軍（紀古佐美）を破った
+      source: "https://ja.wikipedia.org/wiki/アテルイ"
+    - from: 802
+      owner: japan
+      certainty: uncertain
+      label: 胆沢城（鎮守府）
+      cause: 征夷大将軍の坂上田村麻呂が胆沢城を築き、阿弖流為が降る（802）。翌年に志波城
+      note: 811年に文室綿麻呂が北の爾薩体・幣伊を討って征夷が終わり、鎮守府は胆沢城に移った（808）。のち奥六郡は俘囚の長の安倍氏が治めた
+      source: "https://ja.wikipedia.org/wiki/胆沢城"
+
+- id: pre1000_jp_aomori
+  name: 津軽・糠部（青森県）
+  until: 999
+  select:
+    pieces: [JPN-Aomori]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 蝦夷の地。朝廷の支配の外で、北海道の続縄文・擦文文化の人々とも交わった
+      source: "https://ja.wikipedia.org/wiki/蝦夷"
+
+- id: pre1000_jp_hokkaido
+  name: 北海道（渡島を含む）
+  until: 999
+  select:
+    pieces: [JPN-Hokkaido, JPN-Hokkaido_Wajinchi]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 続縄文文化、7世紀からは擦文文化の人々の土地。北と東の沿岸にはサハリンから来たオホーツク文化の人々がいた。658–60年に阿倍比羅夫が渡島の蝦夷や粛慎と戦った
+      source: "https://ja.wikipedia.org/wiki/擦文文化"
+
+- id: pre1000_jp_okinawa
+  name: 沖縄・先島
+  until: 999
+  select:
+    pieces: [JPN-Okinawa_Prefecture]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 貝塚時代。漁労と採集の人々の島々で、九州と貝の交易をした（貝の道）。宮古・八重山（先島）は台湾・フィリピン方面とつながる別の文化圏
+      source: "https://ja.wikipedia.org/wiki/貝塚時代"
+
+- id: pre1000_jp_amami
+  name: 奄美群島
+  until: 999
+  select:
+    pieces: [JPN-Amami_Islands]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: 島々の人々の地。699年に奄美・度感（徳之島）などの人々が朝廷に朝貢した。喜界島の城久遺跡は9世紀からの大宰府の南の拠点とされる
+      source: "https://ja.wikipedia.org/wiki/奄美群島"
+
+- id: pre1000_jp_ogasawara
+  name: 小笠原諸島
+  until: 999
+  select:
+    pieces: [JPN-Ogasawara_Islands]
+  timeline:
+    - from: 476
+      owner: null
+      note: 無人島
+
+- id: pre1000_jp_islets
+  name: 尖閣諸島・竹島（無人の島）
+  until: 999
+  select:
+    pieces: [127-Senkakus, 123-Liancourt_Rocks]
+  timeline:
+    - from: 476
+      owner: null
+      note: 無人島
+
+- id: pre1000_sakhalin
+  name: サハリン・千島
+  until: 999
+  select:
+    pieces: [RUS-Sakhalin_Oblast, RUS-Sakhalin_Oblast_South, RUS-Sakhalin_Oblast_North_Kurils, RUS-Sakhalin_Oblast_South_Kurils]
+  timeline:
+    - from: 476
+      owner: null
+      certainty: uncertain
+      note: オホーツク文化の人々（ニヴフ人の祖先とされる）の土地。千島・北海道東部では、のち擦文文化と混じってトビニタイ文化となった。640年に唐に朝貢した「流鬼」はサハリンの人々ともいう
+      source: "https://ja.wikipedia.org/wiki/オホーツク文化"

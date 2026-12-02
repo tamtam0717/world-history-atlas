@@ -1,4 +1,5 @@
 # 宗教の分布：東南アジア（ミャンマー・タイ・ラオス・カンボジア・ベトナム・マレーシア・シンガポール・ブルネイ・インドネシア・フィリピン・東ティモール）1648–2025
+# 476–999 は 2026-12-02 に A14 が追加（各地域の timeline の先頭の 476 年からの項目と、末尾の until: 999 の地域）。1000 年以後の値は変えていない。
 # 1000–1452 は 2026-11-29 に M14 が追加（各地域の timeline の先頭の 1000 年からの項目と、末尾の until: 1452 の地域）。1453 年以後の値は変えていない。
 # 形式は docs/religion-format.md（「南アジア・東南アジア」の節）。main = 住民の多数派、minor = 2〜3割以上の少数派。
 # - 大陸部は上座部仏教（theravada）。ベトナムは東アジアの方針に合わせて、儒教・仏教（大乗）・道教と祖先祭祀が重なる
@@ -15,6 +16,9 @@
   select:
     iso: [MMR]
   timeline:
+    - from: 476
+      main: theravada
+      note: 下ビルマのモン人（タトン）と上ビルマのピュー人（シュリー・クシェートラ）の地。上座部仏教が伝わっていた。
     - from: 1000
       main: theravada
       note: 下ビルマのモン人（タトン・ペグー）は上座部仏教を信仰した。
@@ -47,6 +51,9 @@
   select:
     pieces: [MMR-Maungdaw]
   timeline:
+    - from: 476
+      main: mahayana
+      minor: hindu
     - from: 1000
       main: mahayana
       minor: hindu
@@ -90,6 +97,8 @@
   select:
     pieces: [MMR-Falam, MMR-Hakha, MMR-Mindat]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -110,6 +119,8 @@
   select:
     pieces: [MMR-Myitkyina, MMR-Bhamo, MMR-Mohnyin, MMR-Puta_O]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -128,6 +139,8 @@
   select:
     pieces: [MMR-Loikaw, MMR-Bawlake]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -145,6 +158,8 @@
   select:
     pieces: [MMR-Matman, MMR-Hopang]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -159,6 +174,8 @@
   select:
     pieces: [MMR-Laukkaing]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -174,6 +191,8 @@
   select:
     pieces: [MMR-Hkamti]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -190,6 +209,8 @@
   select:
     iso: [THA]
   timeline:
+    - from: 476
+      main: theravada
     - from: 1000
       main: theravada
       note: チャオプラヤー川の流域はモン人のドヴァーラヴァティーの地で、上座部仏教が行われた。ラヴォー（ロッブリー）は 11〜13 世紀にアンコール朝の支配を受けた。タイ人のスコータイ朝（1238 年ごろ）・アユタヤ朝（1351）は上座部仏教を保護した。
@@ -207,6 +228,9 @@
   select:
     adm1: ["THA/Pattani Province", "THA/Yala Province", "THA/Narathiwat Province", "THA/Satun Province"]
   timeline:
+    - from: 476
+      main: mahayana
+      minor: hindu
     - from: 1000
       main: mahayana
       minor: hindu
@@ -233,6 +257,9 @@
   select:
     adm1: ["THA/Songkhla Province", "THA/Krabi Province", "THA/Phangnga Province"]
   timeline:
+    - from: 476
+      main: mahayana
+      minor: hindu
     - from: 1000
       main: mahayana
       minor: hindu
@@ -255,6 +282,8 @@
   select:
     iso: [LAO]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: ラーオ人などタイ系の人々やクム人の精霊（ピー）の信仰。
@@ -276,6 +305,8 @@
   select:
     pieces: [LAO-Phongsaly, LAO-Luang_Namtha, LAO-Oudomxay, LAO-Xekong, LAO-Attapeu, LAO-Houaphan, LAO-Xiangkhouang, LAO-Xaisomboun]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1353
@@ -295,6 +326,11 @@
   select:
     iso: [KHM]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
+      note: 扶南（1〜7 世紀）、ついで真臘（6 世紀–）。王権はシヴァ・ヴィシュヌの信仰と結び、ジャヤーヴァルマン 2 世（802）は神王（デーヴァラージャ）の儀礼を始めた。
+      source: "https://ja.wikipedia.org/wiki/真臘"
     - from: 1000
       main: hindu
       minor: mahayana
@@ -322,6 +358,9 @@
   select:
     pieces: [KHM-Phnom_Penh]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -346,6 +385,8 @@
   select:
     adm1: ["KHM/Ratanakiri Province", "KHM/Mondulkiri"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -362,6 +403,9 @@
   select:
     iso: [VNM]
   timeline:
+    - from: 476
+      main: vietnamese_folk
+      note: 北部は中国の支配下（交州、唐の安南都護府 679–）。仏教と儒教・道教が伝わり、ルイロウ（羸𨻻）は早くからの仏教の中心。939 年に呉権が南漢から独立した。
     - from: 1000
       main: vietnamese_folk
       note: 大越（李朝 1009–1225・陳朝 1225–1400）。李朝は仏教を厚く保護し、陳朝では仏教の竹林派が生まれた。儒教も文廟（1070）・科挙（1075）とともに広まった。
@@ -388,6 +432,8 @@
     pieces: [VNM-Qu_ng_Nam, VNM-a_N_ng, VNM-Qu_ng_Ngai, VNM-Binh_nh]
   until: 1647
   timeline:
+    - from: 476
+      main: hindu
     - from: 1000
       main: hindu
       note: チャンパー。都はインドラプラ（ドンズオン、大乗仏教の寺院）からヴィジャヤ（ビンディン）に移った（1000 年ごろ）。ミーソンはシヴァ派の聖地。
@@ -412,6 +458,8 @@
     pieces: [VNM-Phu_Yen]
   until: 1647
   timeline:
+    - from: 476
+      main: hindu
     - from: 1000
       main: hindu
     - from: 1453
@@ -442,6 +490,9 @@
   select:
     pieces: [VNM-ng_Nai]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -465,6 +516,9 @@
   select:
     pieces: [VNM-Ho_Chi_Minh, VNM-Binh_D_ng, VNM-Ba_R_a_V_ng_Tau, VNM-Long_An, VNM-Ti_n_Giang, VNM-Con_o, VNM-Tay_Ninh]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -484,6 +538,9 @@
   select:
     pieces: [VNM-An_Giang, VNM-Kien_Giang, VNM-C_n_Th, VNM-H_u_Giang, VNM-B_c_Lieu, VNM-Ca_Mau, VNM-V_nh_Long, VNM-B_n_Tre, VNM-ng_Thap]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -512,6 +569,9 @@
   select:
     pieces: [VNM-V_nh_Long, VNM-B_n_Tre, VNM-ng_Thap]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -534,6 +594,9 @@
   select:
     pieces: [VNM-Tra_Vinh, VNM-Soc_Tr_ng]
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -556,6 +619,8 @@
   select:
     pieces: [VNM-Ninh_Thu_n, VNM-Binh_Thu_n]
   timeline:
+    - from: 476
+      main: hindu
     - from: 1000
       main: hindu
     - from: 1453
@@ -583,6 +648,8 @@
   select:
     pieces: [VNM-Khanh_Hoa]
   timeline:
+    - from: 476
+      main: hindu
     - from: 1000
       main: hindu
     - from: 1453
@@ -598,6 +665,8 @@
   select:
     pieces: [VNM-Lai_Chau, VNM-i_n_Bien, VNM-S_n_La, VNM-Ha_Giang]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -610,6 +679,8 @@
   select:
     pieces: [VNM-Lao_Cai, VNM-Yen_Bai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -627,6 +698,8 @@
   select:
     pieces: [VNM-Kon_Tum, VNM-Gia_Lai, VNM-k_L_k, VNM-k_Nong, VNM-Binh_Ph_c]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -648,6 +721,8 @@
   select:
     pieces: [VNM-Lam_ng]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -670,6 +745,9 @@
   select:
     iso: [MYS]
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
     - from: 1000
       main: other
       minor: hindu
@@ -700,6 +778,9 @@
   select:
     pieces: [MYS-Malacca]
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
     - from: 1000
       main: other
       minor: hindu
@@ -788,6 +869,8 @@
   select:
     adm1: ["MYS/Sabah"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1420
@@ -809,6 +892,8 @@
   select:
     adm1: ["MYS/Sarawak"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1420
@@ -836,6 +921,8 @@
   select:
     iso: [SGP]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1300
@@ -860,6 +947,9 @@
     iso: [BRN]
     adm1: ["MYS/Labuan"]
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
     - from: 1000
       main: other
       minor: hindu
@@ -882,6 +972,8 @@
   select:
     iso: [IDN]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -902,6 +994,15 @@
     adm1: ["IDN/Central Java", "IDN/Special Region of Yogyakarta", "IDN/East Java"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
+      note: 西ジャワのタルマナガラ（5 世紀、ヴィシュヌの碑文）。
+    - from: 700
+      main: hindu
+      minor: mahayana
+      note: 中部ジャワのシャイレーンドラ朝（大乗仏教。ボロブドゥール、8 世紀末–9 世紀初め）と古マタラム（サンジャヤ朝、ヒンドゥー教。プランバナン、856 年ごろ）。929 年に中心が東ジャワへ移った。
+      source: "https://ja.wikipedia.org/wiki/ボロブドゥール"
     - from: 1000
       main: hindu
       minor: mahayana
@@ -934,6 +1035,13 @@
     adm1: ["IDN/West Java", "IDN/Banten", "IDN/Jakarta Special Capital Region"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
+      note: タルマナガラ（5 世紀）。
+    - from: 700
+      main: hindu
+      note: スンダの王国。
     - from: 1000
       main: hindu
       note: スンダ王国（のちのパジャジャラン）。
@@ -955,6 +1063,13 @@
     adm1: ["IDN/South Sumatra", "IDN/Jambi", "IDN/Bengkulu"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
+    - from: 680
+      main: mahayana
+      minor: other
+      note: シュリーヴィジャヤ（7 世紀–）。義浄（671–695 に滞在）は 1000 人以上の僧がいると記した。
+      source: "https://ja.wikipedia.org/wiki/シュリーヴィジャヤ王国"
     - from: 1000
       main: mahayana
       minor: other
@@ -980,6 +1095,8 @@
     adm1: ["IDN/West Sumatra"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -998,6 +1115,8 @@
     adm1: ["IDN/Lampung"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1014,6 +1133,8 @@
     adm1: ["IDN/South Kalimantan"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1350
@@ -1037,6 +1158,8 @@
     adm1: ["IDN/South Sulawesi", "IDN/West Sulawesi", "IDN/Southeast Sulawesi", "IDN/Gorontalo"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1055,6 +1178,8 @@
     adm1: ["IDN/North Sulawesi"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1066,6 +1191,8 @@
     adm1: ["IDN/North Maluku"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1086,6 +1213,8 @@
     adm1: ["IDN/West Nusa Tenggara"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1108,6 +1237,8 @@
     adm1: ["IDN/East Nusa Tenggara"]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1118,6 +1249,11 @@
   select:
     adm1: ["IDN/Bali"]
   timeline:
+    - from: 476
+      main: other
+    - from: 900
+      main: hindu
+      note: 9〜10 世紀の碑文。仏教とシヴァ派のヒンドゥー教が伝わった（年は目安）。
     - from: 1000
       main: hindu
       note: ウダヤナ王（10 世紀末–11 世紀初め）の時代にジャワとの結びつきが強まった。1343 年にマジャパヒトが征服した。
@@ -1134,6 +1270,10 @@
   select:
     pieces: [IDN-Banyuwangi]
   timeline:
+    - from: 476
+      main: other
+    - from: 900
+      main: hindu
     - from: 1000
       main: hindu
     - from: 1453
@@ -1156,6 +1296,8 @@
   select:
     pieces: [IDN-Flores_Timur, IDN-Sikka, IDN-Lembata]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1180,6 +1322,8 @@
   select:
     pieces: [IDN-Manggarai, IDN-Manggarai_Barat, IDN-Manggarai_Timur, IDN-Ngada, IDN-Nagekeo, IDN-Ende]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1247,6 +1391,8 @@
   select:
     pieces: [IDN-Lombok_Barat, IDN-Kota_Mataram]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1271,6 +1417,8 @@
   select:
     pieces: [IDN-Tapanuli_Utara, IDN-Toba_Samosir, IDN-Samosir, IDN-Humbang_Hasundutan, IDN-Danau_Toba]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1295,6 +1443,8 @@
   select:
     pieces: [IDN-Dairi, IDN-Pakpak_Bharat]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1312,6 +1462,8 @@
   select:
     pieces: [IDN-Karo]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1328,6 +1480,8 @@
   select:
     pieces: [IDN-Simalungun, IDN-Tapanuli_Tengah, IDN-Kota_Sibolga]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1345,6 +1499,8 @@
   select:
     pieces: [IDN-Kota_Pematang_Siantar]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1361,6 +1517,8 @@
   select:
     pieces: [IDN-Tapanuli_Selatan, IDN-Kota_Padangsidimpuan, IDN-Mandailing_Natal, IDN-Padang_Lawas, IDN-Padang_Lawas_Utara]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1379,6 +1537,8 @@
   select:
     pieces: [IDN-Nias, IDN-Nias_Barat, IDN-Nias_Selatan, IDN-Nias_Utara, IDN-Kota_Gunungsitoli]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1416,6 +1576,8 @@
   select:
     pieces: [IDN-Kepulauan_Mentawai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1446,6 +1608,8 @@
   select:
     adm1: ["IDN/West Kalimantan"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1464,6 +1628,8 @@
   select:
     pieces: [IDN-Landak, IDN-Sanggau, IDN-Sekadau, IDN-Sintang, IDN-Bengkayang]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1485,6 +1651,8 @@
   select:
     pieces: [IDN-Kapuas_Hulu, IDN-Melawi]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1503,6 +1671,8 @@
   select:
     pieces: [IDN-Sambas, IDN-Mempawah, IDN-Kota_Pontianak]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1524,6 +1694,8 @@
   select:
     pieces: [IDN-Kota_Singkawang]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1544,6 +1716,8 @@
   select:
     adm1: ["IDN/Central Kalimantan"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1563,6 +1737,8 @@
   select:
     adm1: ["IDN/East Kalimantan", "IDN/North Kalimantan"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1581,6 +1757,8 @@
   select:
     pieces: [IDN-Kutai_Barat, IDN-Mahakam_Hulu, IDN-Malinau]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1596,6 +1774,8 @@
   select:
     pieces: [IDN-Minahasa, IDN-Minahasa_Selatan, IDN-Minahasa_Tenggara, IDN-Minahasa_Utara, IDN-Kota_Manado, IDN-Kota_Tomohon, IDN-Kota_Bitung, IDN-Kepulauan_Sangihe, IDN-Kepulauan_Talaud, IDN-Siau_Tagulandang_Biaro]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1639,6 +1819,8 @@
   select:
     adm1: ["IDN/Central Sulawesi"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1657,6 +1839,8 @@
   select:
     pieces: [IDN-Poso, IDN-Morowali_Utara]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1678,6 +1862,8 @@
   select:
     pieces: [IDN-Tana_Toraja, IDN-Toraja_Utara, IDN-Mamasa]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1699,6 +1885,8 @@
   select:
     pieces: [IDN-Kota_Ambon]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1726,6 +1914,8 @@
   select:
     pieces: [IDN-Maluku_Tengah, IDN-Seram_Bagian_Barat, IDN-Buru]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1755,6 +1945,8 @@
   select:
     pieces: [IDN-Seram_Bagian_Timur]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1770,6 +1962,8 @@
   select:
     pieces: [IDN-Buru_Selatan]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1786,6 +1980,8 @@
   select:
     pieces: [IDN-Maluku_Tenggara]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1803,6 +1999,8 @@
   select:
     pieces: [IDN-Kota_Tual]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1819,6 +2017,8 @@
   select:
     pieces: [IDN-Kepulauan_Aru, IDN-Maluku_Tenggara_Barat, IDN-Maluku_Barat_Daya]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1835,6 +2035,8 @@
   select:
     pieces: [IDN-Halmahera_Utara]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1853,6 +2055,8 @@
   select:
     pieces: [IDN-Halmahera_Barat, IDN-Halmahera_Timur, IDN-Pulau_Morotai]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1869,6 +2073,8 @@
   select:
     adm1: ["IDN/Papua"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1890,6 +2096,8 @@
   select:
     adm1: ["IDN/West Papua"]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1910,6 +2118,8 @@
   select:
     iso: [PHL]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: バランガイ（小さな集落の共同体）の精霊（アニト）の信仰。トンド・ブトゥアンなどの首長国が宋・元と交易した（ブトゥアンの朝貢 1001）。
@@ -1941,6 +2151,8 @@
   select:
     pieces: [PHL-Apayao, PHL-Benguet, PHL-Ifugao, PHL-Kalinga]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1961,6 +2173,8 @@
   select:
     pieces: [PHL-Mountain_Province]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1979,6 +2193,8 @@
   select:
     pieces: [PHL-Palawan, PHL-Occidental_Mindoro, PHL-Oriental_Mindoro]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2002,6 +2218,8 @@
   select:
     pieces: [PHL-Sulu, PHL-Tawi_Tawi, PHL-Basilan, PHL-Maguindanao, PHL-Cotabato_City, PHL-Lanao_del_Sur]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1380
@@ -2033,6 +2251,8 @@
     pieces: [PHL-Maguindanao, PHL-Cotabato_City]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2049,6 +2269,8 @@
     pieces: [PHL-Lanao_del_Sur]
   until: 1647
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2066,6 +2288,8 @@
   select:
     pieces: [PHL-City_of_Isabela]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1380
@@ -2086,6 +2310,8 @@
   select:
     pieces: [PHL-Zamboanga_del_Norte, PHL-Zamboanga_del_Sur, PHL-Zamboanga_Sibugay]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2105,6 +2331,8 @@
   select:
     pieces: [PHL-Misamis_Oriental, PHL-Misamis_Occidental, PHL-Camiguin, PHL-Agusan_del_Norte, PHL-Surigao_del_Norte, PHL-Surigao_del_Sur, PHL-Dinagat_Islands]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2127,6 +2355,8 @@
   select:
     pieces: [PHL-Bukidnon, PHL-Agusan_del_Sur, PHL-Davao_del_Norte, PHL-Davao_del_Sur, PHL-Davao_Oriental, PHL-Davao_Occidental, PHL-Compostela_Valley]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2150,6 +2380,8 @@
   select:
     pieces: [PHL-Lanao_del_Norte]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2174,6 +2406,8 @@
   select:
     pieces: [PHL-Cotabato, PHL-South_Cotabato, PHL-Sarangani]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2199,6 +2433,8 @@
   select:
     iso: [TLS]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -2227,6 +2463,15 @@
     pieces: [MMR-Mandalay, MMR-Kyaukse, MMR-Meiktila, MMR-Myingyan, MMR-Nyaung_U, MMR-Pakokku, MMR-Magway, MMR-Minbu, MMR-Sagaing, MMR-Shwebo, MMR-Monywa, MMR-Yamethin, MMR-Thayet, MMR-Pyay, MMR-Taungoo, MMR-Thayarwady, MMR-Yinmarbin, MMR-Gangaw, MMR-Kale, MMR-Mawlaik, MMR-Tamu, MMR-Katha, MMR-Kanbalu, MMR-Pyinoolwin, MMR-Oke_Ta_Ra, MMR-Det_Khi_Na, MMR-Mongmit]
   until: 1452
   timeline:
+    - from: 476
+      main: theravada
+      minor: hindu
+      note: ピュー人の都市国家（シュリー・クシェートラ、ハリン、ベイッタノー）。上座部仏教とヒンドゥー教。
+      source: "https://ja.wikipedia.org/wiki/ピュー"
+    - from: 900
+      main: mahayana
+      minor: hindu
+      note: ビルマ人がチャウセー平野に入り、パガン（849 年に城壁）を中心に国を作った。アリー僧（大乗・密教系）の仏教。
     - from: 1000
       main: mahayana
       minor: hindu
@@ -2242,6 +2487,10 @@
     pieces: [MMR-Kyaukpyu, MMR-Mrauk_U, MMR-Thandwe, MMR-Sittwe]
   until: 1452
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
+      note: アラカン。ダニャワディ・ヴェーサーリーのインド系の王朝（チャンドラ朝）。
     - from: 1000
       main: mahayana
       minor: hindu
@@ -2256,6 +2505,8 @@
     pieces: [MMR-Kengtung, MMR-Kyaukme, MMR-Langkho, MMR-Lashio, MMR-Loilen, MMR-Monghsat, MMR-Muse, MMR-Tachileik, MMR-Taunggyi]
   until: 1452
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
       note: パラウン・ワなどモン・クメール系の山地民の地。
@@ -2273,6 +2524,13 @@
     pieces: [THA-Chiang_Mai_Province, THA-Chiang_Rai_Province, THA-Phayao_Province, THA-Nan_Province, THA-Phrae_Province]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      note: 北タイの山地。
+    - from: 700
+      main: other
+      minor: theravada
+      note: ハリプンチャイ（ランプーン、7〜8 世紀）のモン人の仏教。
     - from: 1000
       main: other
       minor: theravada
@@ -2291,6 +2549,8 @@
     pieces: [THA-Mae_Hong_Son_Province]
   until: 1452
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1400
@@ -2303,6 +2563,9 @@
     pieces: [THA-Chachoengsao_Province, THA-Chon_Buri_Province, THA-Rayong_Province, THA-Chanthaburi_Province, THA-Trat_Province, THA-Prachin_Buri_Province, THA-Sa_Kaeo_Province]
   until: 1452
   timeline:
+    - from: 476
+      main: hindu
+      minor: mahayana
     - from: 1000
       main: hindu
       minor: mahayana
@@ -2319,6 +2582,9 @@
     pieces: [THA-Loei_Province, THA-Nong_Khai_Province, THA-Bueng_Kan_Province, THA-Udon_Thani_Province, THA-Nong_Bua_Lam_Phu_Province, THA-Sakon_Nakhon_Province, THA-Nakhon_Phanom_Province, THA-Mukdahan_Province, THA-Khon_Kaen_Province, THA-Kalasin, THA-Maha_Sarakham_Province, THA-Roi_Et_Province, THA-Yasothon_Province, THA-Amnat_Charoen_Province, THA-Ubon_Ratchathani_Province, THA-Chaiyaphum_Province, THA-Nakhon_Ratchasima_Province, THA-Surin_Province, THA-Buri_Ram_Province, THA-Si_Sa_Ket_Province]
   until: 1452
   timeline:
+    - from: 476
+      main: hindu
+      minor: theravada
     - from: 1000
       main: hindu
       minor: theravada
@@ -2335,6 +2601,9 @@
     pieces: [THA-Chumphon_Province, THA-Surat_Thani_Province, THA-Nakhon_Si_Thammarat_Province, THA-Phatthalung_Province, THA-Trang_Province, THA-Phuket_Province, THA-Ranong_Province]
   until: 1452
   timeline:
+    - from: 476
+      main: mahayana
+      minor: hindu
     - from: 1000
       main: mahayana
       minor: hindu
@@ -2352,6 +2621,9 @@
     pieces: [LAO-Champasack, LAO-Pakse, LAO-Khong, LAO-Moonlapamok, LAO-Pathoomphone, LAO-Paksxong, LAO-Phonthong, LAO-Sanasomboon, LAO-Sukhuma, LAO-Bachiangchaleunsook, LAO-Salavan, LAO-Savannakhet]
   until: 1452
   timeline:
+    - from: 476
+      main: hindu
+      minor: other
     - from: 1000
       main: hindu
       minor: other
@@ -2366,6 +2638,8 @@
     pieces: [VNM-Ba_Don, VNM-Bo_Trach, VNM-Dong_Hoi, VNM-Le_Thuy, VNM-Minh_Hoa, VNM-Quang_Ninh, VNM-Quang_Trach, VNM-Tuyen_Hoa, VNM-Vinh_Linh, VNM-Gio_Linh]
   until: 1452
   timeline:
+    - from: 476
+      main: hindu
     - from: 1000
       main: hindu
       note: チャンパーの北部（布政・地哩・麻令）。
@@ -2385,6 +2659,8 @@
     pieces: [VNM-Cam_Lo, VNM-Da_Krong, VNM-Dong_Ha, VNM-Hai_Lang, VNM-Huong_Hoa, VNM-Quang_Tri, VNM-Trieu_Phong, VNM-Th_a_Thien_Hu]
   until: 1452
   timeline:
+    - from: 476
+      main: hindu
     - from: 1000
       main: hindu
       note: チャンパーの烏州・里州の地。
@@ -2404,6 +2680,8 @@
     pieces: [MYS-Malacca]
   until: 1452
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1414
@@ -2418,6 +2696,9 @@
     pieces: [MYS-Terengganu]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
     - from: 1000
       main: other
       minor: hindu
@@ -2432,6 +2713,9 @@
     pieces: [IDN-Aceh_Barat, IDN-Aceh_Barat_Daya, IDN-Aceh_Besar, IDN-Aceh_Jaya, IDN-Aceh_Selatan, IDN-Aceh_Singkil, IDN-Aceh_Tamiang, IDN-Aceh_Timur, IDN-Aceh_Utara, IDN-Bireuen, IDN-Kota_Banda_Aceh, IDN-Kota_Langsa, IDN-Kota_Lhokseumawe, IDN-Kota_Sabang, IDN-Nagan_Raya, IDN-Pidie, IDN-Pidie_Jaya, IDN-Simeulue, IDN-Kota_Subulussalam]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
     - from: 1000
       main: other
       minor: hindu
@@ -2452,6 +2736,8 @@
     pieces: [IDN-Aceh_Tengah, IDN-Bener_Meriah, IDN-Gayo_Lues, IDN-Aceh_Tenggara]
   until: 1452
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1400
@@ -2464,6 +2750,9 @@
     pieces: [IDN-Asahan, IDN-Batu_Bara, IDN-Deli_Serdang, IDN-Kota_Binjai, IDN-Kota_Medan, IDN-Kota_Tanjung_Balai, IDN-Kota_Tebing_Tinggi, IDN-Labuhan_Batu, IDN-Labuhan_Batu_Selatan, IDN-Labuhan_Batu_Utara, IDN-Langkat, IDN-Serdang_Bedagai]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: hindu
     - from: 1000
       main: other
       minor: hindu
@@ -2482,6 +2771,9 @@
     pieces: [IDN-Bengkalis, IDN-Indragiri_Hilir, IDN-Indragiri_Hulu, IDN-Kampar, IDN-Kepulauan_Meranti, IDN-Kota_Dumai, IDN-Kota_Pekanbaru, IDN-Kuantan_Singingi, IDN-Pelalawan, IDN-Rokan_Hilir, IDN-Rokan_Hulu, IDN-Siak, IDN-Bintan, IDN-Karimun, IDN-Kepulauan_Anambas, IDN-Kota_Batam, IDN-Kota_Tanjung_Pinang, IDN-Lingga, IDN-Natuna, IDN-Bangka, IDN-Bangka_Barat, IDN-Bangka_Selatan, IDN-Bangka_Tengah, IDN-Belitung, IDN-Belitung_Timur, IDN-Kota_Pangkal_Pinang]
   until: 1452
   timeline:
+    - from: 476
+      main: other
+      minor: mahayana
     - from: 1000
       main: other
       minor: mahayana

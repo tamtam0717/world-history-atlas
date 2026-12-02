@@ -5520,3 +5520,1550 @@
     - {from: 1324, owner: aragon, cause: アラゴン王がピサの領地を征服, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}
     - {from: 1365, owner: arborea, certainty: uncertain, cause: アルボレアの判事マリアーノ4世がアラゴンと戦う, source: "https://en.wikipedia.org/wiki/Judicate_of_Arborea"}
     - {from: 1420, owner: aragon, cause: アラゴン王がアルボレアの権利を買い取る, source: "https://ja.wikipedia.org/wiki/サルデーニャ王国"}
+
+# ================================================================ 476–999（担当 A3）
+# until: 999（1000 年以降は 1000–1452 の地域〈m3_*〉の記述が効く）。scratchpad/A3/spec.py で作った区分け。
+# 地域ごとの最後の項目（962 年ごろから）は 1000 年の既存データと同じ値にして、999→1000 の段差を作らない。
+# 1000 年の値がピースで違う所は、その項目だけを小さな地域（*_1000_*）に分けて書いている。
+
+- id: a3_agrigento
+  name: アグリジェント
+  until: 999
+  select:
+    pieces: [ITA-Agrigento, ITA-Caltanissetta]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 840, owner: aghlabid, overlord: abbasid, cause: アグラブ朝がアグリジェント・島の南西部を押さえる（年は要確認）, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_alem
+  name: スイス北部・中部（アレマニエン）
+  until: 999
+  select:
+    pieces: [CHE-Aarau, CHE-Affoltern, CHE-Andelfingen, CHE-Appenzell_Ausserrhoden, CHE-Appenzell_Innerrhoden, CHE-Arbon, CHE-Baden, CHE-Bischofszell, CHE-Bodensee, CHE-Bremgarten, CHE-Brugg, CHE-Bulach, CHE-Dielsdorf, CHE-Diessenhofen, CHE-Dietikon, CHE-Einsiedeln, CHE-Entlebuch, CHE-Frauenfeld, CHE-Gersau, CHE-Hinwil, CHE-Hochdorf, CHE-Hofe, CHE-Horgen, CHE-Kreuzlingen, CHE-Kulm, CHE-Kussnacht, CHE-Laufenburg, CHE-Lenzburg, CHE-Luzern, CHE-March, CHE-Meilen, CHE-Munchwilen, CHE-Muri, CHE-Nidwalden, CHE-Oberklettgau, CHE-Obwalden, CHE-Pfaffikon, CHE-Reiat, CHE-Rheinfelden, CHE-Rorschach, CHE-Sankt_Gallen, CHE-Schaffhausen, CHE-Schaffhausen_2, CHE-Schleitheim, CHE-Schwyz, CHE-See_Gaster, CHE-Steckborn, CHE-Stein, CHE-Sursee, CHE-Toggenburg, CHE-Unterklettgau, CHE-Uster, CHE-Weinfelden, CHE-Wil, CHE-Willisau, CHE-Winterthur, CHE-Zofingen, CHE-Zug, CHE-Zurich, CHE-Zurzach]
+  timeline:
+    - {from: 476, owner: alamanni, certainty: uncertain, cause: アラマンニ人がライン川を越えてスイス高原に広がる（ローマの属州の制度は崩れていた）, source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 506, owner: alamanni, overlord: ostrogothic_kingdom, cause: クローヴィスに敗れたアラマンニ人の南部が、東ゴート王テオドリックの保護下に入る, source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 536, owner: swabia, overlord: frankish_kingdom, cause: 東ゴート王国がアラマンニアとラエティアをフランク王国に譲る（アラマンニア大公領）, source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 746, owner: frankish_kingdom, cause: カンシュタットの血の裁判。宮宰カールマンがアラマンニア大公領を廃し、フランク王国が直接治める, source: "https://en.wikipedia.org/wiki/Blood_court_at_Cannstatt"}
+    - {from: 843, owner: east_francia, cause: ヴェルダン条約。東フランク王国（ルートヴィヒ2世）に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 917, owner: swabia, overlord: east_francia, cause: ブルヒャルト2世がシュヴァーベン大公となる（919年ヴィンタートゥールの戦いでブルグント王ルドルフ2世を破る）, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 962, owner: swabia, overlord: hre, cause: オットー1世の皇帝戴冠。シュヴァーベン大公国は神聖ローマ帝国の一部, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_aosta
+  name: アオスタ
+  until: 999
+  select:
+    pieces: [ITA-Aosta]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 569, owner: lombard_kingdom, certainty: uncertain, cause: ランゴバルド人が西アルプスの谷に入る, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 575, owner: frankish_kingdom, cause: ランゴバルド人がアオスタとスーザをブルグントのフランク王グントラムに譲る, source: "https://en.wikipedia.org/wiki/Aosta_Valley"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 926, owner: burgundy_kingdom, certainty: uncertain, cause: イタリア王位を失ったブルグント王ルドルフ2世の時代から、アオスタはブルグント王国に属したとされる（年は要確認）, source: "https://en.wikipedia.org/wiki/Aosta_Valley"}
+    - {from: 962, owner: burgundy_kingdom, cause: ブルグント王国の一部, source: "https://ja.wikipedia.org/wiki/アルル王国"}
+
+- id: a3_bari
+  name: バーリ
+  until: 999
+  select:
+    pieces: [ITA-Bari, ITA-Barletta_Andria_Trani]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 650, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国がアドリア海沿いのプッリャに広がる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 690, owner: benevento, overlord: lombard_kingdom, cause: ベネヴェント公国のバーリ, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 847, owner: bari_emirate, cause: イスラーム勢力（カルフン）がバーリを奪い、バーリ首長国を開く, source: "https://en.wikipedia.org/wiki/Emirate_of_Bari"}
+    - {from: 871, owner: italy_kingdom, cause: 皇帝ルートヴィヒ2世がバーリを落とし、首長を捕らえる, source: "https://en.wikipedia.org/wiki/Emirate_of_Bari"}
+    - {from: 876, owner: byzantine, cause: ビザンツ帝国がバーリを手に入れる（のちのランゴバルディア・テマ、カテパノ領の都）, source: "https://en.wikipedia.org/wiki/Langobardia_(theme)"}
+    - {from: 965, owner: byzantine, cause: イタリアのカテパノ（総督）領の都, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+
+- id: a3_basel
+  name: バーゼル
+  until: 999
+  select:
+    pieces: [CHE-Basel, CHE-Bettingen, CHE-Liestal, CHE-Riehen, CHE-Sissach, CHE-Waldenburg]
+  timeline:
+    - {from: 476, owner: alamanni, certainty: uncertain, cause: アラマンニ人がライン川を越えてスイス高原に広がる（ローマの属州の制度は崩れていた）, source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 506, owner: frankish_kingdom, cause: クローヴィスがアラマンニ人を破り、ライン川上流の左岸（エルザス・バーゼル）を併せる, source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。エルザスとともに中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール2世のロタリンギア, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 870, owner: east_francia, cause: メルセン条約。バーゼルは東フランク王ルートヴィヒ2世に, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 912, owner: burgundy_kingdom, certainty: uncertain, cause: 高地ブルグント王ルドルフ2世がバーゼルを得る（年ははっきりしない）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+    - {from: 999, owner: basel_bishopric, overlord: burgundy_kingdom, cause: バーゼル司教が司教領の主となっていく, source: "https://ja.wikipedia.org/wiki/バーゼル司教領"}
+
+- id: a3_benevento
+  name: ベネヴェント
+  until: 999
+  select:
+    pieces: [ITA-Avellino, ITA-Benevento, ITA-Campobasso, ITA-Isernia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 571, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ゾットがランゴバルド人のベネヴェント公国を開く, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 600, owner: benevento, overlord: lombard_kingdom, cause: ベネヴェント公国（アレキス1世）。王から半ば独立した南イタリアの公国, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 900, owner: capua, cause: カープア伯アテヌルフ1世がベネヴェントを併せる（カープア＝ベネヴェント侯国）, source: "https://ja.wikipedia.org/wiki/カプア公国"}
+    - {from: 981, owner: benevento, cause: パンドゥルフ1世（鉄頭）の死後、ベネヴェントとカープアが再び分かれる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+
+- id: a3_betuwe
+  name: ベトゥウェ・ナイメーヘン
+  until: 999
+  select:
+    pieces: [NLD-Berg_en_Dal, NLD-Beuningen, NLD-Buren, NLD-Culemborg, NLD-Druten, NLD-Duiven, NLD-Heumen, NLD-Lingewaard, NLD-Maasdriel, NLD-Neder_Betuwe, NLD-Nijmegen, NLD-Overbetuwe, NLD-Tiel, NLD-West_Betuwe, NLD-West_Maas_en_Waal, NLD-Westervoort, NLD-Wijchen, NLD-Zaltbommel, NLD-Zevenaar]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, certainty: uncertain, cause: ライン川・ワール川の間。フランク人（ハマウィ族など）の地, source: "https://ja.wikipedia.org/wiki/フランク王国"}
+    - {from: 530, owner: frankish_kingdom, cause: メロヴィング朝のフランク王国（ナイメーヘンの王領）, source: "https://ja.wikipedia.org/wiki/フランク王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_bologna
+  name: ボローニャ
+  until: 999
+  select:
+    pieces: [ITA-Bologna]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 540, owner: byzantine, certainty: uncertain, cause: ラヴェンナの開城の後、エミリアの町がビザンツ帝国に降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラがポー川の南を取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: ナルセスがエミリアに進む, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 555, owner: byzantine, cause: カシリヌムの戦い（554）でフランク人・アレマン人を退け、ナルセスがイタリアを押さえる（554年の国事詔書）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府（ビザンツ帝国のイタリア統治の中心）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ラヴェンナ総督府}
+    - {from: 728, owner: lombard_kingdom, cause: 聖像禁止令をめぐる混乱のなか、リウトプランド王がボローニャを奪う, source: "https://ja.wikipedia.org/wiki/リウトプランド"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_bolzano
+  name: ボルツァーノ（南チロル）
+  until: 999
+  select:
+    pieces: [ITA-Bolzano]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: 東ゴート王国の滅亡。アルプスの谷はビザンツ帝国・フランク人の間で揺れる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 569, owner: lombard_kingdom, certainty: uncertain, cause: ランゴバルド人のトレント公国の北辺, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 600, owner: bavaria, overlord: frankish_kingdom, certainty: uncertain, cause: バイエルン人がプスター谷・アイザック谷に広がる（ボーツェン付近がランゴバルド人との境）, source: "https://ja.wikipedia.org/wiki/バイエルン大公"}
+    - {from: 788, owner: frankish_kingdom, cause: カール大帝がバイエルン大公タッシロ3世を廃し、バイエルンを直接治める, source: "https://ja.wikipedia.org/wiki/タッシロ3世"}
+    - {from: 843, owner: east_francia, cause: ヴェルダン条約。バイエルンとともに東フランク王国（ルートヴィヒ2世）に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 907, owner: bavaria, overlord: east_francia, cause: アルヌルフ（悪公）がバイエルン大公となる, source: "https://ja.wikipedia.org/wiki/アルヌルフ_(バイエルン公)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_brab
+  name: ブラバント・エノー・ナミュール
+  until: 999
+  select:
+    pieces: [BEL-Anvers, BEL-Ath, BEL-Bruxelles_Capitale, BEL-Charleroi, BEL-Hal_Vilvorde, BEL-Louvain, BEL-Malines, BEL-Mons, BEL-Namur, BEL-Nivelles, BEL-Soignies, BEL-Thuin, BEL-Turnhout]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, certainty: uncertain, cause: フランク人の小王国（サリ族・リブアリ族）とローマ人の残りの町が並ぶ, source: "https://ja.wikipedia.org/wiki/フランク王国"}
+    - {from: 486, owner: frankish_kingdom, cause: クローヴィスがソワソンの戦いでシアグリウスを破り、フランク人の王国を広げる, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: west_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、西部が西フランク王シャルル2世（禿頭王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_brab_1000_1
+  name: ブラバント・エノー・ナミュール（hainaut）
+  until: 999
+  select:
+    pieces: [BEL-Ath, BEL-Charleroi, BEL-Mons, BEL-Soignies, BEL-Thuin]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 998, owner: "hainaut", overlord: "hre", cause: "エノー伯レニエ4世がモンスの伯領を取り戻す", source: "https://en.wikipedia.org/wiki/County_of_Hainaut"}
+
+- id: a3_brab_1000_2
+  name: ブラバント・エノー・ナミュール（brabant）
+  until: 999
+  select:
+    pieces: [BEL-Bruxelles_Capitale, BEL-Hal_Vilvorde, BEL-Louvain, BEL-Nivelles]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_brab_1000_3
+  name: ブラバント・エノー・ナミュール（other_hre）
+  until: 999
+  select:
+    pieces: [BEL-Anvers, BEL-Turnhout]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_brab_1000_4
+  name: ブラバント・エノー・ナミュール（liege）
+  until: 999
+  select:
+    pieces: [BEL-Malines]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_brab_1000_5
+  name: ブラバント・エノー・ナミュール（namur）
+  until: 999
+  select:
+    pieces: [BEL-Namur]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_brindisi
+  name: ブリンディジ
+  until: 999
+  select:
+    pieces: [ITA-Brindisi]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 680, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公ロムアルド1世がターラント・ブリンディジを奪う, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 876, owner: byzantine, cause: ビザンツ帝国がバーリとともにブリンディジを取り戻す, source: "https://en.wikipedia.org/wiki/Langobardia_(theme)"}
+    - {from: 965, owner: byzantine, cause: イタリアのカテパノ（総督）領, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+
+- id: a3_burg
+  name: スイス西部
+  until: 999
+  select:
+    pieces: [CHE-Aarberg, CHE-Aarwangen, CHE-Aigle, CHE-Bern, CHE-Boudry, CHE-Broye_Vully, CHE-Bucheggberg, CHE-Buren, CHE-Burgdorf, CHE-Conthey, CHE-Dorneck, CHE-Entremont, CHE-Erlach, CHE-Fraubrunnen, CHE-Frutigen, CHE-Gau, CHE-Geneve, CHE-Gosgen, CHE-Gros_de_Vaud, CHE-Interlaken, CHE-Jura_North_Vaudois, CHE-Konolfingen, CHE-La_Broye, CHE-La_Chaux_de_Fonds, CHE-La_Glane, CHE-La_Gruyere, CHE-La_Sarine, CHE-La_Veveyse, CHE-Lac, CHE-Laupen, CHE-Lausanne, CHE-Lavaux_Oron, CHE-Le_Locle, CHE-Lebern, CHE-Martigny, CHE-Monthey, CHE-Morges, CHE-Neuchatel, CHE-Nidau, CHE-Niedersimmental, CHE-Nyon, CHE-Oberhasli, CHE-Obersimmental, CHE-Olten, CHE-Ouest_lausannois, CHE-Pays_d_Enhaut, CHE-Saanen, CHE-Saint_Maurice, CHE-Schwarzenburg, CHE-Seftigen, CHE-Sense, CHE-Signau, CHE-Solothurn, CHE-Thal, CHE-Thierstein, CHE-Thun, CHE-Trachselwald, CHE-Val_de_Ruz, CHE-Val_de_Travers, CHE-Wangen, CHE-Wasseramt]
+  timeline:
+    - {from: 476, owner: burgundians, cause: ブルグンド王国（ジュネーヴ・リヨンを都とする。グンドバト王）, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+    - {from: 534, owner: frankish_kingdom, cause: フランク王国（クロタール1世・キルデベルト1世）がブルグンド王国を滅ぼす, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死。ジュラ山脈の東（トランスジュラーヌ・ブルグント）はロタール2世に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 859, owner: italy_kingdom, certainty: uncertain, cause: ロタール2世がトランスジュラーヌを兄のイタリア王ルートヴィヒ2世に譲る（辺境伯コンラート〈ヴェルフ家〉が治める）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+    - {from: 888, owner: burgundy_kingdom, cause: ヴェルフ家のルドルフ1世がサン＝モーリス修道院で王に戴冠（高地ブルグント王国）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+
+- id: a3_calabria
+  name: カラブリア
+  until: 999
+  select:
+    pieces: [ITA-Catanzaro, ITA-Crotone, ITA-Reggio_di_Calabria, ITA-Vibo_Valentia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: カラブリア（ブルッティウム）はビザンツ帝国に残る。8世紀にはシチリアのテマに属す, source: "https://en.wikipedia.org/wiki/Theme_of_Calabria"}
+    - {from: 902, owner: byzantine, cause: シチリアを失った後、カラブリアのテマとなる（アラブ人の襲撃が続く）, source: "https://en.wikipedia.org/wiki/Theme_of_Calabria"}
+    - {from: 965, owner: byzantine, cause: カラブリアのテマ, source: "https://en.wikipedia.org/wiki/Theme_of_Calabria"}
+
+- id: a3_caserta
+  name: カープア
+  until: 999
+  select:
+    pieces: [ITA-Caserta]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 594, owner: benevento, overlord: lombard_kingdom, cause: ベネヴェント公アレキス1世がカープアを押さえる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 849, owner: salerno, cause: ベネヴェント公国の分割（ラデルキスとシコヌルフの和約）。カープアはサレルノ侯国に, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+    - {from: 861, owner: capua, certainty: uncertain, cause: カープア伯（ランドルフ家）がサレルノから自立する, source: "https://ja.wikipedia.org/wiki/カプア公国"}
+    - {from: 900, owner: capua, cause: アテヌルフ1世がカープア侯としてベネヴェントを併せる, source: "https://ja.wikipedia.org/wiki/カプア公国"}
+    - {from: 981, owner: capua, cause: パンドゥルフ1世（鉄頭）の死後のカープア侯国, source: "https://ja.wikipedia.org/wiki/カプア公国"}
+
+- id: a3_catania
+  name: カターニア
+  until: 999
+  select:
+    pieces: [ITA-Catania]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 878, owner: aghlabid, overlord: abbasid, certainty: uncertain, cause: シラクサの陥落とともに東海岸の町々がアグラブ朝に降る（年は要確認）, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 902, owner: aghlabid, overlord: abbasid, cause: タオルミーナの陥落でシチリア東部の征服が終わる, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_chieti
+  name: キエーティ
+  until: 999
+  select:
+    pieces: [ITA-Chieti, ITA-Pescara]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 537, owner: byzantine, cause: ベリサリウスの軍が中部イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラが中部イタリアを取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 590, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国が北のアドリア海沿岸に広がる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 801, owner: frankish_kingdom, cause: イタリア王ピピンがキエーティを落とし、スポレート公国に加える, source: "https://en.wikipedia.org/wiki/Chieti"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: spoleto, overlord: italy_kingdom, cause: スポレート公の領地, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 962, owner: spoleto, overlord: hre, cause: オットー1世の皇帝戴冠, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_cosenza
+  name: コゼンツァ（カラブリア北部）
+  until: 999
+  select:
+    pieces: [ITA-Cosenza]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 690, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国がカラブリア北部（コゼンツァ）に広がる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 849, owner: salerno, certainty: uncertain, cause: ベネヴェント公国の分割。コゼンツァはサレルノ侯国に, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+    - {from: 886, owner: byzantine, cause: ニケフォロス・フォカス（大）がカラブリア・プッリャを取り戻す, source: "https://en.wikipedia.org/wiki/Nikephoros_Phokas_the_Elder"}
+    - {from: 965, owner: byzantine, cause: カラブリアのテマ, source: "https://en.wikipedia.org/wiki/Theme_of_Calabria"}
+
+- id: a3_cremona
+  name: クレモナ・マントヴァ
+  until: 999
+  select:
+    pieces: [ITA-Cremona, ITA-Mantova]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府の一部（ポー川沿いの砦の町）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ラヴェンナ総督府}
+    - {from: 603, owner: lombard_kingdom, cause: アギルルフ王がクレモナ・マントヴァを落とす, source: "https://en.wikipedia.org/wiki/Agilulf"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世の皇帝戴冠。イタリア王国は神聖ローマ帝国の一部に, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_cremona_1000_1
+  name: クレモナ・マントヴァ（italian_lords）
+  until: 999
+  select:
+    pieces: [ITA-Cremona]
+  timeline:
+    - {from: 977, owner: italian_lords, overlord: hre, cause: カノッサ家（テダルド）がマントヴァ・ブレシアの伯を兼ね、ポー川流域に所領を広げる（年は要確認）, source: "https://ja.wikipedia.org/wiki/カノッサ家"}
+
+- id: a3_cremona_1000_2
+  name: クレモナ・マントヴァ（march_tuscany）
+  until: 999
+  select:
+    pieces: [ITA-Mantova]
+  timeline:
+    - {from: 977, owner: march_tuscany, overlord: hre, cause: カノッサ家（テダルド）がマントヴァ・ブレシアの伯を兼ね、ポー川流域に所領を広げる（年は要確認）, source: "https://ja.wikipedia.org/wiki/カノッサ家"}
+
+- id: a3_drenthe
+  name: ドレンテ
+  until: 999
+  select:
+    pieces: [NLD-Aa_en_Hunze, NLD-Assen, NLD-Borger_Odoorn, NLD-Coevorden, NLD-De_Wolden, NLD-Emmen, NLD-Hoogeveen, NLD-Meppel, NLD-Midden_Drenthe, NLD-Noordenveld, NLD-Tynaarlo, NLD-Westerveld]
+  timeline:
+    - {from: 476, owner: null, cause: フランク人・フリース人・ザクセン人の境の荒れ地（国家の支配は及ばない）, source: "https://en.wikipedia.org/wiki/Drenthe"}
+    - {from: 734, owner: frankish_kingdom, certainty: uncertain, cause: フリース人を破ったフランク王国の勢力がおよぶ, source: "https://en.wikipedia.org/wiki/Drenthe"}
+    - {from: 785, owner: frankish_kingdom, cause: ザクセン戦争の終わり。ユトレヒト司教区の一部, source: "https://en.wikipedia.org/wiki/Drenthe"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_emilia_pp
+  name: エミリア
+  until: 999
+  select:
+    pieces: [ITA-Parma, ITA-Piacenza]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 540, owner: byzantine, certainty: uncertain, cause: ラヴェンナの開城の後、エミリアの町がビザンツ帝国に降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラがポー川の南を取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: ナルセスがエミリアに進む（フランク人・アレマン人のブティリヌスの侵入）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 555, owner: byzantine, cause: カシリヌムの戦い（554）でフランク人・アレマン人を退け、ナルセスがイタリアを押さえる（554年の国事詔書）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 570, owner: lombard_kingdom, certainty: uncertain, cause: ランゴバルド人がエミリアに入る（ビザンツ帝国が一部の町を取り返し、境が揺れる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 603, owner: lombard_kingdom, cause: アギルルフ王の時代にエミリア西部が定まる, source: "https://en.wikipedia.org/wiki/Agilulf"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世の皇帝戴冠。イタリア王国は神聖ローマ帝国の一部に, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_emilia_rm
+  name: エミリア
+  until: 999
+  select:
+    pieces: [ITA-Modena, ITA-Reggio_nell_Emilia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 540, owner: byzantine, certainty: uncertain, cause: ラヴェンナの開城の後、エミリアの町がビザンツ帝国に降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラがポー川の南を取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: ナルセスがエミリアに進む（フランク人・アレマン人のブティリヌスの侵入）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 555, owner: byzantine, cause: カシリヌムの戦い（554）でフランク人・アレマン人を退け、ナルセスがイタリアを押さえる（554年の国事詔書）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 570, owner: lombard_kingdom, certainty: uncertain, cause: ランゴバルド人がエミリアに入る（ビザンツ帝国が一部の町を取り返し、境が揺れる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 603, owner: lombard_kingdom, cause: アギルルフ王の時代にエミリア西部が定まる, source: "https://en.wikipedia.org/wiki/Agilulf"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: march_tuscany, overlord: hre, cause: オットー1世の皇帝戴冠。カノッサ家のアダルベルト・アットがレッジョ・モデナの伯となる（地図はトスカーナ辺境伯と同じ色）, source: "https://ja.wikipedia.org/wiki/カノッサ家"}
+
+- id: a3_enna
+  name: エンナ
+  until: 999
+  select:
+    pieces: [ITA-Enna]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 859, owner: aghlabid, overlord: abbasid, cause: 山上の要塞カストロジョヴァンニ（エンナ）が陥落する, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_ferrara
+  name: フェッラーラ
+  until: 999
+  select:
+    pieces: [ITA-Ferrara]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 540, owner: byzantine, certainty: uncertain, cause: ラヴェンナの開城の後、エミリアの町がビザンツ帝国に降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラがポー川の南を取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: ナルセスがエミリアに進む, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 555, owner: byzantine, cause: カシリヌムの戦い（554）でフランク人・アレマン人を退け、ナルセスがイタリアを押さえる（554年の国事詔書）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府（ビザンツ帝国のイタリア統治の中心）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ラヴェンナ総督府}
+    - {from: 751, owner: lombard_kingdom, cause: アイストゥルフ王がラヴェンナを落とし、総督府が滅ぶ, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府"}
+    - {from: 756, owner: papal_states, certainty: nominal, cause: ピピンの寄進。旧総督府の地が教皇に与えられる（実際はラヴェンナ大司教とイタリア王の力が強い）, source: "https://ja.wikipedia.org/wiki/ピピンの寄進"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世の皇帝戴冠。オットーの特許状（962）は教皇のこの地の権利を確かめたが、実際には旧総督府の地はラヴェンナ大司教と皇帝の家臣が治める, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 984, owner: march_tuscany, overlord: hre, cause: 教皇がフェッラーラをカノッサ家のテダルドに与えたとされる（年は要確認）, source: "https://ja.wikipedia.org/wiki/カノッサ家"}
+
+- id: a3_fli
+  name: 帝国フランドル（スヘルデ川の東）
+  until: 999
+  select:
+    pieces: [BEL-Alost, BEL-Saint_Nicolas, BEL-Termonde, NLD-Hulst, NLD-Terneuzen]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, certainty: uncertain, cause: フランク人の小王国（サリ族・リブアリ族）とローマ人の残りの町が並ぶ, source: "https://ja.wikipedia.org/wiki/フランク王国"}
+    - {from: 486, owner: frankish_kingdom, cause: クローヴィスがソワソンの戦いでシアグリウスを破り、フランク人の王国を広げる, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: west_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、西部が西フランク王シャルル2世（禿頭王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_flw
+  name: フランドル（スヘルデ川の西）
+  until: 999
+  select:
+    pieces: [BEL-Audenarde, BEL-Bruges, BEL-Courtrai, BEL-Dixmude, BEL-Eeklo, BEL-Furnes, BEL-Gand, BEL-Mouscron, BEL-Ostende, BEL-Roulers, BEL-Tielt, BEL-Tournai, BEL-Ypres, NLD-Sluis]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, cause: サリ族のフランク人（キルデリク1世。都トゥルネー）, source: "https://ja.wikipedia.org/wiki/キルデリク1世"}
+    - {from: 843, owner: west_francia, cause: ヴェルダン条約。スヘルデ川の西は西フランク王国（シャルル2世）に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 864, owner: flanders, overlord: west_francia, cause: 西フランク王シャルル2世が娘ユディトと結婚したボードゥアン1世（鉄腕伯）にフランドル伯領を与える, source: "https://ja.wikipedia.org/wiki/フランドル伯"}
+
+- id: a3_flw_1000_1
+  name: フランドル（スヘルデ川の西）（flanders）
+  until: 999
+  select:
+    pieces: [BEL-Audenarde, BEL-Bruges, BEL-Courtrai, BEL-Dixmude, BEL-Eeklo, BEL-Furnes, BEL-Gand, BEL-Mouscron, BEL-Ostende, BEL-Roulers, BEL-Tielt, BEL-Ypres, NLD-Sluis]
+  timeline:
+    - {from: 987, owner: flanders, overlord: france, cause: ユーグ・カペーの即位（カペー朝）, source: "https://ja.wikipedia.org/wiki/ユーグ・カペー"}
+
+- id: a3_flw_1000_2
+  name: フランドル（スヘルデ川の西）（flanders）
+  until: 999
+  select:
+    pieces: [BEL-Tournai]
+  timeline:
+    - {from: 987, owner: flanders, overlord: france, certainty: uncertain, cause: ユーグ・カペーの即位（カペー朝）, source: "https://ja.wikipedia.org/wiki/ユーグ・カペー"}
+
+- id: a3_foggia
+  name: カピタナータ（フォッジャ）
+  until: 999
+  select:
+    pieces: [ITA-Foggia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 650, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国がカピタナータ（シポント）に広がる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 668, owner: benevento, overlord: lombard_kingdom, cause: ベネヴェント公ロムアルド1世が皇帝コンスタンス2世の遠征を退ける（663）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 892, owner: byzantine, certainty: uncertain, cause: ビザンツ帝国が北プッリャに進む（ランゴバルディア・テマ）, source: "https://en.wikipedia.org/wiki/Langobardia_(theme)"}
+    - {from: 965, owner: byzantine, cause: イタリアのカテパノ（総督）領が置かれ、ビザンツ帝国の支配が固まる, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+
+- id: a3_fries
+  name: フリースラント（フリー川とラウエルス川の間）
+  until: 999
+  select:
+    pieces: [NLD-Achtkarspelen, NLD-Ameland, NLD-Dantumadiel, NLD-De_Fryske_Marren, NLD-Harlingen, NLD-Heerenveen, NLD-Leeuwarden, NLD-Noardeast_Fryslan, NLD-Ooststellingwerf, NLD-Opsterland, NLD-Schiermonnikoog, NLD-Smallingerland, NLD-Sudwest_Fryslan, NLD-Terschelling, NLD-Tytsjerksteradiel, NLD-Vlieland, NLD-Waadhoeke, NLD-Weststellingwerf]
+  timeline:
+    - {from: 476, owner: frisian_kingdom, certainty: uncertain, cause: フリース人の地, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 650, owner: frisian_kingdom, cause: フリース人の王国（アルドギスル・ラートボド）, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 734, owner: frankish_kingdom, cause: ボールンの戦い。カール・マルテルがフリース王ポッポを破り、ラウエルス川までを押さえる, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_friuli
+  name: フリウリ
+  until: 999
+  select:
+    pieces: [ITA-Gorizia, ITA-Pordenone, ITA-Udine]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 489, owner: ostrogothic_kingdom, certainty: uncertain, cause: テオドリックの東ゴート人がイタリアに入り、イゾンツォ川・ヴェローナでオドアケルを破る, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 547, owner: frankish_kingdom, certainty: uncertain, cause: フランク王テウデベルト・テウデバルトがヴェネト内陸を占める, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 556, owner: byzantine, certainty: uncertain, cause: テウデバルトの死後、ナルセスがフランク人を退ける, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 562, owner: byzantine, cause: ナルセスがヴェローナ・ブレシアの最後のゴート人を降す, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 568, owner: lombard_kingdom, cause: アルボインのランゴバルド人がユリアン・アルプスを越え、チヴィダーレにフリウリ公国を置く, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+
+- id: a3_gron
+  name: フローニンゲン（ラウエルス川の東）
+  until: 999
+  select:
+    pieces: [NLD-Eemsdelta, NLD-Groningen, NLD-Het_Hogeland, NLD-Midden_Groningen, NLD-Oldambt, NLD-Pekela, NLD-Stadskanaal, NLD-Veendam, NLD-Westerkwartier, NLD-Westerwolde]
+  timeline:
+    - {from: 476, owner: frisian_kingdom, certainty: uncertain, cause: フリース人の地, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 650, owner: frisian_kingdom, cause: フリース人の王国, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 785, owner: frankish_kingdom, cause: ザクセン戦争の中で、カール大帝がラウエルス川の東のフリース人を降す, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_gron_1000_1
+  name: フローニンゲン（ラウエルス川の東）（frisia）
+  until: 999
+  select:
+    pieces: [NLD-Eemsdelta, NLD-Het_Hogeland, NLD-Midden_Groningen, NLD-Oldambt, NLD-Pekela, NLD-Stadskanaal, NLD-Veendam, NLD-Westerkwartier, NLD-Westerwolde]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_gron_1000_2
+  name: フローニンゲン（ラウエルス川の東）（frisia）
+  until: 999
+  select:
+    pieces: [NLD-Groningen]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_holln
+  name: ケネメルラント・西フリースラント
+  until: 999
+  select:
+    pieces: [NLD-Alkmaar, NLD-Bergen_NH, NLD-Beverwijk, NLD-Bloemendaal, NLD-Castricum, NLD-Den_Helder, NLD-Dijk_en_Waard, NLD-Drechterland, NLD-Edam_Volendam, NLD-Enkhuizen, NLD-Haarlem, NLD-Heemskerk, NLD-Heemstede, NLD-Heiloo, NLD-Hillegom, NLD-Hoorn, NLD-Koggenland, NLD-Landsmeer, NLD-Lisse, NLD-Medemblik, NLD-Noordwijk, NLD-Oostzaan, NLD-Opmeer, NLD-Schagen, NLD-Stede_Broec, NLD-Texel, NLD-Teylingen, NLD-Uitgeest, NLD-Urk, NLD-Velsen, NLD-Waterland, NLD-Wormerland, NLD-Zaanstad, NLD-Zandvoort]
+  timeline:
+    - {from: 476, owner: frisian_kingdom, certainty: uncertain, cause: フリース人の地, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 650, owner: frisian_kingdom, cause: フリース人の王国（アルドギスル・ラートボド）, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 719, owner: frankish_kingdom, cause: ラートボドの死後、カール・マルテルがフリー川までのフリースラントを押さえる, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 850, owner: viking_frisia, overlord: middle_francia, certainty: uncertain, cause: ロタール1世がデーン人のロリクにドレスタットとフリースラントを封土として与える, source: "https://en.wikipedia.org/wiki/Rorik_of_Dorestad"}
+    - {from: 855, owner: viking_frisia, overlord: lotharingia, certainty: uncertain, cause: ロリクがロタール2世の家臣としてフリースラントを治める, source: "https://en.wikipedia.org/wiki/Rorik_of_Dorestad"}
+    - {from: 870, owner: viking_frisia, overlord: west_francia, certainty: uncertain, cause: メルセン条約。フリースラントの西部は西フランク王国に（境ははっきりしない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 873, owner: west_francia, certainty: uncertain, cause: ロリクの死（873年ごろ）, source: "https://en.wikipedia.org/wiki/Rorik_of_Dorestad"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 882, owner: viking_frisia, overlord: east_francia, certainty: uncertain, cause: 皇帝カール3世（肥満王）がデーン人のゴドフリードにフリースラント（ケネメルラント）を封土として与える, source: "https://en.wikipedia.org/wiki/Godfrid,_Duke_of_Frisia"}
+    - {from: 885, owner: east_francia, cause: ゴドフリードが殺される, source: "https://en.wikipedia.org/wiki/Godfrid,_Duke_of_Frisia"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_holln_1000_1
+  name: ケネメルラント・西フリースラント（holland）
+  until: 999
+  select:
+    pieces: [NLD-Alkmaar, NLD-Bergen_NH, NLD-Beverwijk, NLD-Bloemendaal, NLD-Castricum, NLD-Dijk_en_Waard, NLD-Haarlem, NLD-Heemskerk, NLD-Heemstede, NLD-Heiloo, NLD-Hillegom, NLD-Lisse, NLD-Noordwijk, NLD-Teylingen, NLD-Uitgeest, NLD-Urk, NLD-Velsen, NLD-Wormerland, NLD-Zaanstad, NLD-Zandvoort]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 985, owner: "holland", overlord: "hre", cause: "皇帝オットー3世がホラント伯ディルク2世に、ライン川・マース川の河口の地を自由な所領として与える", source: "https://en.wikipedia.org/wiki/County_of_Holland"}
+
+- id: a3_holln_1000_2
+  name: ケネメルラント・西フリースラント（frisia）
+  until: 999
+  select:
+    pieces: [NLD-Den_Helder, NLD-Drechterland, NLD-Enkhuizen, NLD-Hoorn, NLD-Koggenland, NLD-Medemblik, NLD-Opmeer, NLD-Schagen, NLD-Stede_Broec, NLD-Texel]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_holln_1000_3
+  name: ケネメルラント・西フリースラント（holland）
+  until: 999
+  select:
+    pieces: [NLD-Edam_Volendam, NLD-Landsmeer, NLD-Oostzaan, NLD-Waterland]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 985, owner: "holland", overlord: "hre", certainty: "uncertain", cause: "皇帝オットー3世がホラント伯ディルク2世に、ライン川・マース川の河口の地を自由な所領として与える", source: "https://en.wikipedia.org/wiki/County_of_Holland"}
+
+- id: a3_holls
+  name: ホラント南部・ゼーラント
+  until: 999
+  select:
+    pieces: [NLD-Alblasserdam, NLD-Albrandswaard, NLD-Alphen_aan_den_Rijn, NLD-Altena, NLD-Barendrecht, NLD-Bodegraven_Reeuwijk, NLD-Borsele, NLD-Brielle, NLD-Capelle_aan_den_IJssel, NLD-Delft, NLD-Dordrecht, NLD-Geertruidenberg, NLD-Goeree_Overflakkee, NLD-Goes, NLD-Gorinchem, NLD-Gouda, NLD-Hardinxveld_Giessendam, NLD-Hellevoetsluis, NLD-Hendrik_Ido_Ambacht, NLD-Hoeksche_Waard, NLD-Kaag_en_Braassem, NLD-Kapelle, NLD-Katwijk, NLD-Krimpen_aan_den_IJssel, NLD-Krimpenerwaard, NLD-Lansingerland, NLD-Leiden, NLD-Leiderdorp, NLD-Leidschendam_Voorburg, NLD-Maassluis, NLD-Middelburg, NLD-Midden_Delfland, NLD-Molenlanden, NLD-Nieuwkoop, NLD-Nissewaard, NLD-Noord_Beveland, NLD-Oegstgeest, NLD-Papendrecht, NLD-Pijnacker_Nootdorp, NLD-Reimerswaal, NLD-Ridderkerk, NLD-Rijswijk, NLD-Rotterdam, NLD-Schiedam, NLD-Schouwen_Duiveland, NLD-Sliedrecht, NLD-Tholen, NLD-Veere, NLD-Vlaardingen, NLD-Vlissingen, NLD-Voorschoten, NLD-Waddinxveen, NLD-Wassenaar, NLD-Westland, NLD-Westvoorne, NLD-Zoetermeer, NLD-Zoeterwoude, NLD-Zwijndrecht, NLD-s_Gravenhage]
+  timeline:
+    - {from: 476, owner: null, cause: ローマの防衛線（リーメス）の崩壊後、海沿いの低地は人が少なかった, source: "https://en.wikipedia.org/wiki/Frisia"}
+    - {from: 600, owner: frisian_kingdom, certainty: uncertain, cause: フリース人がライン川の河口からスヘルデ川の河口まで広がる, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 690, owner: frankish_kingdom, cause: 宮宰ピピン2世がドレスタットの戦い（689）でフリース王ラートボドを破り、旧ライン川の南を得る, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: west_francia, certainty: uncertain, cause: メルセン条約。フリースラントの西部は西フランク王国に（境ははっきりしない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_holls_1000_1
+  name: ホラント南部・ゼーラント（holland）
+  until: 999
+  select:
+    pieces: [NLD-Alblasserdam, NLD-Albrandswaard, NLD-Alphen_aan_den_Rijn, NLD-Altena, NLD-Barendrecht, NLD-Bodegraven_Reeuwijk, NLD-Brielle, NLD-Capelle_aan_den_IJssel, NLD-Delft, NLD-Dordrecht, NLD-Geertruidenberg, NLD-Goeree_Overflakkee, NLD-Gorinchem, NLD-Gouda, NLD-Hardinxveld_Giessendam, NLD-Hellevoetsluis, NLD-Hendrik_Ido_Ambacht, NLD-Hoeksche_Waard, NLD-Kaag_en_Braassem, NLD-Katwijk, NLD-Krimpen_aan_den_IJssel, NLD-Krimpenerwaard, NLD-Lansingerland, NLD-Leiden, NLD-Leiderdorp, NLD-Leidschendam_Voorburg, NLD-Maassluis, NLD-Midden_Delfland, NLD-Molenlanden, NLD-Nieuwkoop, NLD-Nissewaard, NLD-Oegstgeest, NLD-Papendrecht, NLD-Pijnacker_Nootdorp, NLD-Ridderkerk, NLD-Rijswijk, NLD-Rotterdam, NLD-Schiedam, NLD-Sliedrecht, NLD-Vlaardingen, NLD-Voorschoten, NLD-Waddinxveen, NLD-Wassenaar, NLD-Westland, NLD-Westvoorne, NLD-Zoetermeer, NLD-Zoeterwoude, NLD-Zwijndrecht, NLD-s_Gravenhage]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 985, owner: "holland", overlord: "hre", cause: "皇帝オットー3世がホラント伯ディルク2世に、ライン川・マース川の河口の地を自由な所領として与える", source: "https://en.wikipedia.org/wiki/County_of_Holland"}
+
+- id: a3_holls_1000_2
+  name: ホラント南部・ゼーラント（other_hre）
+  until: 999
+  select:
+    pieces: [NLD-Borsele, NLD-Goes, NLD-Kapelle, NLD-Middelburg, NLD-Noord_Beveland, NLD-Reimerswaal, NLD-Schouwen_Duiveland, NLD-Tholen, NLD-Veere, NLD-Vlissingen]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_jura
+  name: ジュラ（バーゼル司教領）
+  until: 999
+  select:
+    pieces: [CHE-Arlesheim, CHE-Biel, CHE-Courtelary, CHE-Delemont, CHE-La_Neuveville, CHE-Laufen, CHE-Les_Franches_Montagnes, CHE-Moutier, CHE-Porrentruy]
+  timeline:
+    - {from: 476, owner: burgundians, cause: ブルグンド王国（ジュネーヴ・リヨンを都とする。グンドバト王）, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+    - {from: 534, owner: frankish_kingdom, cause: フランク王国（クロタール1世・キルデベルト1世）がブルグンド王国を滅ぼす, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死。ジュラ山脈の東（トランスジュラーヌ・ブルグント）はロタール2世に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 859, owner: italy_kingdom, certainty: uncertain, cause: ロタール2世がトランスジュラーヌを兄のイタリア王ルートヴィヒ2世に譲る（辺境伯コンラート〈ヴェルフ家〉が治める）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+    - {from: 888, owner: burgundy_kingdom, cause: ヴェルフ家のルドルフ1世がサン＝モーリス修道院で王に戴冠（高地ブルグント王国）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+    - {from: 999, owner: basel_bishopric, overlord: burgundy_kingdom, cause: ルドルフ3世がムーティエ＝グランヴァル修道院をバーゼル司教に与える（バーゼル司教領の始まり）, source: "https://ja.wikipedia.org/wiki/バーゼル司教領"}
+
+- id: a3_lecce
+  name: オトラント（サレント）
+  until: 999
+  select:
+    pieces: [ITA-Lecce]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: オトラントはビザンツ帝国の南イタリアの拠点として残る, source: "https://en.wikipedia.org/wiki/Otranto"}
+    - {from: 965, owner: byzantine, cause: イタリアのカテパノ（総督）領, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+
+- id: a3_liege
+  name: リエージュ・ローン
+  until: 999
+  select:
+    pieces: [BEL-Dinant, BEL-Hasselt, BEL-Huy, BEL-Liege, BEL-Maaseik, BEL-Philippeville, BEL-Tongres, BEL-Waremme]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, certainty: uncertain, cause: フランク人の小王国（サリ族・リブアリ族）とローマ人の残りの町が並ぶ, source: "https://ja.wikipedia.org/wiki/フランク王国"}
+    - {from: 508, owner: frankish_kingdom, cause: クローヴィスがケルンのリブアリ族の王国を併せる, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: west_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、トングル（リエージュ）司教区を含む西部が西フランク王シャルル2世（禿頭王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_liege_1000_1
+  name: リエージュ・ローン（liege）
+  until: 999
+  select:
+    pieces: [BEL-Dinant, BEL-Huy, BEL-Liege, BEL-Philippeville, BEL-Tongres, BEL-Waremme]
+  timeline:
+    - {from: 985, owner: liege, overlord: hre, cause: 皇帝オットー3世がリエージュ司教ノトゲルにユイ伯領を与える（リエージュ司教領の始まり）, source: "https://ja.wikipedia.org/wiki/リエージュ司教領"}
+
+- id: a3_liege_1000_2
+  name: リエージュ・ローン（loon）
+  until: 999
+  select:
+    pieces: [BEL-Hasselt, BEL-Maaseik]
+  timeline:
+    - {from: 985, owner: loon, overlord: hre, cause: 皇帝オットー3世がリエージュ司教ノトゲルにユイ伯領を与える（リエージュ司教領の始まり）, source: "https://ja.wikipedia.org/wiki/リエージュ司教領"}
+
+- id: a3_liguria
+  name: リグーリア
+  until: 999
+  select:
+    pieces: [ITA-Genova, ITA-Imperia, ITA-La_Spezia, ITA-Savona]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府の一部（海沿いのリグーリア。ミラノ大司教がジェノヴァに逃れる）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: リグーリア（ラヴェンナ総督府）}
+    - {from: 643, owner: lombard_kingdom, cause: ロターリ王がリグーリアを征服する, source: "https://ja.wikipedia.org/wiki/ロターリ"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_lomb
+  name: ロンバルディア
+  until: 999
+  select:
+    pieces: [CHE-Bernina, ITA-Bergamo, ITA-Como, ITA-Lecco, ITA-Lodi, ITA-Milano, ITA-Monza_e_della_Brianza, ITA-Sondrio, ITA-Varese]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 569, owner: lombard_kingdom, cause: アルボインがミラノに入る（9月）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_lux
+  name: ルクセンブルク（アルデンヌ）
+  until: 999
+  select:
+    pieces: [BEL-Arlon, BEL-Bastogne, BEL-Marche_en_Famenne, BEL-Neufchateau, BEL-Virton, LUX-Canton_Capellen, LUX-Canton_Clervaux, LUX-Canton_Diekirch, LUX-Canton_Echternach, LUX-Canton_Esch_sur_Alzette, LUX-Canton_Grevenmacher, LUX-Canton_Luxembourg, LUX-Canton_Mersch, LUX-Canton_Redange, LUX-Canton_Remich, LUX-Canton_Vianden, LUX-Canton_Wiltz]
+  timeline:
+    - {from: 476, owner: ripuarian_franks, certainty: uncertain, cause: ケルンを都とするフランク人（リブアリ＝フランク）の王国の西の端（境ははっきりしない）, source: "https://en.wikipedia.org/wiki/Ripuarian_Franks"}
+    - {from: 508, owner: frankish_kingdom, cause: クローヴィスがケルンのリブアリ族の王国を併せる, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_lux_1000_1
+  name: ルクセンブルク（アルデンヌ）（luxembourg）
+  until: 999
+  select:
+    pieces: [BEL-Arlon, BEL-Bastogne, BEL-Marche_en_Famenne, BEL-Neufchateau, LUX-Canton_Capellen, LUX-Canton_Clervaux, LUX-Canton_Diekirch, LUX-Canton_Echternach, LUX-Canton_Esch_sur_Alzette, LUX-Canton_Grevenmacher, LUX-Canton_Luxembourg, LUX-Canton_Mersch, LUX-Canton_Redange, LUX-Canton_Remich, LUX-Canton_Vianden, LUX-Canton_Wiltz]
+  timeline:
+    - {from: 963, owner: luxembourg, overlord: hre, cause: アルデンヌ家のジークフリートがルクセンブルクの城（ルキリンブルフク）を得る, source: "https://ja.wikipedia.org/wiki/ルクセンブルク家"}
+
+- id: a3_lux_1000_2
+  name: ルクセンブルク（アルデンヌ）（other_hre）
+  until: 999
+  select:
+    pieces: [BEL-Virton]
+  timeline:
+    - {from: 963, owner: other_hre, overlord: hre, cause: アルデンヌ家のジークフリートがルクセンブルクの城（ルキリンブルフク）を得る, source: "https://ja.wikipedia.org/wiki/ルクセンブルク家"}
+
+- id: a3_malta
+  name: マルタ
+  until: 999
+  select:
+    pieces: [MLT-Attard, MLT-Balzan, MLT-Bir_ebbu_a, MLT-Birgu, MLT-Birkirkara, MLT-Bormla, MLT-Dingli, MLT-Fgura, MLT-Floriana, MLT-Fontana, MLT-G_arg_ur, MLT-G_axaq, MLT-G_ira, MLT-Ghajnsielem, MLT-Gharb, MLT-Ghasri, MLT-Gudja, MLT-Iklin, MLT-Kalkara, MLT-Ker_em, MLT-Kirkop, MLT-Lija, MLT-Luqa, MLT-M_arr, MLT-Marsa, MLT-Marsaskala, MLT-Marsaxlokk, MLT-Mdina, MLT-Mellie_a, MLT-Mosta, MLT-Mqabba, MLT-Msida, MLT-Mtarfa, MLT-Munxar, MLT-Nadur, MLT-Naxxar, MLT-Paola, MLT-Pembroke, MLT-Pieta, MLT-Qala, MLT-Qormi, MLT-Qrendi, MLT-Rabat_Gozo, MLT-Rabat_Malta, MLT-Safi, MLT-Saint_John, MLT-Saint_Julian_s, MLT-Saint_Lawerence, MLT-Saint_Lucia_s, MLT-Saint_Paul_s_Bay, MLT-Sannat, MLT-Santa_Venera, MLT-Si_iewi, MLT-Sliema, MLT-Swieqi, MLT-Ta_Xbiex, MLT-Tarxien, MLT-Valletta, MLT-Xag_ra, MLT-Xewkija, MLT-Xg_ajra, MLT-abbar, MLT-amrun, MLT-ebbu_Gozo, MLT-ebbu_Malta, MLT-ejtun, MLT-urrieq]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, certainty: uncertain, cause: ヴァンダル王国の支配（はっきりしない）, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+    - {from: 477, owner: odoacer_kingdom, certainty: uncertain, cause: シチリアとともにオドアケルに, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+    - {from: 491, owner: ostrogothic_kingdom, certainty: uncertain, cause: 東ゴート王国, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+    - {from: 535, owner: byzantine, cause: ビザンツ帝国（シチリアの属島）, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+    - {from: 870, owner: aghlabid, overlord: abbasid, certainty: uncertain, cause: アグラブ朝がマルタを奪う。島はその後長く人がまばらだったとされる（1048年ごろ再び移住）, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+    - {from: 909, owner: fatimid, certainty: uncertain, cause: ファーティマ朝がアグラブ朝を継ぐ, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: シチリアのカルブ朝の首長国, source: "https://en.wikipedia.org/wiki/History_of_Malta"}
+
+- id: a3_matera
+  name: マテーラ
+  until: 999
+  select:
+    pieces: [ITA-Matera]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 650, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国が内陸のプッリャ・バジリカータに広がる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 892, owner: byzantine, certainty: uncertain, cause: ビザンツ帝国が南イタリアの奥まで取り戻す（ランゴバルディア・テマ）, source: "https://en.wikipedia.org/wiki/Langobardia_(theme)"}
+    - {from: 965, owner: byzantine, cause: イタリアのカテパノ（総督）領が置かれ、ビザンツ帝国の支配が固まる, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+
+- id: a3_messina
+  name: メッシーナ・タオルミーナ
+  until: 999
+  select:
+    pieces: [ITA-Messina]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 843, owner: aghlabid, overlord: abbasid, certainty: uncertain, cause: メッシーナが陥落する（タオルミーナは902年、最後の拠点ロメッタは965年まで持ちこたえた）, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 902, owner: aghlabid, overlord: abbasid, cause: タオルミーナが陥落する, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_meuse
+  name: マース川中流（マーストリヒト・リンブルフ）
+  until: 999
+  select:
+    pieces: [BEL-Verviers, NLD-Beek, NLD-Beekdaelen, NLD-Beesel, NLD-Bergen_L, NLD-Brunssum, NLD-Echt_Susteren, NLD-Eijsden_Margraten, NLD-Gennep, NLD-Gulpen_Wittem, NLD-Heerlen, NLD-Horst_aan_de_Maas, NLD-Kerkrade, NLD-Landgraaf, NLD-Leudal, NLD-Maasgouw, NLD-Maastricht, NLD-Meerssen, NLD-Mook_en_Middelaar, NLD-Nederweert, NLD-Peel_en_Maas, NLD-Roerdalen, NLD-Roermond, NLD-Simpelveld, NLD-Sittard_Geleen, NLD-Stein, NLD-Vaals, NLD-Valkenburg_aan_de_Geul, NLD-Venlo, NLD-Venray, NLD-Voerendaal, NLD-Weert]
+  timeline:
+    - {from: 476, owner: ripuarian_franks, certainty: uncertain, cause: ケルンを都とするフランク人（リブアリ＝フランク）の王国の西の端（境ははっきりしない）, source: "https://en.wikipedia.org/wiki/Ripuarian_Franks"}
+    - {from: 508, owner: frankish_kingdom, cause: クローヴィスがケルンのリブアリ族の王国を併せる, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、アーヘン・マーストリヒトを含む東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_meuse_1000_1
+  name: マース川中流（マーストリヒト・リンブルフ）（other_hre）
+  until: 999
+  select:
+    pieces: [BEL-Verviers, NLD-Beek, NLD-Beekdaelen, NLD-Beesel, NLD-Bergen_L, NLD-Brunssum, NLD-Echt_Susteren, NLD-Eijsden_Margraten, NLD-Gennep, NLD-Gulpen_Wittem, NLD-Heerlen, NLD-Horst_aan_de_Maas, NLD-Kerkrade, NLD-Landgraaf, NLD-Maasgouw, NLD-Meerssen, NLD-Mook_en_Middelaar, NLD-Nederweert, NLD-Peel_en_Maas, NLD-Roerdalen, NLD-Roermond, NLD-Simpelveld, NLD-Sittard_Geleen, NLD-Stein, NLD-Vaals, NLD-Valkenburg_aan_de_Geul, NLD-Venlo, NLD-Venray, NLD-Voerendaal, NLD-Weert]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_meuse_1000_2
+  name: マース川中流（マーストリヒト・リンブルフ）（liege）
+  until: 999
+  select:
+    pieces: [NLD-Leudal]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_meuse_1000_3
+  name: マース川中流（マーストリヒト・リンブルフ）（liege）
+  until: 999
+  select:
+    pieces: [NLD-Maastricht]
+  timeline:
+    - {from: 962, owner: "other_hre", overlord: "hre", certainty: "uncertain", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_napoli
+  name: ナポリ
+  until: 999
+  select:
+    pieces: [ITA-Napoli]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ナポリ公領（ビザンツ帝国）, source: "https://ja.wikipedia.org/wiki/ナポリ公国", label: ナポリ公領}
+    - {from: 661, owner: naples_duchy, overlord: byzantine, cause: ナポリ公が置かれる（ビザンツ皇帝が任命）, source: "https://ja.wikipedia.org/wiki/ナポリ公国"}
+    - {from: 840, owner: naples_duchy, cause: ナポリ公（セルギウス1世の家）が世襲となり、事実上独立, source: "https://ja.wikipedia.org/wiki/ナポリ公国"}
+    - {from: 981, owner: naples_duchy, cause: ナポリ公国, source: "https://ja.wikipedia.org/wiki/ナポリ公国"}
+
+- id: a3_nb
+  name: トクサンドリア（北ブラバント）
+  until: 999
+  select:
+    pieces: [NLD-Alphen_Chaam, NLD-Asten, NLD-Baarle_Nassau, NLD-Bergeijk, NLD-Bergen_op_Zoom, NLD-Bernheze, NLD-Best, NLD-Bladel, NLD-Boekel, NLD-Boxtel, NLD-Breda, NLD-Cranendonck, NLD-Deurne, NLD-Dongen, NLD-Drimmelen, NLD-Eersel, NLD-Eindhoven, NLD-Etten_Leur, NLD-Geldrop_Mierlo, NLD-Gemert_Bakel, NLD-Gilze_en_Rijen, NLD-Goirle, NLD-Halderberge, NLD-Heeze_Leende, NLD-Helmond, NLD-Heusden, NLD-Hilvarenbeek, NLD-Laarbeek, NLD-Land_van_Cuijk, NLD-Loon_op_Zand, NLD-Maashorst, NLD-Meierijstad, NLD-Moerdijk, NLD-Nuenen_Gerwen_en_Nederwetten, NLD-Oirschot, NLD-Oisterwijk, NLD-Oosterhout, NLD-Oss, NLD-Reusel_De_Mierden, NLD-Roosendaal, NLD-Rucphen, NLD-Sint_Michielsgestel, NLD-Someren, NLD-Son_en_Breugel, NLD-Steenbergen, NLD-Tilburg, NLD-Valkenswaard, NLD-Veldhoven, NLD-Vught, NLD-Waalre, NLD-Waalwijk, NLD-Woensdrecht, NLD-Zundert, NLD-s_Hertogenbosch]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, cause: サリ族のフランク人の地（トクサンドリア）, source: "https://en.wikipedia.org/wiki/Toxandria"}
+    - {from: 486, owner: frankish_kingdom, cause: クローヴィスがソワソンの戦いでシアグリウスを破り、フランク人の王国を広げる, source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_oristano
+  name: オリスターノ（アルボレア）
+  until: 999
+  select:
+    pieces: [ITA-Oristano]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国の支配, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 534, owner: byzantine, cause: ビザンツ帝国がヴァンダル王国を滅ぼし、サルデーニャを得る, source: "https://en.wikipedia.org/wiki/History_of_Sardinia"}
+    - {from: 827, owner: byzantine, certainty: nominal, cause: アラブ人の襲撃で本国との行き来が絶え、サルデーニャの長官（アルコン）が自立していく, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 900, owner: arborea, certainty: uncertain, cause: アルボレアのジュディカート（判事国）が分かれていく（成立の年ははっきりしない）, source: "https://en.wikipedia.org/wiki/Judicate_of_Arborea"}
+    - {from: 990, owner: arborea, cause: アルボレア判事国, source: "https://en.wikipedia.org/wiki/Judicate_of_Arborea"}
+
+- id: a3_overijssel
+  name: オーファーアイセル
+  until: 999
+  select:
+    pieces: [NLD-Almelo, NLD-Borne, NLD-Dalfsen, NLD-Deventer, NLD-Dinkelland, NLD-Enschede, NLD-Haaksbergen, NLD-Hardenberg, NLD-Hellendoorn, NLD-Hengelo_O, NLD-Hof_van_Twente, NLD-Kampen, NLD-Losser, NLD-Oldenzaal, NLD-Olst_Wijhe, NLD-Ommen, NLD-Raalte, NLD-Rijssen_Holten, NLD-Staphorst, NLD-Steenwijkerland, NLD-Tubbergen, NLD-Twenterand, NLD-Wierden, NLD-Zwartewaterland, NLD-Zwolle]
+  timeline:
+    - {from: 476, owner: saxons, certainty: uncertain, cause: ザクセン人の地の西の端（トゥバンティ族の地。フランク人との境ははっきりしない）, source: "https://en.wikipedia.org/wiki/Overijssel"}
+    - {from: 772, owner: frankish_kingdom, certainty: uncertain, cause: ザクセン戦争。レブイヌスがデーフェンターで布教する, source: "https://en.wikipedia.org/wiki/Lebuinus"}
+    - {from: 785, owner: frankish_kingdom, cause: ザクセン戦争の終わり。ザクセン人のヴィドゥキントがカール大帝に降る, source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_padova
+  name: パドヴァ・ポレージネ
+  until: 999
+  select:
+    pieces: [ITA-Padova, ITA-Rovigo]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 489, owner: ostrogothic_kingdom, certainty: uncertain, cause: テオドリックの東ゴート人がイタリアに入り、イゾンツォ川・ヴェローナでオドアケルを破る, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 547, owner: frankish_kingdom, certainty: uncertain, cause: フランク王テウデベルト・テウデバルトがヴェネト内陸を占める, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 556, owner: byzantine, certainty: uncertain, cause: テウデバルトの死後、ナルセスがフランク人を退ける, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 562, owner: byzantine, cause: ゴート戦争の終わり, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府が置かれる（パドヴァ・モンセリチェはランゴバルド人に囲まれて持ちこたえる）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ラヴェンナ総督府}
+    - {from: 602, owner: lombard_kingdom, cause: アギルルフ王がパドヴァ（601）・モンセリチェを落とす, source: "https://en.wikipedia.org/wiki/Agilulf"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+
+- id: a3_palermo
+  name: パレルモ
+  until: 999
+  select:
+    pieces: [ITA-Palermo]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 831, owner: aghlabid, overlord: abbasid, cause: パレルモが陥落し、アグラブ朝のシチリアの都となる, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_pavia
+  name: パヴィア
+  until: 999
+  select:
+    pieces: [ITA-Pavia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 572, owner: lombard_kingdom, cause: 3年の包囲の末にパヴィアが降り、ランゴバルド王の都となる, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_pentapolis
+  name: ペンタポリス（マルケ北部）
+  until: 999
+  select:
+    pieces: [ITA-Ancona, ITA-Pesaro_e_Urbino]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 538, owner: byzantine, cause: ビザンツ軍がリミニ・アンコーナ・ウルビーノを押さえる（アンコーナはゴート戦争の間ビザンツ帝国が守り通した）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府のペンタポリス（リミニ・ペーザロ・ファーノ・セニガッリア・アンコーナ）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ペンタポリス（ラヴェンナ総督府）}
+    - {from: 751, owner: lombard_kingdom, cause: アイストゥルフ王がラヴェンナとペンタポリスを奪う, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府"}
+    - {from: 756, owner: papal_states, certainty: nominal, cause: ピピンの寄進。旧総督府の地が教皇に与えられる（実際はラヴェンナ大司教とイタリア王の力が強い）, source: "https://ja.wikipedia.org/wiki/ピピンの寄進"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世の皇帝戴冠。オットーの特許状（962）は教皇のこの地の権利を確かめたが、実際にはラヴェンナ大司教と皇帝の家臣（イタリアの諸侯）が治める, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_piem
+  name: ピエモンテ東部
+  until: 999
+  select:
+    pieces: [ITA-Asti, ITA-Biella, ITA-Novara, ITA-Verbano_Cusio_Ossola, ITA-Vercelli]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 570, owner: lombard_kingdom, cause: ランゴバルド人が西ポー川流域を押さえる, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_piem_alessandria
+  name: ピエモンテ東部
+  until: 999
+  select:
+    pieces: [ITA-Alessandria]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 570, owner: lombard_kingdom, cause: ランゴバルド人が西ポー川流域を押さえる, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世の皇帝戴冠。イタリア王国は神聖ローマ帝国の一部に, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+    - {from: 967, owner: montferrat, overlord: hre, cause: オットー1世がアレラーモにモンフェッラート辺境伯領を認める, source: "https://ja.wikipedia.org/wiki/モンフェッラート侯国"}
+
+- id: a3_potenza
+  name: ルカニア（ポテンツァ）
+  until: 999
+  select:
+    pieces: [ITA-Potenza]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 590, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国がルカニアに広がる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 650, owner: benevento, overlord: lombard_kingdom, cause: ベネヴェント公国の一部, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 849, owner: salerno, cause: ベネヴェント公国の分割。ルカニアはサレルノ侯国に, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+    - {from: 981, owner: salerno, cause: サレルノ侯国, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+
+- id: a3_raetia
+  name: ラエティア（クール）
+  until: 999
+  select:
+    pieces: [CHE-Albula, CHE-Glarus, CHE-Hinterrhein, CHE-Imboden, CHE-Inn, CHE-Landquart, CHE-Maloja, CHE-Moesa, CHE-Plessur, CHE-Prattigau_Davos, CHE-Rheintal, CHE-Sarganserland, CHE-Surselva, CHE-Uri, CHE-Werdenberg, LIE-Balzers, LIE-Eschen, LIE-Gamprin, LIE-Mauren, LIE-Planken, LIE-Ruggell, LIE-Schaan, LIE-Schellenberg, LIE-Triesen, LIE-Triesenberg, LIE-Vaduz]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: テオドリックがオドアケルを破り、ラエティアも東ゴート王国に, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: chur_raetia, overlord: frankish_kingdom, cause: 東ゴート王国がラエティアをフランク王国に譲る。クールの総督（ヴィクトル家）が半ば独立して治める, source: "https://en.wikipedia.org/wiki/Raetia_Curiensis"}
+    - {from: 806, owner: frankish_kingdom, cause: カール大帝が司教と伯の権限を分け、伯を置く（ヴィクトル家の支配の終わり）, source: "https://en.wikipedia.org/wiki/Raetia_Curiensis"}
+    - {from: 843, owner: east_francia, cause: ヴェルダン条約。東フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 917, owner: swabia, overlord: east_francia, cause: クールラエティアはシュヴァーベン大公国の一部となる, source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 962, owner: swabia, overlord: hre, cause: オットー1世の皇帝戴冠。クールラエティアはシュヴァーベン大公国の一部, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_ravenna
+  name: ラヴェンナ・ロマーニャ
+  until: 999
+  select:
+    pieces: [ITA-Forli_Cesena, ITA-Ravenna, ITA-Rimini]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 493, owner: ostrogothic_kingdom, cause: ラヴェンナが開城し、テオドリックがオドアケルを殺す（東ゴート王国の都）, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 540, owner: byzantine, cause: ベリサリウスがラヴェンナに入り、ウィティギス王を捕らえる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府（ビザンツ帝国のイタリア統治の中心）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ラヴェンナ総督府}
+    - {from: 751, owner: lombard_kingdom, cause: アイストゥルフ王がラヴェンナを落とし、総督府が滅ぶ, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府"}
+    - {from: 756, owner: papal_states, certainty: nominal, cause: ピピンの寄進。旧総督府の地が教皇に与えられる（実際はラヴェンナ大司教とイタリア王の力が強い）, source: "https://ja.wikipedia.org/wiki/ピピンの寄進"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世の皇帝戴冠。オットーの特許状（962）は教皇のこの地の権利を確かめたが、実際には旧総督府の地はラヴェンナ大司教と皇帝の家臣が治める（999年、オットー3世が大司教に伯の権限を与える）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_rome
+  name: ローマ・ラツィオ
+  until: 999
+  select:
+    pieces: [ITA-Frosinone, ITA-Latina, ITA-Roma, VAT-Vatican_City]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 546, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラがローマを落とす（547年ベリサリウスが奪回、550年トーティラが再び落とす）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ローマ公領（ラヴェンナ総督府の下。教皇グレゴリウス1世が町の守りと食糧を担う）, source: "https://ja.wikipedia.org/wiki/ローマ公領", label: ローマ公領}
+    - {from: 728, owner: byzantine, cause: ストゥリの寄進（リウトプランド王が教皇に町を返す）。教皇がローマ公領を事実上治める, source: "https://ja.wikipedia.org/wiki/教皇領", label: ローマ公領（教皇が治める）}
+    - {from: 756, owner: papal_states, cause: ピピンの寄進。ランゴバルド人を破ったピピンが、旧総督府の地とローマ公領を教皇に与える（教皇領の始まり）, source: "https://ja.wikipedia.org/wiki/ピピンの寄進"}
+    - {from: 774, owner: papal_states, overlord: frankish_kingdom, cause: カール大帝がピピンの寄進を確認し、教皇の保護者となる, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 843, owner: papal_states, overlord: middle_francia, cause: ヴェルダン条約。皇帝ロタール1世が教皇領を保護（824年のローマ勅令で皇帝の監督）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 855, owner: papal_states, overlord: italy_kingdom, cause: 皇帝ルートヴィヒ2世（イタリア王）の保護, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 876, owner: papal_states, cause: 皇帝ルートヴィヒ2世の死後、教皇が皇帝を選ぶようになり、ローマ貴族が教皇を左右する（「教皇権の暗黒時代」）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 962, owner: papal_states, cause: オットー1世の皇帝戴冠（オットー特許状で教皇領を確認）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_salerno
+  name: サレルノ
+  until: 999
+  select:
+    pieces: [ITA-Salerno]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 640, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公国がサレルノを押さえる, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 700, owner: benevento, overlord: lombard_kingdom, cause: ベネヴェント公国の一部, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 849, owner: salerno, cause: ベネヴェント公国の分割。シコヌルフのサレルノ侯国（アマルフィ・ナポリなどの港は別）, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+    - {from: 981, owner: salerno, cause: サレルノ侯国, source: "https://ja.wikipedia.org/wiki/サレルノ公国"}
+
+- id: a3_sardinia
+  name: サルデーニャ
+  until: 999
+  select:
+    pieces: [ITA-Cagliari, ITA-Nuoro, ITA-Sassari, ITA-Sud_Sardegna]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国の支配, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 534, owner: byzantine, cause: ビザンツ帝国がヴァンダル王国を滅ぼし、サルデーニャを得る, source: "https://en.wikipedia.org/wiki/History_of_Sardinia"}
+    - {from: 827, owner: byzantine, certainty: nominal, cause: アラブ人の襲撃で本国との行き来が絶え、サルデーニャの長官（アルコン）が自立していく, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+    - {from: 900, owner: sardinian_judicates, certainty: uncertain, cause: 島が4つのジュディカート（判事国）に分かれていく（成立の年ははっきりしない）, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+
+- id: a3_sardinia_1000_1
+  name: サルデーニャ（カリャリ判事国）
+  until: 999
+  select:
+    pieces: [ITA-Cagliari, ITA-Sud_Sardegna]
+  timeline:
+    - {from: 990, owner: sardinian_judicates, label: カリャリ判事国, cause: 4つの判事国（カリャリ・トッレス・ガッルーラ・アルボレア）, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+
+- id: a3_sardinia_1000_2
+  name: サルデーニャ（ガッルーラ判事国）
+  until: 999
+  select:
+    pieces: [ITA-Nuoro]
+  timeline:
+    - {from: 990, owner: sardinian_judicates, label: ガッルーラ判事国, cause: 4つの判事国（カリャリ・トッレス・ガッルーラ・アルボレア）, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+
+- id: a3_sardinia_1000_3
+  name: サルデーニャ（トッレス判事国）
+  until: 999
+  select:
+    pieces: [ITA-Sassari]
+  timeline:
+    - {from: 990, owner: sardinian_judicates, label: トッレス判事国, cause: 4つの判事国（カリャリ・トッレス・ガッルーラ・アルボレア）, source: "https://en.wikipedia.org/wiki/Judicates_of_Sardinia"}
+
+- id: a3_smr
+  name: サンマリノ
+  until: 999
+  select:
+    pieces: [SMR-Acquaviva, SMR-Borgo_Maggiore, SMR-Chiesanuova, SMR-Citta_di_San_Marino, SMR-Domagnano, SMR-Faetano, SMR-Fiorentino, SMR-Montegiardino, SMR-Serravalle]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 538, owner: byzantine, cause: ビザンツ軍がリミニ・アンコーナ・ウルビーノを押さえる（アンコーナはゴート戦争の間ビザンツ帝国が守り通した）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府のペンタポリス（リミニ・ペーザロ・ファーノ・セニガッリア・アンコーナ）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ラヴェンナ総督府}
+    - {from: 751, owner: lombard_kingdom, cause: アイストゥルフ王がラヴェンナとペンタポリスを奪う, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府"}
+    - {from: 756, owner: papal_states, certainty: nominal, cause: ピピンの寄進。旧総督府の地が教皇に与えられる（実際はラヴェンナ大司教とイタリア王の力が強い）, source: "https://ja.wikipedia.org/wiki/ピピンの寄進"}
+    - {from: 885, owner: san_marino, certainty: uncertain, cause: ティターノ山の修道士の共同体（885年の文書に現れる。独立の伝承は301年）, source: "https://ja.wikipedia.org/wiki/サンマリノの歴史"}
+    - {from: 962, owner: san_marino, cause: 修道院を中心とする自治の共同体, source: "https://ja.wikipedia.org/wiki/サンマリノの歴史"}
+
+- id: a3_spoleto
+  name: スポレート（ウンブリア・マルケ南部・アブルッツォ北部）
+  until: 999
+  select:
+    pieces: [ITA-Ascoli_Piceno, ITA-Fermo, ITA-L_Aquila, ITA-Macerata, ITA-Perugia, ITA-Rieti, ITA-Teramo, ITA-Terni]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 537, owner: byzantine, cause: ベリサリウスの軍がスポレート・ペルージャを押さえる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラが中部イタリアを取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 576, owner: spoleto, overlord: lombard_kingdom, certainty: uncertain, cause: ファロアルド1世がランゴバルド人のスポレート公国を開く（王から半ば独立）, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 600, owner: spoleto, overlord: lombard_kingdom, cause: スポレート公国が中部イタリアの山地を押さえる, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 774, owner: frankish_kingdom, cause: ランゴバルド王国の滅亡。スポレート公はカール大帝に従う（776）, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: spoleto, overlord: italy_kingdom, cause: スポレート公グイード（891年皇帝）・ランベルト父子がイタリア王位を争う, source: "https://ja.wikipedia.org/wiki/スポレート公国"}
+    - {from: 962, owner: spoleto, overlord: hre, cause: オットー1世の皇帝戴冠。スポレート公国は帝国の諸侯に, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_corridor
+  name: ペルージャの回廊（ペルージャ・トーディ・アメーリア・ナルニ）
+  until: 887
+  select:
+    pieces: [ITA-Perugia, ITA-Terni]
+  timeline:
+    - {from: 593, owner: byzantine, certainty: uncertain, label: ペルージャの回廊（ラヴェンナ総督府とローマを結ぶ）, cause: 総督ロマヌスがペルージャを取り戻す（592）。ペルージャ・グッビオ・トーディ・アメーリア・ナルニの町がラヴェンナとローマを結ぶ道を守る（スポレート・フォリーニョ・テルニの町はスポレート公国。ピースが分けられないので斜線で描く）, source: "https://en.wikipedia.org/wiki/Byzantine_Papacy"}
+    - {from: 751, owner: byzantine, certainty: uncertain, label: ローマ公領（教皇が治める）, cause: ラヴェンナがランゴバルド王アイストゥルフに落ちた後も、ペルージャはローマ公領（教皇）の側に残る, source: "https://en.wikipedia.org/wiki/Duchy_of_Perugia"}
+    - {from: 756, owner: papal_states, certainty: uncertain, cause: ピピンの寄進。ペルージャは教皇の領地とされる, source: "https://ja.wikipedia.org/wiki/ピピンの寄進"}
+    - {from: 774, owner: papal_states, overlord: frankish_kingdom, certainty: uncertain, cause: カール大帝がランゴバルド王国を併合し、教皇の領地を確かめる（ペルージャは教皇領の一部）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 843, owner: papal_states, overlord: middle_francia, certainty: uncertain, cause: ヴェルダン条約。ロタール1世の中部フランク王国の宗主権の下に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: papal_states, overlord: italy_kingdom, certainty: uncertain, cause: ロタール1世の死（プリュム分割）。イタリア王ルートヴィヒ2世の宗主権の下に, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 876, owner: papal_states, certainty: uncertain, cause: 皇帝ルートヴィヒ2世の死（875）の後、皇帝の力が弱まる, source: "https://ja.wikipedia.org/wiki/教皇領"}
+  note: 888年からはスポレート公国（グイード・ランベルト）の力が及ぶので、スポレート公国の地域（a3_spoleto）の記述に戻す。
+
+- id: a3_syracuse
+  name: シラクサ
+  until: 999
+  select:
+    pieces: [ITA-Ragusa, ITA-Siracusa]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 878, owner: aghlabid, overlord: abbasid, cause: ビザンツ帝国のシチリアの都シラクサが陥落する（ラグーサは848年）, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_taranto
+  name: ターラント
+  until: 999
+  select:
+    pieces: [ITA-Taranto]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラ王がファエンツァ・ムジェッロで勝ち、南へ攻め下る（543年ナポリ開城）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 680, owner: benevento, overlord: lombard_kingdom, certainty: uncertain, cause: ベネヴェント公ロムアルド1世がターラント・ブリンディジを奪う, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 774, owner: benevento, cause: ランゴバルド王国の滅亡後、アレキス2世がベネヴェント侯を名のり自立, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 787, owner: benevento, overlord: frankish_kingdom, cause: ベネヴェント侯グリモアルド3世がカール大帝に臣従を誓う（貢納は812年の和約まで）, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 818, owner: benevento, cause: 貢納が途絶え、フランクの宗主権は名ばかりに, source: "https://ja.wikipedia.org/wiki/ベネヴェント公国"}
+    - {from: 840, owner: bari_emirate, certainty: uncertain, cause: イスラーム勢力がターラントを奪う（880年まで）, source: "https://en.wikipedia.org/wiki/Emirate_of_Bari"}
+    - {from: 880, owner: byzantine, cause: ビザンツ帝国がターラントを取り戻す, source: "https://en.wikipedia.org/wiki/Langobardia_(theme)"}
+    - {from: 965, owner: byzantine, cause: イタリアのカテパノ（総督）領, source: "https://en.wikipedia.org/wiki/Catepanate_of_Italy"}
+
+- id: a3_ticino
+  name: ティチーノ
+  until: 999
+  select:
+    pieces: [CHE-Bellinzona, CHE-Blenio, CHE-Leventina, CHE-Locarno, CHE-Lugano, CHE-Mendrisio, CHE-Riviera, CHE-Vallemaggia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 570, owner: lombard_kingdom, cause: ランゴバルド人がアルプスの南の谷に入る, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 962, owner: italian_lords, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_trapani
+  name: トラーパニ・マザーラ
+  until: 999
+  select:
+    pieces: [ITA-Trapani]
+  timeline:
+    - {from: 476, owner: vandal_kingdom, cause: ヴァンダル王国が島を支配（ガイセリック）, source: "https://ja.wikipedia.org/wiki/ヴァンダル王国"}
+    - {from: 477, owner: odoacer_kingdom, cause: ガイセリックが貢納と引きかえにシチリアをオドアケルに譲る（西端のリリュバエウムを除く）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 491, owner: ostrogothic_kingdom, cause: シチリアがテオドリックに従う, source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 535, owner: byzantine, cause: ベリサリウスがシチリアを征服（ゴート戦争の始まり）, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 663, owner: byzantine, cause: 皇帝コンスタンス2世がシラクサに宮廷を移す（668年に暗殺）, source: "https://en.wikipedia.org/wiki/Constans_II"}
+    - {from: 827, owner: aghlabid, overlord: abbasid, certainty: uncertain, cause: アグラブ朝の軍がマザーラに上陸する（シチリア征服の始まり）, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 828, owner: aghlabid, overlord: abbasid, cause: マザーラを拠点にアグラブ朝がシチリア西部を押さえる, source: "https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily"}
+    - {from: 909, owner: fatimid, cause: ファーティマ朝がアグラブ朝を滅ぼし、シチリアを引き継ぐ, source: "https://ja.wikipedia.org/wiki/ファーティマ朝"}
+    - {from: 948, owner: sicily_emirate, overlord: fatimid, cause: ファーティマ朝がハサン・アル＝カルビーを総督に任じ、カルブ朝の首長がシチリアを世襲で治める, source: "https://ja.wikipedia.org/wiki/シチリア首長国"}
+
+- id: a3_trento
+  name: トレント
+  until: 999
+  select:
+    pieces: [ITA-Trento]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: 東ゴート王国の滅亡。アルプスの谷はビザンツ帝国・フランク人の間で揺れる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 569, owner: lombard_kingdom, cause: ランゴバルド人のトレント公国, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+
+- id: a3_trieste
+  name: トリエステ（イストリアの入口）
+  until: 999
+  select:
+    pieces: [ITA-Trieste]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 489, owner: ostrogothic_kingdom, certainty: uncertain, cause: テオドリックの東ゴート人がイタリアに入り、イゾンツォ川・ヴェローナでオドアケルを破る, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 539, owner: byzantine, cause: ビザンツ軍がイストリアを押さえる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府の一部（イストリア）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: イストリア（ラヴェンナ総督府）}
+    - {from: 788, owner: frankish_kingdom, cause: フランク王国がビザンツ帝国からイストリアを奪う, source: "https://en.wikipedia.org/wiki/Istria"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+
+- id: a3_turin
+  name: トリノ・クーネオ
+  until: 999
+  select:
+    pieces: [ITA-Cuneo, ITA-Torino]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 553, owner: byzantine, certainty: uncertain, cause: テイア王の戦死の後、北イタリアのゴート人の町が順にナルセスに降る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 555, owner: byzantine, cause: ナルセスが北イタリアを押さえる, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 570, owner: lombard_kingdom, cause: ランゴバルド人のトリノ公国, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 950, owner: march_turin, overlord: italy_kingdom, cause: ベレンガーリオ2世がアルドゥイン（グラベル）にトリノ辺境伯領を与える（年は要確認）, source: "https://en.wikipedia.org/wiki/March_of_Turin"}
+    - {from: 962, owner: march_turin, overlord: hre, cause: オットー1世がローマで皇帝に戴冠（神聖ローマ帝国）。イタリア王国は帝国の一部となる, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_tuscany
+  name: トスカーナ
+  until: 999
+  select:
+    pieces: [ITA-Arezzo, ITA-Firenze, ITA-Grosseto, ITA-Livorno, ITA-Lucca, ITA-Massa_Carrara, ITA-Pisa, ITA-Pistoia, ITA-Prato, ITA-Siena]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 539, owner: byzantine, cause: ベリサリウスの軍がフィエーゾレを落とし、トスカーナを押さえる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 542, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラが中部イタリアを取り戻す, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: タギナエの戦いの後、ナルセスがトスカーナの町を取り戻す（553年ルッカ開城）, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 570, owner: lombard_kingdom, certainty: uncertain, cause: ランゴバルド人がトスカーナに入る, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 574, owner: lombard_kingdom, cause: ランゴバルド人のトゥスキア（ルッカ公国）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: march_tuscany, overlord: italy_kingdom, cause: トスカーナ辺境伯（アダルベルト2世「富裕伯」）がイタリア王位の争いを左右する, source: "https://ja.wikipedia.org/wiki/トスカーナ辺境伯"}
+    - {from: 962, owner: march_tuscany, overlord: hre, cause: オットー1世の皇帝戴冠。トスカーナ辺境伯領は帝国の諸侯に, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_utrecht
+  name: ユトレヒト・ドレスタット
+  until: 999
+  select:
+    pieces: [NLD-Aalsmeer, NLD-Amersfoort, NLD-Amstelveen, NLD-Amsterdam, NLD-Baarn, NLD-Blaricum, NLD-Bunnik, NLD-Bunschoten, NLD-De_Bilt, NLD-De_Ronde_Venen, NLD-Diemen, NLD-Eemnes, NLD-Gooise_Meren, NLD-Hilversum, NLD-Houten, NLD-Huizen, NLD-IJsselstein, NLD-Laren, NLD-Leusden, NLD-Lopik, NLD-Montfoort, NLD-Nieuwegein, NLD-Ouder_Amstel, NLD-Oudewater, NLD-Renswoude, NLD-Rhenen, NLD-Soest, NLD-Stichtse_Vecht, NLD-Uithoorn, NLD-Utrecht, NLD-Utrechtse_Heuvelrug, NLD-Veenendaal, NLD-Vijfheerenlanden, NLD-Wijdemeren, NLD-Wijk_bij_Duurstede, NLD-Woerden, NLD-Woudenberg, NLD-Zeist]
+  timeline:
+    - {from: 476, owner: null, cause: ローマの防衛線（リーメス）の崩壊後、人の少ない地（フランク人とフリース人の境）, source: "https://en.wikipedia.org/wiki/Frisia"}
+    - {from: 600, owner: frankish_kingdom, certainty: uncertain, cause: メロヴィング朝がユトレヒトに砦と教会を置く（630年ごろダゴベルト1世）, source: "https://en.wikipedia.org/wiki/History_of_Utrecht"}
+    - {from: 650, owner: frisian_kingdom, cause: フリース人の王国がユトレヒトと交易地ドレスタットを押さえる, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 690, owner: frankish_kingdom, cause: 宮宰ピピン2世がドレスタットの戦い（689）でラートボドを破る。ウィリブロードがユトレヒトで布教（695年司教）, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 850, owner: viking_frisia, overlord: middle_francia, certainty: uncertain, cause: ロタール1世がデーン人のロリクにドレスタットとフリースラントを封土として与える, source: "https://en.wikipedia.org/wiki/Rorik_of_Dorestad"}
+    - {from: 855, owner: viking_frisia, overlord: lotharingia, certainty: uncertain, cause: ロリクがロタール2世の家臣としてフリースラントを治める, source: "https://en.wikipedia.org/wiki/Rorik_of_Dorestad"}
+    - {from: 870, owner: viking_frisia, overlord: east_francia, certainty: uncertain, cause: メルセン条約。ユトレヒトは東フランク王国に, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 873, owner: east_francia, cause: ロリクの死（873年ごろ）。ドレスタットはヴァイキングの襲撃で衰えていた, source: "https://en.wikipedia.org/wiki/Dorestad"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_valais
+  name: ヴァレー上部
+  until: 999
+  select:
+    pieces: [CHE-Brig, CHE-Goms, CHE-Herens, CHE-Leuk, CHE-Raron, CHE-Sierre, CHE-Sion, CHE-Visp, CHE-West_Raron]
+  timeline:
+    - {from: 476, owner: burgundians, cause: ブルグンド王国（ジュネーヴ・リヨンを都とする。グンドバト王）, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+    - {from: 534, owner: frankish_kingdom, cause: フランク王国（クロタール1世・キルデベルト1世）がブルグンド王国を滅ぼす, source: "https://ja.wikipedia.org/wiki/ブルグント王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死。ジュラ山脈の東（トランスジュラーヌ・ブルグント）はロタール2世に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 859, owner: italy_kingdom, certainty: uncertain, cause: ロタール2世がトランスジュラーヌを兄のイタリア王ルートヴィヒ2世に譲る（辺境伯コンラート〈ヴェルフ家〉が治める）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+    - {from: 888, owner: burgundy_kingdom, cause: ヴェルフ家のルドルフ1世がサン＝モーリス修道院で王に戴冠（高地ブルグント王国）, source: "https://en.wikipedia.org/wiki/Upper_Burgundy"}
+    - {from: 999, owner: valais, overlord: burgundy_kingdom, cause: ルドルフ3世がシオン司教にヴァレー伯の権限を与える, source: "https://en.wikipedia.org/wiki/Prince-Bishopric_of_Sion"}
+
+- id: a3_veluwe
+  name: フェルウェ・ハマラント
+  until: 999
+  select:
+    pieces: [NLD-Aalten, NLD-Apeldoorn, NLD-Arnhem, NLD-Barneveld, NLD-Berkelland, NLD-Bronckhorst, NLD-Brummen, NLD-Doesburg, NLD-Doetinchem, NLD-Ede, NLD-Elburg, NLD-Epe, NLD-Ermelo, NLD-Harderwijk, NLD-Hattem, NLD-Heerde, NLD-Lochem, NLD-Montferland, NLD-Nijkerk, NLD-Nunspeet, NLD-Oldebroek, NLD-Oost_Gelre, NLD-Oude_IJsselstreek, NLD-Putten, NLD-Renkum, NLD-Rheden, NLD-Rozendaal, NLD-Scherpenzeel, NLD-Voorst, NLD-Wageningen, NLD-Winterswijk, NLD-Zutphen]
+  timeline:
+    - {from: 476, owner: frankish_kingdom, certainty: uncertain, cause: ハマラント・フェルウェ。フランク人（ハマウィ族）の地（王の支配はゆるい）, source: "https://en.wikipedia.org/wiki/Hamaland"}
+    - {from: 734, owner: frankish_kingdom, cause: カール・マルテルがフリース人を破り、ライン川の北もフランク王国の支配が固まる, source: "https://en.wikipedia.org/wiki/Frisian_Kingdom"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。スヘルデ川の東はロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: lotharingia, cause: ロタール1世の死（プリュム分割）。次男ロタール2世の王国（ロタリンギア）, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: east_francia, certainty: uncertain, cause: メルセン条約。ロタール2世の死後、東部が東フランク王ルートヴィヒ2世（ドイツ人王）のものに（境界は史料で細かく定まらない）, source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 880, owner: east_francia, cause: リブモン条約。ロタリンギア全体が東フランク王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+    - {from: 895, owner: lotharingia, overlord: east_francia, cause: 東フランク王アルヌルフが子ツヴェンティボルトをロタリンギア王に立てる, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: east_francia, cause: ツヴェンティボルトの戦死。ルートヴィヒ4世（幼童王）が直接治める, source: "https://en.wikipedia.org/wiki/Zwentibold"}
+    - {from: 911, owner: west_francia, cause: 東フランクのカロリング家の断絶。ロタリンギアの貴族が西フランク王シャルル3世（単純王）に従う, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 925, owner: lotharingia, overlord: east_francia, cause: 東フランク王ハインリヒ1世がロタリンギアを取り戻し、東フランク王国の大公領とする, source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる（大公ブルーノ）。下ロートリンゲンはケルン・リエージュ・ユトレヒトの司教と諸伯の地", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: a3_veneto
+  name: ヴェネト内陸
+  until: 999
+  select:
+    pieces: [ITA-Belluno, ITA-Treviso, ITA-Vicenza]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 489, owner: ostrogothic_kingdom, certainty: uncertain, cause: テオドリックの東ゴート人がイタリアに入り、イゾンツォ川・ヴェローナでオドアケルを破る, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 547, owner: frankish_kingdom, certainty: uncertain, cause: フランク王テウデベルト・テウデバルトがヴェネト内陸を占める, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 556, owner: byzantine, certainty: uncertain, cause: テウデバルトの死後、ナルセスがフランク人を退ける, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 562, owner: byzantine, cause: ナルセスがヴェローナ・ブレシアの最後のゴート人を降す, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 568, owner: lombard_kingdom, certainty: uncertain, cause: ランゴバルド人がヴェネト内陸に入る（トレヴィーゾ・ヴィチェンツァ）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 569, owner: lombard_kingdom, cause: ランゴバルド人がヴェネト内陸を押さえる, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+
+- id: a3_venezia
+  name: ヴェネツィアの潟
+  until: 999
+  select:
+    pieces: [ITA-Venezia]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 489, owner: ostrogothic_kingdom, certainty: uncertain, cause: テオドリックの東ゴート人がイタリアに入り、イゾンツォ川・ヴェローナでオドアケルを破る, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 539, owner: byzantine, cause: ビザンツ軍がヴェネツィアの潟とイストリアを押さえる, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 584, owner: byzantine, cause: ラヴェンナ総督府の一部（ヴェネツィアの潟の町々。本土の人々がランゴバルド人を避けて移り住む）, source: "https://ja.wikipedia.org/wiki/ラヴェンナ総督府", label: ヴェネツィア（ラヴェンナ総督府）}
+    - {from: 697, owner: venice, overlord: byzantine, cause: 潟の町々が最初のドージェ（総督）を選んだと伝わる（実在が確かなのは726年のオルソ）, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+    - {from: 840, owner: venice, cause: ロタール1世との協定（パクトゥム・ロタリイ）。ビザンツ帝国の名目上の宗主権の下で事実上の独立, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+    - {from: 962, owner: venice, cause: 皇帝・ビザンツ帝国の間で自立を保つ, source: "https://ja.wikipedia.org/wiki/ヴェネツィア共和国"}
+
+- id: a3_verona
+  name: ヴェローナ・ブレシア
+  until: 999
+  select:
+    pieces: [ITA-Brescia, ITA-Verona]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 489, owner: ostrogothic_kingdom, certainty: uncertain, cause: テオドリックの東ゴート人がイタリアに入り、イゾンツォ川・ヴェローナでオドアケルを破る, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 562, owner: byzantine, cause: ナルセスがヴェローナ・ブレシアに籠もったゴート人（ウィディン）を降す, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 569, owner: lombard_kingdom, cause: アルボインがヴェローナに入る（ヴェローナはランゴバルド王の都の一つ）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 774, owner: frankish_kingdom, cause: カール大帝がパヴィアを落とし、ランゴバルド王国を併合（ランゴバルド人の王を兼ねる）, source: "https://ja.wikipedia.org/wiki/ランゴバルド王国"}
+    - {from: 843, owner: middle_francia, cause: ヴェルダン条約。ロタール1世の中部フランク王国に, source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: italy_kingdom, cause: ロタール1世の死（プリュム分割）。イタリアは長子ルートヴィヒ2世（皇帝）の王国に, source: "https://en.wikipedia.org/wiki/Treaty_of_Prüm"}
+    - {from: 888, owner: italy_kingdom, cause: カール3世（肥満王）の死後、フリウリ辺境伯ベレンガーリオ1世がイタリア王に。スポレート家などと王位を争う諸侯の時代, source: "https://ja.wikipedia.org/wiki/イタリア王国_(中世)"}
+    - {from: 952, owner: bavaria, overlord: east_francia, label: ヴェローナ辺境伯領, cause: アウクスブルクの会議でオットー1世がヴェローナ辺境伯領（ヴェローナ・フリウリ・イストリア）をイタリア王国から切り離し、バイエルン公ハインリヒ1世に与える, source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+    - {from: 962, owner: "bavaria", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 976, owner: "carinthia", overlord: "hre", label: "ヴェローナ辺境伯領", cause: "皇帝オットー2世がケルンテン公国をバイエルンから分け、ヴェローナ辺境伯領（フリウリ・イストリア）もケルンテン公に与える", source: "https://en.wikipedia.org/wiki/March_of_Verona"}
+
+- id: a3_viterbo
+  name: ヴィテルボ（トゥスキア）
+  until: 999
+  select:
+    pieces: [ITA-Viterbo]
+  timeline:
+    - {from: 476, owner: odoacer_kingdom, cause: オドアケルが西ローマ皇帝ロムルス・アウグストゥルスを廃位し、イタリアを治める（西ローマ帝国の滅亡）, source: "https://ja.wikipedia.org/wiki/オドアケル"}
+    - {from: 490, owner: ostrogothic_kingdom, cause: アッダ川の戦い。オドアケルはラヴェンナに籠もる, source: "https://ja.wikipedia.org/wiki/テオドリック"}
+    - {from: 536, owner: byzantine, cause: ベリサリウスがレッジョから北上し、ナポリ（11月）・ローマ（12月）を取る, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 546, owner: ostrogothic_kingdom, certainty: uncertain, cause: トーティラがローマを落とす（547年ベリサリウスが奪回、550年トーティラが再び落とす）, source: "https://ja.wikipedia.org/wiki/トーティラ"}
+    - {from: 552, owner: byzantine, certainty: uncertain, cause: ナルセスがタギナエ（ブスタ・ガッロールム）でトーティラを破る, source: "https://ja.wikipedia.org/wiki/ナルセス"}
+    - {from: 553, owner: byzantine, cause: モンス・ラクタリウスの戦いでテイア王が戦死し、東ゴート王国が滅ぶ, source: "https://ja.wikipedia.org/wiki/ゴート戦争_(535年-554年)"}
+    - {from: 605, owner: lombard_kingdom, certainty: uncertain, cause: アギルルフ王がオルヴィエート・バニョレージョを奪う（ランゴバルド人のトゥスキア。南のストゥリ・ネーピはローマ公領）, source: "https://en.wikipedia.org/wiki/Agilulf"}
+    - {from: 774, owner: papal_states, overlord: frankish_kingdom, cause: カール大帝がピピンの寄進を確認し、トゥスキアの町々も教皇に与える, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 843, owner: papal_states, overlord: middle_francia, cause: ヴェルダン条約。皇帝ロタール1世が教皇領を保護（824年のローマ勅令で皇帝の監督）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 855, owner: papal_states, overlord: italy_kingdom, cause: 皇帝ルートヴィヒ2世（イタリア王）の保護, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 876, owner: papal_states, cause: 皇帝ルートヴィヒ2世の死後、教皇が皇帝を選ぶようになり、ローマ貴族が教皇を左右する（「教皇権の暗黒時代」）, source: "https://ja.wikipedia.org/wiki/教皇領"}
+    - {from: 962, owner: papal_states, cause: オットー1世の皇帝戴冠（オットー特許状で教皇領を確認）, source: "https://ja.wikipedia.org/wiki/オットー1世_(神聖ローマ皇帝)"}
+
+- id: a3_water
+  name: 湖（フレヴォ湖・アルメレ湖）
+  until: 999
+  select:
+    pieces: [NLD-Almere, NLD-Dronten, NLD-Haarlemmermeer, NLD-Hollands_Kroon, NLD-Lelystad, NLD-Noordoostpolder, NLD-Purmerend, NLD-Zeewolde, NLD-Zuidplas]
+  timeline:
+    - {from: 476, owner: water, cause: 湖・湿地（フレヴォ湖〈アルメレ湖〉。ゾイデル海は12–13世紀の高潮で広がった）, source: "https://en.wikipedia.org/wiki/Lake_Flevo"}

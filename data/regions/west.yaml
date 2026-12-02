@@ -7564,3 +7564,3057 @@
     - {from: 1250, owner: "mamluk", certainty: "nominal", cause: "マムルーク（奴隷軍人）がスルタンのトゥーラーン・シャーを殺し、マムルーク朝を開く", source: "ja.wikipedia: マムルーク朝"}
 
 # ================================================================ 1000–1452 ここまで
+
+# ================================================================ 476–999（担当 A1。scratchpad の生成スクリプトで書いた。until: 999 の地域）
+# 999 年までの区分け。1000 年以降は上の地域が効く。フランスは 887 年まで粗い区分け（until: 887）、888–999 年は 1000–1452 の地域と同じ区分け（until: 999）。
+
+- id: e_fr_flanders
+  name: "フランドル（リール・ダンケルク）"
+  until: 887
+  select:
+    regions: [m_fr_lille, m_fr_dunkirk]
+  timeline:
+    - {from: 476, owner: "frankish_kingdom", certainty: "uncertain", note: "サリ＝フランク人（トゥルネーの王キルデリク1世）の地。", source: "ja.wikipedia: フランク王国"}
+    - {from: 481, owner: "frankish_kingdom", cause: "クローヴィスがサリ＝フランクの王となる", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 864, owner: "flanders", overlord: "west_francia", cause: "ボードゥアン1世（鉄腕伯）がフランドル伯となる", source: "ja.wikipedia: フランドル伯"}
+
+- id: e_fr_hainaut
+  name: "カンブレー・エノー（ヴァランシエンヌ）"
+  until: 887
+  select:
+    regions: [m_fr_cambrai, m_fr_hainaut]
+  timeline:
+    - {from: 476, owner: "frankish_kingdom", certainty: "uncertain", note: "フランク人の小王ラグナカールのカンブレー。", source: "ja.wikipedia: フランク王国"}
+    - {from: 509, owner: "frankish_kingdom", cause: "クローヴィスがカンブレーの王ラグナカールらフランク人の小王を倒す", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で中部フランク王国に（スヘルデ川の東）", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国（ロタリンギア）に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 870, owner: "west_francia", certainty: "uncertain", cause: "メルセン条約でロタリンギアが分けられ、西半分が西フランクに（境は要確認）", source: "ja.wikipedia: メルセン条約"}
+    - {from: 880, owner: "east_francia", cause: "リブモン条約で、ロタリンギア全体が東フランク王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+
+- id: e_fr_artois
+  name: "アルトワ・ブーローニュ（パ＝ド＝カレー）"
+  until: 887
+  select:
+    pieces: [FRA-Arras, FRA-Bethune, FRA-Boulogne_sur_Mer, FRA-Calais, FRA-Lens, FRA-Montreuil, FRA-Saint_Omer]
+  timeline:
+    - {from: 476, owner: "frankish_kingdom", certainty: "uncertain", note: "サリ＝フランク人の地（テルアンヌ・アラス）。", source: "ja.wikipedia: フランク王国"}
+    - {from: 481, owner: "frankish_kingdom", cause: "クローヴィスがサリ＝フランクの王となる", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_picardy
+  name: "ピカルディ（アミアン・ボーヴェ・ソワソン・ラン）"
+  until: 887
+  select:
+    pieces: [FRA-Abbeville, FRA-Amiens, FRA-Montdidier, FRA-Peronne, FRA-Beauvais, FRA-Clermont, FRA-Compiegne, FRA-Senlis, FRA-Chateau_Thierry, FRA-Laon, FRA-Saint_Quentin, FRA-Soissons, FRA-Vervins]
+  timeline:
+    - {from: 476, owner: "soissons_domain", note: "西ローマ帝国の滅亡後も、ローマの将軍シアグリウスがソワソンを中心に北ガリアを治めた（ソワソン管区）。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_paris
+  name: "パリと周辺（イル＝ド＝フランス）"
+  until: 887
+  select:
+    pieces: [FRA-Paris, FRA-Antony, FRA-Boulogne_Billancourt, FRA-Nanterre, FRA-Bobigny, FRA-Le_Raincy, FRA-Saint_Denis, FRA-Creteil, FRA-L_Hay_les_Roses, FRA-Nogent_sur_Marne, FRA-Argenteuil, FRA-Pontoise, FRA-Sarcelles, FRA-Mantes_la_Jolie, FRA-Rambouillet, FRA-Saint_Germain_en_Laye, FRA-Versailles, FRA-Etampes, FRA-Evry_Courcouronnes, FRA-Palaiseau, FRA-Fontainebleau, FRA-Meaux, FRA-Melun, FRA-Provins, FRA-Torcy]
+  timeline:
+    - {from: 476, owner: "soissons_domain", note: "西ローマ帝国の滅亡後も、ローマの将軍シアグリウスがソワソンを中心に北ガリアを治めた（ソワソン管区）。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_champagne
+  name: "シャンパーニュ（ランス・トロワ・ラングル）"
+  until: 887
+  select:
+    pieces: [FRA-Chalons_en_Champagne, FRA-Epernay, FRA-Reims, FRA-Vitry_le_Francois, FRA-Bar_sur_Aube, FRA-Nogent_sur_Seine, FRA-Troyes, FRA-Chaumont, FRA-Langres, FRA-Saint_Dizier, FRA-Charleville_Mezieres, FRA-Rethel, FRA-Sedan, FRA-Vouziers]
+  timeline:
+    - {from: 476, owner: "soissons_domain", certainty: "uncertain", note: "ローマの将軍シアグリウスの勢力圏の端。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_sens
+  name: "サンス・オセール（ヨンヌ）"
+  until: 887
+  select:
+    pieces: [FRA-Auxerre, FRA-Avallon, FRA-Sens]
+  timeline:
+    - {from: 476, owner: "soissons_domain", certainty: "uncertain", note: "ローマの将軍シアグリウスの勢力圏の端。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_meuse
+  name: "ヴェルダン（ムーズ）"
+  until: 887
+  select:
+    pieces: [FRA-Bar_le_Duc, FRA-Commercy, FRA-Verdun]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "ライン＝フランクの勢力圏の西端（要確認）。", source: "https://en.wikipedia.org/wiki/Ripuarian_Franks"}
+    - {from: 486, owner: "frankish_kingdom", certainty: "uncertain", cause: "クローヴィスがソワソンの戦いに勝ち、北ガリアを従える", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 509, owner: "frankish_kingdom", cause: "クローヴィスがライン＝フランクを併せる", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国（ロタリンギア）に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 870, owner: "west_francia", cause: "メルセン条約でロタリンギアの西半分が西フランクに", source: "ja.wikipedia: メルセン条約"}
+    - {from: 880, owner: "east_francia", cause: "リブモン条約で、ロタリンギア全体が東フランク王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Ribemont"}
+
+- id: e_fr_lorraine
+  name: "ロレーヌ（メス・ナンシー・ヴォージュ）"
+  until: 887
+  select:
+    pieces: [FRA-Forbach, FRA-Metz, FRA-Sarrebourg, FRA-Sarreguemines, FRA-Thionville, FRA-Luneville, FRA-Nancy, FRA-Toul, FRA-Val_de_Briey, FRA-Epinal, FRA-Neufchateau, FRA-Saint_Die_des_Vosges]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "メスはライン＝フランクの勢力圏（要確認）。", source: "https://en.wikipedia.org/wiki/Ripuarian_Franks"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ライン＝フランクを併せる", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国（ロタリンギア）に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でメスを含むロタリンギアの東半分が東フランク王国に", source: "ja.wikipedia: メルセン条約"}
+
+- id: e_fr_alsace
+  name: "アルザス"
+  until: 887
+  select:
+    pieces: [FRA-Haguenau, FRA-Molsheim, FRA-Saverne, FRA-Selestat, FRA-Strasbourg, FRA-Altkirch, FRA-Colmar, FRA-Mulhouse, FRA-Thann]
+  timeline:
+    - {from: 476, owner: "alamanni", certainty: "uncertain", note: "アラマンニ人の地。", source: "ja.wikipedia: アラマンニ人"}
+    - {from: 496, owner: "frankish_kingdom", certainty: "uncertain", cause: "クローヴィスがトルビアクの戦いでアラマンニ人を破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 506, owner: "frankish_kingdom", cause: "アラマンニ人が再びフランク人に敗れ、北部はフランク王国に併合される", source: "ja.wikipedia: アラマンニ人"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国（ロタリンギア）に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でアルザスが東フランク王国に", source: "ja.wikipedia: メルセン条約"}
+
+- id: e_fr_fcomte
+  name: "フランシュ＝コンテ（ブザンソン）"
+  until: 887
+  select:
+    pieces: [FRA-Besancon, FRA-Montbeliard, FRA-Pontarlier, FRA-Dole, FRA-Lons_le_Saunier, FRA-Saint_Claude, FRA-Lure, FRA-Vesoul, FRA-Belfort]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 870, owner: "west_francia", cause: "メルセン条約でブザンソンが西フランクに", source: "ja.wikipedia: メルセン条約"}
+
+- id: e_fr_burgundy
+  name: "ブルゴーニュ（ディジョン・オータン・シャロン・ヌヴェール）"
+  until: 887
+  select:
+    pieces: [FRA-Beaune, FRA-Dijon, FRA-Montbard, FRA-Autun, FRA-Chalon_sur_Saone, FRA-Charolles, FRA-Louhans, FRA-Macon, FRA-Chateau_Chinon_Ville, FRA-Clamecy, FRA-Cosne_Cours_sur_Loire, FRA-Nevers]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_lyon
+  name: "リヨン"
+  until: 887
+  select:
+    pieces: [FRA-Lyon, FRA-Villefranche_sur_Saone]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "provence_kingdom", cause: "プリュム条約で、ロタール1世の子シャルルのプロヴァンス王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 863, owner: "lotharingia", cause: "プロヴァンス王シャルルが死に、リヨン・ヴィエンヌはロタール2世のものとなる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 870, owner: "west_francia", cause: "ロタール2世の死後、シャルル2世（禿頭王）がリヨン・ヴィエンヌを取る（メルセン条約）", source: "ja.wikipedia: メルセン条約"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがプロヴァンス王（下ブルグント王）を名のる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+
+- id: e_fr_forez
+  name: "フォレ（ロワール）"
+  until: 887
+  select:
+    pieces: [FRA-Montbrison, FRA-Roanne, FRA-Saint_Etienne]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_ain
+  name: "ブレス・ビュジェ（アン）"
+  until: 887
+  select:
+    pieces: [FRA-Belley, FRA-Bourg_en_Bresse, FRA-Gex, FRA-Nantua]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 870, owner: "west_francia", certainty: "uncertain", cause: "メルセン条約（境は要確認）", source: "ja.wikipedia: メルセン条約"}
+
+- id: e_fr_savoy
+  name: "サヴォワ（サパウディア）"
+  until: 887
+  select:
+    pieces: [FRA-Albertville, FRA-Chambery, FRA-Saint_Jean_de_Maurienne, FRA-Annecy, FRA-Bonneville, FRA-Saint_Julien_en_Genevois, FRA-Thonon_les_Bains]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "443年にローマがブルグンド人を住まわせたサパウディアの地。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "プリュム条約でロタール2世の王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 859, owner: "italy_kingdom", cause: "ロタール2世がジュネーヴ・ローザンヌ・シオンなどを兄のイタリア王ルートヴィヒ2世に譲る", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがプロヴァンス王（下ブルグント王）を名のる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+
+- id: e_fr_vienne
+  name: "ヴィエンヌ・ヴァランス・ヴィヴァレ"
+  until: 887
+  select:
+    pieces: [FRA-Grenoble, FRA-La_Tour_du_Pin, FRA-Vienne, FRA-Die, FRA-Nyons, FRA-Valence, FRA-Largentiere, FRA-Privas, FRA-Tournon_sur_Rhone]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "provence_kingdom", cause: "プリュム条約でプロヴァンス王シャルルの王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 863, owner: "lotharingia", cause: "プロヴァンス王シャルルが死に、ヴィエンヌはロタール2世のものとなる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 870, owner: "west_francia", cause: "シャルル2世（禿頭王）がヴィエンヌを取る（メルセン条約）", source: "ja.wikipedia: メルセン条約"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがヴィエンヌ近くのマンタイユでプロヴァンス王に選ばれる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+
+- id: e_fr_vaucluse
+  name: "アヴィニョン・オランジュ（ヴォクリューズ）"
+  until: 887
+  select:
+    pieces: [FRA-Apt, FRA-Avignon, FRA-Carpentras]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 523, owner: "ostrogothic_kingdom", cause: "東ゴート王テオドリックがデュランス川の北のブルグンド領を取る", source: "ja.wikipedia: 東ゴート王国"}
+    - {from: 536, owner: "frankish_kingdom", cause: "東ゴート王ウィティギスがプロヴァンスをフランク王国に譲る", source: "ja.wikipedia: 東ゴート王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "provence_kingdom", cause: "プリュム条約で、ロタール1世の子シャルルのプロヴァンス王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 863, owner: "italy_kingdom", cause: "プロヴァンス王シャルルが死に、プロヴァンスは兄のイタリア王（皇帝）ルートヴィヒ2世のものとなる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 875, owner: "west_francia", cause: "ルートヴィヒ2世が死に、シャルル2世（禿頭王）がイタリアとプロヴァンスを取り皇帝となる", source: "ja.wikipedia: シャルル2世 (西フランク王)"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがプロヴァンス王（下ブルグント王）を名のる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+
+- id: e_fr_hautes_alpes
+  name: "アンブラン・ガップ（オート＝アルプ）"
+  until: 887
+  select:
+    pieces: [FRA-Briancon, FRA-Gap]
+  timeline:
+    - {from: 476, owner: "burgundians", note: "ローヌ川・ソーヌ川流域のブルグンド王国（都はリヨン・ジュネーヴ）。", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 534, owner: "frankish_kingdom", cause: "クローヴィスの子たちがブルグンド王国を滅ぼし、分け合う", source: "ja.wikipedia: ブルグント王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "provence_kingdom", cause: "プリュム条約で、ロタール1世の子シャルルのプロヴァンス王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 863, owner: "italy_kingdom", cause: "プロヴァンス王シャルルが死に、プロヴァンスは兄のイタリア王（皇帝）ルートヴィヒ2世のものとなる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 875, owner: "west_francia", cause: "ルートヴィヒ2世が死に、シャルル2世（禿頭王）がイタリアとプロヴァンスを取り皇帝となる", source: "ja.wikipedia: シャルル2世 (西フランク王)"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがプロヴァンス王（下ブルグント王）を名のる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+
+- id: e_fr_provence
+  name: "プロヴァンス（アルル・マルセイユ・ニース）"
+  until: 887
+  select:
+    pieces: [FRA-Aix_en_Provence, FRA-Arles, FRA-Istres, FRA-Marseille, FRA-Brignoles, FRA-Draguignan, FRA-Toulon, FRA-Barcelonnette, FRA-Castellane, FRA-Digne_les_Bains, FRA-Forcalquier, FRA-Grasse, FRA-Nice]
+  timeline:
+    - {from: 476, owner: "visigoths", cause: "西ゴート王エウリックがアルル・マルセイユを取る", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 508, owner: "ostrogothic_kingdom", cause: "東ゴート王テオドリックがプロヴァンスを取る（アルルの救援）", source: "ja.wikipedia: 東ゴート王国"}
+    - {from: 536, owner: "frankish_kingdom", cause: "東ゴート王ウィティギスがプロヴァンスをフランク王国に譲る", source: "ja.wikipedia: 東ゴート王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "provence_kingdom", cause: "プリュム条約で、ロタール1世の子シャルルのプロヴァンス王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 863, owner: "italy_kingdom", cause: "プロヴァンス王シャルルが死に、プロヴァンスは兄のイタリア王（皇帝）ルートヴィヒ2世のものとなる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 875, owner: "west_francia", cause: "ルートヴィヒ2世が死に、シャルル2世（禿頭王）がイタリアとプロヴァンスを取り皇帝となる", source: "ja.wikipedia: シャルル2世 (西フランク王)"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがプロヴァンス王（下ブルグント王）を名のる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+
+- id: e_fr_normandy
+  name: "ルーアン・カーン（のちのノルマンディー）"
+  until: 887
+  select:
+    pieces: [FRA-Dieppe, FRA-Le_Havre, FRA-Rouen, FRA-Bernay, FRA-Evreux, FRA-Les_Andelys, FRA-Bayeux, FRA-Caen, FRA-Lisieux, FRA-Vire_Normandie, FRA-Alencon, FRA-Argentan, FRA-Mortagne_au_Perche]
+  timeline:
+    - {from: 476, owner: "soissons_domain", note: "西ローマ帝国の滅亡後も、ローマの将軍シアグリウスがソワソンを中心に北ガリアを治めた（ソワソン管区）。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_cotentin
+  name: "コタンタン・アヴランシュ（マンシュ）"
+  until: 887
+  select:
+    pieces: [FRA-Avranches, FRA-Cherbourg_en_Cotentin, FRA-Coutances, FRA-Saint_Lo]
+  timeline:
+    - {from: 476, owner: "soissons_domain", certainty: "uncertain", note: "ローマの将軍シアグリウスの勢力圏の端。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 867, owner: "brittany", cause: "コンピエーニュ条約で、シャルル2世がコタンタン・アヴランシュをブルターニュ王サロモンに与える", source: "ja.wikipedia: ブルターニュ公国"}
+
+- id: e_fr_maine
+  name: "メーヌ・アンジュー"
+  until: 887
+  select:
+    pieces: [FRA-La_Fleche, FRA-Le_Mans, FRA-Mamers, FRA-Chateau_Gontier_sur_Mayenne, FRA-Laval, FRA-Mayenne, FRA-Angers, FRA-Cholet, FRA-Saumur, FRA-Segre_en_Anjou_Bleu]
+  timeline:
+    - {from: 476, owner: "soissons_domain", certainty: "uncertain", note: "ロワール川下流には、サクソン人の海賊（オドアケル）やブリトン人も現れた。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_orleanais
+  name: "オルレアン・シャルトル・ブロワ"
+  until: 887
+  select:
+    pieces: [FRA-Montargis, FRA-Orleans, FRA-Pithiviers, FRA-Blois, FRA-Romorantin_Lanthenay, FRA-Vendome, FRA-Chartres, FRA-Chateaudun, FRA-Dreux, FRA-Nogent_le_Rotrou]
+  timeline:
+    - {from: 476, owner: "soissons_domain", note: "西ローマ帝国の滅亡後も、ローマの将軍シアグリウスがソワソンを中心に北ガリアを治めた（ソワソン管区）。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", cause: "クローヴィスがソワソンの戦いでシアグリウスを破る", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_touraine
+  name: "トゥーレーヌ（トゥール）"
+  until: 887
+  select:
+    pieces: [FRA-Chinon, FRA-Loches, FRA-Tours]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "エウリック王の西ゴート王国（都はトゥールーズ）。ロワール川の南のガリアとヒスパニアの大半を支配した。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "クローヴィスがヴイエの戦いで西ゴート王アラリック2世を破り、アキテーヌを奪う", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_brittany_e
+  name: "レンヌ・ナント（ブルターニュ辺境）"
+  until: 887
+  select:
+    pieces: [FRA-Fougeres, FRA-Redon, FRA-Rennes, FRA-Saint_Malo, FRA-Chateaubriant, FRA-Nantes, FRA-Saint_Nazaire]
+  timeline:
+    - {from: 476, owner: "soissons_domain", certainty: "uncertain", note: "アルモリカのガロ＝ローマ人の都市。", source: "ja.wikipedia: ソワソン管区"}
+    - {from: 486, owner: "frankish_kingdom", certainty: "uncertain", cause: "ソワソンの戦いの後、アルモリカの諸都市がしだいにフランク人に従う", source: "ja.wikipedia: クローヴィス1世"}
+    - {from: 500, owner: "frankish_kingdom", note: "レンヌ・ナントはブリトン人に対するフランクの前線（のちのブルターニュ辺境伯領）。", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 851, owner: "brittany", cause: "アンジェ条約で、シャルル2世がレンヌ・ナント・レをブルターニュのエリスポエに認める", source: "ja.wikipedia: ブルターニュ公国"}
+
+- id: e_fr_brittany_w
+  name: "ブルターニュ西部（アルモリカのブリトン人の地）"
+  until: 887
+  select:
+    pieces: [FRA-Brest, FRA-Chateaulin, FRA-Morlaix, FRA-Quimper, FRA-Dinan, FRA-Guingamp, FRA-Lannion, FRA-Saint_Brieuc, FRA-Lorient, FRA-Pontivy, FRA-Vannes]
+  timeline:
+    - {from: 476, owner: "brittany", certainty: "uncertain", note: "ブリテン島から移ってきたブリトン人の小王国（ドムノネ・コルヌアイユ・ブロ・エレクなど）。", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 799, owner: "brittany", overlord: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝の遠征で、ブリトン人の首長たちがフランク王に服属する", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 843, owner: "brittany", overlord: "west_francia", note: "ノミノエ（831年から皇帝の代理としてブルターニュを治める）が西フランク王シャルル2世に背く。", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 845, owner: "brittany", cause: "ノミノエがバロンの戦いでシャルル2世を破り、ブルターニュが自立する", source: "ja.wikipedia: ブルターニュ公国"}
+
+- id: e_fr_poitou
+  name: "ポワトゥー・サントンジュ・アングーモワ"
+  until: 887
+  select:
+    pieces: [FRA-Chatellerault, FRA-Montmorillon, FRA-Poitiers, FRA-Bressuire, FRA-Niort, FRA-Parthenay, FRA-Fontenay_le_Comte, FRA-La_Roche_sur_Yon, FRA-Les_Sables_d_Olonne, FRA-Angouleme, FRA-Cognac, FRA-Confolens, FRA-Jonzac, FRA-La_Rochelle, FRA-Rochefort, FRA-Saint_Jean_d_Angely, FRA-Saintes]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "エウリック王の西ゴート王国（都はトゥールーズ）。ロワール川の南のガリアとヒスパニアの大半を支配した。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "クローヴィスがヴイエの戦いで西ゴート王アラリック2世を破り、アキテーヌを奪う", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 700, owner: "aquitaine", note: "アキテーヌ公ウード（エウド）が、メロヴィング朝の王の力が衰えたのに乗じて自立した。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 736, owner: "aquitaine", overlord: "frankish_kingdom", cause: "ウードの子フナルドがカール・マルテルに臣従する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 768, owner: "frankish_kingdom", cause: "ピピン3世がアキテーヌ公ワイファリウスを倒し、アキテーヌを征服する（760–768年）", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_berry
+  name: "ベリー・ブルボネ"
+  until: 887
+  select:
+    pieces: [FRA-Bourges, FRA-Saint_Amand_Montrond, FRA-Vierzon, FRA-Chateauroux, FRA-Issoudun, FRA-La_Chatre, FRA-Le_Blanc, FRA-Montlucon, FRA-Moulins, FRA-Vichy]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "エウリック王の西ゴート王国（都はトゥールーズ）。ロワール川の南のガリアとヒスパニアの大半を支配した。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "クローヴィスがヴイエの戦いで西ゴート王アラリック2世を破り、アキテーヌを奪う", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 700, owner: "aquitaine", note: "アキテーヌ公ウード（エウド）が、メロヴィング朝の王の力が衰えたのに乗じて自立した。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 736, owner: "aquitaine", overlord: "frankish_kingdom", cause: "ウードの子フナルドがカール・マルテルに臣従する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 762, owner: "frankish_kingdom", cause: "ピピン3世がブールジュを落とす", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_auvergne
+  name: "オーヴェルニュ・ヴレ"
+  until: 887
+  select:
+    pieces: [FRA-Ambert, FRA-Clermont_Ferrand, FRA-Issoire, FRA-Riom, FRA-Thiers, FRA-Aurillac, FRA-Mauriac, FRA-Saint_Flour, FRA-Brioude, FRA-Le_Puy_en_Velay, FRA-Yssingeaux]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "475年にローマ皇帝ネポスがオーヴェルニュを西ゴート王エウリックに譲った。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "クローヴィスがヴイエの戦いで西ゴート王アラリック2世を破り、アキテーヌを奪う", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 700, owner: "aquitaine", note: "アキテーヌ公ウード（エウド）が、メロヴィング朝の王の力が衰えたのに乗じて自立した。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 736, owner: "aquitaine", overlord: "frankish_kingdom", cause: "ウードの子フナルドがカール・マルテルに臣従する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 761, owner: "frankish_kingdom", cause: "ピピン3世がクレルモンを落とす", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_limousin
+  name: "リムーザン・ペリゴール"
+  until: 887
+  select:
+    pieces: [FRA-Bellac, FRA-Limoges, FRA-Rochechouart, FRA-Aubusson, FRA-Gueret, FRA-Brive_la_Gaillarde, FRA-Tulle, FRA-Ussel, FRA-Bergerac, FRA-Nontron, FRA-Perigueux, FRA-Sarlat_la_Caneda]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "エウリック王の西ゴート王国（都はトゥールーズ）。ロワール川の南のガリアとヒスパニアの大半を支配した。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "クローヴィスがヴイエの戦いで西ゴート王アラリック2世を破り、アキテーヌを奪う", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 700, owner: "aquitaine", note: "アキテーヌ公ウード（エウド）が、メロヴィング朝の王の力が衰えたのに乗じて自立した。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 736, owner: "aquitaine", overlord: "frankish_kingdom", cause: "ウードの子フナルドがカール・マルテルに臣従する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 766, owner: "frankish_kingdom", cause: "ピピン3世がリモージュ・ペリグーを取る", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_guyenne
+  name: "ボルドー・アジャン・ケルシー"
+  until: 887
+  select:
+    pieces: [FRA-Arcachon, FRA-Blaye, FRA-Bordeaux, FRA-Langon, FRA-Lesparre_Medoc, FRA-Libourne, FRA-Agen, FRA-Marmande, FRA-Nerac, FRA-Villeneuve_sur_Lot, FRA-Cahors, FRA-Figeac, FRA-Gourdon, FRA-Castelsarrasin, FRA-Montauban]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "エウリック王の西ゴート王国（都はトゥールーズ）。ロワール川の南のガリアとヒスパニアの大半を支配した。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "クローヴィスがヴイエの戦いで西ゴート王アラリック2世を破り、アキテーヌを奪う", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 700, owner: "aquitaine", note: "アキテーヌ公ウード（エウド）が、メロヴィング朝の王の力が衰えたのに乗じて自立した。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 736, owner: "aquitaine", overlord: "frankish_kingdom", cause: "ウードの子フナルドがカール・マルテルに臣従する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 768, owner: "frankish_kingdom", cause: "ピピン3世がアキテーヌ公ワイファリウスを倒し、アキテーヌを征服する（760–768年）", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_toulouse
+  name: "トゥールーズ・アルビ・ルエルグ・ジェヴォーダン"
+  until: 887
+  select:
+    pieces: [FRA-Muret, FRA-Saint_Gaudens, FRA-Toulouse, FRA-Albi, FRA-Castres, FRA-Millau, FRA-Rodez, FRA-Villefranche_de_Rouergue, FRA-Foix, FRA-Pamiers, FRA-Saint_Girons, FRA-Florac_Trois_Rivieres, FRA-Mende]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王国の都トゥールーズ。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", cause: "ヴイエの戦いの後、クローヴィスがトゥールーズを取る（508年に宝物を奪う）", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 700, owner: "aquitaine", note: "アキテーヌ公ウード（エウド）が、メロヴィング朝の王の力が衰えたのに乗じて自立した。", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 736, owner: "aquitaine", overlord: "frankish_kingdom", cause: "ウードの子フナルドがカール・マルテルに臣従する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 767, owner: "frankish_kingdom", cause: "ピピン3世がトゥールーズ・アルビ・ジェヴォーダンを取る", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_gascony
+  name: "ガスコーニュ（ヴァスコニア）"
+  until: 887
+  select:
+    pieces: [FRA-Dax, FRA-Mont_de_Marsan, FRA-Auch, FRA-Condom, FRA-Mirande, FRA-Bayonne, FRA-Oloron_Sainte_Marie, FRA-Pau, FRA-Argeles_Gazost, FRA-Bagneres_de_Bigorre, FRA-Tarbes]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "エウリック王の西ゴート王国（都はトゥールーズ）。ロワール川の南のガリアとヒスパニアの大半を支配した。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 507, owner: "frankish_kingdom", certainty: "uncertain", cause: "ヴイエの戦いの後、フランク王国に入るが、山地のバスク人（ヴァスコン人）は従わなかった", source: "ja.wikipedia: ヴイエの戦い"}
+    - {from: 602, owner: "frankish_kingdom", certainty: "uncertain", label: "ヴァスコニア公領", cause: "フランク王がヴァスコニア公を置いてバスク人を抑えさせる", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 660, owner: "gascony", certainty: "uncertain", note: "ヴァスコニア公（ルプス1世など）がフランク王から自立し、アキテーヌ公と結んだ。", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 769, owner: "frankish_kingdom", certainty: "uncertain", cause: "ヴァスコニア公ルプス2世がカール大帝に服属する", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 843, owner: "west_francia", certainty: "uncertain", cause: "ヴェルダン条約で西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 864, owner: "gascony", overlord: "west_francia", cause: "ガスコーニュ公（サンシュ2世サンシェなど）が世襲になり、西フランク王からほぼ自立する", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+
+- id: e_fr_septimania_w
+  name: "ナルボンヌ・カルカソンヌ・ルシヨン（セプティマニア西部）"
+  until: 887
+  select:
+    pieces: [FRA-Carcassonne, FRA-Limoux, FRA-Narbonne, FRA-Ceret, FRA-Perpignan, FRA-Prades]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "セプティマニア。ヴイエの戦い（507）の後も西ゴート王国の領土として残った。", source: "ja.wikipedia: セプティマニア"}
+    - {from: 720, owner: "umayyad", cause: "ウマイヤ朝のアンダルス総督サムフがナルボンヌを落とす（719–720年）", source: "ja.wikipedia: セプティマニア"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "アブド・アッラフマーン1世が後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 759, owner: "frankish_kingdom", cause: "ナルボンヌの住民がイスラーム教徒の守備隊を倒して門を開き、ピピン3世がセプティマニアを征服する", source: "ja.wikipedia: セプティマニア"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_septimania_e
+  name: "ベジエ・ニーム（セプティマニア東部）"
+  until: 887
+  select:
+    pieces: [FRA-Beziers, FRA-Lodeve, FRA-Montpellier, FRA-Ales, FRA-Le_Vigan, FRA-Nimes]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "セプティマニア。ヴイエの戦い（507）の後も西ゴート王国の領土として残った。", source: "ja.wikipedia: セプティマニア"}
+    - {from: 725, owner: "umayyad", cause: "ウマイヤ朝の総督アンバサがカルカソンヌ・ニームを取る", source: "ja.wikipedia: セプティマニア"}
+    - {from: 752, owner: "frankish_kingdom", cause: "ゴート人の伯アンセムンドがニーム・マグローヌ・アグド・ベジエをピピン3世に引き渡す", source: "ja.wikipedia: セプティマニア"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+
+- id: e_fr_corsica
+  name: "コルシカ島"
+  until: 887
+  select:
+    pieces: [FRA-Ajaccio, FRA-Sartene, FRA-Bastia, FRA-Calvi, FRA-Corte]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 534, owner: "byzantine", cause: "ユスティニアヌスの将軍ベリサリウスがヴァンダル王国を滅ぼし、コルシカもビザンツ帝国に", source: "ja.wikipedia: コルシカ島"}
+    - {from: 774, owner: "frankish_kingdom", certainty: "nominal", label: "教皇に寄進", cause: "カール大帝がランゴバルド王国を滅ぼし、コルシカを教皇に寄進すると約束する。実際にはフランクの伯たちがイスラーム勢力の襲撃を防いだ", source: "ja.wikipedia: コルシカ島"}
+    - {from: 843, owner: "middle_francia", certainty: "nominal", cause: "ヴェルダン条約でロタール1世の中部フランク（イタリア）に（トスカーナ辺境伯が守る）", source: "ja.wikipedia: コルシカ島"}
+    - {from: 855, owner: "italy_kingdom", certainty: "nominal", cause: "ロタール1世の死後、イタリア王ルートヴィヒ2世の王国に"}
+
+- id: e9_fr_paris
+  name: "パリ（ロベール家の本拠）"
+  until: 999
+  select:
+    regions: [m_fr_paris]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 987, owner: "france", cause: "ロベール家のユーグ・カペーが王に選ばれる（カペー朝）。ロベール家の領地が王領となる", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_orleans
+  name: "オルレアン"
+  until: 999
+  select:
+    regions: [m_fr_orleans]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 987, owner: "france", cause: "ロベール家のユーグ・カペーが王に選ばれる（カペー朝）。ロベール家の領地が王領となる", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_dreux
+  name: "ドルー"
+  until: 999
+  select:
+    regions: [m_fr_dreux]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 987, owner: "france", cause: "ロベール家のユーグ・カペーが王に選ばれる（カペー朝）。ロベール家の領地が王領となる", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_laon
+  name: "ラン・ソワソン・コンピエーニュ（カロリング家の王領）"
+  until: 999
+  select:
+    regions: [m_fr_laon]
+  timeline:
+    - {from: 888, owner: "west_francia", note: "10世紀のカロリング家の王たちの拠点（ラン）。", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_pontoise
+  name: "ポントワーズ（ヴェクサン）"
+  until: 999
+  select:
+    regions: [m_fr_pontoise]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ヴェクサン伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "ヴェクサン伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_mantes
+  name: "マント（ヴェクサン）"
+  until: 999
+  select:
+    regions: [m_fr_mantes]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ヴェクサン伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "ヴェクサン伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_gatinais
+  name: "ガティネ"
+  until: 999
+  select:
+    regions: [m_fr_gatinais]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_sens
+  name: "サンス"
+  until: 999
+  select:
+    regions: [m_fr_sens]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "サンス伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "サンス伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_beauvais
+  name: "ボーヴェ"
+  until: 999
+  select:
+    regions: [m_fr_beauvais]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_vermandois
+  name: "ヴェルマンドワ"
+  until: 999
+  select:
+    regions: [m_fr_vermandois]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ヴェルマンドワ伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "ヴェルマンドワ伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_amiens
+  name: "アミアン"
+  until: 999
+  select:
+    regions: [m_fr_amiens]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_ponthieu
+  name: "ポンティユー"
+  until: 999
+  select:
+    regions: [m_fr_ponthieu]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_boulogne
+  name: "ブーローニュ"
+  until: 999
+  select:
+    regions: [m_fr_boulogne]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ブーローニュ伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "ブーローニュ伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_montreuil
+  name: "モントルイユ"
+  until: 999
+  select:
+    regions: [m_fr_montreuil]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_calais
+  name: "カレー"
+  until: 999
+  select:
+    regions: [m_fr_calais]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_reims
+  name: "ランス（大司教領）"
+  until: 999
+  select:
+    regions: [m_fr_reims]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ランス大司教領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "ランス大司教領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_rethel
+  name: "ルテル"
+  until: 999
+  select:
+    regions: [m_fr_rethel]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_sedan
+  name: "スダン・ムゾン"
+  until: 999
+  select:
+    regions: [m_fr_sedan]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_vendome
+  name: "ヴァンドーム"
+  until: 999
+  select:
+    regions: [m_fr_vendome]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_bigorre
+  name: "ビゴール"
+  until: 999
+  select:
+    regions: [m_fr_bigorre]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ビゴール伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "ビゴール伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_foix
+  name: "カルカソンヌ・フォワ"
+  until: 999
+  select:
+    regions: [m_fr_foix]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "カルカソンヌ伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "カルカソンヌ伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_auxerre
+  name: "オセール"
+  until: 999
+  select:
+    regions: [m_fr_auxerre]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_macon
+  name: "マコン"
+  until: 999
+  select:
+    regions: [m_fr_macon]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "マコン伯領", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "マコン伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_forez
+  name: "フォレ"
+  until: 999
+  select:
+    regions: [m_fr_forez]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_artois
+  name: "アルトワ（アラス）"
+  until: 999
+  select:
+    regions: [m_fr_artois]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 899, owner: "flanders", overlord: "west_francia", cause: "フランドル伯ボードゥアン2世がアラス（アルトワ）を取る", source: "ja.wikipedia: フランドル伯"}
+    - {from: 987, owner: "flanders", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_lille
+  name: "リール・ドゥエー"
+  until: 999
+  select:
+    regions: [m_fr_lille]
+  timeline:
+    - {from: 888, owner: "flanders", overlord: "west_francia", source: "ja.wikipedia: フランドル伯"}
+    - {from: 987, owner: "flanders", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_dunkirk
+  name: "ダンケルク・カッセル"
+  until: 999
+  select:
+    regions: [m_fr_dunkirk]
+  timeline:
+    - {from: 888, owner: "flanders", overlord: "west_francia", source: "ja.wikipedia: フランドル伯"}
+    - {from: 987, owner: "flanders", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_hainaut
+  name: "エノー（ヴァランシエンヌ・アヴェーヌ）"
+  until: 999
+  select:
+    regions: [m_fr_hainaut]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが殺され、東フランク王ルートヴィヒ4世（幼童王）が直接治める", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "東フランク王ハインリヒ1世がロタリンギアを取り、大公領とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+    - {from: 998, owner: "hainaut", overlord: "hre", cause: "レニエ4世がモンスの伯領（エノー）を取り戻す", source: "https://en.wikipedia.org/wiki/County_of_Hainaut"}
+
+- id: e9_fr_cambrai
+  name: "カンブレー"
+  until: 999
+  select:
+    regions: [m_fr_cambrai]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが殺され、東フランク王ルートヴィヒ4世（幼童王）が直接治める", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "東フランク王ハインリヒ1世がロタリンギアを取り、大公領とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 959, owner: "other_hre", overlord: "east_francia", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "ロタリンギアが上・下に分けられる", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_lorraine
+  name: "ロレーヌ（ナンシー・ヴォージュ）"
+  until: 999
+  select:
+    regions: [m_fr_lorraine]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが殺され、東フランク王ルートヴィヒ4世（幼童王）が直接治める", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "東フランク王ハインリヒ1世がロタリンギアを取り、大公領とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 959, owner: "lorraine", overlord: "east_francia", cause: "ロタリンギアが上・下に分けられ、バル伯フリードリヒが上ロートリンゲン公となる", source: "ja.wikipedia: ロレーヌ公国"}
+    - {from: 962, owner: "lorraine", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_bar
+  name: "バル"
+  until: 999
+  select:
+    regions: [m_fr_bar]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが殺され、東フランク王ルートヴィヒ4世（幼童王）が直接治める", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "東フランク王ハインリヒ1世がロタリンギアを取り、大公領とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 959, owner: "bar", overlord: "east_francia", cause: "フリードリヒ（上ロートリンゲン公）がバルに城を築き、バル伯領の始まりとなる（951年ごろ）", source: "https://en.wikipedia.org/wiki/County_of_Bar"}
+    - {from: 962, owner: "bar", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_three_bishoprics
+  name: "メス・トゥール・ヴェルダン（司教都市）"
+  until: 999
+  select:
+    regions: [m_fr_three_bishoprics]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが殺され、東フランク王ルートヴィヒ4世（幼童王）が直接治める", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "東フランク王ハインリヒ1世がロタリンギアを取り、大公領とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 959, owner: "lorraine", overlord: "east_francia", cause: "ロタリンギアが上・下に分けられ、バル伯フリードリヒが上ロートリンゲン公となる", source: "ja.wikipedia: ロレーヌ公国"}
+    - {from: 962, owner: "lorraine", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_thionville
+  name: "ティオンヴィル"
+  until: 999
+  select:
+    regions: [m_fr_thionville]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが殺され、東フランク王ルートヴィヒ4世（幼童王）が直接治める", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "東フランク王ハインリヒ1世がロタリンギアを取り、大公領とする", source: "ja.wikipedia: ロタリンギア"}
+    - {from: 959, owner: "lorraine", overlord: "east_francia", cause: "ロタリンギアが上・下に分けられ、バル伯フリードリヒが上ロートリンゲン公となる", source: "ja.wikipedia: ロレーヌ公国"}
+    - {from: 962, owner: "lorraine", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+    - {from: 963, owner: "luxembourg", overlord: "hre", cause: "アルデンヌ家のジークフリートがルクセンブルクの城を得る（ルクセンブルク伯領の始まり）", source: "ja.wikipedia: ルクセンブルク家"}
+
+- id: e9_fr_sundgau
+  name: "上アルザス（ズントガウ）"
+  until: 999
+  select:
+    regions: [m_fr_sundgau]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: アルザス"}
+    - {from: 917, owner: "swabia", overlord: "east_francia", cause: "ブルカルト2世がシュヴァーベン大公となり、アルザスも大公領に入る", source: "ja.wikipedia: シュヴァーベン大公"}
+    - {from: 962, owner: "swabia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_lower_alsace
+  name: "下アルザス"
+  until: 999
+  select:
+    regions: [m_fr_lower_alsace]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: アルザス"}
+    - {from: 917, owner: "swabia", overlord: "east_francia", cause: "ブルカルト2世がシュヴァーベン大公となり、アルザスも大公領に入る", source: "ja.wikipedia: シュヴァーベン大公"}
+    - {from: 962, owner: "swabia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_strasbourg
+  name: "ストラスブール"
+  until: 999
+  select:
+    regions: [m_fr_strasbourg]
+  timeline:
+    - {from: 888, owner: "east_francia", source: "ja.wikipedia: アルザス"}
+    - {from: 917, owner: "swabia", overlord: "east_francia", cause: "ブルカルト2世がシュヴァーベン大公となり、アルザスも大公領に入る", source: "ja.wikipedia: シュヴァーベン大公"}
+    - {from: 962, owner: "swabia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "ja.wikipedia: 神聖ローマ帝国"}
+
+- id: e9_fr_champagne
+  name: "シャンパーニュ（トロワ）"
+  until: 999
+  select:
+    regions: [m_fr_champagne]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "トロワ伯領", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 956, owner: "champagne", overlord: "west_francia", cause: "ヴェルマンドワ家のロベールがトロワ伯となる（のちのシャンパーニュ伯家）", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 987, owner: "champagne", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_meaux
+  name: "モー"
+  until: 999
+  select:
+    regions: [m_fr_meaux]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "モー伯領", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 956, owner: "champagne", overlord: "west_francia", cause: "ヴェルマンドワ家の伯がモーとトロワをあわせる", source: "ja.wikipedia: シャンパーニュ伯"}
+    - {from: 987, owner: "champagne", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_chartres
+  name: "シャルトル"
+  until: 999
+  select:
+    regions: [m_fr_chartres]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 960, owner: "blois", overlord: "west_francia", cause: "ブロワ伯ティボー1世（ペテン師）がシャルトルを取る", source: "ja.wikipedia: ブロワ伯"}
+    - {from: 987, owner: "blois", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_blois
+  name: "ブロワ"
+  until: 999
+  select:
+    regions: [m_fr_blois]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 940, owner: "blois", overlord: "west_francia", cause: "ティボー1世（ペテン師）がブロワ伯となる（ブロワ家）", source: "ja.wikipedia: ブロワ伯"}
+    - {from: 987, owner: "blois", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_touraine
+  name: "トゥーレーヌ（トゥール）"
+  until: 999
+  select:
+    regions: [m_fr_touraine]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 940, owner: "blois", overlord: "west_francia", cause: "ブロワ伯ティボー1世がトゥールを治める", source: "ja.wikipedia: ブロワ伯"}
+    - {from: 987, owner: "blois", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_anjou
+  name: "アンジュー"
+  until: 999
+  select:
+    regions: [m_fr_anjou]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 930, owner: "anjou", overlord: "west_francia", cause: "フルク1世（赤伯）がアンジュー伯となる（アンジュー家）", source: "ja.wikipedia: アンジュー伯"}
+    - {from: 987, owner: "anjou", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_maine
+  name: "メーヌ（ル・マン）"
+  until: 999
+  select:
+    regions: [m_fr_maine]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 955, owner: "maine", overlord: "west_francia", cause: "メーヌ伯家（ユーグ1世）が自立する", source: "ja.wikipedia: メーヌ伯"}
+    - {from: 987, owner: "maine", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_perche
+  name: "ペルシュ"
+  until: 999
+  select:
+    regions: [m_fr_perche]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 940, owner: "other_france", overlord: "west_francia", cause: "ロベール家の支配がゆるみ、小さな伯が分立する", source: "ja.wikipedia: ロベール家"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_norm_upper
+  name: "ルーアン（上ノルマンディー）"
+  until: 999
+  select:
+    regions: [m_fr_norm_upper]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 911, owner: "normandy", overlord: "west_francia", cause: "サン＝クレール＝シュル＝エプト条約で、シャルル3世（単純王）がヴァイキングの首領ロロにルーアン周辺を与える", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 987, owner: "normandy", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_evreux
+  name: "エヴルー"
+  until: 999
+  select:
+    regions: [m_fr_evreux]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 911, owner: "normandy", overlord: "west_francia", cause: "サン＝クレール＝シュル＝エプト条約でロロに与えられる", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 987, owner: "normandy", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_norm_lower
+  name: "ベッサン・イエモワ（下ノルマンディー）"
+  until: 999
+  select:
+    regions: [m_fr_norm_lower]
+  timeline:
+    - {from: 888, owner: "robertians", overlord: "west_francia", cause: "ロベール家のウードが西フランク王に選ばれる。ロベール家がセーヌ川・ロワール川の間（ネウストリア）を治める", source: "ja.wikipedia: ロベール家"}
+    - {from: 924, owner: "normandy", overlord: "west_francia", cause: "ラウール王がロロにベッサン・イエモワを与える", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 987, owner: "normandy", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_cotentin
+  name: "コタンタン・アヴランシュ"
+  until: 999
+  select:
+    regions: [m_fr_cotentin]
+  timeline:
+    - {from: 888, owner: "brittany", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 919, owner: "loire_vikings", certainty: "uncertain", cause: "ヴァイキングがブルターニュを荒らし、ブルトン人の貴族の多くがイングランドに逃れる", source: "https://en.wikipedia.org/wiki/Viking_occupation_of_Brittany"}
+    - {from: 933, owner: "normandy", overlord: "west_francia", cause: "ラウール王がコタンタン・アヴランシュをノルマンディー公ギヨーム1世（長剣公）に与える", source: "ja.wikipedia: ノルマンディー公国"}
+    - {from: 987, owner: "normandy", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_brittany
+  name: "ブルターニュ"
+  until: 999
+  select:
+    regions: [m_fr_brittany]
+  timeline:
+    - {from: 888, owner: "brittany", note: "アラン1世（大王）がブルターニュを統一した（907年まで）。", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 919, owner: "loire_vikings", certainty: "uncertain", cause: "ロワール川のヴァイキングがナントを取り、ブルターニュを支配する（919–936年）", source: "https://en.wikipedia.org/wiki/Viking_occupation_of_Brittany"}
+    - {from: 937, owner: "brittany", overlord: "west_francia", cause: "アラン2世（バルブトルト）がイングランドから戻ってヴァイキングを追い、ブルターニュ公となる（942年に西フランク王ルイ4世に臣従）", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 987, owner: "brittany", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_brest
+  name: "ブレスト"
+  until: 999
+  select:
+    regions: [m_fr_brest]
+  timeline:
+    - {from: 888, owner: "brittany", note: "アラン1世（大王）がブルターニュを統一した（907年まで）。", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 919, owner: "loire_vikings", certainty: "uncertain", cause: "ロワール川のヴァイキングがナントを取り、ブルターニュを支配する（919–936年）", source: "https://en.wikipedia.org/wiki/Viking_occupation_of_Brittany"}
+    - {from: 937, owner: "brittany", overlord: "west_francia", cause: "アラン2世（バルブトルト）がイングランドから戻ってヴァイキングを追い、ブルターニュ公となる（942年に西フランク王ルイ4世に臣従）", source: "ja.wikipedia: ブルターニュ公国"}
+    - {from: 987, owner: "brittany", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_poitou
+  name: "ポワトゥー"
+  until: 999
+  select:
+    regions: [m_fr_poitou]
+  timeline:
+    - {from: 888, owner: "aquitaine", overlord: "west_francia", cause: "ポワティエ伯ラムヌルフ2世がアキテーヌ公を名のり、諸侯として自立する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 987, owner: "aquitaine", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_saintonge
+  name: "サントンジュ"
+  until: 999
+  select:
+    regions: [m_fr_saintonge]
+  timeline:
+    - {from: 888, owner: "aquitaine", overlord: "west_francia", cause: "ポワティエ伯ラムヌルフ2世がアキテーヌ公を名のり、諸侯として自立する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 987, owner: "aquitaine", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_angoumois
+  name: "アングーモワ・リムーザン・ペリゴール"
+  until: 999
+  select:
+    regions: [m_fr_angoumois]
+  timeline:
+    - {from: 888, owner: "aquitaine", overlord: "west_francia", cause: "ポワティエ伯ラムヌルフ2世がアキテーヌ公を名のり、諸侯として自立する", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 987, owner: "aquitaine", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_berry_n
+  name: "ベリー北部（ブールジュ）"
+  until: 999
+  select:
+    regions: [m_fr_berry_n]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "オーヴェルニュ伯領", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 893, owner: "aquitaine", overlord: "west_francia", label: "オーヴェルニュ伯ギヨーム（敬虔公）", cause: "オーヴェルニュ伯ギヨーム1世（敬虔公、クリュニー修道院の創建者）がアキテーヌ公となる", source: "https://en.wikipedia.org/wiki/William_I,_Duke_of_Aquitaine"}
+    - {from: 927, owner: "other_france", overlord: "west_francia", label: "オーヴェルニュ伯領", cause: "ギヨーム家が絶え、アキテーヌ公の位はトゥールーズ伯・ポワティエ伯が争う", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "オーヴェルニュ伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_berry_s
+  name: "ベリー南部"
+  until: 999
+  select:
+    regions: [m_fr_berry_s]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "オーヴェルニュ伯領", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 893, owner: "aquitaine", overlord: "west_francia", label: "オーヴェルニュ伯ギヨーム（敬虔公）", cause: "オーヴェルニュ伯ギヨーム1世（敬虔公、クリュニー修道院の創建者）がアキテーヌ公となる", source: "https://en.wikipedia.org/wiki/William_I,_Duke_of_Aquitaine"}
+    - {from: 927, owner: "other_france", overlord: "west_francia", label: "オーヴェルニュ伯領", cause: "ギヨーム家が絶え、アキテーヌ公の位はトゥールーズ伯・ポワティエ伯が争う", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "オーヴェルニュ伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_auvergne_royal
+  name: "オーヴェルニュ"
+  until: 999
+  select:
+    regions: [m_fr_auvergne_royal]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "オーヴェルニュ伯領", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 893, owner: "aquitaine", overlord: "west_francia", label: "オーヴェルニュ伯ギヨーム（敬虔公）", cause: "オーヴェルニュ伯ギヨーム1世（敬虔公、クリュニー修道院の創建者）がアキテーヌ公となる", source: "https://en.wikipedia.org/wiki/William_I,_Duke_of_Aquitaine"}
+    - {from: 927, owner: "other_france", overlord: "west_francia", label: "オーヴェルニュ伯領", cause: "ギヨーム家が絶え、アキテーヌ公の位はトゥールーズ伯・ポワティエ伯が争う", source: "https://en.wikipedia.org/wiki/Duchy_of_Aquitaine"}
+    - {from: 987, owner: "other_france", overlord: "france", label: "オーヴェルニュ伯領", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_bordelais
+  name: "ボルドー"
+  until: 999
+  select:
+    regions: [m_fr_bordelais]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_bazadais
+  name: "バザス"
+  until: 999
+  select:
+    regions: [m_fr_bazadais]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_landes
+  name: "ランド"
+  until: 999
+  select:
+    regions: [m_fr_landes]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_agenais
+  name: "アジュネ"
+  until: 999
+  select:
+    regions: [m_fr_agenais]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_armagnac
+  name: "アルマニャック"
+  until: 999
+  select:
+    regions: [m_fr_armagnac]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_condom
+  name: "コンドン"
+  until: 999
+  select:
+    regions: [m_fr_condom]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_bayonne
+  name: "バイヨンヌ"
+  until: 999
+  select:
+    regions: [m_fr_bayonne]
+  timeline:
+    - {from: 888, owner: "gascony", overlord: "west_francia", source: "https://en.wikipedia.org/wiki/Duchy_of_Gascony"}
+    - {from: 987, owner: "gascony", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_bearn
+  name: "ベアルン"
+  until: 999
+  select:
+    regions: [m_fr_bearn]
+  timeline:
+    - {from: 888, owner: "bearn", overlord: "west_francia", note: "ベアルン副伯（ガスコーニュ公の家臣）。", source: "ja.wikipedia: ベアルン"}
+    - {from: 987, owner: "bearn", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_toulouse
+  name: "トゥールーズ"
+  until: 999
+  select:
+    regions: [m_fr_toulouse]
+  timeline:
+    - {from: 888, owner: "toulouse", overlord: "west_francia", note: "トゥールーズ伯（レーモン家）。", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 987, owner: "toulouse", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_quercy
+  name: "ケルシー・ルエルグ・アルビジョワ"
+  until: 999
+  select:
+    regions: [m_fr_quercy]
+  timeline:
+    - {from: 888, owner: "toulouse", overlord: "west_francia", note: "トゥールーズ伯（レーモン家）。", source: "ja.wikipedia: トゥールーズ伯"}
+    - {from: 987, owner: "toulouse", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_languedoc
+  name: "ゴティア（ナルボンヌ・ベジエ・ニーム）"
+  until: 999
+  select:
+    regions: [m_fr_languedoc]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ゴティア辺境伯領", source: "https://en.wikipedia.org/wiki/March_of_Gothia"}
+    - {from: 924, owner: "toulouse", overlord: "west_francia", cause: "トゥールーズ伯レーモン3世ポンスがゴティア辺境伯を兼ねる", source: "https://en.wikipedia.org/wiki/March_of_Gothia"}
+    - {from: 987, owner: "toulouse", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_montpellier
+  name: "モンペリエ"
+  until: 999
+  select:
+    regions: [m_fr_montpellier]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", label: "ゴティア辺境伯領", source: "https://en.wikipedia.org/wiki/March_of_Gothia"}
+    - {from: 924, owner: "toulouse", overlord: "west_francia", cause: "トゥールーズ伯レーモン3世ポンスがゴティア辺境伯を兼ねる", source: "https://en.wikipedia.org/wiki/March_of_Gothia"}
+    - {from: 987, owner: "toulouse", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_roussillon
+  name: "ルシヨン"
+  until: 999
+  select:
+    regions: [m_fr_roussillon]
+  timeline:
+    - {from: 888, owner: "barcelona", overlord: "west_francia", note: "ギフレ1世（毛深伯）の一族の伯領。", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 987, owner: "barcelona", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+    - {from: 988, owner: "barcelona", cause: "バルセロナ伯ボレイ2世が、ユーグ・カペーへの臣従を更新せず、事実上フランク王から独立する", source: "ja.wikipedia: バルセロナ伯"}
+
+- id: e9_fr_burgundy
+  name: "ブルゴーニュ公領（ディジョン・オータン）"
+  until: 999
+  select:
+    regions: [m_fr_burgundy]
+  timeline:
+    - {from: 888, owner: "burgundy", overlord: "west_francia", note: "オータン伯リシャール（司法公）がブルゴーニュをまとめる（918年ごろ公を名のる）。", source: "ja.wikipedia: ブルゴーニュ公国"}
+    - {from: 987, owner: "burgundy", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_charolais
+  name: "シャロレ"
+  until: 999
+  select:
+    regions: [m_fr_charolais]
+  timeline:
+    - {from: 888, owner: "burgundy", overlord: "west_francia", note: "オータン伯リシャール（司法公）がブルゴーニュをまとめる（918年ごろ公を名のる）。", source: "ja.wikipedia: ブルゴーニュ公国"}
+    - {from: 987, owner: "burgundy", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e9_fr_lyon
+  name: "リヨン"
+  until: 999
+  select:
+    regions: [m_fr_lyon]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+
+- id: e9_fr_vivarais
+  name: "ヴィヴァレ"
+  until: 999
+  select:
+    regions: [m_fr_vivarais]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+
+- id: e9_fr_dauphine
+  name: "ヴィエノワ（グルノーブル）"
+  until: 999
+  select:
+    regions: [m_fr_dauphine]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+
+- id: e9_fr_valentinois
+  name: "ヴァランティノワ"
+  until: 999
+  select:
+    regions: [m_fr_valentinois]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+
+- id: e9_fr_savoy
+  name: "サヴォワ（モーリエンヌ・タロンテーズ）"
+  until: 999
+  select:
+    regions: [m_fr_savoy]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+
+- id: e9_fr_provence
+  name: "プロヴァンス"
+  until: 999
+  select:
+    regions: [m_fr_provence]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e9_fr_avignon
+  name: "アヴィニョン"
+  until: 999
+  select:
+    regions: [m_fr_avignon]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e9_fr_comtat
+  name: "コンタ"
+  until: 999
+  select:
+    regions: [m_fr_comtat]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e9_fr_nice
+  name: "ニース"
+  until: 999
+  select:
+    regions: [m_fr_nice]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e9_fr_gap
+  name: "ガップ"
+  until: 999
+  select:
+    regions: [m_fr_gap]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e9_fr_fraxinetum
+  name: "フラクシネトゥム（ラ・ガルド＝フレネ）"
+  until: 999
+  select:
+    pieces: [FRA-Draguignan]
+  timeline:
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 889, owner: "fraxinetum", certainty: "uncertain", cause: "アンダルスのイスラーム教徒の一団がラ・ガルド＝フレネに砦を築く", source: "ja.wikipedia: フラクシネトゥム"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e9_fr_genevois
+  name: "ジュネーヴ周辺（ジュヌヴォワ）"
+  until: 999
+  select:
+    regions: [m_fr_genevois]
+  timeline:
+    - {from: 888, owner: "burgundy_kingdom", cause: "ルドルフ1世がサン＝モーリスで（上）ブルグント王に即位する", source: "ja.wikipedia: ブルグント王国 (9世紀)"}
+
+- id: e9_fr_gex
+  name: "ジェクス"
+  until: 999
+  select:
+    regions: [m_fr_gex]
+  timeline:
+    - {from: 888, owner: "burgundy_kingdom", cause: "ルドルフ1世がサン＝モーリスで（上）ブルグント王に即位する", source: "ja.wikipedia: ブルグント王国 (9世紀)"}
+
+- id: e9_fr_bresse
+  name: "ブレス"
+  until: 999
+  select:
+    regions: [m_fr_bresse]
+  timeline:
+    - {from: 888, owner: "burgundy_kingdom", cause: "ルドルフ1世がサン＝モーリスで（上）ブルグント王に即位する", source: "ja.wikipedia: ブルグント王国 (9世紀)"}
+
+- id: e9_fr_franche_comte
+  name: "ブルゴーニュ伯領（ブザンソン）"
+  until: 999
+  select:
+    regions: [m_fr_franche_comte]
+  timeline:
+    - {from: 888, owner: "burgundy_kingdom", cause: "ルドルフ1世がサン＝モーリスで（上）ブルグント王に即位する", source: "ja.wikipedia: ブルグント王国 (9世紀)"}
+    - {from: 986, owner: "burgundy_county", overlord: "burgundy_kingdom", cause: "オット＝ギヨームがブルゴーニュ伯となる（ブルゴーニュ伯領の始まり）", source: "ja.wikipedia: ブルゴーニュ伯"}
+
+- id: e9_fr_montbeliard
+  name: "モンベリアール"
+  until: 999
+  select:
+    regions: [m_fr_montbeliard]
+  timeline:
+    - {from: 888, owner: "burgundy_kingdom", cause: "ルドルフ1世がサン＝モーリスで（上）ブルグント王に即位する", source: "ja.wikipedia: ブルグント王国 (9世紀)"}
+    - {from: 986, owner: "burgundy_county", overlord: "burgundy_kingdom", cause: "オット＝ギヨームがブルゴーニュ伯となる（ブルゴーニュ伯領の始まり）", source: "ja.wikipedia: ブルゴーニュ伯"}
+
+- id: e9_fr_corsica
+  name: "コルシカ島"
+  until: 999
+  select:
+    regions: [m_fr_corsica]
+  timeline:
+    - {from: 888, owner: "italy_kingdom", certainty: "nominal", source: "ja.wikipedia: コルシカ島"}
+    - {from: 930, owner: null, cause: "イタリア王国の混乱で、トスカーナ辺境伯の支配が及ばなくなる（年は概数）", note: "イタリア王国・トスカーナ辺境伯の支配は名ばかりで、イスラーム勢力の襲撃が続き、島の領主たちが分立した。", source: "ja.wikipedia: コルシカ島"}
+
+- id: e9_fr_base
+  name: "西フランク王国のその他の伯領"
+  until: 999
+  select:
+    iso: [FRA]
+  timeline:
+    - {from: 888, owner: "other_france", overlord: "west_francia", cause: "カール3世（肥満王）の廃位（887）の後、西フランク王国の各地で伯・公が世襲の諸侯となる", source: "ja.wikipedia: 西フランク王国"}
+    - {from: 987, owner: "other_france", overlord: "france", cause: "ユーグ・カペーの即位（カペー朝）", source: "ja.wikipedia: ユーグ・カペー"}
+
+- id: e_ad_andorra
+  name: "アンドラ"
+  until: 999
+  select:
+    regions: [andorra]
+  timeline:
+    - {from: 476, owner: "visigoths", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "ウマイヤ朝の征服", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", certainty: "uncertain", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 790, owner: "frankish_kingdom", cause: "フランク人がウルジェイ・セルダーニャを取る（ヒスパニア辺境伯領）", source: "ja.wikipedia: アンドラ"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で、シャルル2世（禿頭王）の西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 888, owner: "barcelona", overlord: "west_francia", note: "ウルジェイ伯（ギフレ1世の一族）の地。", source: "ja.wikipedia: アンドラ"}
+    - {from: 988, owner: "barcelona", cause: "バルセロナ伯がフランク王への臣従をやめる", source: "ja.wikipedia: バルセロナ伯"}
+
+- id: e_mc_monaco
+  name: "モナコ"
+  until: 999
+  select:
+    regions: [monaco]
+  timeline:
+    - {from: 476, owner: "visigoths", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 508, owner: "ostrogothic_kingdom", source: "ja.wikipedia: 東ゴート王国"}
+    - {from: 536, owner: "frankish_kingdom", source: "ja.wikipedia: 東ゴート王国"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約で、皇帝ロタール1世の中部フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 855, owner: "provence_kingdom", cause: "プリュム条約で、ロタール1世の子シャルルのプロヴァンス王国に", source: "https://en.wikipedia.org/wiki/Treaty_of_Pr%C3%BCm"}
+    - {from: 863, owner: "italy_kingdom", cause: "プロヴァンス王シャルルが死に、プロヴァンスは兄のイタリア王（皇帝）ルートヴィヒ2世のものとなる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 875, owner: "west_francia", cause: "ルートヴィヒ2世が死に、シャルル2世（禿頭王）がイタリアとプロヴァンスを取り皇帝となる", source: "ja.wikipedia: シャルル2世 (西フランク王)"}
+    - {from: 879, owner: "provence_kingdom", cause: "ボゾがプロヴァンス王（下ブルグント王）を名のる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 888, owner: "provence_kingdom", note: "ボゾの子ルイ（盲目王、890年に王）の下ブルグント（プロヴァンス）王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Provence"}
+    - {from: 933, owner: "burgundy_kingdom", cause: "プロヴァンスのユーグ（イタリア王）が権利を譲り、上ブルグント王ルドルフ2世が下ブルグントを合わせる（ブルグント王国、アルル王国）", source: "ja.wikipedia: アルル王国"}
+    - {from: 973, owner: "provence", overlord: "burgundy_kingdom", cause: "アルル伯ギヨーム1世（解放者）がフラクシネトゥムのイスラーム勢力を追い出し、プロヴァンス伯として自立する", source: "ja.wikipedia: プロヴァンス伯"}
+
+- id: e_es_galicia
+  name: "ガリシア"
+  until: 999
+  select:
+    pieces: [ESP-Coruna, ESP-Lugo, ESP-Ourense, ESP-Pontevedra]
+  timeline:
+    - {from: 476, owner: "suebi", note: "ガラエキア（ガリシア）のスエヴィ王国（都はブラガ）。", source: "ja.wikipedia: スエビ王国"}
+    - {from: 585, owner: "visigoths", cause: "西ゴート王レオヴィギルドがスエヴィ王国を併合する", source: "ja.wikipedia: スエビ王国"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: "leon", certainty: "uncertain", cause: "ベルベル人の反乱でイスラーム教徒が引き上げ、アストゥリアス王アルフォンソ1世がガリシアを従える", source: "ja.wikipedia: アストゥリアス王国"}
+    - {from: 790, owner: "leon", note: "アストゥリアス王国の一部。9世紀にサンティアゴ・デ・コンポステーラが巡礼地となる。", source: "ja.wikipedia: アストゥリアス王国"}
+
+- id: e_es_asturias
+  name: "アストゥリアス"
+  until: 999
+  select:
+    pieces: [ESP-Asturias]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "アストゥル人の山地。西ゴート王の支配はゆるかった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "ウマイヤ朝の軍がヒホンに総督ムヌーザを置く", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 718, owner: "leon", cause: "ペラーヨが反乱を起こし、コバドンガの戦い（718年または722年）でイスラーム軍を破る（アストゥリアス王国）", source: "ja.wikipedia: アストゥリアス王国"}
+
+- id: e_es_cantabria
+  name: "カンタブリア"
+  until: 999
+  select:
+    pieces: [ESP-Cantabria]
+  timeline:
+    - {from: 476, owner: null, note: "カンタブリア人の山地。西ゴート王に従わなかった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 574, owner: "visigoths", cause: "レオヴィギルド王がカンタブリアを征服する", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 739, owner: "leon", cause: "カンタブリア公ペドロの子アルフォンソ1世がアストゥリアス王となり、カンタブリアをあわせる", source: "ja.wikipedia: アストゥリアス王国"}
+
+- id: e_es_burgos
+  name: "ブルゴス（のちのカスティリャ）"
+  until: 999
+  select:
+    pieces: [ESP-Burgos]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 574, owner: "visigoths", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 800, owner: "leon", certainty: "uncertain", label: "バルドゥリア（カスティリャ）", cause: "アストゥリアス王国の東の山麓（バルドゥリア）に入植が進み、城が築かれる（カスティリャ＝城の国）", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 884, owner: "leon", label: "カスティリャ伯領", cause: "カスティリャ伯ディエゴ・ポルセロスがブルゴスを建てる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 932, owner: "castile", overlord: "leon", cause: "フェルナン・ゴンサレスがカスティリャ伯となり、諸伯領をまとめる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 961, owner: "castile", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャを事実上独立させる", source: "ja.wikipedia: カスティーリャ伯"}
+
+- id: e_es_leon
+  name: "レオン"
+  until: 999
+  select:
+    pieces: [ESP-Leon]
+  timeline:
+    - {from: 476, owner: "suebi", certainty: "uncertain", note: "アストルガはスエヴィ王国の東端。", source: "ja.wikipedia: スエビ王国"}
+    - {from: 585, owner: "visigoths", cause: "西ゴート王レオヴィギルドがスエヴィ王国を併合する", source: "ja.wikipedia: スエビ王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 856, owner: "leon", cause: "オルドーニョ1世がレオン・アストルガに入植させる", source: "ja.wikipedia: アストゥリアス王国"}
+
+- id: e_es_zamora
+  name: "サモラ"
+  until: 999
+  select:
+    pieces: [ESP-Zamora]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 713, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 893, owner: "leon", cause: "アルフォンソ3世がサモラに入植させる", source: "ja.wikipedia: アストゥリアス王国"}
+
+- id: e_es_campos
+  name: "パレンシア・バリャドリード"
+  until: 999
+  select:
+    pieces: [ESP-Palencia, ESP-Valladolid]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 900, owner: "leon", cause: "アルフォンソ3世がドゥエロ川の北岸（シマンカス・トロ・ドゥエニャス）まで入植させる（899年ごろ）", source: "ja.wikipedia: アストゥリアス王国"}
+
+- id: e_es_salamanca
+  name: "サラマンカ"
+  until: 999
+  select:
+    pieces: [ESP-Salamanca]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 713, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 940, owner: "leon", certainty: "uncertain", cause: "シマンカスの戦い（939）の後、ラミロ2世がトルメス川流域に入植させる", source: "ja.wikipedia: レコンキスタ"}
+
+- id: e_es_segovia
+  name: "セゴビア・アビラ"
+  until: 999
+  select:
+    pieces: [ESP-Segovia, ESP-Avila]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 940, owner: "castile", overlord: "leon", certainty: "uncertain", cause: "フェルナン・ゴンサレスがセプルベダに入植させる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 961, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャを事実上独立させる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
+
+- id: e_es_soria
+  name: "ソリア"
+  until: 999
+  select:
+    pieces: [ESP-Soria]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", certainty: "uncertain", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 912, owner: "leon", certainty: "uncertain", label: "カスティリャ伯領", cause: "レオン王に仕えるカスティリャの諸伯がオスマ・サン・エステバン・デ・ゴルマスに城を築く（後ウマイヤ朝とのせめぎ合い）", source: "https://ja.wikipedia.org/wiki/カスティーリャ伯"}
+    - {from: 932, owner: "castile", overlord: "leon", certainty: "uncertain", cause: "フェルナン・ゴンサレスがカスティリャ伯となり、諸伯領をまとめる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
+    - {from: 961, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャを事実上独立させる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
+
+- id: e_es_rioja
+  name: "ラ・リオハ"
+  until: 999
+  select:
+    pieces: [ESP-Rioja_La]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 842, owner: "banu_qasi", cause: "ムーサー・イブン・ムーサーのバヌー・カシー家がエブロ川上流で自立する", source: "https://en.wikipedia.org/wiki/Banu_Qasi"}
+    - {from: 923, owner: "navarre", cause: "パンプローナ王サンチョ・ガルセス1世がナヘラを取る", source: "ja.wikipedia: ナバラ王国"}
+
+- id: e_es_bizkaia
+  name: "ビスカヤ"
+  until: 999
+  select:
+    pieces: [ESP-Bizkaia]
+  timeline:
+    - {from: 476, owner: "vascones", certainty: "uncertain", note: "バスク人（ヴァスコン人）の地。西ゴート王・フランク王に何度も攻められたが、従わなかった。", source: "ja.wikipedia: バスク人"}
+    - {from: 905, owner: "navarre", certainty: "uncertain", cause: "パンプローナ王国が力を伸ばす（ビスカヤ伯領の帰属は説が分かれる）", source: "ja.wikipedia: ナバラ王国"}
+
+- id: e_es_alava
+  name: "アラバ"
+  until: 999
+  select:
+    pieces: [ESP-Alava]
+  timeline:
+    - {from: 476, owner: "vascones", certainty: "uncertain", note: "バスク人の地。", source: "ja.wikipedia: バスク人"}
+    - {from: 760, owner: "leon", certainty: "uncertain", cause: "アストゥリアス王フルエラ1世がアラバの人々を従える（自治が続いた）", source: "ja.wikipedia: アストゥリアス王国"}
+    - {from: 932, owner: "castile", overlord: "leon", certainty: "uncertain", cause: "フェルナン・ゴンサレスがアラバ伯を兼ねる", source: "ja.wikipedia: カスティーリャ伯"}
+    - {from: 961, owner: "castile", certainty: "uncertain", cause: "フェルナン・ゴンサレスがレオン王の内紛に乗じて、カスティリャ（アラバを含む）を事実上独立させる", source: "https://ja.wikipedia.org/wiki/フェルナン・ゴンサレス"}
+
+- id: e_es_gipuzkoa
+  name: "ギプスコア"
+  until: 999
+  select:
+    pieces: [ESP-Gipuzkoa]
+  timeline:
+    - {from: 476, owner: "vascones", certainty: "uncertain", note: "バスク人の地。", source: "ja.wikipedia: バスク人"}
+    - {from: 905, owner: "navarre", certainty: "uncertain", cause: "パンプローナ王国の勢力下に入る", source: "ja.wikipedia: ナバラ王国"}
+
+- id: e_es_navarre
+  name: "ナバラ（パンプローナ）"
+  until: 999
+  select:
+    pieces: [ESP-Navarra]
+  timeline:
+    - {from: 476, owner: "vascones", certainty: "uncertain", note: "バスク人（ヴァスコン人）の地。パンプローナには西ゴートの守備隊が置かれることもあった。", source: "ja.wikipedia: バスク人"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "パンプローナがウマイヤ朝に降伏する", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", certainty: "uncertain", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 799, owner: "vascones", certainty: "uncertain", cause: "パンプローナの人々がイスラーム教徒の総督を殺す", source: "ja.wikipedia: ナバラ王国"}
+    - {from: 806, owner: "frankish_kingdom", certainty: "uncertain", cause: "パンプローナがフランク王国に服属する", source: "ja.wikipedia: ナバラ王国"}
+    - {from: 824, owner: "navarre", cause: "イニゴ・アリスタがパンプローナ王となる（第2次ロンスヴォーの戦いでフランク軍を破る）", source: "ja.wikipedia: ナバラ王国"}
+
+- id: e_es_huesca
+  name: "アラゴン（ハカ・ウエスカ）"
+  until: 999
+  select:
+    pieces: [ESP-Huesca]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 802, owner: "frankish_kingdom", certainty: "uncertain", label: "アラゴン伯領", cause: "フランク王国の下でアスナール・ガリンデスがピレネー山中のアラゴン伯となる（ウエスカ市はイスラーム側）", source: "ja.wikipedia: アラゴン王国"}
+    - {from: 820, owner: "navarre", certainty: "uncertain", label: "アラゴン伯領", cause: "ガルシア（悪伯）がアスナールを追い、パンプローナと結ぶ", source: "ja.wikipedia: アラゴン王国"}
+    - {from: 925, owner: "navarre", label: "アラゴン伯領", cause: "アラゴン伯の女相続人アンドレゴトとパンプローナ王ガルシア・サンチェス1世の結婚で、アラゴン伯領がパンプローナ王家に入る", source: "ja.wikipedia: アラゴン王国"}
+
+- id: e_es_zaragoza
+  name: "サラゴサ"
+  until: 999
+  select:
+    pieces: [ESP-Zaragoza]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 842, owner: "banu_qasi", cause: "バヌー・カシー家のムーサー・イブン・ムーサーがエブロ川流域を支配し「イスパニアの第三の王」と呼ばれる", source: "https://en.wikipedia.org/wiki/Banu_Qasi"}
+    - {from: 862, owner: "cordoba_caliphate", cause: "ムーサーの死の後、アミールのムハンマド1世がサラゴサを取り戻す", source: "https://en.wikipedia.org/wiki/Banu_Qasi"}
+    - {from: 872, owner: "banu_qasi", cause: "ムーサーの子たちがサラゴサで再び自立する", source: "https://en.wikipedia.org/wiki/Banu_Qasi"}
+    - {from: 890, owner: "cordoba_caliphate", cause: "トゥジーブ家がサラゴサの総督となり、後ウマイヤ朝に従う（自立性は強かった）", source: "https://en.wikipedia.org/wiki/Tujibids"}
+
+- id: e_es_teruel
+  name: "テルエル"
+  until: 999
+  select:
+    pieces: [ESP-Teruel]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_castellon
+  name: "カステリョン"
+  until: 999
+  select:
+    pieces: [ESP-Castellon]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_valencia
+  name: "バレンシア"
+  until: 999
+  select:
+    pieces: [ESP-Valencia]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_lleida
+  name: "リェイダ（ウルジェイ・パリャルス）"
+  until: 999
+  select:
+    pieces: [ESP-Lleida]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 798, owner: "frankish_kingdom", certainty: "uncertain", label: "ウルジェイ伯領", cause: "フランク人がピレネーの谷（ウルジェイ・パリャルス）を取る（リェイダ市はイスラーム側）", source: "ja.wikipedia: ヒスパニア辺境伯領"}
+    - {from: 843, owner: "west_francia", certainty: "uncertain", label: "ウルジェイ伯領", cause: "ヴェルダン条約で西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 878, owner: "barcelona", overlord: "west_francia", label: "ウルジェイ伯領", cause: "ギフレ1世（毛深伯）がウルジェイ・セルダーニャ・バルセロナ・ジローナを治める", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 988, owner: "barcelona", label: "ウルジェイ伯領", cause: "バルセロナ伯がフランク王への臣従をやめる", source: "ja.wikipedia: バルセロナ伯"}
+
+- id: e_es_girona
+  name: "ジローナ"
+  until: 999
+  select:
+    pieces: [ESP-Girona]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 716, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 785, owner: "frankish_kingdom", cause: "ジローナの住民がフランク王国に服属する", source: "ja.wikipedia: ヒスパニア辺境伯領"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 878, owner: "barcelona", overlord: "west_francia", cause: "ギフレ1世（毛深伯）がバルセロナ・ジローナ伯となる（897年から世襲）", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 987, owner: "barcelona", overlord: "france", cause: "ユーグ・カペーの即位", source: "ja.wikipedia: ユーグ・カペー"}
+    - {from: 988, owner: "barcelona", cause: "マンスールのバルセロナ略奪（985）で救援がなく、ボレイ2世がフランク王への臣従を更新しない（カタルーニャの事実上の独立）", source: "ja.wikipedia: バルセロナ伯"}
+
+- id: e_es_barcelona
+  name: "バルセロナ"
+  until: 999
+  select:
+    pieces: [ESP-Barcelona]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 716, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 801, owner: "frankish_kingdom", cause: "ルイ（敬虔帝、アキテーヌ王）がバルセロナを落とす（ヒスパニア辺境伯領）", source: "ja.wikipedia: ヒスパニア辺境伯領"}
+    - {from: 843, owner: "west_francia", cause: "ヴェルダン条約で西フランク王国に", source: "ja.wikipedia: ヴェルダン条約"}
+    - {from: 878, owner: "barcelona", overlord: "west_francia", cause: "ギフレ1世（毛深伯）がバルセロナ・ジローナ伯となる（897年から世襲）", source: "ja.wikipedia: バルセロナ伯"}
+    - {from: 987, owner: "barcelona", overlord: "france", cause: "ユーグ・カペーの即位", source: "ja.wikipedia: ユーグ・カペー"}
+    - {from: 988, owner: "barcelona", cause: "マンスールのバルセロナ略奪（985）で救援がなく、ボレイ2世がフランク王への臣従を更新しない（カタルーニャの事実上の独立）", source: "ja.wikipedia: バルセロナ伯"}
+
+- id: e_es_tarragona
+  name: "タラゴナ・トルトサ"
+  until: 999
+  select:
+    pieces: [ESP-Tarragona]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 801, owner: "cordoba_caliphate", certainty: "uncertain", cause: "バルセロナがフランク領となり、タラゴナが境界地帯になる", note: "フランクのヒスパニア辺境とイスラーム側のトルトサの間の、人の少ない境界地帯。", source: "ja.wikipedia: ヒスパニア辺境伯領"}
+
+- id: e_es_toledo
+  name: "トレド"
+  until: 999
+  select:
+    pieces: [ESP-Toledo]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ターリクがグアダレーテの戦いで西ゴート王ロドリーゴを破り、都トレドを落とす", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_madrid
+  name: "マドリード"
+  until: 999
+  select:
+    pieces: [ESP-Madrid]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ターリクがグアダレーテの戦いで西ゴート王ロドリーゴを破り、都トレドを落とす", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_guadalajara
+  name: "グアダラハラ"
+  until: 999
+  select:
+    pieces: [ESP-Guadalajara]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ターリクがグアダレーテの戦いで西ゴート王ロドリーゴを破り、都トレドを落とす", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_cuenca
+  name: "クエンカ"
+  until: 999
+  select:
+    pieces: [ESP-Cuenca]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ターリクがグアダレーテの戦いで西ゴート王ロドリーゴを破り、都トレドを落とす", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_ciudad_real
+  name: "シウダー・レアル"
+  until: 999
+  select:
+    pieces: [ESP-Ciudad_Real]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ターリクがグアダレーテの戦いで西ゴート王ロドリーゴを破り、都トレドを落とす", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_albacete
+  name: "アルバセテ"
+  until: 999
+  select:
+    pieces: [ESP-Albacete]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 713, owner: "umayyad", label: "トゥドミール（テオドミロの領地）", cause: "テオドミロ（トゥドミール）がアブド・アルアズィーズと条約を結び、7つの町の自治を認められる", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_alicante
+  name: "アリカンテ（エルチェ）"
+  until: 999
+  select:
+    pieces: [ESP-Alicante]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 552, owner: "byzantine", cause: "西ゴートの内紛に乗じ、ユスティニアヌスが南東の沿岸を取る（ビザンツ領スパニア）", source: "ja.wikipedia: スパニア"}
+    - {from: 624, owner: "visigoths", cause: "スインティラ王がビザンツ勢力をヒスパニアから追い出す", source: "ja.wikipedia: スパニア"}
+    - {from: 713, owner: "umayyad", label: "トゥドミール（テオドミロの領地）", cause: "テオドミロ（トゥドミール）がアブド・アルアズィーズと条約を結び、7つの町の自治を認められる", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_murcia
+  name: "ムルシア（カルタヘナ）"
+  until: 999
+  select:
+    pieces: [ESP-Murcia]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 552, owner: "byzantine", cause: "西ゴートの内紛に乗じ、ユスティニアヌスが南東の沿岸を取る（ビザンツ領スパニア）", source: "ja.wikipedia: スパニア"}
+    - {from: 624, owner: "visigoths", cause: "スインティラ王がビザンツ勢力をヒスパニアから追い出す", source: "ja.wikipedia: スパニア"}
+    - {from: 713, owner: "umayyad", label: "トゥドミール（テオドミロの領地）", cause: "テオドミロ（トゥドミール）がアブド・アルアズィーズと条約を結び、7つの町の自治を認められる", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_almeria
+  name: "アルメリア"
+  until: 999
+  select:
+    pieces: [ESP-Almeria]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 552, owner: "byzantine", cause: "西ゴートの内紛に乗じ、ユスティニアヌスが南東の沿岸を取る（ビザンツ領スパニア）", source: "ja.wikipedia: スパニア"}
+    - {from: 624, owner: "visigoths", cause: "スインティラ王がビザンツ勢力をヒスパニアから追い出す", source: "ja.wikipedia: スパニア"}
+    - {from: 713, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_granada
+  name: "グラナダ"
+  until: 999
+  select:
+    pieces: [ESP-Granada]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 572, owner: "visigoths", cause: "レオヴィギルド王がコルドバなどバエティカの諸都市を従える（571–572年）", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_malaga
+  name: "マラガ"
+  until: 999
+  select:
+    pieces: [ESP-Malaga]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 552, owner: "byzantine", cause: "西ゴートの内紛に乗じ、ユスティニアヌスが南東の沿岸を取る（ビザンツ領スパニア）", source: "ja.wikipedia: スパニア"}
+    - {from: 615, owner: "visigoths", cause: "シセブート王がマラガを取る", source: "ja.wikipedia: スパニア"}
+    - {from: 711, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 884, owner: "bobastro", certainty: "uncertain", cause: "ウマル・イブン・ハフスーンがボバストロの山城を拠点に後ウマイヤ朝に背き、マラガの山地を支配する（880年代）", source: "https://en.wikipedia.org/wiki/Umar_ibn_Hafsun"}
+    - {from: 928, owner: "cordoba_caliphate", cause: "アブド・アッラフマーン3世がボバストロを落とす", source: "https://en.wikipedia.org/wiki/Umar_ibn_Hafsun"}
+
+- id: e_es_cadiz
+  name: "カディス（メディナ・シドニア）"
+  until: 999
+  select:
+    pieces: [ESP-Cadiz]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 552, owner: "byzantine", certainty: "uncertain", cause: "ビザンツ帝国がアシドナ（メディナ・シドニア）を取る（範囲は説が分かれる）", source: "ja.wikipedia: スパニア"}
+    - {from: 571, owner: "visigoths", cause: "レオヴィギルド王がアシドナを取り戻す", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ターリクがジブラルタル海峡を渡り、グアダレーテの戦いで西ゴート王ロドリーゴを破る", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_cordoba
+  name: "コルドバ"
+  until: 999
+  select:
+    pieces: [ESP-Cordoba]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 572, owner: "visigoths", cause: "レオヴィギルド王がコルドバなどバエティカの諸都市を従える（571–572年）", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_jaen
+  name: "ハエン"
+  until: 999
+  select:
+    pieces: [ESP-Jaen]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 572, owner: "visigoths", cause: "レオヴィギルド王がコルドバなどバエティカの諸都市を従える（571–572年）", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 711, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_sevilla
+  name: "セビーリャ"
+  until: 999
+  select:
+    pieces: [ESP-Sevilla]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 572, owner: "visigoths", cause: "レオヴィギルド王がコルドバなどバエティカの諸都市を従える（571–572年）", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 712, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_huelva
+  name: "ウエルバ"
+  until: 999
+  select:
+    pieces: [ESP-Huelva]
+  timeline:
+    - {from: 476, owner: "visigoths", certainty: "uncertain", note: "バエティカ（アンダルシア）のヒスパノ＝ローマ人の都市は、6世紀後半まで西ゴート王に従わないことが多かった。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 572, owner: "visigoths", cause: "レオヴィギルド王がコルドバなどバエティカの諸都市を従える（571–572年）", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 712, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_badajoz
+  name: "バダホス（メリダ）"
+  until: 999
+  select:
+    pieces: [ESP-Badajoz]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 713, owner: "umayyad", cause: "ムーサー・イブン・ヌサイルがメリダを落とす（713年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_caceres
+  name: "カセレス"
+  until: 999
+  select:
+    pieces: [ESP-Caceres]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 713, owner: "umayyad", cause: "ムーサー・イブン・ヌサイルがメリダを落とす（713年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_es_mallorca
+  name: "マヨルカ島・イビサ島"
+  until: 999
+  select:
+    pieces: [ESP-Balears_Illes]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", note: "ヴァンダル王国の島。", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 534, owner: "byzantine", cause: "ヴァンダル王国の滅亡でビザンツ帝国の領土となる", source: "ja.wikipedia: バレアレス諸島"}
+    - {from: 708, owner: "byzantine", certainty: "nominal", cause: "イスラーム勢力の襲撃を受け、貢納の条約を結ぶ（ビザンツの支配は名目的になる）", source: "ja.wikipedia: バレアレス諸島"}
+    - {from: 902, owner: "cordoba_caliphate", cause: "イサーム・アルハウラーニーが後ウマイヤ朝のアミールのためにバレアレス諸島を征服する", source: "ja.wikipedia: バレアレス諸島"}
+
+- id: e_es_menorca
+  name: "メノルカ島"
+  until: 999
+  select:
+    pieces: [ESP-Balears_Illes_Menorca]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", note: "ヴァンダル王国の島。", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 534, owner: "byzantine", cause: "ヴァンダル王国の滅亡でビザンツ帝国の領土となる", source: "ja.wikipedia: バレアレス諸島"}
+    - {from: 708, owner: "byzantine", certainty: "nominal", cause: "イスラーム勢力の襲撃を受け、貢納の条約を結ぶ（ビザンツの支配は名目的になる）", source: "ja.wikipedia: バレアレス諸島"}
+    - {from: 902, owner: "cordoba_caliphate", cause: "イサーム・アルハウラーニーが後ウマイヤ朝のアミールのためにバレアレス諸島を征服する", source: "ja.wikipedia: バレアレス諸島"}
+
+- id: e_es_canaries
+  name: "カナリア諸島"
+  until: 999
+  select:
+    pieces: [ESP-Palmas_Las, ESP-Santa_Cruz_de_Tenerife]
+  timeline:
+    - {from: 476, owner: null, note: "先住民（グアンチェ人など）の島々。国家の支配は及ばない。", source: "ja.wikipedia: カナリア諸島"}
+
+- id: e_es_ceuta
+  name: "セウタ"
+  until: 999
+  select:
+    pieces: [ESP-Ceuta]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", certainty: "uncertain", source: "ja.wikipedia: セウタ"}
+    - {from: 534, owner: "byzantine", cause: "ヴァンダル王国の滅亡でビザンツ領（セプテム）となる", source: "ja.wikipedia: セウタ"}
+    - {from: 710, owner: "umayyad", cause: "セウタの伯ユリアヌスがムーサー・イブン・ヌサイルに降る（伝承）", source: "ja.wikipedia: セウタ"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ベルベル人の大反乱", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 931, owner: "cordoba_caliphate", cause: "アブド・アッラフマーン3世がセウタを取る", source: "ja.wikipedia: セウタ"}
+
+- id: e_es_melilla
+  name: "メリリャ"
+  until: 999
+  select:
+    pieces: [ESP-Melilla]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", source: "ja.wikipedia: メリリャ"}
+    - {from: 710, owner: "nekor", certainty: "uncertain", cause: "ネコール王国（サーリフ家）の勢力下に入る", source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"}
+    - {from: 927, owner: "cordoba_caliphate", cause: "後ウマイヤ朝がメリリャを取る", source: "ja.wikipedia: メリリャ"}
+
+- id: e_pt_north
+  name: "ミーニョ・ドウロ・トラス＝オス＝モンテス"
+  until: 999
+  select:
+    regions: [m_pt_north]
+  timeline:
+    - {from: 476, owner: "suebi", note: "ガラエキア（ガリシア）のスエヴィ王国（都はブラガ）。", source: "ja.wikipedia: スエビ王国"}
+    - {from: 585, owner: "visigoths", cause: "西ゴート王レオヴィギルドがスエヴィ王国を併合する", source: "ja.wikipedia: スエビ王国"}
+    - {from: 714, owner: "umayyad", certainty: "uncertain", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: "leon", certainty: "uncertain", cause: "ベルベル人の反乱でイスラーム教徒が引き上げ、アストゥリアス王国の勢力が及ぶ", source: "ja.wikipedia: アストゥリアス王国"}
+    - {from: 868, owner: "leon", label: "ポルトゥカーレ伯領", cause: "ヴィマラ・ペレスがポルト（ポルトゥカーレ）に入植させる（ポルトガル伯領の始まり）", source: "ja.wikipedia: ポルトゥカーレ伯領"}
+
+- id: e_pt_beira_n
+  name: "ベイラ北部（ヴィゼウ・グアルダ）"
+  until: 999
+  select:
+    regions: [m_pt_beira_n]
+  timeline:
+    - {from: 476, owner: "suebi", note: "ガラエキア（ガリシア）のスエヴィ王国（都はブラガ）。", source: "ja.wikipedia: スエビ王国"}
+    - {from: 585, owner: "visigoths", cause: "西ゴート王レオヴィギルドがスエヴィ王国を併合する", source: "ja.wikipedia: スエビ王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 740, owner: null, cause: "ベルベル人の反乱で、北西部のイスラーム教徒の守備隊が引き上げる", note: "ドゥエロ川流域は、イスラーム教徒とキリスト教徒の間の人の少ない地帯（「ドゥエロの砂漠」。どこまで無人だったかは説が分かれる）。", source: "ja.wikipedia: レコンキスタ"}
+    - {from: 880, owner: "leon", certainty: "uncertain", cause: "アルフォンソ3世の時代にヴィゼウまで入植が進む", source: "ja.wikipedia: アストゥリアス王国"}
+    - {from: 987, owner: "cordoba_caliphate", cause: "マンスール（アルマンゾル）がコインブラ・ヴィゼウを奪い返す", source: "ja.wikipedia: マンスール (後ウマイヤ朝)"}
+
+- id: e_pt_coimbra
+  name: "コインブラ・アヴェイロ"
+  until: 999
+  select:
+    regions: [m_pt_coimbra]
+  timeline:
+    - {from: 476, owner: "suebi", certainty: "uncertain", note: "スエヴィ王国の南端（468年にコニンブリガを略奪）。", source: "ja.wikipedia: スエビ王国"}
+    - {from: 585, owner: "visigoths", cause: "西ゴート王レオヴィギルドがスエヴィ王国を併合する", source: "ja.wikipedia: スエビ王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+    - {from: 878, owner: "leon", cause: "アルフォンソ3世の伯エルメネヒルド・グティエレスがコインブラを取る", source: "ja.wikipedia: アストゥリアス王国"}
+    - {from: 987, owner: "cordoba_caliphate", cause: "マンスール（アルマンゾル）がコインブラを奪い返す", source: "ja.wikipedia: マンスール (後ウマイヤ朝)"}
+
+- id: e_pt_leiria
+  name: "レイリア"
+  until: 999
+  select:
+    regions: [m_pt_leiria]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_lisbon
+  name: "リスボン・サンタレン"
+  until: 999
+  select:
+    regions: [m_pt_lisbon]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_setubal
+  name: "セトゥーバル"
+  until: 999
+  select:
+    regions: [m_pt_setubal]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_beira_s
+  name: "ベイラ南部・アレンテージョ北部"
+  until: 999
+  select:
+    regions: [m_pt_beira_s]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_evora
+  name: "エヴォラ"
+  until: 999
+  select:
+    regions: [m_pt_evora]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_beja
+  name: "ベジャ"
+  until: 999
+  select:
+    regions: [m_pt_beja]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 714, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_algarve
+  name: "アルガルヴェ"
+  until: 999
+  select:
+    regions: [m_pt_algarve]
+  timeline:
+    - {from: 476, owner: "visigoths", note: "西ゴート王エウリックがヒスパニアの大半を従えた（472–476年にタラコネンシスを征服）。", source: "ja.wikipedia: 西ゴート王国"}
+    - {from: 713, owner: "umayyad", cause: "ウマイヤ朝のヒスパニア征服（711–716年）", source: "ja.wikipedia: ウマイヤ朝のヒスパニア征服"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", label: "アンダルスの総督（フィフル家）", cause: "ウマイヤ朝が倒れ、アンダルスの総督ユースフ・フィフリーが自立する（アッバース朝を名目上認めたとされる。要確認）", source: "ja.wikipedia: アル＝アンダルス"}
+    - {from: 756, owner: "cordoba_caliphate", cause: "ウマイヤ家のアブド・アッラフマーン1世がコルドバで後ウマイヤ朝を建てる", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_pt_islands
+  name: "マデイラ諸島・アゾレス諸島"
+  until: 999
+  select:
+    regions: [m_pt_madeira, m_pt_azores]
+  timeline:
+    - {from: 476, owner: null, note: "無人の島々。", source: "ja.wikipedia: マデイラ諸島"}
+
+- id: e_gb_kent
+  name: "ケント"
+  until: 999
+  select:
+    pieces: [GBR-Kent, GBR-Medway, GBR-Bexley, GBR-Bromley, GBR-Greenwich, GBR-Lewisham]
+  timeline:
+    - {from: 476, owner: "kent", note: "ジュート人のケント王国（ヘンギストの伝承）。", source: "ja.wikipedia: ケント王国"}
+    - {from: 764, owner: "kent", overlord: "mercia", cause: "マーシア王オファがケントを従える", source: "ja.wikipedia: マーシア王国"}
+    - {from: 785, owner: "mercia", cause: "オファがケントの王家を廃し、直接治める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 796, owner: "kent", cause: "オファの死後、エアドベルト・プレーンがケントで反乱を起こす", source: "ja.wikipedia: ケント王国"}
+    - {from: 798, owner: "mercia", cause: "マーシア王コエンウルフがケントを取り戻す", source: "ja.wikipedia: マーシア王国"}
+    - {from: 825, owner: "britain", cause: "エレンダンの戦いでウェセックス王エグバートがマーシアを破り、ケント・サセックス・サリー・エセックスを取る", source: "ja.wikipedia: エグバート (ウェセックス王)"}
+
+- id: e_gb_surrey
+  name: "サリー（テムズ川の南のロンドン）"
+  until: 999
+  select:
+    pieces: [GBR-Surrey, GBR-Croydon, GBR-Sutton, GBR-Kingston_upon_Thames, GBR-Merton, GBR-Wandsworth, GBR-Lambeth, GBR-Southwark, GBR-Richmond_upon_Thames]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 600, owner: "kent", certainty: "uncertain", note: "ケント王エゼルベルトの勢力下。", source: "ja.wikipedia: ケント王国"}
+    - {from: 670, owner: "mercia", cause: "マーシア王ウルフヘレがサリーを従える", source: "ja.wikipedia: マーシア王国"}
+    - {from: 686, owner: "britain", cause: "ウェセックス王カドワラがサリー・サセックス・ケントに進出する", source: "ja.wikipedia: ウェセックス王国"}
+    - {from: 716, owner: "mercia", cause: "マーシア王エゼルバルドの覇権", source: "ja.wikipedia: マーシア王国"}
+    - {from: 825, owner: "britain", cause: "エレンダンの戦いの後、エグバートがサリーを取る", source: "ja.wikipedia: エグバート (ウェセックス王)"}
+
+- id: e_gb_london
+  name: "ロンドン（ミドルセックス）"
+  until: 999
+  select:
+    pieces: [GBR-City_of_London, GBR-Westminster, GBR-Camden, GBR-Islington, GBR-Hackney, GBR-Tower_Hamlets, GBR-Kensington_and_Chelsea, GBR-Hammersmith_and_Fulham, GBR-Brent, GBR-Ealing, GBR-Hounslow, GBR-Hillingdon, GBR-Harrow, GBR-Barnet, GBR-Enfield, GBR-Haringey, GBR-Waltham_Forest]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ時代のロンディニウムはほとんど廃れていた。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 550, owner: "essex", certainty: "uncertain", cause: "東サクソン人（エセックス）がロンドン周辺に定住する", source: "ja.wikipedia: エセックス王国"}
+    - {from: 604, owner: "essex", cause: "ロンドンにセント・ポール大聖堂の司教座が置かれる（ケント王エゼルベルトの保護）", source: "ja.wikipedia: エセックス王国"}
+    - {from: 670, owner: "mercia", cause: "マーシア王ウルフヘレの時代からロンドンはマーシアの町となる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", certainty: "uncertain", cause: "デーン人の大軍がロンドンで越冬し（871–872年）、マーシアはデーン人に従う王ケオルウルフ2世のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 886, owner: "britain", cause: "アルフレッド大王がロンドンを取り、マーシアの太守エゼルレッドに預ける", source: "ja.wikipedia: アルフレッド大王"}
+
+- id: e_gb_essex
+  name: "エセックス・ハートフォードシャー"
+  until: 999
+  select:
+    pieces: [GBR-Essex, GBR-Southend_on_Sea, GBR-Thurrock, GBR-Newham, GBR-Redbridge, GBR-Barking_and_Dagenham, GBR-Havering, GBR-Hertfordshire]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 527, owner: "essex", note: "東サクソン人のエセックス王国（建国の年は伝承）。", source: "ja.wikipedia: エセックス王国"}
+    - {from: 709, owner: "essex", overlord: "mercia", cause: "エセックスがマーシア王の覇権の下に入る（8世紀）", source: "ja.wikipedia: エセックス王国"}
+    - {from: 825, owner: "britain", cause: "エレンダンの戦いの後、エセックスがウェセックス王エグバートに服属する", source: "ja.wikipedia: エグバート (ウェセックス王)"}
+    - {from: 880, owner: "danelaw", cause: "アルフレッド大王とグスルムの協定で、リー川の東がデーン人の王グスルムの地となる", source: "ja.wikipedia: デーンロウ"}
+    - {from: 917, owner: "britain", cause: "エドワード長兄王がデーンローの南部（イースト・アングリア・エセックス・ベッドフォードなど）を征服する", source: "ja.wikipedia: デーンロウ"}
+
+- id: e_gb_sussex
+  name: "サセックス"
+  until: 999
+  select:
+    pieces: [GBR-East_Sussex, GBR-West_Sussex, GBR-Brighton_and_Hove]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 477, owner: "sussex", cause: "アエレがサセックスに上陸する（伝承）", source: "ja.wikipedia: サセックス王国"}
+    - {from: 686, owner: "sussex", overlord: "britain", cause: "ウェセックス王カドワラがサセックスを征服する", source: "ja.wikipedia: サセックス王国"}
+    - {from: 771, owner: "sussex", overlord: "mercia", cause: "マーシア王オファがヘイスティングズの人々を破り、サセックスを従える", source: "ja.wikipedia: サセックス王国"}
+    - {from: 825, owner: "britain", cause: "エレンダンの戦いの後、サセックスがウェセックスに服属する", source: "ja.wikipedia: エグバート (ウェセックス王)"}
+
+- id: e_gb_wight
+  name: "ワイト島"
+  until: 999
+  select:
+    pieces: [GBR-Isle_of_Wight]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", label: "ジュート人", note: "ジュート人の住む島。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 686, owner: "britain", cause: "ウェセックス王カドワラがワイト島を征服する（イングランドで最後の異教の王国）", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_hants
+  name: "ハンプシャー"
+  until: 999
+  select:
+    pieces: [GBR-Hampshire, GBR-Southampton]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 519, owner: "britain", certainty: "uncertain", cause: "セルディックがウェセックス王となる（伝承）", source: "ja.wikipedia: ウェセックス王国"}
+    - {from: 552, owner: "britain", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_wilts
+  name: "ウィルトシャー"
+  until: 999
+  select:
+    pieces: [GBR-Wiltshire, GBR-Swindon]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 552, owner: "britain", cause: "キンリックがオールド・セーラムでブリトン人を破る（アングロ＝サクソン年代記）", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_dorset
+  name: "ドーセット"
+  until: 999
+  select:
+    pieces: [GBR-Dorset, GBR-Bournemouth_Christchurch_and_Poole]
+  timeline:
+    - {from: 476, owner: "dumnonia", certainty: "uncertain", note: "ブリトン人のドゥムノニア王国の東部（ドゥロトリゲス族の地）。", source: "ja.wikipedia: ドゥムノニア"}
+    - {from: 660, owner: "britain", cause: "ウェセックスがドーセットに広がる（7世紀半ば）", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_berks
+  name: "バークシャー"
+  until: 999
+  select:
+    pieces: [GBR-West_Berkshire, GBR-Reading, GBR-Wokingham, GBR-Bracknell_Forest, GBR-Windsor_and_Maidenhead, GBR-Slough]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 550, owner: "britain", certainty: "uncertain", note: "ウェセックスの起こった上テムズ川の地。", source: "ja.wikipedia: ウェセックス王国"}
+    - {from: 779, owner: "mercia", cause: "マーシア王オファがベンジントンの戦いでウェセックスを破る", source: "ja.wikipedia: マーシア王国"}
+    - {from: 844, owner: "britain", cause: "バークシャーがウェセックスに戻る（9世紀半ば）", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_upper_thames
+  name: "オックスフォードシャー・バッキンガムシャー"
+  until: 999
+  select:
+    pieces: [GBR-Oxfordshire, GBR-Buckinghamshire, GBR-Milton_Keynes]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 550, owner: "britain", certainty: "uncertain", note: "ウェセックス（ゲウィッサ族）の初期の地。ドーチェスターに司教座（634年）。", source: "ja.wikipedia: ウェセックス王国"}
+    - {from: 661, owner: "mercia", cause: "マーシア王ウルフヘレが上テムズ川流域を取る", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", cause: "マーシアが二分され、西半分はケオルウルフ2世（デーン人に従う）のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 883, owner: "mercia", overlord: "britain", cause: "マーシアの太守エゼルレッドがアルフレッド大王の宗主権を認める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 918, owner: "britain", cause: "マーシアの貴婦人エゼルフレッドが死に、兄のエドワード長兄王がマーシアをウェセックスに合わせる", source: "ja.wikipedia: マーシア王国"}
+
+- id: e_gb_somerset
+  name: "サマセット"
+  until: 999
+  select:
+    pieces: [GBR-Somerset, GBR-North_Somerset]
+  timeline:
+    - {from: 476, owner: "dumnonia", certainty: "uncertain", source: "ja.wikipedia: ドゥムノニア"}
+    - {from: 658, owner: "britain", certainty: "uncertain", cause: "ウェセックス王ケンワルフがペオヌムでブリトン人を破る", source: "ja.wikipedia: ウェセックス王国"}
+    - {from: 682, owner: "britain", cause: "ウェセックス王ケントウィネがブリトン人を海まで追う", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_hwicce
+  name: "グロスターシャー・ウスターシャー（フウィッチェ）"
+  until: 999
+  select:
+    pieces: [GBR-Gloucestershire, GBR-South_Gloucestershire, GBR-Bristol_City_of, GBR-Bath_and_North_East_Somerset, GBR-Worcestershire]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 577, owner: "britain", cause: "ディラムの戦いでウェセックスがグロスター・サイレンセスター・バースを取る", source: "ja.wikipedia: ウェセックス王国"}
+    - {from: 628, owner: "mercia", label: "フウィッチェ", cause: "サイレンセスターの戦いの後、マーシア王ペンダがセヴァーン川下流を取る（フウィッチェ王国はマーシアの属国）", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", cause: "マーシアが二分され、西半分はケオルウルフ2世（デーン人に従う）のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 883, owner: "mercia", overlord: "britain", cause: "マーシアの太守エゼルレッドがアルフレッド大王の宗主権を認める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 918, owner: "britain", cause: "マーシアの貴婦人エゼルフレッドが死に、兄のエドワード長兄王がマーシアをウェセックスに合わせる", source: "ja.wikipedia: マーシア王国"}
+
+- id: e_gb_hereford
+  name: "ヘレフォードシャー"
+  until: 999
+  select:
+    pieces: [GBR-Herefordshire_County_of]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 656, owner: "mercia", certainty: "uncertain", label: "マゴンサエテ", cause: "マーシアの属国マゴンサエテが置かれる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 700, owner: "mercia", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", cause: "マーシアが二分され、西半分はケオルウルフ2世（デーン人に従う）のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 883, owner: "mercia", overlord: "britain", cause: "マーシアの太守エゼルレッドがアルフレッド大王の宗主権を認める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 918, owner: "britain", cause: "マーシアの貴婦人エゼルフレッドが死に、兄のエドワード長兄王がマーシアをウェセックスに合わせる", source: "ja.wikipedia: マーシア王国"}
+
+- id: e_gb_devon
+  name: "デヴォン"
+  until: 999
+  select:
+    pieces: [GBR-Devon, GBR-Plymouth, GBR-Torbay]
+  timeline:
+    - {from: 476, owner: "dumnonia", note: "ブリトン人のドゥムノニア王国。", source: "ja.wikipedia: ドゥムノニア"}
+    - {from: 710, owner: "britain", cause: "ウェセックス王イネがドゥムノニア王ゲライントを破る", source: "ja.wikipedia: ウェセックス王国"}
+
+- id: e_gb_cornwall
+  name: "コーンウォール"
+  until: 999
+  select:
+    pieces: [GBR-Cornwall, GBR-Isles_of_Scilly]
+  timeline:
+    - {from: 476, owner: "dumnonia", note: "ブリトン人のドゥムノニア王国（710年ごろからコーンウォール王国）。", source: "ja.wikipedia: ドゥムノニア"}
+    - {from: 838, owner: "dumnonia", overlord: "britain", cause: "ヒングストン・ダウンの戦いでウェセックス王エグバートがコーンウォール人とデーン人を破る", source: "ja.wikipedia: コーンウォール"}
+    - {from: 936, owner: "britain", cause: "エゼルスタンがテイマー川を境と定め、コーンウォールをイングランドに組み込む", source: "ja.wikipedia: エゼルスタン"}
+
+- id: e_gb_shrops
+  name: "シュロップシャー"
+  until: 999
+  select:
+    pieces: [GBR-Shropshire, GBR-Telford_and_Wrekin]
+  timeline:
+    - {from: 476, owner: "powys", certainty: "uncertain", note: "ポウィス王国の東部（ペングウェルン）。", source: "ja.wikipedia: ポウィス王国"}
+    - {from: 656, owner: "mercia", certainty: "uncertain", cause: "マーシアがペングウェルンの地を取る", source: "ja.wikipedia: マーシア王国"}
+    - {from: 700, owner: "mercia", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", cause: "マーシアが二分され、西半分はケオルウルフ2世（デーン人に従う）のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 883, owner: "mercia", overlord: "britain", cause: "マーシアの太守エゼルレッドがアルフレッド大王の宗主権を認める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 918, owner: "britain", cause: "マーシアの貴婦人エゼルフレッドが死に、兄のエドワード長兄王がマーシアをウェセックスに合わせる", source: "ja.wikipedia: マーシア王国"}
+
+- id: e_gb_cheshire
+  name: "チェシャー"
+  until: 999
+  select:
+    pieces: [GBR-Cheshire_East, GBR-Cheshire_West_and_Chester, GBR-Halton, GBR-Warrington, GBR-Wirral]
+  timeline:
+    - {from: 476, owner: "powys", certainty: "uncertain", source: "ja.wikipedia: ポウィス王国"}
+    - {from: 656, owner: "mercia", certainty: "uncertain", cause: "チェスターの戦い（616年ごろ）の後、マーシアが進出する", source: "ja.wikipedia: マーシア王国"}
+    - {from: 700, owner: "mercia", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", cause: "マーシアが二分され、西半分はケオルウルフ2世（デーン人に従う）のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 883, owner: "mercia", overlord: "britain", cause: "マーシアの太守エゼルレッドがアルフレッド大王の宗主権を認める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 918, owner: "britain", cause: "マーシアの貴婦人エゼルフレッドが死に、兄のエドワード長兄王がマーシアをウェセックスに合わせる", source: "ja.wikipedia: マーシア王国"}
+
+- id: e_gb_mercia_w
+  name: "マーシアの中心（スタッフォードシャー・ウォリックシャー・バーミンガム）"
+  until: 999
+  select:
+    pieces: [GBR-Staffordshire, GBR-Stoke_on_Trent, GBR-Wolverhampton, GBR-Walsall, GBR-Sandwell, GBR-Dudley, GBR-Birmingham, GBR-Solihull, GBR-Coventry, GBR-Warwickshire]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 550, owner: "anglo_saxons", certainty: "uncertain", cause: "アングル人がトレント川の上流に定住する", source: "ja.wikipedia: マーシア王国"}
+    - {from: 600, owner: "mercia", note: "マーシア王国（都タムワース）。", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "mercia", cause: "マーシアが二分され、西半分はケオルウルフ2世（デーン人に従う）のものとなる", source: "ja.wikipedia: マーシア王国"}
+    - {from: 883, owner: "mercia", overlord: "britain", cause: "マーシアの太守エゼルレッドがアルフレッド大王の宗主権を認める", source: "ja.wikipedia: マーシア王国"}
+    - {from: 918, owner: "britain", cause: "マーシアの貴婦人エゼルフレッドが死に、兄のエドワード長兄王がマーシアをウェセックスに合わせる", source: "ja.wikipedia: マーシア王国"}
+
+- id: e_gb_mercia_e
+  name: "東マーシア（ダービー・ノッティンガム・レスター）"
+  until: 999
+  select:
+    pieces: [GBR-Derby, GBR-Derbyshire, GBR-Nottingham, GBR-Nottinghamshire, GBR-Leicester, GBR-Leicestershire, GBR-Rutland]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 600, owner: "mercia", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "danelaw", cause: "デーン人の大軍がマーシアの東半分を分け取り、定住する（デーンロー、五城市）", source: "ja.wikipedia: デーンロウ"}
+    - {from: 918, owner: "britain", cause: "エドワード長兄王とエゼルフレッドがダービー・レスター・ノッティンガム・リンカン・スタンフォード（五城市）を取る", source: "ja.wikipedia: デーンロウ"}
+    - {from: 940, owner: "york_vikings", cause: "ダブリン王オーラヴ・グスフリスソンがヨークに続いて五城市を取る", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 942, owner: "britain", cause: "エドマンド1世が五城市を取り戻す", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+
+- id: e_gb_middle_angles
+  name: "ノーサンプトン・ベッドフォード（中アングル）"
+  until: 999
+  select:
+    pieces: [GBR-Northamptonshire, GBR-Peterborough, GBR-Bedford, GBR-Central_Bedfordshire, GBR-Luton]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 653, owner: "mercia", cause: "ペンダの子ペアダが中アングルの王となりキリスト教を受け入れる（マーシアの一部）", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "danelaw", cause: "デーン人の大軍がマーシアの東半分を分け取り、定住する（デーンロー、五城市）", source: "ja.wikipedia: デーンロウ"}
+    - {from: 917, owner: "britain", cause: "エドワード長兄王がデーンローの南部（イースト・アングリア・エセックス・ベッドフォードなど）を征服する", source: "ja.wikipedia: デーンロウ"}
+
+- id: e_gb_east_anglia
+  name: "イースト・アングリア"
+  until: 999
+  select:
+    pieces: [GBR-Norfolk, GBR-Suffolk, GBR-Cambridgeshire]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 520, owner: "east_anglia", note: "ウッフィンガス家のイースト・アングリア王国（サットン・フーの船葬墓はレドワルド王の墓とされる）。", source: "ja.wikipedia: イースト・アングリア王国"}
+    - {from: 794, owner: "east_anglia", overlord: "mercia", cause: "マーシア王オファがイースト・アングリア王エゼルベルトを殺す", source: "ja.wikipedia: イースト・アングリア王国"}
+    - {from: 825, owner: "east_anglia", cause: "エレンダンの戦いの後、イースト・アングリアがマーシアから自立する", source: "ja.wikipedia: イースト・アングリア王国"}
+    - {from: 869, owner: "danelaw", cause: "デーン人の大軍がイースト・アングリア王エドマンドを殺す（のちグスルムの王国）", source: "ja.wikipedia: デーンロウ"}
+    - {from: 917, owner: "britain", cause: "エドワード長兄王がデーンローの南部（イースト・アングリア・エセックス・ベッドフォードなど）を征服する", source: "ja.wikipedia: デーンロウ"}
+
+- id: e_gb_lindsey
+  name: "リンカンシャー（リンジー）"
+  until: 999
+  select:
+    pieces: [GBR-Lincolnshire, GBR-North_Lincolnshire, GBR-North_East_Lincolnshire]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 600, owner: "lindsey", note: "アングル人のリンジー王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Lindsey"}
+    - {from: 627, owner: "lindsey", overlord: "northumbria", cause: "ノーサンブリア王エドウィンがリンジーを従える", source: "https://en.wikipedia.org/wiki/Kingdom_of_Lindsey"}
+    - {from: 679, owner: "mercia", cause: "トレント川の戦いでマーシアがノーサンブリアを破り、リンジーを取る", source: "ja.wikipedia: マーシア王国"}
+    - {from: 877, owner: "danelaw", cause: "デーン人の大軍がマーシアの東半分を分け取り、定住する（デーンロー、五城市）", source: "ja.wikipedia: デーンロウ"}
+    - {from: 918, owner: "britain", cause: "エドワード長兄王とエゼルフレッドがダービー・レスター・ノッティンガム・リンカン・スタンフォード（五城市）を取る", source: "ja.wikipedia: デーンロウ"}
+    - {from: 940, owner: "york_vikings", cause: "ダブリン王オーラヴ・グスフリスソンがヨークに続いて五城市を取る", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 942, owner: "britain", cause: "エドマンド1世が五城市を取り戻す", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+
+- id: e_gb_deira
+  name: "ヨークシャー（デイラ）"
+  until: 999
+  select:
+    pieces: [GBR-East_Riding_of_Yorkshire, GBR-Kingston_upon_Hull_City_of, GBR-York, GBR-North_Yorkshire, GBR-Middlesbrough, GBR-Redcar_and_Cleveland, GBR-Stockton_on_Tees, GBR-Sheffield, GBR-Rotherham, GBR-Barnsley, GBR-Doncaster]
+  timeline:
+    - {from: 476, owner: "anglo_saxons", certainty: "uncertain", note: "アングロ＝サクソン人が定住し始めた地（王国が形づくられる前）。", source: "ja.wikipedia: アングロ・サクソン人"}
+    - {from: 560, owner: "northumbria", note: "アングル人のデイラ王国（604年ごろバーニシアと一つになりノーサンブリア王国となる）。", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 867, owner: "york_vikings", cause: "デーン人の大軍がヨークを取り、ノーサンブリア王エラを殺す（ヨーク王国）", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 927, owner: "britain", cause: "エゼルスタンがヨークを取り、イングランドを統一する", source: "ja.wikipedia: エゼルスタン"}
+    - {from: 939, owner: "york_vikings", cause: "エゼルスタンの死後、ダブリン王オーラヴ・グスフリスソンがヨークを取る", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 944, owner: "britain", cause: "エドマンド1世がヨークを取り戻す", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 947, owner: "york_vikings", certainty: "uncertain", cause: "ノルウェー王家のエーリク血斧王がヨーク王となる（947–948年、952–954年）", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 954, owner: "britain", cause: "エーリク血斧王が追われ、ヨーク王国が終わる。ノーサンブリアはイングランド王の伯領となる", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+
+- id: e_gb_elmet
+  name: "エルメット（ウェスト・ヨークシャー）"
+  until: 999
+  select:
+    pieces: [GBR-Leeds, GBR-Bradford, GBR-Calderdale, GBR-Kirklees, GBR-Wakefield]
+  timeline:
+    - {from: 476, owner: "britons", label: "エルメット", note: "ブリトン人のエルメット王国。", source: "https://en.wikipedia.org/wiki/Elmet"}
+    - {from: 617, owner: "northumbria", cause: "ノーサンブリア王エドウィンがエルメットを征服する", source: "https://en.wikipedia.org/wiki/Elmet"}
+    - {from: 867, owner: "york_vikings", cause: "デーン人の大軍がヨークを取り、ノーサンブリア王エラを殺す（ヨーク王国）", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 927, owner: "britain", cause: "エゼルスタンがヨークを取り、イングランドを統一する", source: "ja.wikipedia: エゼルスタン"}
+    - {from: 939, owner: "york_vikings", cause: "エゼルスタンの死後、ダブリン王オーラヴ・グスフリスソンがヨークを取る", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 944, owner: "britain", cause: "エドマンド1世がヨークを取り戻す", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 947, owner: "york_vikings", certainty: "uncertain", cause: "ノルウェー王家のエーリク血斧王がヨーク王となる（947–948年、952–954年）", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 954, owner: "britain", cause: "エーリク血斧王が追われ、ヨーク王国が終わる。ノーサンブリアはイングランド王の伯領となる", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+
+- id: e_gb_northwest
+  name: "ランカシャー・マンチェスター・リヴァプール"
+  until: 999
+  select:
+    pieces: [GBR-Lancashire, GBR-Blackpool, GBR-Blackburn_with_Darwen, GBR-Liverpool, GBR-Knowsley, GBR-Sefton, GBR-St_Helens, GBR-Wigan, GBR-Bolton, GBR-Bury, GBR-Rochdale, GBR-Oldham, GBR-Manchester, GBR-Salford, GBR-Trafford, GBR-Tameside, GBR-Stockport]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", note: "ローマ軍が去った後の、ブリトン人（ケルト系）の小王国。", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 630, owner: "northumbria", certainty: "uncertain", cause: "ノーサンブリアがペニン山脈の西に広がる", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 670, owner: "northumbria", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 867, owner: "york_vikings", certainty: "uncertain", cause: "ヨーク王国の成立。10世紀にはノルウェー系のヴァイキングも住みつく", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+    - {from: 927, owner: "britain", cause: "エゼルスタンの統一", source: "ja.wikipedia: エゼルスタン"}
+
+- id: e_gb_bernicia
+  name: "ダラム・ノーサンバーランド（バーニシア）"
+  until: 999
+  select:
+    pieces: [GBR-Northumberland, GBR-Newcastle_upon_Tyne, GBR-North_Tyneside, GBR-South_Tyneside, GBR-Gateshead, GBR-Sunderland, GBR-County_Durham, GBR-Hartlepool, GBR-Darlington]
+  timeline:
+    - {from: 476, owner: "britons", certainty: "uncertain", label: "ブリネイフ", source: "ja.wikipedia: ローマ帝国以後のブリテン島"}
+    - {from: 547, owner: "northumbria", certainty: "uncertain", cause: "イダがバンバラに拠ってバーニシア王国を建てる（伝承）", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 600, owner: "northumbria", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 867, owner: "northumbria", label: "バンバラの太守（ノーサンブリア北部）", cause: "ヨークがデーン人に奪われ、ティーズ川の北はバンバラのイングランド人の支配者が治める", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 954, owner: "britain", cause: "ヨーク王国が終わり、ノーサンブリア全体がイングランド王に従う", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+
+- id: e_gb_cumbria
+  name: "カンブリア"
+  until: 999
+  select:
+    pieces: [GBR-Cumbria]
+  timeline:
+    - {from: 476, owner: "rheged", certainty: "uncertain", note: "ブリトン人のレゲド王国（ユリエン王の伝承）。", source: "https://en.wikipedia.org/wiki/Rheged"}
+    - {from: 638, owner: "northumbria", cause: "レゲドがノーサンブリアに組み込まれる（王家どうしの結婚）", source: "https://en.wikipedia.org/wiki/Rheged"}
+    - {from: 920, owner: "strathclyde", certainty: "uncertain", cause: "ノーサンブリアの衰えで、ストラスクライド王国がカンブリアまで広がる", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+    - {from: 945, owner: "strathclyde", cause: "エドマンド1世がカンブリアを荒らしたうえでスコットランド王マルカム1世に与え、ストラスクライドの王家が治める", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+
+- id: e_sc_galloway
+  name: "ギャロウェイ"
+  until: 999
+  select:
+    pieces: [GBR-Dumfries_and_Galloway]
+  timeline:
+    - {from: 476, owner: "rheged", certainty: "uncertain", source: "https://en.wikipedia.org/wiki/Rheged"}
+    - {from: 640, owner: "northumbria", cause: "ノーサンブリアがギャロウェイを従える（730年ごろホイットホーンに司教座）", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 850, owner: "galloway", certainty: "uncertain", cause: "ノーサンブリアの衰えで、ノルウェー系とゲール系の混じったガル・ガイジル（ギャロウェイの語源）が住みつく", source: "https://en.wikipedia.org/wiki/Galloway"}
+
+- id: e_sc_lothian_e
+  name: "ロージアン東部・ボーダーズ"
+  until: 999
+  select:
+    pieces: [GBR-East_Lothian, GBR-Scottish_Borders]
+  timeline:
+    - {from: 476, owner: "gododdin", certainty: "uncertain", note: "ブリトン人のゴドジン王国。", source: "https://en.wikipedia.org/wiki/Gododdin"}
+    - {from: 638, owner: "northumbria", cause: "ノーサンブリアがディン・エイディン（エディンバラ）を包囲し、ゴドジンを従える", source: "https://en.wikipedia.org/wiki/Gododdin"}
+    - {from: 867, owner: "northumbria", label: "バンバラの太守（ノーサンブリア北部）", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 954, owner: "britain", cause: "ノーサンブリア全体がイングランド王に従う", source: "https://en.wikipedia.org/wiki/Scandinavian_York"}
+
+- id: e_sc_lothian_w
+  name: "エディンバラ・ロージアン西部"
+  until: 999
+  select:
+    pieces: [GBR-City_of_Edinburgh, GBR-West_Lothian, GBR-Midlothian, GBR-Falkirk]
+  timeline:
+    - {from: 476, owner: "gododdin", certainty: "uncertain", note: "ブリトン人のゴドジン王国（都ディン・エイディン）。", source: "https://en.wikipedia.org/wiki/Gododdin"}
+    - {from: 638, owner: "northumbria", cause: "ノーサンブリアがディン・エイディンを取る", source: "https://en.wikipedia.org/wiki/Gododdin"}
+    - {from: 867, owner: "northumbria", label: "バンバラの太守（ノーサンブリア北部）", source: "ja.wikipedia: ノーサンブリア王国"}
+    - {from: 960, owner: "scotland", cause: "スコットランド王インダルフの時代（954–962）にエディンバラがスコットランド王のものとなる", source: "ja.wikipedia: スコットランド王国"}
+
+- id: e_sc_strathclyde
+  name: "ストラスクライド（クライド川流域）"
+  until: 999
+  select:
+    regions: [m_sc_strathclyde]
+  timeline:
+    - {from: 476, owner: "strathclyde", note: "ブリトン人のアルト・クルト（ダンバートン）王国。870年にダブリンのヴァイキングがダンバートンを落とし、のちゴヴァンを中心にストラスクライド王国として続く。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Strathclyde"}
+
+- id: e_sc_argyll
+  name: "アーガイル（ダルリアダ）"
+  until: 999
+  select:
+    pieces: [GBR-Argyll_and_Bute]
+  timeline:
+    - {from: 476, owner: "dal_riata", certainty: "uncertain", source: "ja.wikipedia: ダルリアダ王国"}
+    - {from: 500, owner: "dal_riata", cause: "アイルランドのダルリアダの王族（ファーガス・モールの伝承）がアーガイルに渡る", source: "ja.wikipedia: ダルリアダ王国"}
+    - {from: 843, owner: "scotland", certainty: "uncertain", cause: "ケネス・マカルピンのアルバ王国。西の島々と沿岸はヴァイキングに荒らされる", source: "ja.wikipedia: スコットランド王国"}
+
+- id: e_sc_pict_s
+  name: "ピクト人の南部（ファイフ・パース・アンガス・スターリング）"
+  until: 999
+  select:
+    pieces: [GBR-Perth_and_Kinross, GBR-Fife, GBR-Angus, GBR-Dundee_City, GBR-Clackmannanshire, GBR-Stirling, GBR-Aberdeen_City, GBR-Aberdeenshire]
+  timeline:
+    - {from: 476, owner: "picts", note: "ピクト人の諸王国（のちフォルトリウの王のもとにまとまる）。", source: "ja.wikipedia: ピクト人"}
+    - {from: 843, owner: "scotland", cause: "ダルリアダ王ケネス・マカルピンがピクト人の王を兼ね、スコット人とピクト人の王国（アルバ）を建てる", source: "ja.wikipedia: スコットランド王国"}
+
+- id: e_sc_moray
+  name: "モーレイ"
+  until: 999
+  select:
+    pieces: [GBR-Moray]
+  timeline:
+    - {from: 476, owner: "picts", source: "ja.wikipedia: ピクト人"}
+    - {from: 843, owner: "scotland", certainty: "uncertain", source: "ja.wikipedia: スコットランド王国"}
+
+- id: e_sc_highland
+  name: "ハイランド"
+  until: 999
+  select:
+    pieces: [GBR-Highland]
+  timeline:
+    - {from: 476, owner: "picts", certainty: "uncertain", source: "ja.wikipedia: ピクト人"}
+    - {from: 843, owner: "scotland", certainty: "uncertain", cause: "アルバ王国の北の辺境。ケイスネス・サザランドにはオークニー伯のノルウェー人が進出する", source: "ja.wikipedia: スコットランド王国"}
+
+- id: e_sc_orkney
+  name: "オークニー・シェトランド"
+  until: 999
+  select:
+    pieces: [GBR-Orkney_Islands, GBR-Shetland_Islands]
+  timeline:
+    - {from: 476, owner: "picts", certainty: "uncertain", source: "ja.wikipedia: ピクト人"}
+    - {from: 875, owner: "norway", cause: "ノルウェー王ハーラル美髪王がオークニー伯領を置く（伝承。9世紀にノルウェー人が移り住む）", source: "ja.wikipedia: オークニー諸島"}
+
+- id: e_sc_hebrides
+  name: "アウター・ヘブリディーズ"
+  until: 999
+  select:
+    pieces: [GBR-Na_h_Eileanan_Siar]
+  timeline:
+    - {from: 476, owner: "picts", certainty: "uncertain", source: "ja.wikipedia: ピクト人"}
+    - {from: 850, owner: "isles_kingdom", certainty: "uncertain", cause: "ノルウェー人のヴァイキングが住みつく（島々の王国）", source: "https://en.wikipedia.org/wiki/Kingdom_of_the_Isles"}
+
+- id: e_gb_gwynedd
+  name: "グウィネズ・ルース"
+  until: 999
+  select:
+    pieces: [GBR-Gwynedd, GBR-Isle_of_Anglesey, GBR-Conwy, GBR-Denbighshire, GBR-Flintshire]
+  timeline:
+    - {from: 476, owner: "gwynedd", note: "グウィネズ王国（クネザの伝承）。", source: "ja.wikipedia: グウィネズ王国"}
+
+- id: e_gb_powys
+  name: "ポウィス"
+  until: 999
+  select:
+    pieces: [GBR-Powys, GBR-Wrexham]
+  timeline:
+    - {from: 476, owner: "powys", source: "ja.wikipedia: ポウィス王国"}
+    - {from: 855, owner: "gwynedd", cause: "グウィネズ王ロドリ・マウル（大王）がポウィスを継ぐ", source: "ja.wikipedia: ロドリ・マウル"}
+    - {from: 878, owner: "powys", cause: "ロドリ・マウルの死後、ポウィスはその子のものとなる", source: "ja.wikipedia: ポウィス王国"}
+
+- id: e_gb_ceredigion
+  name: "ケレディギオン（セイシルウグ）"
+  until: 999
+  select:
+    pieces: [GBR-Ceredigion]
+  timeline:
+    - {from: 476, owner: "ceredigion", source: "https://en.wikipedia.org/wiki/Kingdom_of_Ceredigion"}
+    - {from: 920, owner: "deheubarth", cause: "ヒウェル・ザ（善良王）がセイシルウグとダヴェドを合わせてデヘイバース王国を建てる", source: "ja.wikipedia: デヘイバース王国"}
+
+- id: e_gb_dyfed
+  name: "ダヴェド（ペンブルック・カーマーゼン）"
+  until: 999
+  select:
+    pieces: [GBR-Pembrokeshire, GBR-Carmarthenshire]
+  timeline:
+    - {from: 476, owner: "dyfed", note: "アイルランド系の王家のダヴェド王国。", source: "https://en.wikipedia.org/wiki/Kingdom_of_Dyfed"}
+    - {from: 920, owner: "deheubarth", cause: "ヒウェル・ザ（善良王）がデヘイバース王国を建てる", source: "ja.wikipedia: デヘイバース王国"}
+
+- id: e_gb_glamorgan
+  name: "グリウィシング・グウェント（グラモーガン）"
+  until: 999
+  select:
+    regions: [m_gb_glamorgan]
+  timeline:
+    - {from: 476, owner: "morgannwg", note: "グリウィシング王国とグウェント王国（のちモルガヌーグ）。", source: "https://en.wikipedia.org/wiki/Glywysing"}
+
+- id: e_ie_meath
+  name: "ミース・ラウス（南イー・ネール）"
+  until: 999
+  select:
+    regions: [m_ie_meath]
+  timeline:
+    - {from: 476, owner: "mide", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_westmeath
+  name: "ウェストミース（南イー・ネール）"
+  until: 999
+  select:
+    regions: [m_ie_westmeath]
+  timeline:
+    - {from: 476, owner: "mide", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_kildare
+  name: "キルデア"
+  until: 999
+  select:
+    regions: [m_ie_kildare]
+  timeline:
+    - {from: 476, owner: "leinster", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_leinster_s
+  name: "南レンスター"
+  until: 999
+  select:
+    regions: [m_ie_leinster_s]
+  timeline:
+    - {from: 476, owner: "leinster", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_wicklow
+  name: "ウィックロー"
+  until: 999
+  select:
+    regions: [m_ie_wicklow]
+  timeline:
+    - {from: 476, owner: "leinster", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_midlands
+  name: "オファリー・リーシュ"
+  until: 999
+  select:
+    regions: [m_ie_midlands]
+  timeline:
+    - {from: 476, owner: "leinster", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_waterford
+  name: "ウォーターフォード"
+  until: 999
+  select:
+    regions: [m_ie_waterford]
+  timeline:
+    - {from: 476, owner: "munster_ireland", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_munster_e
+  name: "東マンスター"
+  until: 999
+  select:
+    regions: [m_ie_munster_e]
+  timeline:
+    - {from: 476, owner: "munster_ireland", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_munster_w
+  name: "西マンスター"
+  until: 999
+  select:
+    regions: [m_ie_munster_w]
+  timeline:
+    - {from: 476, owner: "munster_ireland", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_connacht
+  name: "コナハト"
+  until: 999
+  select:
+    regions: [m_ie_connacht]
+  timeline:
+    - {from: 476, owner: "connacht", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_ailech
+  name: "アイレフ（北イー・ネール）・アイルギアラ"
+  until: 999
+  select:
+    regions: [m_ie_ailech]
+  timeline:
+    - {from: 476, owner: "ailech", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_ulaid
+  name: "ウラド"
+  until: 999
+  select:
+    regions: [m_ie_ulaid]
+  timeline:
+    - {from: 476, owner: "ulaid", source: "ja.wikipedia: アイルランドの歴史"}
+
+- id: e_ie_dublin
+  name: "ダブリン"
+  until: 999
+  select:
+    regions: [m_ie_dublin]
+  timeline:
+    - {from: 476, owner: "leinster", source: "ja.wikipedia: アイルランドの歴史"}
+    - {from: 841, owner: "dublin_norse", certainty: "uncertain", cause: "ヴァイキングがリフィー川の河口に越冬の基地（ロングフォート）を築く", source: "ja.wikipedia: ダブリン王国"}
+    - {from: 853, owner: "dublin_norse", cause: "ノルウェー系のオーラヴ（アムライーブ）がダブリン王となる", source: "ja.wikipedia: ダブリン王国"}
+    - {from: 902, owner: "leinster", cause: "レンスターとブレガの王たちがヴァイキングをダブリンから追い出す", source: "ja.wikipedia: ダブリン王国"}
+    - {from: 917, owner: "dublin_norse", cause: "シトリック・カエフがダブリンを取り戻す", source: "ja.wikipedia: ダブリン王国"}
+
+- id: e_ie_dal_riata
+  name: "北アントリム（アイルランドのダルリアダ）"
+  until: 999
+  select:
+    pieces: [GBR-Causeway_Coast_and_Glens]
+  timeline:
+    - {from: 476, owner: "ulaid", source: "ja.wikipedia: アイルランドの歴史"}
+    - {from: 500, owner: "dal_riata", source: "ja.wikipedia: ダルリアダ王国"}
+    - {from: 700, owner: "ulaid", cause: "マグ・ラトの戦い（637）の後、ダルリアダはアイルランドの領地を失っていき、ウラド（ダール・ナラディ）のものとなる（年は概数）", source: "ja.wikipedia: ダルリアダ王国"}
+
+- id: e_is_iceland
+  name: "アイスランド"
+  until: 999
+  select:
+    regions: [m_is_iceland]
+  timeline:
+    - {from: 476, owner: null, note: "無人の島。8世紀ごろアイルランドの修道士（パパル）が渡ったとされる。", source: "ja.wikipedia: アイスランドの歴史"}
+    - {from: 874, owner: "iceland_commonwealth", certainty: "uncertain", cause: "インゴルフル・アルナルソンがレイキャヴィークに住みつく（ノルウェー人の植民の始まり）", source: "ja.wikipedia: アイスランドの歴史"}
+    - {from: 930, owner: "iceland_commonwealth", cause: "全島集会アルシングが開かれる（アイスランド自由国）", source: "ja.wikipedia: アルシング"}
+
+- id: e_gl_east_settlement
+  name: "グリーンランド南部（東入植地）"
+  until: 999
+  select:
+    regions: [m_gl_east_settlement]
+  timeline:
+    - {from: 476, owner: null, note: "ドーセット文化の人々が住んだが、この時期の南西部はほぼ無人だったとされる。", source: "ja.wikipedia: グリーンランドの歴史"}
+    - {from: 985, owner: "norse_greenland", certainty: "uncertain", cause: "赤毛のエイリークがアイスランドからの植民団を率いてグリーンランドに住みつく（985–986年）", source: "ja.wikipedia: 赤毛のエイリーク"}
+
+- id: e_gl_west_settlement
+  name: "グリーンランド西部（西入植地）"
+  until: 999
+  select:
+    regions: [m_gl_west_settlement]
+  timeline:
+    - {from: 476, owner: null, note: "ドーセット文化の人々が住んだが、この時期の南西部はほぼ無人だったとされる。", source: "ja.wikipedia: グリーンランドの歴史"}
+    - {from: 985, owner: "norse_greenland", certainty: "uncertain", cause: "赤毛のエイリークがアイスランドからの植民団を率いてグリーンランドに住みつく（985–986年）", source: "ja.wikipedia: 赤毛のエイリーク"}
+
+- id: e_gl_rest
+  name: "グリーンランド（北部・東部）"
+  until: 999
+  select:
+    regions: [m_gl_rest]
+  timeline:
+    - {from: 476, owner: null, note: "ドーセット文化の人々（イヌイットの祖先より前の北極の狩猟民）の地。国家はない。", source: "ja.wikipedia: ドーセット文化"}
+
+- id: e_tn_north
+  name: "チュニス・カルタゴと北部"
+  until: 999
+  select:
+    pieces: [TUN-Tunis, TUN-Ariana, TUN-Ben_Arous, TUN-Manouba, TUN-Bizerte, TUN-Nabeul, TUN-Zaghouan, TUN-Beja, TUN-Jendouba, TUN-El_Kef, TUN-Siliana]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", note: "ヴァンダル王国の都カルタゴ。", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 533, owner: "byzantine", cause: "ユスティニアヌスの将軍ベリサリウスがヴァンダル王国を滅ぼす（534年に王ゲリメルが降伏）", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 591, owner: "byzantine", label: "アフリカ総督府", cause: "マウリキウス帝がカルタゴにアフリカ総督府を置く", source: "ja.wikipedia: アフリカ総督府"}
+    - {from: 698, owner: "umayyad", cause: "ハッサーン・イブン・アンヌウマーンがカルタゴを落とす（695年に一度落とし、697年にビザンツが奪回）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 909, owner: "fatimid", cause: "ウバイドゥッラーがアグラブ朝を倒し、ファーティマ朝のカリフ（マフディー）を名のる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_tn_central
+  name: "カイラワーンと中部の高原"
+  until: 999
+  select:
+    pieces: [TUN-Kairouan, TUN-Kasserine, TUN-Sidi_Bouzid]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", certainty: "uncertain", note: "内陸ではベルベル人（マウリ人）の部族がしだいに自立した。", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 533, owner: "byzantine", certainty: "uncertain", cause: "ベリサリウスのヴァンダル王国征服", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 670, owner: "umayyad", cause: "ウクバ・イブン・ナーフィーがカイラワーンを建てる", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 683, owner: "berbers", certainty: "uncertain", label: "クサイラ", cause: "アウラバ族の首長クサイラがウクバを討ち、カイラワーンを取る", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 688, owner: "umayyad", cause: "ズハイルがクサイラを破りカイラワーンを取り戻す", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 695, owner: "berbers", certainty: "uncertain", label: "カーヒナ", cause: "オーレス山地の女王カーヒナがハッサーンの軍を破り、アラブ軍がバルカまで退く", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 701, owner: "umayyad", cause: "ハッサーンがカーヒナを破る（カーヒナの死）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 909, owner: "fatimid", cause: "ウバイドゥッラーがアグラブ朝を倒し、ファーティマ朝のカリフ（マフディー）を名のる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_tn_sahel
+  name: "サヘル（スース・スファックス・マフディーヤ）"
+  until: 999
+  select:
+    regions: [m_tn_sahel]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 533, owner: "byzantine", cause: "ベリサリウスのヴァンダル王国征服", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 591, owner: "byzantine", label: "アフリカ総督府", source: "ja.wikipedia: アフリカ総督府"}
+    - {from: 698, owner: "umayyad", cause: "アラブ軍がビザンツの沿岸の都市を取る", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 909, owner: "fatimid", cause: "ウバイドゥッラーがアグラブ朝を倒し、ファーティマ朝のカリフ（マフディー）を名のる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_tn_south
+  name: "チュニジア南部（ガベス・ジェルバ・ジェリド）"
+  until: 999
+  select:
+    regions: [m_tn_south]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", certainty: "uncertain", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 533, owner: "byzantine", certainty: "uncertain", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 670, owner: "umayyad", certainty: "uncertain", cause: "アラブ軍の征服", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 683, owner: "berbers", certainty: "uncertain", cause: "クサイラ・カーヒナの抵抗", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 701, owner: "umayyad", cause: "カーヒナの死", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 909, owner: "fatimid", cause: "ウバイドゥッラーがアグラブ朝を倒し、ファーティマ朝のカリフ（マフディー）を名のる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_dz_east_n
+  name: "コンスタンティーヌ・アンナバ（ヌミディア）"
+  until: 999
+  select:
+    pieces: [DZA-Annaba, DZA-El_Tarf, DZA-Skikda, DZA-Constantine, DZA-Guelma, DZA-Souk_Ahras, DZA-Mila, DZA-Jijel, DZA-Oum_el_Bouaghi, DZA-Tebessa]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", certainty: "uncertain", note: "ヒッポ（アンナバ）・キルタ（コンスタンティーヌ）はヴァンダル王国の領土。", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 534, owner: "byzantine", cause: "ヴァンダル王国の滅亡でビザンツ帝国の領土となる", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 683, owner: "berbers", certainty: "uncertain", label: "クサイラ", cause: "クサイラの反乱", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 702, owner: "umayyad", cause: "カーヒナの死の後、アラブの支配が固まる", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 905, owner: "fatimid", cause: "クターマ族を率いたアブー・アブドゥッラー（シーア派の宣教者）がミーラ・コンスタンティーヌなどを取る（902–905年）", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_dz_east_s
+  name: "オーレス・ザーブ・ホドナ・セティフ"
+  until: 999
+  select:
+    pieces: [DZA-Batna, DZA-Khenchela, DZA-Biskra, DZA-M_Sila, DZA-Bordj_Bou_Arreidj, DZA-Satif]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "オーレス山地のベルベル人の王国（マスティエスなど）。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 539, owner: "byzantine", certainty: "uncertain", cause: "ビザンツの将軍ソロモンがオーレス山地を攻め、セティフ（マウレタニア・シティフェンシス）を治める", source: "ja.wikipedia: アフリカ総督府"}
+    - {from: 683, owner: "berbers", certainty: "uncertain", label: "カーヒナ", cause: "クサイラ・カーヒナの抵抗の中心地となる", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 702, owner: "umayyad", cause: "カーヒナの死", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "ハワーリジュ派のベルベル人", cause: "ハワーリジュ派のベルベル人（ワルファジューマ族、のちイバード派のアブー・アルハッターブ）がカイラワーンを取る", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 905, owner: "fatimid", cause: "クターマ族の軍がアグラブ朝の西の拠点を取る", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_dz_kabylia
+  name: "カビリー"
+  until: 999
+  select:
+    regions: [m_dz_kabylia]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（ザワーワ族・クターマ族）の山地。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 905, owner: "fatimid", cause: "クターマ族がファーティマ朝の運動の担い手となる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_dz_bejaia
+  name: "ベジャイア"
+  until: 999
+  select:
+    regions: [m_dz_bejaia]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（クターマ族）の地。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 903, owner: "fatimid", certainty: "uncertain", cause: "アブー・アブドゥッラーがクターマ族の地（イクジャーン）を拠点にアグラブ朝と戦う", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 909, owner: "fatimid", cause: "ウバイドゥッラーがアグラブ朝を倒し、ファーティマ朝のカリフ（マフディー）を名のる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_dz_chelif
+  name: "シェリフ川流域・アルジェ・ティテリ"
+  until: 999
+  select:
+    regions: [m_dz_chelif]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "マウレタニア・カエサリエンシスのベルベル人の小王国（ワルセニスなど）。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ハワーリジュ派に率いられたベルベル人の大反乱（タンジールのマイサラ）で、アラブの支配がマグリブ西部から追われる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 909, owner: "fatimid", certainty: "uncertain", cause: "ファーティマ朝がルスタム朝を倒し、マグリブ中部に進む", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 936, owner: "zirid", overlord: "fatimid", cause: "サンハージャ族のズィーリー・イブン・マナードがファーティマ朝のためにアシールを築く（のちアルジェ・ミリアナ・メデアを建てる）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_dz_tahert
+  name: "ターハルト（ティアレト）"
+  until: 999
+  select:
+    pieces: [DZA-Tiaret, DZA-Relizane, DZA-Mascara, DZA-Saiida]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ティアレト周辺のベルベル人の王国（ジェダールの墓）。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ハワーリジュ派に率いられたベルベル人の大反乱（タンジールのマイサラ）で、アラブの支配がマグリブ西部から追われる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 767, owner: "rustamid", cause: "アブドゥッラフマーン・イブン・ルスタムがターハルトを建て、イバード派のイマーム国（ルスタム朝）を開く", source: "ja.wikipedia: ルスタム朝"}
+    - {from: 909, owner: "fatimid", cause: "ファーティマ朝がターハルトを落とし、ルスタム朝が滅ぶ", source: "ja.wikipedia: ルスタム朝"}
+    - {from: 955, owner: "zenata", certainty: "uncertain", cause: "ゼナータ系の部族（マグラーワ族・バヌー・イフラン族）が後ウマイヤ朝と結んでファーティマ朝に背く（年は概数）", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+
+- id: e_dz_tlemcen
+  name: "トレムセン・オラン"
+  until: 999
+  select:
+    pieces: [DZA-Tlemcen, DZA-Ain_Temouchent, DZA-Naama, DZA-Sidi_Bel_Abbes, DZA-Tamanghasset]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "アルタウァを中心とする「マウリ人とローマ人の王国」（マスナ王）など。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "zenata", certainty: "uncertain", cause: "ベルベル人の大反乱。バヌー・イフラン族のアブー・クッラがトレムセンでスフリー派のイマームとなる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 790, owner: "idrisid", cause: "イドリース1世がトレムセンを取る", source: "ja.wikipedia: イドリース朝"}
+    - {from: 931, owner: "zenata", certainty: "uncertain", cause: "ファーティマ朝と後ウマイヤ朝の争いの中で、イドリース家のトレムセンの支配が終わり、ゼナータ系の部族が治める", source: "https://en.wikipedia.org/wiki/Maghrawa"}
+
+- id: e_dz_sahara
+  name: "アルジェリアのサハラ"
+  until: 999
+  select:
+    regions: [m_dz_sahara]
+  timeline:
+    - {from: 476, owner: null, note: "サハラ砂漠の遊牧民（トゥアレグ人の祖先など）とオアシス。909年のルスタム朝の滅亡後、イバード派がワルグラに逃れた。", source: "ja.wikipedia: ルスタム朝"}
+
+- id: e_ma_tangier
+  name: "タンジール・テトゥアン"
+  until: 999
+  select:
+    pieces: [MAR-Prefecture_of_Tangier_Assilah, MAR-Fahs_Anjra_Province, MAR-Prefecture_de_M_diq_Fnideq, MAR-Tetouan_Province, MAR-Chefchaouen_Province]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ローマのマウレタニア・ティンギタナの名残の町々とベルベル人の部族。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 534, owner: "byzantine", certainty: "nominal", cause: "ヴァンダル王国の滅亡で、ビザンツ帝国がセプテム（セウタ）を押さえる", source: "ja.wikipedia: セウタ"}
+    - {from: 709, owner: "umayyad", cause: "ムーサー・イブン・ヌサイルがタンジールを取り、ターリクを総督とする", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "タンジールでマイサラがベルベル人の大反乱を起こす", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 790, owner: "idrisid", certainty: "uncertain", cause: "イドリース朝が北モロッコを従える", source: "ja.wikipedia: イドリース朝"}
+    - {from: 951, owner: "cordoba_caliphate", certainty: "uncertain", cause: "アブド・アッラフマーン3世がタンジールを取る（セウタは931年）", source: "ja.wikipedia: 後ウマイヤ朝"}
+
+- id: e_ma_nekor
+  name: "リーフ東部（ネコール）"
+  until: 999
+  select:
+    pieces: [MAR-Al_Hoceima_Province, MAR-Province_de_Driouch, MAR-Province_de_Nador]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（マウリ人）の部族と小王国。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 710, owner: "nekor", cause: "サーリフ・イブン・マンスールがネコール王国を建てる", source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"}
+    - {from: 929, owner: "nekor", overlord: "cordoba_caliphate", cause: "ネコールの王が後ウマイヤ朝のカリフを認める（ファーティマ朝の攻撃を受けて）", source: "https://en.wikipedia.org/wiki/Emirate_of_Nekor"}
+
+- id: e_ma_fez
+  name: "フェズ・メクネス・ターザ"
+  until: 999
+  select:
+    regions: [m_ma_fez]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ウォルビリス（ワリーリー）のアウラバ族などのベルベル人。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ハワーリジュ派に率いられたベルベル人の大反乱（タンジールのマイサラ）で、アラブの支配がマグリブ西部から追われる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 789, owner: "idrisid", cause: "ムハンマドの子孫イドリース1世がアウラバ族に迎えられて王となり、イドリース2世がフェズを都とする", source: "ja.wikipedia: イドリース朝"}
+    - {from: 922, owner: "fatimid", certainty: "uncertain", label: "ミクナーサ族", cause: "ファーティマ朝に従うミクナーサ族のムーサー・イブン・アビー・アルアーフィヤがフェズを取る", source: "ja.wikipedia: イドリース朝"}
+    - {from: 933, owner: "cordoba_caliphate", certainty: "uncertain", label: "ミクナーサ族", cause: "ムーサーが後ウマイヤ朝に乗り換える", source: "ja.wikipedia: イドリース朝"}
+    - {from: 959, owner: "fatimid", certainty: "uncertain", cause: "ファーティマ朝の将軍ジャウハルがフェズを落とす（要確認）", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 973, owner: "cordoba_caliphate", certainty: "uncertain", cause: "後ウマイヤ朝の将軍ガーリブがイドリース家のハサン2世を降す", source: "ja.wikipedia: イドリース朝"}
+    - {from: 987, owner: "zenata", overlord: "cordoba_caliphate", cause: "マグラーワ族のズィーリー・イブン・アティーヤが後ウマイヤ朝の名でフェズを治める（年は概数）", source: "https://en.wikipedia.org/wiki/Ziri_ibn_Atiyya"}
+
+- id: e_ma_east
+  name: "モロッコ東部（ウジダ・フィギグ）"
+  until: 999
+  select:
+    regions: [m_ma_east]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（マウリ人）の部族と小王国。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "zenata", certainty: "uncertain", cause: "ベルベル人の大反乱。ゼナータ系の部族が自立する", source: "ja.wikipedia: ベルベル人の反乱"}
+
+- id: e_ma_tamesna
+  name: "タームスナー"
+  until: 999
+  select:
+    regions: [m_ma_tamesna]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（マウリ人）の部族と小王国。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ハワーリジュ派に率いられたベルベル人の大反乱（タンジールのマイサラ）で、アラブの支配がマグリブ西部から追われる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 744, owner: "barghawata", cause: "サーリフ・イブン・タリーフがバルガワータの独自の宗教国家を開く", source: "ja.wikipedia: バルガワータ"}
+
+- id: e_ma_tadla
+  name: "ターディラ・中アトラス"
+  until: 999
+  select:
+    regions: [m_ma_tadla]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（マウリ人）の部族と小王国。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ハワーリジュ派に率いられたベルベル人の大反乱（タンジールのマイサラ）で、アラブの支配がマグリブ西部から追われる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 789, owner: "idrisid", certainty: "uncertain", cause: "イドリース1世がターディラなどを従える", source: "ja.wikipedia: イドリース朝"}
+    - {from: 922, owner: "zenata", certainty: "uncertain", cause: "イドリース朝が衰え、ゼナータ系の部族が治める", source: "ja.wikipedia: イドリース朝"}
+
+- id: e_ma_haouz
+  name: "マラケシュと平野（ハウズ）"
+  until: 999
+  select:
+    regions: [m_ma_haouz]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（マウリ人）の部族と小王国。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 709, owner: "umayyad", certainty: "uncertain", cause: "ムーサー・イブン・ヌサイルがマグリブ西部を征服する（708–710年）", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 740, owner: "berbers", certainty: "uncertain", cause: "ハワーリジュ派に率いられたベルベル人の大反乱（タンジールのマイサラ）で、アラブの支配がマグリブ西部から追われる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 950, owner: "zenata", certainty: "uncertain", cause: "アグマートなどにゼナータ系（マグラーワ族）の首長が勢力をもつ（年は概数）", source: "https://en.wikipedia.org/wiki/Aghmat"}
+
+- id: e_ma_atlas
+  name: "高アトラス"
+  until: 999
+  select:
+    regions: [m_ma_atlas]
+  timeline:
+    - {from: 476, owner: null, note: "マスムーダ族などベルベル人の山地。国家の支配は及ばない。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+
+- id: e_ma_souss
+  name: "スース・ドラア"
+  until: 999
+  select:
+    regions: [m_ma_souss]
+  timeline:
+    - {from: 476, owner: null, note: "ベルベル人の部族の地（681年のウクバ、708年ごろのムーサーの遠征は一時のもの）。", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+
+- id: e_ma_tafilalt
+  name: "タフィラルト（シジルマサ）"
+  until: 999
+  select:
+    regions: [m_ma_tafilalt]
+  timeline:
+    - {from: 476, owner: "berbers", certainty: "uncertain", note: "ベルベル人（マウリ人）の部族と小王国。", source: "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom"}
+    - {from: 757, owner: "midrarid", cause: "スフリー派のミクナーサ族がシジルマサを建てる（ミドラール朝。サハラ交易の北の拠点）", source: "https://en.wikipedia.org/wiki/Midrarid_dynasty"}
+    - {from: 976, owner: "zenata", certainty: "uncertain", cause: "マグラーワ族のハズルーン・イブン・フルフルがシジルマサを取る", source: "https://en.wikipedia.org/wiki/Midrarid_dynasty"}
+
+- id: e_ma_sahara
+  name: "西サハラ（サンハージャ族の地）"
+  until: 999
+  select:
+    regions: [m_ma_sahara]
+  timeline:
+    - {from: 476, owner: null, note: "サンハージャ族などの遊牧民の地。国家はない。", source: "ja.wikipedia: サンハージャ族"}
+
+- id: e_ml_tombouctou
+  name: "トンブクトゥ地方（サハラ）"
+  until: 999
+  select:
+    regions: [m_ml_tombouctou]
+  timeline:
+    - {from: 476, owner: null, note: "サハラの遊牧民の地。トンブクトゥの町はまだない（12世紀ごろの建設）。", source: "ja.wikipedia: トンブクトゥ"}
+
+- id: e_ly_tripolitania
+  name: "トリポリタニア"
+  until: 999
+  select:
+    regions: [m_ly_tripolitania]
+  timeline:
+    - {from: 476, owner: "vandal_kingdom", certainty: "uncertain", note: "ヴァンダル王国の東端。内陸のベルベル人（ラグアタン族）がしばしば町を襲った。", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 533, owner: "byzantine", cause: "トリポリタニアの住民がヴァンダル王に背いてビザンツに付き、ベリサリウスの征服で帝国領となる", source: "ja.wikipedia: ヴァンダル王国"}
+    - {from: 643, owner: "rashidun", certainty: "uncertain", cause: "アムル・イブン・アルアースがトリポリを取る", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 661, owner: "umayyad", certainty: "uncertain", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 670, owner: "umayyad", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "ウマイヤ朝の滅亡。イフリーキヤの総督アブドゥッラフマーン・イブン・ハビーブ（フィフル家）がアッバース朝を認める", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 757, owner: "berbers", certainty: "uncertain", label: "イバード派のイマーム国", cause: "イバード派のアブー・アルハッターブがトリポリでイマームとなる", source: "ja.wikipedia: ベルベル人の反乱"}
+    - {from: 761, owner: "abbasid", cause: "アッバース朝の軍（イブン・アルアシュアス）がイフリーキヤを取り戻す", source: "ja.wikipedia: イフリーキヤ"}
+    - {from: 800, owner: "aghlabid", overlord: "abbasid", cause: "アッバース朝のカリフ、ハールーン・アッラシードがイブラーヒーム・イブン・アルアグラブに世襲の総督の地位を認める（アグラブ朝）", source: "ja.wikipedia: アグラブ朝"}
+    - {from: 909, owner: "fatimid", cause: "ウバイドゥッラーがアグラブ朝を倒し、ファーティマ朝のカリフ（マフディー）を名のる", source: "ja.wikipedia: ファーティマ朝"}
+    - {from: 972, owner: "zirid", overlord: "fatimid", cause: "ファーティマ朝がカイロに移り、ブルッギーン・イブン・ズィーリーにマグリブを治めさせる（ズィール朝）", source: "ja.wikipedia: ズィール朝"}
+
+- id: e_ly_cyrenaica
+  name: "キレナイカ（バルカ）"
+  until: 999
+  select:
+    regions: [m_ly_cyrenaica]
+  timeline:
+    - {from: 476, owner: "byzantine", note: "東ローマ（ビザンツ）帝国のリビア（ペンタポリス）。", source: "ja.wikipedia: キレナイカ"}
+    - {from: 642, owner: "rashidun", cause: "アムル・イブン・アルアースがバルカを取る", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 661, owner: "umayyad", source: "ja.wikipedia: イスラーム教徒のマグリブ征服"}
+    - {from: 750, owner: "abbasid", cause: "アッバース朝の成立", source: "ja.wikipedia: アッバース朝"}
+    - {from: 879, owner: "tulunid", overlord: "abbasid", cause: "トゥールーン朝がバルカを治める", source: "ja.wikipedia: トゥールーン朝"}
+    - {from: 905, owner: "abbasid", cause: "アッバース朝がトゥールーン朝を滅ぼす", source: "ja.wikipedia: トゥールーン朝"}
+    - {from: 914, owner: "fatimid", cause: "ファーティマ朝がバルカを取る（913–914年）", source: "ja.wikipedia: ファーティマ朝"}
+
+- id: e_ly_interior
+  name: "リビアの内陸（ガダーミス・ジュフラ・クフラ）"
+  until: 999
+  select:
+    regions: [m_ly_interior]
+  timeline:
+    - {from: 476, owner: null, note: "オアシスとサハラの遊牧民の地。", source: "ja.wikipedia: リビアの歴史"}
+
+- id: e_ly_fezzan
+  name: "フェザーン"
+  until: 999
+  select:
+    regions: [m_ly_fezzan]
+  timeline:
+    - {from: 476, owner: "garamantes", certainty: "uncertain", note: "ガラマンテス人の王国（都ガラマ、衰えつつあった）。", source: "ja.wikipedia: ガラマンテス"}
+    - {from: 669, owner: null, cause: "ウクバ・イブン・ナーフィーの遠征（666–669年ごろ）でガラマンテス人が服属する。その後は国家の支配がゆるい", note: "サハラ交易のオアシス。", source: "ja.wikipedia: ガラマンテス"}
+    - {from: 918, owner: "banu_khattab", certainty: "uncertain", cause: "イバード派のバヌー・ハッターブ家がザウィーラを都に自立する", source: "https://en.wikipedia.org/wiki/Banu_Khattab"}
+
+- id: e_eg_egypt
+  name: "エジプト"
+  until: 999
+  select:
+    regions: [m_eg_egypt]
+  timeline:
+    - {from: 476, owner: "byzantine", note: "東ローマ（ビザンツ）帝国の穀倉。コプト教会（単性論）が広まっていた。", source: "ja.wikipedia: エジプトの歴史"}
+    - {from: 619, owner: "sasanian", certainty: "occupied", cause: "ホスロー2世のササン朝軍がアレクサンドリアを落とし、エジプトを占領する（618–619年）", source: "ja.wikipedia: ササン朝によるエジプト征服"}
+    - {from: 629, owner: "byzantine", cause: "ヘラクレイオスがササン朝を破り、エジプトを取り戻す", source: "ja.wikipedia: ヘラクレイオス"}
+    - {from: 641, owner: "rashidun", cause: "アムル・イブン・アルアースがバビロン城塞を落とし、アレクサンドリアが降伏する（フスタートの建設）", source: "ja.wikipedia: イスラーム教徒のエジプト征服"}
+    - {from: 661, owner: "umayyad", cause: "ウマイヤ朝の成立", source: "ja.wikipedia: ウマイヤ朝"}
+    - {from: 750, owner: "abbasid", cause: "アッバース朝の成立（最後のウマイヤ朝カリフ、マルワーン2世がエジプトで殺される）", source: "ja.wikipedia: アッバース朝"}
+    - {from: 868, owner: "tulunid", overlord: "abbasid", cause: "アフマド・イブン・トゥールーンがエジプトの総督代理となり、自立する（トゥールーン朝）", source: "ja.wikipedia: トゥールーン朝"}
+    - {from: 905, owner: "abbasid", cause: "アッバース朝がトゥールーン朝を滅ぼす", source: "ja.wikipedia: トゥールーン朝"}
+    - {from: 935, owner: "ikhshidid", overlord: "abbasid", cause: "ムハンマド・イブン・トゥグジュがエジプトの総督となり、イフシードの称号を受ける（イフシード朝）", source: "ja.wikipedia: イフシード朝"}
+    - {from: 969, owner: "fatimid", cause: "ファーティマ朝の将軍ジャウハルがエジプトを征服し、カイロを建てる", source: "ja.wikipedia: ファーティマ朝"}
+
+- id: e_eg_west
+  name: "西方砂漠（マトルーフ・シーワ）"
+  until: 999
+  select:
+    regions: [m_eg_west]
+  timeline:
+    - {from: 476, owner: "byzantine", certainty: "nominal", source: "ja.wikipedia: エジプトの歴史"}
+    - {from: 619, owner: "sasanian", certainty: "occupied", cause: "ホスロー2世のササン朝軍がアレクサンドリアを落とし、エジプトを占領する（618–619年）", source: "ja.wikipedia: ササン朝によるエジプト征服"}
+    - {from: 629, owner: "byzantine", certainty: "nominal", cause: "ヘラクレイオスがササン朝を破り、エジプトを取り戻す", source: "ja.wikipedia: ヘラクレイオス"}
+    - {from: 641, owner: "rashidun", certainty: "nominal", cause: "アムル・イブン・アルアースがバビロン城塞を落とし、アレクサンドリアが降伏する（フスタートの建設）", source: "ja.wikipedia: イスラーム教徒のエジプト征服"}
+    - {from: 661, owner: "umayyad", certainty: "nominal", cause: "ウマイヤ朝の成立", source: "ja.wikipedia: ウマイヤ朝"}
+    - {from: 750, owner: "abbasid", certainty: "nominal", cause: "アッバース朝の成立（最後のウマイヤ朝カリフ、マルワーン2世がエジプトで殺される）", source: "ja.wikipedia: アッバース朝"}
+    - {from: 868, owner: "tulunid", overlord: "abbasid", certainty: "nominal", cause: "アフマド・イブン・トゥールーンがエジプトの総督代理となり、自立する（トゥールーン朝）", source: "ja.wikipedia: トゥールーン朝"}
+    - {from: 905, owner: "abbasid", certainty: "nominal", cause: "アッバース朝がトゥールーン朝を滅ぼす", source: "ja.wikipedia: トゥールーン朝"}
+    - {from: 935, owner: "ikhshidid", overlord: "abbasid", certainty: "nominal", cause: "ムハンマド・イブン・トゥグジュがエジプトの総督となり、イフシードの称号を受ける（イフシード朝）", source: "ja.wikipedia: イフシード朝"}
+    - {from: 969, owner: "fatimid", certainty: "nominal", cause: "ファーティマ朝の将軍ジャウハルがエジプトを征服し、カイロを建てる", source: "ja.wikipedia: ファーティマ朝"}
+
+- id: e_eg_lower_nubia
+  name: "下ヌビア（アスワン以南）"
+  until: 999
+  select:
+    regions: [m_eg_lower_nubia]
+  timeline:
+    - {from: 476, owner: "nobadia", certainty: "uncertain", note: "ノバティア（ノバデ人）の地。ブレミュエス人も住んだ。", source: "ja.wikipedia: ノバティア"}
+    - {from: 700, owner: "makuria", certainty: "uncertain", cause: "ノバティアがマクリア王国に合わさる（7世紀）", source: "ja.wikipedia: マクリア"}
+
+# ================================================================ 476–999 ここまで

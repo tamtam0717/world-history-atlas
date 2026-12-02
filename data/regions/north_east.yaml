@@ -14798,3 +14798,835 @@
     - {from: 1054, owner: "poland", cause: "クヴェードリンブルクの裁定でシロンスクがポーランドに戻る"}
     - {from: 1138, owner: "silesia", overlord: "poland", note: "ヴロツワフ司教の領地（ニサ＝オトムフフ）"}
     - {from: 1342, owner: "bohemia", overlord: "hre", cause: "ヴロツワフ司教がボヘミア王ヨハンに臣従し、ニサ侯領がボヘミア王冠の封土に", source: "https://en.wikipedia.org/wiki/Duchy_of_Nysa"}
+
+# ==== A6 476–999（北欧・東欧・ロシア）：1000 年より前だけの地域（until: 999） ====
+# 1000 年以降は上の地域が効く。重なりは「小さい地域が優先」。
+
+- id: a6_all
+  name: "北欧・東欧・ロシア（476–999 年の所属なしの土地）"
+  until: 999
+  select:
+    adm1: ["BLR/Brest", "BLR/Gomel", "BLR/Grodno", "BLR/Minsk", "BLR/Mogilev", "BLR/Vitebsk", "DNK/Hovedstaden", "DNK/Midtjylland", "DNK/Nordjylland", "DNK/Sjælland", "DNK/Syddanmark", "EST/Harju maakond", "EST/Hiiu maakond", "EST/Ida-Viru maakond", "EST/Järva maakond", "EST/Jõgeva maakond", "EST/Lääne maakond", "EST/Lääne-Viru maakond", "EST/Pärnu maakond", "EST/Põlva maakond", "EST/Rapla maakond", "EST/Saare maakond", "EST/Tartu maakond", "EST/Valga maakond", "EST/Viljandi maakond", "EST/Võru maakond", "FIN/Central Finland", "FIN/Finland Proper", "FIN/Kainuu", "FIN/Keski-Pohjanmaa", "FIN/Kymenlaakso", "FIN/Lapland", "FIN/North Karelia", "FIN/Northern Ostrobothnia", "FIN/Northern Savonia", "FIN/Ostrobothnia", "FIN/Pirkanmaa", "FIN/Satakunta", "FIN/South Karelia", "FIN/South Ostrobothnia", "FIN/Southern Savonia", "FIN/Tavastia Proper", "FIN/Uusimaa", "FIN/Åland Islands", "LTU/Alytus County", "LTU/Kaunas County", "LTU/Klaipeda County", "LTU/Marijampole County", "LTU/Panevezys County", "LTU/Siauliai County", "LTU/Taurage County", "LTU/Telsiai County", "LTU/Utena County", "LTU/Vilnius County", "NOR/Agder", "NOR/Innlandet", "NOR/Møre og Romsdal", "NOR/Nordland", "NOR/Rogaland", "NOR/Troms og Finnmark", "NOR/Trøndelag", "NOR/Vestfold og Telemark", "NOR/Vestland", "NOR/Viken", "POL/?wi?tokrzyskie Voivodeship", "POL/?ód? Voivodeship", "POL/Greater Poland Voivodeship", "POL/Kuyavian-Pomeranian Voivodeship", "POL/Lesser Poland Voivodeship", "POL/Lower Silesian Voivodeship", "POL/Lublin Voivodeship", "POL/Lubusz Voivodeship", "POL/Masovian Voivodeship", "POL/Opole Voivodeship", "POL/Podlaskie Voivodeship", "POL/Pomeranian Voivodeship", "POL/Silesian Voivodeship", "POL/Subcarpathian Voivodeship", "POL/Warmian-Masurian Voivodeship", "POL/West Pomeranian Voivodeship", "RUS/Adygea", "RUS/Belgorod Oblast", "RUS/Bryansk Oblast", "RUS/Dagestan", "RUS/Krasnodar Krai", "RUS/Kursk Oblast", "RUS/Leningrad oblast", "RUS/Novgorod Oblast", "RUS/Pskov Oblast", "RUS/Republic of Karelia", "RUS/Rostov Oblast", "RUS/Smolensk Oblast", "RUS/Voronezh Oblast", "SWE/Blekinge län", "SWE/Dalarnas län", "SWE/Gävleborgs län", "SWE/Hallands län", "SWE/Jämtlands län", "SWE/Jönköpings län", "SWE/Kalmar län", "SWE/Kronobergs län", "SWE/Norrbottens län", "SWE/Skåne län", "SWE/Stockholms län", "SWE/Södermanlands län", "SWE/Uppsala län", "SWE/Värmlands län", "SWE/Västerbottens län", "SWE/Västernorrlands län", "SWE/Västmanlands län", "SWE/Västra Götalands län", "SWE/Örebro län", "SWE/Östergötlands län", "UKR/Autonomous Republic of Crimea", "UKR/Cherkasy Oblast", "UKR/Chernihiv Oblast", "UKR/Chernivtsi Oblast", "UKR/Dnipropetrovsk Oblast", "UKR/Donetsk Oblast", "UKR/Ivano-Frankivsk Oblast", "UKR/Kharkiv Oblast", "UKR/Kherson Oblast", "UKR/Khmelnytskyi Oblast", "UKR/Kirovohrad Oblast", "UKR/Kyiv Oblast", "UKR/Luhansk Oblast", "UKR/Lviv Oblast", "UKR/Mykolaiv Oblast", "UKR/Odessa Oblast", "UKR/Poltava Oblast", "UKR/Rivne Oblast", "UKR/Sevastopol", "UKR/Sumy Oblast", "UKR/Ternopil Oblast", "UKR/Vinnytsia Oblast", "UKR/Volyn Oblast", "UKR/Zakarpattia Oblast", "UKR/Zaporizhia Oblast", "UKR/Zhytomyr Oblast"]
+    pieces: [BLR-Minsk_City, FIN-Lahden_seutukunta, LVA-Aizkraukles_novads, LVA-Al_ksnes_novads, LVA-Aug_daugavas_novads, LVA-Balvu_novads, LVA-Bauskas_novads, LVA-C_su_novads, LVA-Daugavpils, LVA-Dienvidkurzemes_novads, LVA-Dobeles_novads, LVA-Gulbenes_novads, LVA-J_kabpils_novads, LVA-J_rmalas, LVA-Jelgavas, LVA-Jelgavas_novads, LVA-Kr_slavas_novads, LVA-Kuld_gas_novads, LVA-L_v_nu_novads, LVA-Liep_jas, LVA-Limba_u_novads, LVA-Ludzas_novads, LVA-M_rupes_novads, LVA-Madonas_novads, LVA-Ogres_novads, LVA-Olaines_novads, LVA-Prei_u_novads, LVA-R_ga, LVA-R_zeknes, LVA-R_zeknes_novads, LVA-Ropa_u_novads, LVA-Salaspils_novads, LVA-Saldus_novads, LVA-Saulkrastu_novads, LVA-Siguldas_novads, LVA-Smiltenes_novads, LVA-Talsu_novads, LVA-Tukuma_novads, LVA-Valkas_novads, LVA-Valmieras_novads, LVA-Varak_nu_novads, LVA-Ventspils, LVA-Ventspils_novads, LVA-da_u_novads, LVA-ekavas_novads, NOR-Oslo_nor, RUS-Arkhangelsk_Oblast, RUS-Astrakhan_Oblast, RUS-Bashkortostan, RUS-Buryatia, RUS-Chechnya, RUS-Chelyabinsk_Oblast, RUS-Chukotka_Autonomous_Okrug, RUS-Chuvashia, RUS-Ingushetia, RUS-Irkutsk_Oblast, RUS-Ivanovo_Oblast, RUS-Kabardino_Balkaria, RUS-Kaliningrad, RUS-Kalmykia, RUS-Kaluga_Oblast, RUS-Kamchatka_Krai, RUS-Karachay_Cherkessia, RUS-Kemerovo_Oblast, RUS-Khabarovsk_Krai, RUS-Khanty_Mansiysk_Autonomous_Okrug_Ugra, RUS-Kirov_Oblast, RUS-Komi_Republic, RUS-Kostroma_Oblast, RUS-Krasnoyarsk_Krai, RUS-Kurgan_Oblast, RUS-Lipetsk_Oblast, RUS-Magadan_Oblast, RUS-Mari_El, RUS-Moscow, RUS-Moscow_Oblast, RUS-Murmansk_Oblast, RUS-Nenets_Autonomous_Okrug, RUS-Nizhny_Novgorod_Oblast, RUS-North_Ossetia_Alania, RUS-Novosibirsk_Oblast, RUS-Omsk_Oblast, RUS-Orenburg_Oblast, RUS-Oryol_Oblast, RUS-Penza_Oblast, RUS-Perm_Krai, RUS-Republic_of_Mordovia, RUS-Ryazan_Oblast, RUS-Saint_Petersburg, RUS-Sakha_Republic, RUS-Samara_Oblast, RUS-Saratov_Oblast, RUS-Stavropol_Krai, RUS-Sverdlovsk_Oblast, RUS-Tambov_Oblast, RUS-Tatarstan, RUS-Tomsk_Oblast, RUS-Tula_Oblast, RUS-Tver_Oblast, RUS-Tyumen_Oblast, RUS-Udmurtia, RUS-Ulyanovsk_Oblast, RUS-Vladimir_Oblast, RUS-Volgograd_Oblast, RUS-Vologda_Oblast, RUS-Yamalo_Nenets_Autonomous_Okrug, RUS-Yaroslavl_Oblast, RUS-Zabaykalsky_Krai, SWE-Gotland, UKR-Kyiv]
+  timeline:
+    - {from: 476, owner: null, note: "国家の支配が及ばない部族の地"}
+
+- id: a6_sami
+  name: "サーミの地（スカンディナヴィア北部）"
+  until: 999
+  select:
+    adm1: ["SWE/Norrbottens län", "SWE/Västerbottens län"]
+    pieces: [NOR-Alta_nor, NOR-Batsfjord_nor, NOR-Berlevag_nor, NOR-Deatnu_sme_1, NOR-Gamvik_nor, NOR-Guovdageaidnu_sme_1, NOR-Hammerfest_nor, NOR-Hasvik_nor, NOR-Kara_johka_sme_1, NOR-Kvalsund_nor, NOR-Kvnangen_nor, NOR-Lebesby_nor, NOR-Loppa_nor, NOR-Masy_nor, NOR-Nordkapp_nor, NOR-Nordreisa_nor, NOR-Porsa_gu_sme_2, NOR-Sr_Varanger_nor, NOR-Unjarga_sme_1, NOR-Vads_nor, NOR-Vard_nor, RUS-Murmansk_Oblast, SWE-Are, SWE-Berg, SWE-Bracke, SWE-Krokom, SWE-Ostersund, SWE-Ragunda, SWE-Stromsund]
+  timeline:
+    - {from: 476, owner: null, note: "サーミ人の地。ノルウェー北部の首長（オーフトヘレ、890年ごろ）などがサーミから毛皮の貢ぎ物を取ったが、国家の支配は及ばない"}
+
+- id: a6_finland
+  name: "フィンランド"
+  until: 999
+  select:
+    adm1: ["FIN/Central Finland", "FIN/Finland Proper", "FIN/Kainuu", "FIN/Keski-Pohjanmaa", "FIN/Kymenlaakso", "FIN/Lapland", "FIN/North Karelia", "FIN/Northern Ostrobothnia", "FIN/Northern Savonia", "FIN/Ostrobothnia", "FIN/Pirkanmaa", "FIN/Satakunta", "FIN/South Karelia", "FIN/South Ostrobothnia", "FIN/Southern Savonia", "FIN/Tavastia Proper", "FIN/Uusimaa"]
+    pieces: [FIN-Lahden_seutukunta]
+  timeline:
+    - {from: 476, owner: null, note: "フィン人（スオミ・ハメ）・カレリア人の諸部族。国家はない"}
+
+- id: a6_baltic
+  name: "バルト海東岸の諸部族"
+  until: 999
+  select:
+    adm1: ["EST/Harju maakond", "EST/Hiiu maakond", "EST/Ida-Viru maakond", "EST/Järva maakond", "EST/Jõgeva maakond", "EST/Lääne maakond", "EST/Lääne-Viru maakond", "EST/Pärnu maakond", "EST/Põlva maakond", "EST/Rapla maakond", "EST/Saare maakond", "EST/Tartu maakond", "EST/Valga maakond", "EST/Viljandi maakond", "EST/Võru maakond", "LTU/Alytus County", "LTU/Kaunas County", "LTU/Klaipeda County", "LTU/Marijampole County", "LTU/Panevezys County", "LTU/Siauliai County", "LTU/Taurage County", "LTU/Telsiai County", "LTU/Utena County", "LTU/Vilnius County"]
+    pieces: [LVA-Bauskas_novads, LVA-C_su_novads, LVA-Dienvidkurzemes_novads, LVA-Dobeles_novads, LVA-J_rmalas, LVA-Jelgavas, LVA-Jelgavas_novads, LVA-Kuld_gas_novads, LVA-Liep_jas, LVA-Limba_u_novads, LVA-M_rupes_novads, LVA-Ogres_novads, LVA-Olaines_novads, LVA-R_ga, LVA-Ropa_u_novads, LVA-Salaspils_novads, LVA-Saldus_novads, LVA-Saulkrastu_novads, LVA-Siguldas_novads, LVA-Smiltenes_novads, LVA-Talsu_novads, LVA-Tukuma_novads, LVA-Valkas_novads, LVA-Valmieras_novads, LVA-Ventspils, LVA-Ventspils_novads, LVA-da_u_novads, LVA-ekavas_novads]
+  timeline:
+    - {from: 476, owner: null, note: "エストニア人（エスト人）・リーヴ人・クール人・ゼムガレ人・リトアニア人などの諸部族。国家はない"}
+
+- id: a6_latgale
+  name: "ラトガレ"
+  until: 999
+  select:
+    pieces: [LVA-Aizkraukles_novads, LVA-Al_ksnes_novads, LVA-Aug_daugavas_novads, LVA-Balvu_novads, LVA-Daugavpils, LVA-Gulbenes_novads, LVA-J_kabpils_novads, LVA-Kr_slavas_novads, LVA-L_v_nu_novads, LVA-Ludzas_novads, LVA-Madonas_novads, LVA-Prei_u_novads, LVA-R_zeknes, LVA-R_zeknes_novads, LVA-Varak_nu_novads]
+  timeline:
+    - {from: 476, owner: null, note: "ラトガリア人（バルト系）の地"}
+    - {from: 980, owner: "kievan_rus", certainty: "nominal", cause: "ウラジーミル1世がポロツクを得る。西ドヴィナ川のラトガリア人はポロツク（のちプスコフ）に貢納したと考えられる（時期ははっきりしない）", source: "https://en.wikipedia.org/wiki/Latgalians"}
+
+- id: a6_prussia
+  name: "プルーセン人の地"
+  until: 999
+  select:
+    adm1: ["LTU/Marijampole County", "POL/Warmian-Masurian Voivodeship"]
+    pieces: [LTU-Klaip_da_City_Municipality, LTU-Klaip_da_District_Municipality, LTU-Lazdij_rajono_savivaldyb, LTU-Neringos_savivaldyb, LTU-Pag_gi_savivaldyb, LTU-ilut_District_Municipality, POL-Suwa_ki, POL-powiat_augustowski, POL-powiat_kwidzy_ski, POL-powiat_malborski, POL-powiat_nowodworski, POL-powiat_sejne_ski, POL-powiat_suwalski, POL-powiat_sztumski, RUS-Kaliningrad]
+  timeline:
+    - {from: 476, owner: null, note: "プルーセン人（古プロイセン人）・ヤトヴィング人などバルト系の諸部族。トルソ（エルブロンク近く）などに交易地があった"}
+
+- id: a6_forest_ne
+  name: "ロシア北部・ヴォルガ上流の森林（フィン・ウゴル系の人々）"
+  until: 999
+  select:
+    adm1: ["FIN/North Karelia", "RUS/Republic of Karelia"]
+    pieces: [RUS-Arkhangelsk_Oblast, RUS-Kakisalmi_District, RUS-Kirov_Oblast, RUS-Komi_Republic, RUS-Nenets_Autonomous_Okrug, RUS-Nizhny_Novgorod_Oblast, RUS-Penza_Oblast, RUS-Perm_Krai, RUS-Republic_of_Mordovia, RUS-Tambov_Oblast]
+  timeline:
+    - {from: 476, owner: null, note: "カレリア人・ヴェプス人・コミ人・ペルミ人・マリ人・モルドヴァ人などフィン・ウゴル系の人々の地。国家はない"}
+
+- id: a6_siberia
+  name: "ウラル・シベリア"
+  until: 999
+  select:
+    pieces: [RUS-Bashkortostan, RUS-Buryatia, RUS-Chelyabinsk_Oblast, RUS-Chukotka_Autonomous_Okrug, RUS-Irkutsk_Oblast, RUS-Kamchatka_Krai, RUS-Kemerovo_Oblast, RUS-Khabarovsk_Krai, RUS-Khanty_Mansiysk_Autonomous_Okrug_Ugra, RUS-Krasnoyarsk_Krai, RUS-Kurgan_Oblast, RUS-Magadan_Oblast, RUS-Novosibirsk_Oblast, RUS-Omsk_Oblast, RUS-Orenburg_Oblast, RUS-Sakha_Republic, RUS-Sverdlovsk_Oblast, RUS-Tomsk_Oblast, RUS-Tyumen_Oblast, RUS-Yamalo_Nenets_Autonomous_Okrug, RUS-Zabaykalsky_Krai]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "ウゴル系・サモエード系・テュルク系の人々の地。南の草原は突厥（6–8世紀）、キメク（9–10世紀）などの遊牧国家の勢力の北の端。バイカル湖の周りのクルイカン（骨利幹）は突厥・ウイグルに従った"}
+
+- id: a6_dk
+  name: "デンマーク（ユトランド・島々）"
+  until: 999
+  select:
+    adm1: ["DNK/Midtjylland", "DNK/Nordjylland", "DNK/Sjælland", "DNK/Syddanmark"]
+    pieces: [DNK-Albertslund, DNK-Allerd, DNK-Ballerup, DNK-Brndby, DNK-Copenhagen, DNK-Dragr, DNK-Egedal, DNK-Fredensborg, DNK-Frederiksberg, DNK-Frederikssund, DNK-Fures, DNK-Gentofte, DNK-Gladsaxe, DNK-Glostrup, DNK-Gribskov, DNK-Halsns, DNK-Helsingr, DNK-Herlev, DNK-Hillerd, DNK-Hje_Taastrup, DNK-Hrsholm, DNK-Hvidovre, DNK-Ishj, DNK-Lyngby_Taarbk, DNK-Rdovre, DNK-Rudersdal, DNK-Tarnby, DNK-Vallensbk]
+  timeline:
+    - {from: 476, owner: null, note: "デーン人・ユート人などの諸首長の地。5世紀にはアングル人・ジュート人の一部がブリテン島へ渡った"}
+    - {from: 700, owner: "denmark", certainty: "uncertain", cause: "デーン人の王の名が知られはじめる（710年ごろのオンゲンドゥス）。737年にはダーネヴィルケ（防塁）の最初の工事", source: "https://ja.wikipedia.org/wiki/ダーネヴィアケ"}
+    - {from: 936, owner: "denmark", cause: "ゴーム老王がイェリングを本拠にユトランドと島々をまとめる（イェリング朝）", source: "https://ja.wikipedia.org/wiki/ゴーム老王"}
+
+- id: a6_bornholm
+  name: "ボーンホルム島"
+  until: 999
+  select:
+    pieces: [DNK-Bornholm]
+  timeline:
+    - {from: 476, owner: null, note: "9世紀末のウルフスタンの航海記では、ボーンホルムには独自の王がいた"}
+    - {from: 965, owner: "denmark", certainty: "uncertain", cause: "ハーラル青歯王が「全デンマークを手に入れた」（イェリング石碑）"}
+
+- id: a6_scania
+  name: "スコーネ・ハッランド・ブレーキンゲ"
+  until: 999
+  select:
+    adm1: ["SWE/Blekinge län", "SWE/Hallands län", "SWE/Skåne län"]
+  timeline:
+    - {from: 476, owner: null, note: "デーン人の地"}
+    - {from: 800, owner: "denmark", certainty: "uncertain", note: "デーン人の王の勢力圏。王の支配のはっきりしない時代"}
+    - {from: 965, owner: "denmark", cause: "ハーラル青歯王が「全デンマークを手に入れた」（イェリング石碑、965年ごろ）", source: "https://ja.wikipedia.org/wiki/イェリング墳墓群、ルーン石碑と教会"}
+
+- id: a6_svealand
+  name: "スヴェアランド（メーラル湖の周り）"
+  until: 999
+  select:
+    adm1: ["SWE/Stockholms län", "SWE/Södermanlands län", "SWE/Uppsala län", "SWE/Västmanlands län"]
+  timeline:
+    - {from: 476, owner: "sweden", certainty: "uncertain", note: "スヴェア人の王の地（ウプサラ）。6世紀の「王の塚」、7–8世紀のヴェンデル期の舟葬墓、8–10世紀の交易地ビルカで知られる。王の系譜は伝承が多い"}
+    - {from: 970, owner: "sweden", cause: "エーリク勝利王がスヴェア人の王として力を固める（フィリスヴェトリルの戦い、985年ごろ）", source: "https://en.wikipedia.org/wiki/Eric_the_Victorious"}
+
+- id: a6_svealand_outer
+  name: "ネルケ・ダーラナ・ヴェルムランド・ノールランド南部"
+  until: 999
+  select:
+    adm1: ["SWE/Dalarnas län", "SWE/Gävleborgs län", "SWE/Värmlands län", "SWE/Västernorrlands län", "SWE/Örebro län"]
+  timeline:
+    - {from: 476, owner: null, note: "スヴェア人の王の勢力圏の外れ"}
+    - {from: 970, owner: "sweden", certainty: "uncertain", cause: "エーリク勝利王の勢力がおよぶ"}
+
+- id: a6_gotaland
+  name: "イェータランド（イェータ人の地）"
+  until: 999
+  select:
+    adm1: ["SWE/Jönköpings län", "SWE/Kalmar län", "SWE/Kronobergs län", "SWE/Östergötlands län"]
+    pieces: [SWE-Ale, SWE-Alingsas, SWE-Amal, SWE-Bengtsfors, SWE-Bollebygd, SWE-Boras, SWE-Dals_Ed, SWE-Essunga, SWE-Falkoping, SWE-Fargelanda, SWE-Gotene, SWE-Gothenburg, SWE-Grastorp, SWE-Gullspang, SWE-Harryda, SWE-Herrljunga, SWE-Hjo, SWE-Karlsborg, SWE-Lerum, SWE-Lidkoping, SWE-Lilla_Edet, SWE-Mariestad, SWE-Mark, SWE-Mellerud, SWE-Molndal, SWE-Partille, SWE-Skara, SWE-Skovde, SWE-Svenljunga, SWE-Tibro, SWE-Tidaholm, SWE-Toreboda, SWE-Tranemo, SWE-Trollhattan, SWE-Ulricehamn, SWE-Vanersborg, SWE-Vara, SWE-Vargarda]
+  timeline:
+    - {from: 476, owner: null, note: "イェータ人（ゲート人）の地。スヴェア人の王とは別の首長たちが治めた"}
+    - {from: 995, owner: "sweden", cause: "オーロフ・シェートコヌングがスヴェア人とイェータ人の地をともに治めた最初の王となる", source: "https://ja.wikipedia.org/wiki/オーロフ・シェートコヌング"}
+
+- id: a6_gotland
+  name: "ゴットランド島"
+  until: 999
+  select:
+    pieces: [SWE-Gotland]
+  timeline:
+    - {from: 476, owner: null, note: "ゴットランド人（グート人）の自治の島。交易で栄えた"}
+    - {from: 900, owner: "sweden", certainty: "indirect", source: "https://en.wikipedia.org/wiki/Gutasaga", note: "『グータ・サガ』によれば、島民はスヴェア人の王と取り決めを結んで年貢を払い、自治を保った（時期ははっきりしない）"}
+
+- id: a6_aland
+  name: "オーランド諸島"
+  until: 999
+  select:
+    adm1: ["FIN/Åland Islands"]
+  timeline:
+    - {from: 476, owner: null, note: "スカンディナヴィア人が住む島々"}
+    - {from: 970, owner: "sweden", certainty: "uncertain"}
+
+- id: a6_norway_west
+  name: "ノルウェー西部（ヴェストランデ）"
+  until: 999
+  select:
+    adm1: ["NOR/Agder", "NOR/Møre og Romsdal", "NOR/Rogaland", "NOR/Vestland"]
+  timeline:
+    - {from: 476, owner: null, note: "フィヨルドごとの小王国・首長の地"}
+    - {from: 872, owner: "norway", cause: "ハーラル美髪王がハフルスフィヨルドの戦いで西部の諸王を破る（年代は 872 年ごろとされるが、880年代とする説も）", source: "https://ja.wikipedia.org/wiki/ハフルスフィヨルドの戦い"}
+    - {from: 970, owner: "norway", overlord: "denmark", cause: "ラーデのヤール、ハーコンがデンマーク王ハーラル青歯王に臣従してノルウェーを治める（970年ごろ–995年）", source: "https://en.wikipedia.org/wiki/Haakon_Sigurdsson"}
+    - {from: 995, owner: "norway", cause: "オーラヴ・トリュグヴァソンが帰国して王となり、デンマークの宗主権から離れる"}
+
+- id: a6_norway_east
+  name: "ノルウェー東部（オップラン・ヴィーケン）・トロンデラーグ"
+  until: 999
+  select:
+    adm1: ["NOR/Innlandet", "NOR/Trøndelag", "NOR/Vestfold og Telemark", "NOR/Viken"]
+    pieces: [NOR-Oslo_nor]
+  timeline:
+    - {from: 476, owner: null, note: "小王国の地。ヴェストフォルにはユングリング家の王がいた（オーセベリ船葬墓、834年）。ヴィーケン（オスロフィヨルド）はデンマーク王の影響が強い"}
+    - {from: 872, owner: "norway", certainty: "uncertain", cause: "ハーラル美髪王がノルウェーの統一を進める。トロンデラーグはラーデのヤールが王に従って治めた", source: "https://ja.wikipedia.org/wiki/ハーラル1世_(ノルウェー王)"}
+    - {from: 934, owner: "norway", cause: "ハーコン善王がトロンデラーグのヤールの支持を得て王となる", source: "https://ja.wikipedia.org/wiki/ハーコン1世_(ノルウェー王)"}
+    - {from: 970, owner: "norway", overlord: "denmark", cause: "ラーデのヤール、ハーコンがデンマーク王ハーラル青歯王に臣従してノルウェーを治める（970年ごろ–995年）", source: "https://en.wikipedia.org/wiki/Haakon_Sigurdsson"}
+    - {from: 995, owner: "norway", cause: "オーラヴ・トリュグヴァソンが帰国して王となり、デンマークの宗主権から離れる"}
+
+- id: a6_halogaland
+  name: "ハーロガランド（ノルウェー北部の沿岸）"
+  until: 999
+  select:
+    adm1: ["NOR/Nordland"]
+    pieces: [NOR-Balsfjord_nor, NOR-Bardu_nor, NOR-Berg_nor, NOR-Dyry_nor, NOR-Gratangen_nor, NOR-Harstad_nor, NOR-Ibestad_nor, NOR-Kafjord_nor_2, NOR-Karlsy_nor, NOR-Kvfjord_nor, NOR-Lenvik_nor, NOR-Loabak_sme_1, NOR-Lyngen_nor, NOR-Malselv_nor, NOR-Omasvuotna_sme_2, NOR-Salangen_nor, NOR-Skanland_nor, NOR-Skjervy_nor, NOR-Srreisa_nor, NOR-Tjeldsund_nor, NOR-Torsken_nor, NOR-Trany_nor, NOR-Troms_nor]
+  timeline:
+    - {from: 476, owner: null, note: "ノルウェー人の首長の地（北端の首長オーフトヘレがアルフレッド大王の宮廷を訪れた、890年ごろ）"}
+    - {from: 872, owner: "norway", certainty: "uncertain", cause: "ハーラル美髪王の支配がおよぶ（ハーロガランドのヤールが従う）"}
+    - {from: 970, owner: "norway", overlord: "denmark", certainty: "uncertain", cause: "ラーデのヤール、ハーコンがデンマーク王ハーラル青歯王に臣従してノルウェーを治める（970年ごろ–995年）", source: "https://en.wikipedia.org/wiki/Haakon_Sigurdsson"}
+    - {from: 995, owner: "norway", certainty: "uncertain", cause: "オーラヴ・トリュグヴァソンが帰国して王となり、デンマークの宗主権から離れる"}
+
+- id: a6_bohuslan
+  name: "ブーヒュースレーン（ヴィーケンの南部）"
+  until: 999
+  select:
+    pieces: [SWE-Kungalv, SWE-Lysekil, SWE-Munkedal, SWE-Ockero, SWE-Orust, SWE-Sotenas, SWE-Stenungsund, SWE-Stromstad, SWE-Tanum, SWE-Tjorn, SWE-Uddevalla]
+  timeline:
+    - {from: 476, owner: null, note: "ヴィーケンの南部（ラーンリーケ）。デンマーク王の影響が強い"}
+    - {from: 872, owner: "norway", certainty: "uncertain", cause: "ハーラル美髪王の勢力がおよぶ"}
+    - {from: 970, owner: "norway", overlord: "denmark", certainty: "uncertain", cause: "ラーデのヤール、ハーコンがデンマーク王ハーラル青歯王に臣従してノルウェーを治める（970年ごろ–995年）", source: "https://en.wikipedia.org/wiki/Haakon_Sigurdsson"}
+    - {from: 995, owner: "norway", certainty: "uncertain", cause: "オーラヴ・トリュグヴァソンが帰国して王となり、デンマークの宗主権から離れる"}
+
+- id: a6_harjedalen
+  name: "ヘリエダーレン"
+  until: 999
+  select:
+    pieces: [SWE-Alvdalen, SWE-Harjedalen]
+  timeline:
+    - {from: 476, owner: null, note: "サーミ人と、ノルウェーから来た移住者の地"}
+    - {from: 872, owner: "norway", certainty: "uncertain", note: "伝承では、ハーラル美髪王のころノルウェー人が移り住んだ"}
+    - {from: 970, owner: "norway", overlord: "denmark", certainty: "uncertain", cause: "ラーデのヤール、ハーコンがデンマーク王ハーラル青歯王に臣従してノルウェーを治める（970年ごろ–995年）", source: "https://en.wikipedia.org/wiki/Haakon_Sigurdsson", note: "伝承では、ハーラル美髪王のころノルウェー人が移り住んだ"}
+    - {from: 995, owner: "norway", certainty: "uncertain", cause: "オーラヴ・トリュグヴァソンが帰国して王となり、デンマークの宗主権から離れる", note: "伝承では、ハーラル美髪王のころノルウェー人が移り住んだ"}
+
+- id: a6_greater_poland
+  name: "ヴィエルコポルスカ（ポラニェ族の地）"
+  until: 999
+  select:
+    adm1: ["POL/Greater Poland Voivodeship"]
+    pieces: [POL-powiat_mi_dzyrzecki, POL-powiat_nakielski, POL-powiat_ni_ski, POL-powiat_s_pole_ski, POL-powiat_wa_ecki, POL-powiat_wschowski]
+  timeline:
+    - {from: 476, owner: null, note: "6世紀ごろから西スラヴ人が移り住んだ。ポラニェ族の地"}
+    - {from: 940, owner: "poland", certainty: "uncertain", cause: "ピャスト家の国が生まれる（グニェズノ・ポズナン・ギェチの城塞が920–940年代に築かれる）", source: "https://ja.wikipedia.org/wiki/ピャスト朝"}
+    - {from: 960, owner: "poland", cause: "ミェシュコ1世が公となる", source: "https://ja.wikipedia.org/wiki/ミェシュコ1世"}
+
+- id: a6_kuyavia
+  name: "クヤヴィ・ウェンチツァ・シェラツ"
+  until: 999
+  select:
+    pieces: [POL-Bydgoszcz, POL-Kutno_County, POL-Piotrkow_Trybunalski, POL-W_oc_awek, POL-od, POL-powiat_aleksandrowski, POL-powiat_aski, POL-powiat_be_chatowski, POL-powiat_brzezi_ski, POL-powiat_bydgoski, POL-powiat_czycki, POL-powiat_inowroc_awski, POL-powiat_mogile_ski, POL-powiat_odzki_wschodni, POL-powiat_pabianicki, POL-powiat_paj_cza_ski, POL-powiat_piotrkowski, POL-powiat_podd_bicki, POL-powiat_radomszcza_ski, POL-powiat_radziejowski, POL-powiat_sieradzki, POL-powiat_tomaszowski, POL-powiat_w_oc_awski, POL-powiat_wielu_ski, POL-powiat_zdu_skowolski, POL-powiat_zgierski]
+  timeline:
+    - {from: 476, owner: null, note: "西スラヴ人（ゴプラニェ族など）の地"}
+    - {from: 960, owner: "poland", cause: "ミェシュコ1世の国に入る"}
+
+- id: a6_mazovia
+  name: "マゾフシェ・ドブジン・ヘウムノ"
+  until: 999
+  select:
+    pieces: [POL-Grodzisk_Mazowiecki_County, POL-Grudzi_dz, POL-Lipno_County, POL-Ostro_ka, POL-P_ock, POL-Siedlce, POL-Siedlce_County, POL-Skierniewice, POL-Toru, POL-Warszawa, POL-om_a, POL-powiat_bia_obrzeski, POL-powiat_brodnicki, POL-powiat_che_mi_ski, POL-powiat_ciechanowski, POL-powiat_garwoli_ski, POL-powiat_golubsko_dobrzy_ski, POL-powiat_gostyni_ski, POL-powiat_grajewski, POL-powiat_grojecki, POL-powiat_grudzi_dzki, POL-powiat_kolne_ski, POL-powiat_legionowski, POL-powiat_m_awski, POL-powiat_makowski, POL-powiat_mi_ski, POL-powiat_nowodworski_2, POL-powiat_om_y_ski, POL-powiat_ostro_cki, POL-powiat_ostrowski_2, POL-powiat_otwocki, POL-powiat_owicki, POL-powiat_p_o_ski, POL-powiat_p_ocki, POL-powiat_piaseczy_ski, POL-powiat_pruszkowski, POL-powiat_przasnyski, POL-powiat_pu_tuski, POL-powiat_rawski, POL-powiat_rypi_ski, POL-powiat_sierpecki, POL-powiat_skierniewicki, POL-powiat_sochaczewski, POL-powiat_toru_ski, POL-powiat_uromi_ski, POL-powiat_w_brzeski, POL-powiat_w_growski, POL-powiat_warszawski_zachodni, POL-powiat_wo_omi_ski, POL-powiat_wysokomazowiecki, POL-powiat_wyszkowski, POL-powiat_zambrowski, POL-yrardow_County]
+  timeline:
+    - {from: 476, owner: null, note: "マゾフシェ族などの西スラヴ人の地"}
+    - {from: 960, owner: "poland", certainty: "uncertain", cause: "ミェシュコ1世の勢力がおよぶ（時期ははっきりしない）"}
+    - {from: 990, owner: "poland"}
+
+- id: a6_lubusz
+  name: "ルブシュ・サントク"
+  until: 999
+  select:
+    pieces: [POL-Gorzow_Wielkopolski, POL-powiat_gorzowski, POL-powiat_s_ubicki, POL-powiat_strzelecko_drezdenecki, POL-powiat_sul_ci_ski]
+  timeline:
+    - {from: 476, owner: null, note: "西スラヴ人の地"}
+    - {from: 960, owner: "poland", certainty: "uncertain", cause: "ミェシュコ1世の国の西の辺境"}
+
+- id: a6_pomerania
+  name: "西ポモージェ（オーデル川の河口）"
+  until: 999
+  select:
+    pieces: [POL-Colberg_County, POL-Koszalin, POL-S_upsk, POL-Szczecin, POL-powiat_bia_ogardzki, POL-powiat_choszcze_ski, POL-powiat_drawski, POL-powiat_goleniowski, POL-powiat_gryfi_ski, POL-powiat_gryficki, POL-powiat_kamie_ski, POL-powiat_koszali_ski, POL-powiat_my_liborski, POL-powiat_obeski, POL-powiat_policki, POL-powiat_pyrzycki, POL-powiat_s_awie_ski, POL-powiat_s_upski, POL-powiat_stargardzki, POL-powiat_szczecinecki, POL-powiat_widwi_ski, POL-winouj_cie]
+  timeline:
+    - {from: 476, owner: null, note: "ポモジャニェ族・ヴォリン人（西スラヴ人）の地。ヴォリン（ヨムスボルグ）は大きな交易都市"}
+    - {from: 967, owner: "poland", certainty: "uncertain", cause: "ミェシュコ1世がヴォリン人とザクセンの貴族ヴィッヒマンを破り、オーデル川の河口まで勢力を広げる", source: "https://en.wikipedia.org/wiki/Mieszko_I_of_Poland"}
+
+- id: a6_pomerelia
+  name: "グダンスク・ポモージェ"
+  until: 999
+  select:
+    pieces: [POL-Gda_sk, POL-Gdynia, POL-Sopot, POL-powiat_bytowski, POL-powiat_chojnicki, POL-powiat_cz_uchowski, POL-powiat_gda_ski, POL-powiat_kartuski, POL-powiat_ko_cierski, POL-powiat_l_borski, POL-powiat_pucki, POL-powiat_starogardzki, POL-powiat_tczewski, POL-powiat_tucholski, POL-powiat_wejherowski, POL-powiat_wiecki]
+  timeline:
+    - {from: 476, owner: null, note: "ポモジャニェ族（西スラヴ人）の地"}
+    - {from: 990, owner: "poland", certainty: "uncertain", cause: "ミェシュコ1世の国に入る（997年に聖ヴォイチェフが訪れたグダンスクはボレスワフ1世の町）", source: "https://en.wikipedia.org/wiki/Gdańsk#History"}
+
+- id: a6_silesia
+  name: "シロンスク（シュレジエン）"
+  until: 999
+  select:
+    adm1: ["POL/Opole Voivodeship"]
+    pieces: [POL-Bielsko_Bia_a, POL-Bielsko_County, POL-Bytom, POL-Chorzow, POL-Gliwice, POL-Gliwice_County, POL-Jastrz_bie_Zdroj, POL-Jelenia_Gora, POL-Katowice, POL-Legnica, POL-Mys_owice, POL-Piekary_l_skie, POL-Raciborz_County, POL-Ruda_l_ska, POL-Rybnik, POL-Siemianowice_l_skie, POL-Tarnowskie_Gory_County, POL-Tychy, POL-Wa_brzych, POL-Wodzis_aw_County, POL-Wroc_aw, POL-Zabrze, POL-Zielona_Gora, POL-ory, POL-powiat_aga_ski, POL-powiat_bieru_sko_l_dzi_ski, POL-powiat_boles_awiecki, POL-powiat_cieszy_ski, POL-powiat_dzier_oniowski, POL-powiat_g_ogowski, POL-powiat_gorowski, POL-powiat_jaworski, POL-powiat_jeleniogorski, POL-powiat_kamiennogorski, POL-powiat_kro_nie_ski, POL-powiat_legnicki, POL-powiat_lubi_ski, POL-powiat_lubliniecki, POL-powiat_lwowecki, POL-powiat_miko_owski, POL-powiat_milicki, POL-powiat_nowosolski, POL-powiat_o_awski, POL-powiat_o_wi_cimski, POL-powiat_ole_nicki, POL-powiat_polkowicki, POL-powiat_pszczy_ski, POL-powiat_redzki, POL-powiat_rybnicki, POL-powiat_strzeli_ski, POL-powiat_trzebnicki, POL-powiat_wa_brzyski, POL-powiat_wadowicki, POL-powiat_widnicki, POL-powiat_wiebodzi_ski, POL-powiat_wo_owski, POL-powiat_wroc_awski, POL-powiat_ywiecki, POL-powiat_z_bkowicki, POL-powiat_z_otoryjski, POL-powiat_zielonogorski, POL-wi_toch_owice]
+  timeline:
+    - {from: 476, owner: null, note: "西スラヴ人（シレジャネ族・オポラネ族など）の地"}
+    - {from: 950, owner: "bohemia", certainty: "uncertain", cause: "ボヘミア公ボレスラフ1世の勢力がおよぶ（時期ははっきりしない）", source: "https://ja.wikipedia.org/wiki/ボレスラフ1世_(ボヘミア公)"}
+    - {from: 990, owner: "poland", cause: "ミェシュコ1世がボヘミアからシロンスクを奪う", source: "https://ja.wikipedia.org/wiki/ミェシュコ1世"}
+
+- id: a6_krakow
+  name: "クラクフ（ヴィスワ族の地）"
+  until: 999
+  select:
+    pieces: [POL-D_browa_Gornicza, POL-Jaworzno, POL-Krakow, POL-Sosnowiec, POL-powiat_b_dzi_ski, POL-powiat_boche_ski, POL-powiat_chrzanowski, POL-powiat_krakowski, POL-powiat_limanowski, POL-powiat_miechowski, POL-powiat_my_lenicki, POL-powiat_nowotarski, POL-powiat_olkuski, POL-powiat_pi_czowski, POL-powiat_proszowicki, POL-powiat_suski, POL-powiat_tatrza_ski, POL-powiat_wielicki, POL-powiat_zawiercia_ski]
+  timeline:
+    - {from: 476, owner: null, note: "ヴィスワ族（西スラヴ人）の地"}
+    - {from: 880, owner: "great_moravia", certainty: "uncertain", cause: "大モラヴィアのスヴァトプルク1世がヴィスワ族の君主を従えたとされる（『メトディオス伝』）", source: "https://ja.wikipedia.org/wiki/大モラヴィア"}
+    - {from: 907, owner: null, cause: "マジャール人の侵入で大モラヴィアが滅ぶ", note: "ヴィスワ族の地"}
+    - {from: 950, owner: "bohemia", certainty: "uncertain", cause: "ボヘミア公ボレスラフ1世の勢力がおよぶ（クラクフは965年ごろイブラーヒーム・イブン・ヤアクーブの記録でボヘミアの町）", source: "https://en.wikipedia.org/wiki/Ibrahim_ibn_Yaqub"}
+    - {from: 990, owner: "poland", cause: "ミェシュコ1世がクラクフを得る（999年とする説も）", source: "https://ja.wikipedia.org/wiki/ミェシュコ1世"}
+
+- id: a6_lesser_poland_e
+  name: "サンドミェシュ・ルブリン"
+  until: 999
+  select:
+    pieces: [POL-Cz_stochowa, POL-Kielce, POL-Krosno, POL-Lublin, POL-Nowy_S_cz, POL-Radom, POL-Tarnobrzeg, POL-Tarnow, POL-powiat_bi_gorajski, POL-powiat_brzeski_2, POL-powiat_buski, POL-powiat_cz_stochowski, POL-powiat_czy_ski, POL-powiat_d_bicki, POL-powiat_d_browski, POL-powiat_gorlicki, POL-powiat_j_drzejowski, POL-powiat_janowski, POL-powiat_jasielski, POL-powiat_k_obucki, POL-powiat_kazimierski, POL-powiat_kielecki, POL-powiat_kolbuszowski, POL-powiat_konecki, POL-powiat_kozienicki, POL-powiat_kra_nicki, POL-powiat_kro_nie_ski_2, POL-powiat_lipski, POL-powiat_lubartowski, POL-powiat_lubelski, POL-powiat_mielecki, POL-powiat_myszkowski, POL-powiat_ni_a_ski, POL-powiat_nowos_decki, POL-powiat_opatowski, POL-powiat_opoczy_ski, POL-powiat_opolski_2, POL-powiat_ostrowiecki, POL-powiat_parczewski, POL-powiat_przysuski, POL-powiat_pu_awski, POL-powiat_radomski, POL-powiat_radzy_ski, POL-powiat_ropczycko_s_dziszowski, POL-powiat_rycki, POL-powiat_sandomierski, POL-powiat_skar_yski, POL-powiat_stalowowolski, POL-powiat_starachowicki, POL-powiat_staszowski, POL-powiat_strzy_owski, POL-powiat_szyd_owiecki, POL-powiat_tarnobrzeski, POL-powiat_tarnowski, POL-powiat_ukowski, POL-powiat_w_oszczowski, POL-powiat_widnicki_2, POL-powiat_wieruszowski, POL-powiat_zwole_ski]
+  timeline:
+    - {from: 476, owner: null, note: "レンディツィ族などの西スラヴ人の地"}
+    - {from: 970, owner: "poland", certainty: "uncertain", cause: "ミェシュコ1世の勢力がおよぶ（時期ははっきりしない）"}
+    - {from: 990, owner: "poland"}
+
+- id: a6_lusatia
+  name: "ラウジッツの東部（現ポーランド）"
+  until: 999
+  select:
+    pieces: [POL-powiat_arski, POL-powiat_luba_ski, POL-powiat_zgorzelecki]
+  timeline:
+    - {from: 476, owner: null, note: "ソルブ人（ルジツァ族・ミルチャネ族）の地"}
+    - {from: 963, owner: "other_hre", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロがルジツァ族を従え、ザクセン東方辺境領に入れる", source: "https://en.wikipedia.org/wiki/Gero"}
+    - {from: 990, owner: "other_hre", overlord: "hre"}
+
+- id: a6_klodzko
+  name: "クウォツコ"
+  until: 999
+  select:
+    pieces: [POL-powiat_k_odzki]
+  timeline:
+    - {from: 476, owner: null, note: "西スラヴ人の地"}
+    - {from: 950, owner: "slavnik", overlord: "bohemia", certainty: "uncertain", note: "ボヘミアの有力な一族スラヴニーク家の領地（東ボヘミアと同じ描き方）"}
+    - {from: 995, owner: "bohemia", overlord: "hre", cause: "プシェミスル家のボレスラフ2世がスラヴニーク家を滅ぼす（リビツェの虐殺）", source: "https://en.wikipedia.org/wiki/Slavník_dynasty"}
+
+- id: a6_novgorod
+  name: "ノヴゴロド・ラドガ（イリメニ湖・ヴォルホフ川）"
+  until: 999
+  select:
+    adm1: ["RUS/Novgorod Oblast"]
+    pieces: [RUS-Bezhanitsky_District, RUS-Boksitogorsky_District, RUS-Dedovichsky_District, RUS-Dnovsky_District, RUS-Gatchinsky_District, RUS-Kirishsky_District, RUS-Korotka_District, RUS-Koskenala_District, RUS-Laukaa_District, RUS-Loknyansky_District, RUS-Lotinapelto_District, RUS-Novosokolnichesky_District, RUS-Olhava_District, RUS-Porkhovsky_District, RUS-Saint_Petersburg, RUS-Tihvina_District, RUS-Tusina_District, RUS-Tver_Oblast, RUS-Velikiye_Luki, RUS-Velikoluksky_District, RUS-Vsevolozhsky_District]
+  timeline:
+    - {from: 476, owner: null, note: "東スラヴ人（イリメニ・スロヴェネ族、クリヴィチ族）とフィン系の人々の地。753年ごろ交易地スターラヤ・ラドガがおかれた"}
+    - {from: 862, owner: "kievan_rus", certainty: "uncertain", cause: "伝承では、ヴァリャーグ（ノルマン人）のリューリクが招かれてノヴゴロド（ラドガ）の君主となる（ルーシの国の起こり）", source: "https://ja.wikipedia.org/wiki/リューリク"}
+    - {from: 882, owner: "kievan_rus", cause: "オレグがキエフに移り、北と南のルーシをまとめる", source: "https://ja.wikipedia.org/wiki/オレグ"}
+
+- id: a6_pskov
+  name: "プスコフ・イズボルスク"
+  until: 999
+  select:
+    pieces: [RUS-Gdovsky_District, RUS-Krasnogorodsky_District, RUS-Kunyinsky_District, RUS-Novorzhevsky_District, RUS-Opochetsky_District, RUS-Ostrovsky_District, RUS-Palkinsky_District, RUS-Pechorsky_District, RUS-Plyussky_District, RUS-Pskov, RUS-Pskovsky_District, RUS-Pushkinogorsky_District, RUS-Pustoshkinsky_District, RUS-Pytalovsky_District, RUS-Strugo_Krasnensky_District, RUS-Usvyatsky_District, RUS-Velizhsky_District]
+  timeline:
+    - {from: 476, owner: null, note: "クリヴィチ族の地"}
+    - {from: 862, owner: "kievan_rus", certainty: "uncertain", cause: "伝承では、リューリクの兄弟トルヴォルがイズボルスクを治める"}
+    - {from: 882, owner: "kievan_rus"}
+
+- id: a6_ingria
+  name: "イングリア西部・ヴォログダ（ベロオーゼロ）"
+  until: 999
+  select:
+    pieces: [RUS-Jaama_District, RUS-Kaarosta_District, RUS-Slantsevsky_District, RUS-Sosnovy_Bor, RUS-Vologda_Oblast, RUS-Volosovsky_District]
+  timeline:
+    - {from: 476, owner: null, note: "ヴォート人・ヴェプス人などフィン系の人々の地"}
+    - {from: 862, owner: "kievan_rus", certainty: "uncertain", cause: "伝承では、リューリクの兄弟シネウスがベロオーゼロを治める"}
+
+- id: a6_rostov
+  name: "ロストフ・スーズダリ・ムーロム（ヴォルガ上流）"
+  until: 999
+  select:
+    pieces: [RUS-Ivanovo_Oblast, RUS-Kostroma_Oblast, RUS-Vladimir_Oblast, RUS-Yaroslavl_Oblast]
+  timeline:
+    - {from: 476, owner: null, note: "メリャ人・ムーロマ人（フィン系）の地。9–10世紀にスラヴ人が移り住む"}
+    - {from: 862, owner: "kievan_rus", certainty: "uncertain", cause: "伝承では、リューリクがロストフ・ムーロムに家臣をおく"}
+    - {from: 988, owner: "kievan_rus", cause: "ウラジーミル1世が子のヤロスラフをロストフに、グレブをムーロムにおく", source: "https://ja.wikipedia.org/wiki/ウラジーミル1世"}
+
+- id: a6_ryazan
+  name: "リャザン（オカ川中流）"
+  until: 999
+  select:
+    pieces: [RUS-Ryazan_Oblast]
+  timeline:
+    - {from: 476, owner: null, note: "ヴャティチ族・メシチェラ人・ムーロマ人の地"}
+    - {from: 964, owner: "kievan_rus", certainty: "uncertain", cause: "スヴャトスラフ1世がヴャティチ族を従える"}
+    - {from: 988, owner: "kievan_rus"}
+
+- id: a6_vyatichi
+  name: "オカ川上流（ヴャティチ族の地）"
+  until: 999
+  select:
+    pieces: [RUS-Kaluga_Oblast, RUS-Moscow, RUS-Moscow_Oblast, RUS-Oryol_Oblast, RUS-Tula_Oblast]
+  timeline:
+    - {from: 476, owner: null, note: "東スラヴ人が移り住む前は、バルト系・フィン系の人々の地"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "ヴャティチ族がハザールに貢納する（『過ぎし年月の物語』）", source: "https://en.wikipedia.org/wiki/Vyatichi"}
+    - {from: 964, owner: "kievan_rus", certainty: "uncertain", cause: "スヴャトスラフ1世がヴャティチ族をハザールの貢納から離して従える（ウラジーミル1世が981–982年に再び征服）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
+
+- id: a6_smolensk
+  name: "スモレンスク（クリヴィチ族の地）"
+  until: 999
+  select:
+    pieces: [RUS-Demidovsky_District, RUS-Dorogobuzhsky_District, RUS-Dukhovshchinsky_District, RUS-Gagarinsky_District, RUS-Glinkovsky_District, RUS-Kardymovsky_District, RUS-Khislavichsky_District, RUS-Kholm_Zhirkovsky, RUS-Krasninsky_District, RUS-Monastyrshchinsky_District, RUS-Novoduginsky_District, RUS-Pochinkovsky_District, RUS-Roslavlsky_District, RUS-Rudnyansky_District, RUS-Safonovsky_District, RUS-Shumyachsky_District, RUS-Smolensk, RUS-Smolensky_District, RUS-Sychyovsky_District, RUS-Tyomkinsky_District, RUS-Ugransky_District, RUS-Vyazemsky_District, RUS-Yartsevsky_District, RUS-Yelninsky_District, RUS-Yershichsky_District, RUS-x_25]
+  timeline:
+    - {from: 476, owner: null, note: "クリヴィチ族の地。グニョズドヴォ（スモレンスクの近く）は9–10世紀の大きな交易地"}
+    - {from: 882, owner: "kievan_rus", cause: "オレグが南へ下る途中でスモレンスクを取る", source: "https://ja.wikipedia.org/wiki/オレグ"}
+
+- id: a6_polotsk
+  name: "ポロツク（西ドヴィナ川）"
+  until: 999
+  select:
+    adm1: ["BLR/Vitebsk"]
+    pieces: [BLR-Kruhlaye, BLR-Myadzyel, RUS-Nevelsky_District, RUS-Sebezhsky_District]
+  timeline:
+    - {from: 476, owner: null, note: "クリヴィチ族（ポロチャネ）の地"}
+    - {from: 862, owner: "kievan_rus", certainty: "uncertain", cause: "伝承では、リューリクがポロツクに家臣をおく"}
+    - {from: 950, owner: "polotsk", certainty: "uncertain", source: "https://ja.wikipedia.org/wiki/ログヴォロド", note: "「海の向こうから来た」ヴァリャーグのログヴォロドがポロツクの公となる（年代は不明）"}
+    - {from: 980, owner: "kievan_rus", cause: "ノヴゴロド公ウラジーミル（のちのウラジーミル1世）がポロツクを攻めてログヴォロドを殺す", source: "https://ja.wikipedia.org/wiki/ウラジーミル1世"}
+
+- id: a6_dregovichi
+  name: "ミンスク・トゥロフ（ドレゴヴィチ族の地）"
+  until: 999
+  select:
+    pieces: [BLR-Akciabrski, BLR-Asipovichy, BLR-Babruysk, BLR-Barysaw, BLR-Byerazino, BLR-Chervyen, BLR-Dzyarzhynsk, BLR-Hantsavichy, BLR-Hlusk, BLR-Ivanava, BLR-Ivatsevichy, BLR-Kalinkavichy, BLR-Kapyl, BLR-Kirawsk, BLR-Kletsk, BLR-Klichaw, BLR-Krupki, BLR-Lahoysk, BLR-Luninets, BLR-Lyakhavichy, BLR-Lyelchytsy, BLR-Lyuban, BLR-Maladzyechna, BLR-Mazyr, BLR-Minsk, BLR-Minsk_City, BLR-Naroulia, BLR-Nyasvizh, BLR-Pinsk, BLR-Puchavi_y, BLR-Pyetrykaw, BLR-Salihorsk, BLR-Slutsk, BLR-Smalyavichy, BLR-Staryya_Darohi, BLR-Stolin, BLR-Stowbtsy, BLR-Svietlahorsk, BLR-Uzda, BLR-Valozhyn, BLR-Vileyka, BLR-Yel_sk, BLR-Zhytkavichy]
+  timeline:
+    - {from: 476, owner: null, note: "ドレゴヴィチ族の地（プリピャチ川の湿地帯）"}
+    - {from: 900, owner: "kievan_rus", certainty: "uncertain", cause: "ドレゴヴィチ族がキエフの公に貢納する（907年のオレグの遠征に加わる）"}
+    - {from: 980, owner: "kievan_rus", note: "トゥロフにはトゥルという名の公がいたと伝わる"}
+
+- id: a6_radimichi
+  name: "ソジ川流域（ラディミチ族の地）"
+  until: 999
+  select:
+    pieces: [BLR-Brahin, BLR-Buda_Kashalyova, BLR-Byalynichy, BLR-Bykhaw, BLR-Chachersk, BLR-Chavusy, BLR-Cherykaw, BLR-Dobrush, BLR-Gomel, BLR-Horki, BLR-Karma, BLR-Kastsyukovichy, BLR-Khoiniki, BLR-Khotsimsk, BLR-Klimavichy, BLR-Krasnapolle, BLR-Krychaw, BLR-Loyew, BLR-Mogilev, BLR-Mstsislaw, BLR-Rahachow, BLR-Rechytsa, BLR-Shklow, BLR-Slawharad, BLR-Vietka, BLR-Zhlobin, RUS-Bryansk, RUS-Bryansky_District, RUS-Dubrovsky_District, RUS-Dyatkovsky_District, RUS-Gordeyevsky_District, RUS-Karachevsky_District, RUS-Kletnyansky_District, RUS-Klimovsky_District, RUS-Klintsovsky_District, RUS-Krasnogorsky_District, RUS-Mglinsky_District, RUS-Navlinsky_District, RUS-Novozybkov, RUS-Novozybkovsky_District, RUS-Pochepsky_District, RUS-Pogarsky_District, RUS-Rognedinsky_District, RUS-Seltso, RUS-Starodub, RUS-Starodubsky_District, RUS-Surazhsky_District, RUS-Trubchevsky_District, RUS-Unechsky_District, RUS-Vygonichsky_District, RUS-Zhiryatinsky_District, RUS-Zhukovsky_District, RUS-Zlynkovsky_District, RUS-x_8, RUS-x_9]
+  timeline:
+    - {from: 476, owner: null, note: "東スラヴ人が移り住む前はバルト系の人々の地"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "ラディミチ族などがハザールに貢納する（『過ぎし年月の物語』）", source: "https://en.wikipedia.org/wiki/Radimichs"}
+    - {from: 885, owner: "kievan_rus", certainty: "uncertain", cause: "オレグがラディミチ族に、ハザールでなく自分に貢納させる", source: "https://ja.wikipedia.org/wiki/オレグ"}
+    - {from: 984, owner: "kievan_rus", cause: "ウラジーミル1世の将ヴォルチー・フヴォストがピシチャナ川でラディミチ族を破る"}
+
+- id: a6_kiev
+  name: "キエフ（ポリャネ族の地）"
+  until: 999
+  select:
+    pieces: [UKR-Bila_Tserkva, UKR-Borodianka, UKR-Boryspil, UKR-Brovary, UKR-Brusyliv, UKR-Fastiv, UKR-Ivankiv, UKR-Kaharlyk, UKR-Kaniv, UKR-Kozelets, UKR-Kyiv, UKR-Kyiv_Sviatoshyn, UKR-Makariv, UKR-Myronivka, UKR-Obukhiv, UKR-Poliske, UKR-Popilnia, UKR-Rokytne_2, UKR-Skvyra, UKR-Vasylkiv, UKR-Vyshhorod]
+  timeline:
+    - {from: 476, owner: null, note: "伝承ではキイ・シチェク・ホリフの兄弟がキエフを建てた。6世紀はアンテスの地の北の端"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "ポリャネ族がハザールに貢納する（『過ぎし年月の物語』）。860年ごろからヴァリャーグのアスコルドとディルがキエフを治めたとされる", source: "https://en.wikipedia.org/wiki/Polans_(eastern)"}
+    - {from: 882, owner: "kievan_rus", cause: "オレグがアスコルドとディルを殺してキエフを取り、「ルーシの町々の母」とする（キエフ＝ルーシの成立）", source: "https://ja.wikipedia.org/wiki/キエフ大公国"}
+
+- id: a6_drevlians
+  name: "ドレヴリャーネ族の地（ジトーミル・コロステニ）"
+  until: 999
+  select:
+    pieces: [UKR-Andrushivka, UKR-Baranivka, UKR-Berdychiv, UKR-Cherniakhiv, UKR-Chudniv, UKR-Kalynivka, UKR-Khmilnyk, UKR-Khoroshiv, UKR-Korosten, UKR-Korostyshiv, UKR-Koziatyn, UKR-Liubar, UKR-Luhyny, UKR-Malyn, UKR-Narodychi, UKR-Olevsk, UKR-Ovruch, UKR-Pulyny, UKR-Radomyshl, UKR-Romaniv, UKR-Ruzhyn, UKR-Yemilchyne, UKR-Zhytomyr, UKR-Zviahel]
+  timeline:
+    - {from: 476, owner: null, note: "ドレヴリャーネ族（森の民）の地"}
+    - {from: 883, owner: "kievan_rus", certainty: "uncertain", cause: "オレグがドレヴリャーネ族に貢納させる", source: "https://en.wikipedia.org/wiki/Drevlians"}
+    - {from: 946, owner: "kievan_rus", cause: "イーゴリを殺したドレヴリャーネ族をオリガが攻め、イスコロステニを焼いて直接治める", source: "https://ja.wikipedia.org/wiki/オリガ"}
+
+- id: a6_severians
+  name: "チェルニゴフ・ペレヤスラヴリ（セヴェリャーネ族の地）"
+  until: 999
+  select:
+    pieces: [RUS-Brasovsky_District, RUS-Dmitriyevsky_District, RUS-Glushkovsky_District, RUS-Khomutovsky_District, RUS-Komarichsky_District, RUS-Konyshyovsky_District, RUS-Korenevsky_District, RUS-Lgov, RUS-Lgovsky_District, RUS-Rylsky_District, RUS-Sevsky_District, RUS-Suzemsky_District, UKR-Bakhmach, UKR-Baryshivka, UKR-Bilopillia, UKR-Bobrovytsia, UKR-Borzna, UKR-Buryn, UKR-Chernihiv, UKR-Chornobai, UKR-Drabiv, UKR-Hlukhiv, UKR-Horodnia, UKR-Ichnia, UKR-Konotop, UKR-Koriukivka, UKR-Korop, UKR-Krolevets, UKR-Kulykivka, UKR-Mena, UKR-Nizhyn, UKR-Nosivka, UKR-Novhorod_Siverskyi, UKR-Pereiaslav_Khmelnytskyi, UKR-Pryluky, UKR-Putyvl, UKR-Ripky, UKR-Semenivka, UKR-Seredyna_Buda, UKR-Shostka, UKR-Snovsk, UKR-Sosnytsia, UKR-Sribne, UKR-Talalaivka, UKR-Varva, UKR-Yahotyn, UKR-Yampil_2, UKR-Zghurivka, UKR-Zolotonosha]
+  timeline:
+    - {from: 476, owner: null, note: "東スラヴ人の地"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "セヴェリャーネ族がハザールに貢納する（『過ぎし年月の物語』）", source: "https://en.wikipedia.org/wiki/Severians"}
+    - {from: 884, owner: "kievan_rus", certainty: "uncertain", cause: "オレグがセヴェリャーネ族を従え、ハザールへの貢納をやめさせる", source: "https://ja.wikipedia.org/wiki/オレグ"}
+    - {from: 907, owner: "kievan_rus", cause: "907年のビザンツとの取り決めに、チェルニゴフ・ペレヤスラヴリがキエフに次ぐルーシの町として現れる"}
+
+- id: a6_severians_e
+  name: "スーラ川・セイム川上流（セヴェリャーネ族の東部）"
+  until: 999
+  select:
+    pieces: [RUS-Bolshesoldatsky_District, RUS-Cheremisinovsky_District, RUS-Fatezhsky_District, RUS-Kurchatov, RUS-Kurchatovsky_District, RUS-Kursk, RUS-Kursky_District, RUS-Manturovsky_District, RUS-Medvensky_District, RUS-Oktyabrsky_District, RUS-Ponyrovsky_District, RUS-Shchigrovsky_District, RUS-Shchigry, RUS-Solntsevsky_District, RUS-Timsky_District, RUS-Zheleznogorsky_District, RUS-Zolotukhinsky_District, RUS-x_26, UKR-Chornukhy, UKR-Hrebinka, UKR-Khorol, UKR-Krasnopillia, UKR-Lebedyn, UKR-Lokhvytsia, UKR-Lubny, UKR-Myrhorod, UKR-Nedryhailiv, UKR-Okhtyrka, UKR-Orzhytsia, UKR-Pyriatyn, UKR-Romny, UKR-Sumy, UKR-Trostianets_2, UKR-Velyka_Pysarivka]
+  timeline:
+    - {from: 476, owner: null, note: "東スラヴ人の地（ロムヌイ文化）"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "セヴェリャーネ族がハザールに貢納する"}
+    - {from: 884, owner: "kievan_rus", certainty: "uncertain", cause: "オレグがセヴェリャーネ族を従える"}
+
+- id: a6_volhynia
+  name: "ヴォルィーニ（ドゥレビ族の地）"
+  until: 999
+  select:
+    adm1: ["UKR/Rivne Oblast", "UKR/Volyn Oblast"]
+    pieces: [UKR-Bilohiria, UKR-Iziaslav, UKR-Krasyliv, UKR-Kremenets, UKR-Lanivtsi, UKR-Polonne, UKR-Shepetika, UKR-Shumsk, UKR-Slavuta, UKR-Stara_Syniava, UKR-Starokostiantyniv, UKR-Teofipol]
+  timeline:
+    - {from: 476, owner: null, note: "ドゥレビ族（のちのヴォルィニャネ族・ブジャネ族）の地。7世紀にはアヴァールに苦しめられたと伝わる"}
+    - {from: 907, owner: "kievan_rus", certainty: "uncertain", cause: "ドゥレビ族がオレグのコンスタンティノープル遠征に加わる"}
+    - {from: 981, owner: "kievan_rus", cause: "ウラジーミル1世の西方遠征。988年ごろヴォロディーミル（ウラジーミル・ヴォルィンスキー）の町をおく", source: "https://ja.wikipedia.org/wiki/ウラジーミル1世"}
+
+- id: a6_cherven
+  name: "チェルヴェンの町々・プシェミシル"
+  until: 999
+  select:
+    pieces: [POL-Che_m, POL-Przemy_l, POL-Zamo, POL-powiat_che_mski, POL-powiat_hrubieszowski, POL-powiat_jaros_awski, POL-powiat_krasnostawski, POL-powiat_lubaczowski, POL-powiat_przemyski, POL-powiat_tomaszowski_2, POL-powiat_zamojski, UKR-Sokal]
+  timeline:
+    - {from: 476, owner: null, note: "レンディツィ族などの地（ポーランドとルーシのはざま）"}
+    - {from: 981, owner: "kievan_rus", cause: "ウラジーミル1世が「リャフ（ポーランド人）からチェルヴェンなどの町々を奪う」（『過ぎし年月の物語』）", source: "https://en.wikipedia.org/wiki/Cherven_Cities"}
+
+- id: a6_galicia
+  name: "ガリツィア（白クロアート族の地）"
+  until: 999
+  select:
+    adm1: ["UKR/Ivano-Frankivsk Oblast"]
+    pieces: [POL-Rzeszow, POL-powiat_a_cucki, POL-powiat_bieszczadzki, POL-powiat_brzozowski, POL-powiat_le_ajski, POL-powiat_leski, POL-powiat_przeworski, POL-powiat_rzeszowski, POL-powiat_sanocki, UKR-Berezhany, UKR-Borschiv, UKR-Brody, UKR-Buchach, UKR-Busk, UKR-Chortkiv, UKR-Drohobych, UKR-Horodok, UKR-Husiatyn, UKR-Kamianka_Buzka, UKR-Kozova, UKR-Monastyryska, UKR-Mostyska, UKR-Mykolaiv, UKR-Peremyshliany, UKR-Pidhaitsi, UKR-Pidvolochysk, UKR-Pustomyty, UKR-Radekhiv, UKR-Sambir, UKR-Skole, UKR-Sniatyn, UKR-Staryi_Sambir, UKR-Stryi, UKR-Terebovlia, UKR-Ternopil, UKR-Turka, UKR-Yavoriv, UKR-Zalishchyky, UKR-Zbarazh, UKR-Zboriv, UKR-Zhovkva, UKR-Zhydachiv, UKR-Zolochiv]
+  timeline:
+    - {from: 476, owner: null, note: "白クロアート族などの東スラヴ人の地"}
+    - {from: 981, owner: "kievan_rus", certainty: "uncertain", cause: "ウラジーミル1世の西方遠征"}
+    - {from: 993, owner: "kievan_rus", cause: "ウラジーミル1世がクロアート族を攻める（992年）"}
+
+- id: a6_black_ruthenia
+  name: "ネマン川上流・ブグ川上流（黒ルーシ・ポドラシェ）"
+  until: 999
+  select:
+    adm1: ["BLR/Grodno"]
+    pieces: [BLR-Baranovichy, BLR-Brest, BLR-Byaroza, BLR-Drahichyn, BLR-Kamenets, BLR-Kobryn, BLR-Malaryta, BLR-Pruzhany, BLR-Zhabinka, POL-Bia_a_Podlaska, POL-Bia_ystok, POL-powiat_bia_ostocki, POL-powiat_bialski, POL-powiat_bielski, POL-powiat_hajnowski, POL-powiat_moniecki, POL-powiat_osicki, POL-powiat_siemiatycki, POL-powiat_soko_owski, POL-powiat_sokolski, POL-powiat_w_odawski]
+  timeline:
+    - {from: 476, owner: null, note: "ヤトヴィング人（バルト系）とドレゴヴィチ族などの地"}
+    - {from: 983, owner: "kievan_rus", certainty: "uncertain", cause: "ウラジーミル1世がヤトヴィング人を攻める", source: "https://ja.wikipedia.org/wiki/ウラジーミル1世"}
+
+- id: a6_antes_w
+  name: "ポジーリャ・ブーク川上流（ウリチ族・ティヴェルツィ族の地）"
+  until: 999
+  select:
+    pieces: [UKR-Bar, UKR-Chemerivtsi, UKR-Derazhnia, UKR-Dunaivti, UKR-Hertsa, UKR-Hlyboka, UKR-Horodok_2, UKR-Illintsi, UKR-Kamianets_Podilskyi, UKR-Kelmentsi, UKR-Khmelnytskyi, UKR-Khotyn, UKR-Kitsman, UKR-Letychiv, UKR-Lityn, UKR-Lypovets, UKR-Mankivka, UKR-Monastyrysche, UKR-Murovani_Kurylivtsi, UKR-Nemyriv, UKR-Nova_Ushytsia, UKR-Novoselytsia, UKR-Orativ, UKR-Pohrebyshche, UKR-Putyla, UKR-Sokyriany, UKR-Stavyshche, UKR-Storozhynets, UKR-Tetiiv, UKR-Tyvriv, UKR-Vinkivtsi, UKR-Vinnytsia, UKR-Volochysk, UKR-Volodarka, UKR-Vyzhnytsia, UKR-Yarmolyntsi, UKR-Zastavna, UKR-Zhashkiv, UKR-Zhmerynka]
+  timeline:
+    - {from: 476, owner: null, note: "東スラヴ人の地"}
+    - {from: 500, owner: "antes", certainty: "uncertain", cause: "アンテス（アント人）の部族連合（6世紀のプロコピオス・ヨルダネスの記録）", source: "https://en.wikipedia.org/wiki/Antes_(people)"}
+    - {from: 602, owner: null, cause: "アヴァールの攻撃でアンテスの連合が崩れる", note: "ウリチ族・ティヴェルツィ族（東スラヴ人）の地"}
+    - {from: 940, owner: "kievan_rus", certainty: "uncertain", cause: "イーゴリの将スヴェネルドがウリチ族を従える", source: "https://en.wikipedia.org/wiki/Ulichs"}
+
+- id: a6_kiev_steppe
+  name: "ドニエプル川中流の右岸（チェルカースィ）"
+  until: 999
+  select:
+    pieces: [UKR-Bohuslav, UKR-Cherkasy, UKR-Chyhyryn, UKR-Horodysche, UKR-Kamianka, UKR-Katerynopil, UKR-Korsun_Shevchenkivskyi, UKR-Lysianka, UKR-Shpola, UKR-Smila, UKR-Talne, UKR-Tarashcha, UKR-Zvenyhorodka]
+  timeline:
+    - {from: 476, owner: null, note: "森林ステップの東スラヴ人の地"}
+    - {from: 500, owner: "antes", certainty: "uncertain", cause: "アンテス（アント人）の部族連合（ペンキウカ文化）"}
+    - {from: 602, owner: null, cause: "アヴァールの攻撃でアンテスの連合が崩れる"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "ポリャネ族がハザールに貢納する"}
+    - {from: 882, owner: "kievan_rus", certainty: "uncertain", cause: "オレグがキエフを取る"}
+    - {from: 915, owner: "pechenegs", certainty: "uncertain", cause: "ペチェネグがルーシの南の境にまで現れる（915年に初めてルーシに来る）", source: "https://ja.wikipedia.org/wiki/ペチェネグ"}
+
+- id: a6_steppe_w
+  name: "黒海北岸の草原（ドニエプル川の西）"
+  until: 999
+  select:
+    pieces: [UKR-Ananiv, UKR-Apostolove, UKR-Arbuzynka, UKR-Balta, UKR-Bashtanka, UKR-Berezanka, UKR-Berezivka, UKR-Bereznehuvate, UKR-Bershad, UKR-Biliaivka, UKR-Blahovishchenske, UKR-Bobrynets, UKR-Bratske, UKR-Chechelnyk, UKR-Chernivtsi, UKR-Dobrovelychkivka, UKR-Dolynska, UKR-Domanivka, UKR-Haisyn, UKR-Haivoron, UKR-Holovanivsk, UKR-Ivanivka, UKR-Kazanka, UKR-Khrystynivka, UKR-Kodyma, UKR-Kompaniivka, UKR-Kropyvnytskyi, UKR-Kryve_Ozero, UKR-Kryvyi_Rih, UKR-Kryzhopil, UKR-Liubashhivka, UKR-Lyman, UKR-Mala_Vyska, UKR-Mohyliv_Podilskyi, UKR-Mykolaiv_2, UKR-Mykolaivka, UKR-Nova_Odesa, UKR-Novhorodka, UKR-Novoarkhanhelsk, UKR-Novomyrhorod, UKR-Novoukrainka, UKR-Novyi_Buh, UKR-Ochakiv, UKR-Okny, UKR-Oleksandriia, UKR-Oleksandrivka, UKR-Onufriivka, UKR-Ovidiopol, UKR-Pervomaisk, UKR-Petrove, UKR-Piatykhatky, UKR-Pishchanka, UKR-Podilsk, UKR-Rozdilna, UKR-Savran, UKR-Sharhorod, UKR-Shyriaieve, UKR-Shyroke, UKR-Svitlovodsk, UKR-Teplyk, UKR-Tomashpil, UKR-Trostianets, UKR-Tulchyn, UKR-Uman, UKR-Ustynivka, UKR-Velyks_Mykhailivka, UKR-Veselynove, UKR-Vilshanka, UKR-Voznesensk, UKR-Vradiivka, UKR-Yampil, UKR-Yelanets, UKR-Zakharivka, UKR-Znamianka]
+  timeline:
+    - {from: 476, owner: "kutrigurs", certainty: "uncertain", note: "フン人の後のブルガール系遊牧民クトリグルの草原"}
+    - {from: 568, owner: null, certainty: "uncertain", cause: "アヴァールがクトリグルを従えてパンノニアへ移る", note: "スラヴ人と遊牧民が行き交う草原"}
+    - {from: 830, owner: "magyar_etelkoz", certainty: "uncertain", cause: "マジャール人がドニエプル川とドナウ川の間の草原（エテルキョズ）に移る（ハザールに従う）", source: "https://en.wikipedia.org/wiki/Etelköz"}
+    - {from: 895, owner: "pechenegs", cause: "ペチェネグがマジャール人を追い出す（マジャール人はカルパチア山脈を越えてパンノニアへ）", source: "https://ja.wikipedia.org/wiki/ペチェネグ"}
+
+- id: a6_budjak
+  name: "ブジャク（ドナウ川の河口の北）"
+  until: 999
+  select:
+    pieces: [UKR-Artsyi, UKR-Bilhorod_Dnistrovskyi, UKR-Bolhrad, UKR-Izmali, UKR-Kiliia, UKR-Reni, UKR-Sarata, UKR-Tarutyne, UKR-Tatarbunary]
+  timeline:
+    - {from: 476, owner: "kutrigurs", certainty: "uncertain"}
+    - {from: 568, owner: null, certainty: "uncertain", cause: "アヴァールの西進。スラヴ人がドナウ川を越えてバルカンに移り住む"}
+    - {from: 680, owner: "first_bulgaria", certainty: "uncertain", cause: "アスパルフのブルガール人がドナウ川の河口のオングロスに拠り、ビザンツ軍を破ってドナウ川を渡る（第一次ブルガリア帝国の始まり）", source: "https://ja.wikipedia.org/wiki/アスパルフ"}
+    - {from: 830, owner: "magyar_etelkoz", certainty: "uncertain", cause: "マジャール人がエテルキョズに移る"}
+    - {from: 895, owner: "pechenegs", cause: "ペチェネグがマジャール人を追い出す"}
+
+- id: a6_steppe_e
+  name: "黒海北岸の草原（ドニエプル川の東・アゾフ海の北）"
+  until: 999
+  select:
+    adm1: ["UKR/Kherson Oblast", "UKR/Zaporizhia Oblast"]
+    pieces: [UKR-Blyzniuky, UKR-Bohodukhiv, UKR-Chutove, UKR-Derhachi, UKR-Dnipro, UKR-Dykanka, UKR-Hadiach, UKR-Hlobyne, UKR-Karlivka, UKR-Kehychivka, UKR-Kharkiv, UKR-Kobeliaky, UKR-Kolomak, UKR-Kotelva, UKR-Kozelshchyna, UKR-Krasnohrad, UKR-Krasnokutsk, UKR-Kremenchuk, UKR-Krynychky, UKR-Lozova, UKR-Lypova_Dolyna, UKR-Mahdalynivka, UKR-Mashivka, UKR-Nikopol, UKR-Nova_Vodolaha, UKR-Novi_Sanzhary, UKR-Novomoskovsk, UKR-Pavlohrad, UKR-Pervomaiskyi, UKR-Petropavlivka, UKR-Petrykivka, UKR-Pokrovske, UKR-Poltava, UKR-Reshetylivka, UKR-Sakhnovshchyna, UKR-Semenivka_2, UKR-Shyshaky, UKR-Snihurivka, UKR-Sofiyivka, UKR-Solone, UKR-Synelnykove, UKR-Tomakivka, UKR-Tsarychanka, UKR-Valky, UKR-Vasylkivka, UKR-Velyka_Bahachka, UKR-Verkhnodniprovsk, UKR-Vitovka, UKR-Yurivka, UKR-Zachepylivka, UKR-Zinkiv, UKR-Zmiiv, UKR-Zolochiv_2]
+  timeline:
+    - {from: 476, owner: "kutrigurs", certainty: "uncertain"}
+    - {from: 568, owner: null, certainty: "uncertain", cause: "アヴァールがクトリグルを従えてパンノニアへ移る"}
+    - {from: 632, owner: "old_great_bulgaria", certainty: "uncertain", cause: "クブラトがブルガール人をまとめ、大ブルガリアを建てる（ポルタヴァ近くのペレシチェピナにクブラトの墓とされる財宝）", source: "https://ja.wikipedia.org/wiki/クブラト"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールが大ブルガリアを破る。ブルガール人の一部はドナウ川へ、一部はヴォルガ川中流へ移る", source: "https://ja.wikipedia.org/wiki/ハザール"}
+    - {from: 830, owner: "magyar_etelkoz", certainty: "uncertain", cause: "マジャール人の遊牧地（レヴェディア・エテルキョズ。ハザールに従う）"}
+    - {from: 895, owner: "pechenegs", cause: "ペチェネグがマジャール人を追い出す"}
+
+- id: a6_donets
+  name: "ドネツ川・オスコル川（サルトヴォ＝マヤキ文化）"
+  until: 999
+  select:
+    pieces: [RUS-Bogucharsky_District, RUS-Kamensky_District, RUS-Kantemirovsky_District, RUS-Olkhovatsky_District, RUS-Pavlovsky_District_2, RUS-Petropavlovsky_District, RUS-Rossoshansky_District, RUS-Rovensky_District, RUS-Verkhnemamonsky_District, RUS-Veydelevsky_District, RUS-Vorobyovsky_District, RUS-x_34, RUS-x_35, RUS-x_39, UKR-Bakhmut, UKR-Balakliia, UKR-Barvinkove, UKR-Bilokurakyne, UKR-Bilovodsk, UKR-Boikivske, UKR-Borova, UKR-Chuhuiv, UKR-Dobropillia, UKR-Dvorichna, UKR-Izium, UKR-Kostiantynivka, UKR-Kreminna, UKR-Kupiansk, UKR-Lyman_2, UKR-Manhush, UKR-Marinka, UKR-Markivka, UKR-Mezhova, UKR-Milove, UKR-Nikolske, UKR-Novoaidar, UKR-Novoazovsk, UKR-Novopskov, UKR-Oleksandrivka_2, UKR-Pechenihy, UKR-Pokrovsk, UKR-Shevchenkove, UKR-Sloviansk, UKR-Starobesheve, UKR-Starobilsk, UKR-Svatove, UKR-Troitske, UKR-Velyka_Novosilka, UKR-Velykyi_Burluk, UKR-Volnovakha, UKR-Vovchansk, UKR-Yasynuvata]
+  timeline:
+    - {from: 476, owner: "utigurs", certainty: "uncertain"}
+    - {from: 576, owner: "utigurs", overlord: "western_turkic", certainty: "uncertain", cause: "西突厥がボスポロスを攻め落とし（576年）、ウティグルを従える", source: "https://ja.wikipedia.org/wiki/西突厥"}
+    - {from: 632, owner: "old_great_bulgaria", certainty: "uncertain", cause: "クブラトの大ブルガリア"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールが大ブルガリアを破る"}
+    - {from: 750, owner: "khazar", note: "アラン人・ブルガール人の城塞と村々（サルトヴォ＝マヤキ文化）が並ぶハザールの北西の辺境"}
+    - {from: 965, owner: "pechenegs", cause: "スヴャトスラフ1世がハザールを破り、ドネツ川の草原はペチェネグの遊牧地となる"}
+
+- id: a6_belgorod
+  name: "オスコル川上流・ドン川上流（森林ステップ）"
+  until: 999
+  select:
+    pieces: [RUS-Anninsky_District, RUS-Belgorodsky_District, RUS-Belovsky_District, RUS-Bobrovsky_District, RUS-Borisoglebsky_District, RUS-Borisovsky_District, RUS-Buturlinovsky_District, RUS-Chernyansky_District, RUS-Ertilsky_District, RUS-Gorshechensky_District, RUS-Grayvoronsky_District, RUS-Gribanovsky_District, RUS-Gubkinsky_Urban_Okrug, RUS-Ivnyansky_District, RUS-Kashirsky_District, RUS-Kastorensky_District, RUS-Khokholsky_District, RUS-Korochansky_District, RUS-Krasnensky_District, RUS-Krasnogvardeysky_District, RUS-Krasnoyaruzhsky_District, RUS-Liskinsky_District, RUS-Nizhnedevitsky_District, RUS-Novooskolsky_District, RUS-Novousmansky_District, RUS-Oboyansky_District, RUS-Ostrogozhsky_District, RUS-Paninsky_District, RUS-Povorinsky_District, RUS-Pristensky_District, RUS-Prokhorovsky_District, RUS-Rakityansky_District, RUS-Ramonsky_District, RUS-Repyovsky_District, RUS-Semiluksky_District, RUS-Shebekinsky_District, RUS-Sovetsky_District, RUS-Starooskolsky_Urban_Okrug, RUS-Sudzhansky_District, RUS-Talovsky_District, RUS-Ternovsky_District, RUS-Valuysky_District, RUS-Verkhnekhavsky_District, RUS-Volokonovsky_District, RUS-Voronezh, RUS-Yakovlevsky_District, RUS-x_17, RUS-x_28, RUS-x_40]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "森林ステップ"}
+    - {from: 750, owner: "khazar", certainty: "uncertain", cause: "サルトヴォ＝マヤキ文化（ハザールの北の辺境）の城塞が並ぶ。ドン川上流にはスラヴ人（ボルシェヴォ文化）が住んだ"}
+    - {from: 965, owner: null, certainty: "uncertain", cause: "スヴャトスラフ1世がハザールを破る", note: "セヴェリャーネ族・ヴャティチ族と遊牧民のはざま"}
+
+- id: a6_don
+  name: "ドン川下流・アゾフ海の東北岸"
+  until: 999
+  select:
+    adm1: ["RUS/Rostov Oblast"]
+    pieces: [UKR-Amvrosiivka, UKR-Antratsyt, UKR-Dovzhansk, UKR-Lutuhyne, UKR-Perevalsk, UKR-Popasna, UKR-Shakhtarsk, UKR-Slovianoserbsk, UKR-Sorokyne, UKR-Stanytsia_Luhanska]
+  timeline:
+    - {from: 476, owner: "utigurs", certainty: "uncertain", note: "フン人の後のブルガール系遊牧民ウティグルの草原（ドン川の東）"}
+    - {from: 576, owner: "utigurs", overlord: "western_turkic", certainty: "uncertain", cause: "西突厥がボスポロスを攻め落とし（576年）、ウティグルを従える", source: "https://ja.wikipedia.org/wiki/西突厥", note: "フン人の後のブルガール系遊牧民ウティグルの草原（ドン川の東）"}
+    - {from: 632, owner: "old_great_bulgaria", certainty: "uncertain", cause: "クブラトの大ブルガリア"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールが大ブルガリアを破る"}
+    - {from: 840, owner: "khazar", cause: "ビザンツの技術者の助けでドン川にサルケル（白い塔）の城塞が築かれる（833–840年ごろ）", source: "https://ja.wikipedia.org/wiki/サルケル"}
+    - {from: 965, owner: "pechenegs", certainty: "uncertain", cause: "スヴャトスラフ1世がサルケルを攻め落とす（ルーシの拠点ベーラヤ・ヴェジャとなる）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
+
+- id: a6_stavropol
+  name: "スタヴロポリ高原"
+  until: 1054
+  select:
+    pieces: [RUS-Stavropol_Krai]
+  timeline:
+    - {from: 476, owner: "alania", certainty: "uncertain", note: "アラン人とフン系・ブルガール系の遊牧民の地"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールの勢力圏に入る"}
+    - {from: 965, owner: null, certainty: "uncertain", cause: "スヴャトスラフ1世がハザールを破る", note: "ペチェネグの本拠はドン川より西。1055 年からクマン人（ポロヴェツ）の草原（m_don）"}
+
+- id: a6_kuban
+  name: "クバン川下流の草原"
+  until: 999
+  select:
+    pieces: [RUS-Beloglinsky_District, RUS-Bryukhovetsky_District, RUS-Dinskoy_District, RUS-Gulkevichsky_District, RUS-Kalininsky_District, RUS-Kanevskoy_District, RUS-Kavkazsky_District, RUS-Korenovsky_District, RUS-Krasnoarmeysky_District, RUS-Krasnodar_Municipality, RUS-Krylovsky_District, RUS-Kushchovsky_District, RUS-Leningradsky_District, RUS-Novokubansky_District, RUS-Pavlovsky_District, RUS-Primorsko_Akhtarsky_District, RUS-Slavyansky_District, RUS-Starominsky_District, RUS-Tbilissky_District, RUS-Tikhoretsky_District, RUS-Timashyovsky_District, RUS-Uspensky_District, RUS-Ust_Labinsky_District, RUS-Vyselkovsky_District, RUS-Yeysky_District, RUS-x_14, RUS-x_33, RUS-x_41]
+  timeline:
+    - {from: 476, owner: "utigurs", certainty: "uncertain"}
+    - {from: 576, owner: "utigurs", overlord: "western_turkic", certainty: "uncertain", cause: "西突厥がボスポロスを攻め落とし（576年）、ウティグルを従える", source: "https://ja.wikipedia.org/wiki/西突厥"}
+    - {from: 632, owner: "old_great_bulgaria", certainty: "uncertain", cause: "クブラトの大ブルガリア"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールが大ブルガリアを破る"}
+    - {from: 965, owner: null, certainty: "uncertain", cause: "スヴャトスラフ1世がハザールとカソグ（チェルケス）を破る", note: "遊牧民とカソグ（チェルケス）・アラン人の地"}
+
+- id: a6_taman
+  name: "タマン半島（ファナゴリア・トムタラカン）"
+  until: 999
+  select:
+    pieces: [RUS-Temryuksky_District]
+  timeline:
+    - {from: 476, owner: "byzantine", certainty: "uncertain", label: "ボスポロス王国", note: "ギリシア人の古いボスポロス王国（ビザンツの保護下）"}
+    - {from: 576, owner: "utigurs", overlord: "western_turkic", certainty: "uncertain", cause: "西突厥がボスポロスを攻め落とし、ウティグルを従える", source: "https://en.wikipedia.org/wiki/Bosporan_Kingdom"}
+    - {from: 632, owner: "old_great_bulgaria", cause: "クブラトの大ブルガリア（ファナゴリアが都とされる）", source: "https://ja.wikipedia.org/wiki/クブラト"}
+    - {from: 668, owner: "khazar", cause: "ハザールが大ブルガリアを破る（タマタルハ）"}
+    - {from: 965, owner: "kievan_rus", certainty: "uncertain", cause: "スヴャトスラフ1世がハザールを破る"}
+    - {from: 988, owner: "kievan_rus", cause: "ウラジーミル1世が子のムスチスラフをトムタラカンの公とする", source: "https://ja.wikipedia.org/wiki/トムタラカン公国"}
+
+- id: a6_kerch
+  name: "ケルチ（ボスポロス）"
+  until: 999
+  select:
+    pieces: [UKR-Lenine]
+  timeline:
+    - {from: 476, owner: "byzantine", certainty: "uncertain", label: "ボスポロス王国", note: "ボスポロス王国（ビザンツの保護下）"}
+    - {from: 528, owner: "byzantine", cause: "ユスティニアヌスがボスポロスを直接治める", source: "https://en.wikipedia.org/wiki/Bosporan_Kingdom"}
+    - {from: 576, owner: "utigurs", overlord: "western_turkic", certainty: "uncertain", cause: "西突厥がボスポロスを攻め落とす"}
+    - {from: 632, owner: "old_great_bulgaria", certainty: "uncertain", cause: "クブラトの大ブルガリア"}
+    - {from: 668, owner: "khazar", cause: "ハザールの支配"}
+    - {from: 965, owner: "kievan_rus", certainty: "uncertain", cause: "スヴャトスラフ1世がハザールを破る（ケルチはコルチェフとしてトムタラカンとともにルーシの拠点に）"}
+
+- id: a6_crimea_steppe
+  name: "クリミアの草原"
+  until: 999
+  select:
+    pieces: [UKR-Bilohirsk, UKR-Chornomorske, UKR-Dzhankoy, UKR-Kirovske, UKR-Krasnohvardiiske, UKR-Krasnoperekopsk, UKR-Nyzhniohirskyi, UKR-Pervomaiske, UKR-Rozdolne, UKR-Saky, UKR-Simferopol, UKR-Sovietsky]
+  timeline:
+    - {from: 476, owner: "kutrigurs", certainty: "uncertain", note: "フン系・ブルガール系の遊牧民の草原"}
+    - {from: 568, owner: null, certainty: "uncertain", cause: "アヴァールの西進"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールがクリミアの大部分を支配する"}
+    - {from: 900, owner: "pechenegs", certainty: "uncertain", cause: "ペチェネグがクリミアの草原に入る"}
+    - {from: 965, owner: "pechenegs", cause: "ハザールが滅び、クリミアの草原はペチェネグのものとなる"}
+
+- id: a6_kaffa
+  name: "フェオドシヤ（カファ）"
+  until: 999
+  select:
+    pieces: [UKR-Kirovske]
+  timeline:
+    - {from: 476, owner: "byzantine", certainty: "uncertain", label: "ボスポロス王国"}
+    - {from: 576, owner: "utigurs", overlord: "western_turkic", certainty: "uncertain", cause: "西突厥がボスポロスを攻め落とす"}
+    - {from: 632, owner: "utigurs", certainty: "uncertain"}
+    - {from: 668, owner: "khazar", certainty: "uncertain", cause: "ハザールの支配"}
+    - {from: 965, owner: "pechenegs", certainty: "uncertain", cause: "ハザールが滅ぶ"}
+
+- id: a6_gothia
+  name: "クリミア南岸と山地（ゴティア）"
+  until: 999
+  select:
+    pieces: [UKR-Bakhchysarai, UKR-Balakavaskyi]
+  timeline:
+    - {from: 476, owner: "byzantine", certainty: "uncertain", label: "ゴティア（クリミアのゴート人）", note: "クリミアのゴート人（ドリ）。ユスティニアヌスが城壁を築かせる（ビザンツの同盟者）"}
+    - {from: 700, owner: "khazar", certainty: "uncertain", cause: "ハザールがクリミアの山地と南岸（スグデア）を従える（787年ドリの司教ヨハネスがハザールに背く）", source: "https://en.wikipedia.org/wiki/Crimean_Goths"}
+    - {from: 841, owner: "byzantine", certainty: "uncertain", label: "ケルソン（クリマタ）のテマ", cause: "ビザンツがケルソンのテマ（軍管区）をおき、クリミア南部を取り戻す", source: "https://en.wikipedia.org/wiki/Cherson_(theme)"}
+
+- id: a6_cherson
+  name: "ケルソネソス（セヴァストポリ）"
+  until: 999
+  select:
+    adm1: ["UKR/Sevastopol"]
+  timeline:
+    - {from: 476, owner: "byzantine", note: "ギリシア人の古い都市ケルソネソス（ケルソン）。ビザンツの北の拠点"}
+    - {from: 841, owner: "byzantine", cause: "ケルソン（クリマタ）のテマがおかれる"}
+
+- id: a6_lower_volga
+  name: "ヴォルガ川下流（イティル）"
+  until: 999
+  select:
+    pieces: [RUS-Astrakhan_Oblast]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "フン系・サビル系の遊牧民の地"}
+    - {from: 570, owner: "western_turkic", certainty: "uncertain", cause: "西突厥（ハザールなどの部族を含む）がカスピ海の北の草原まで支配を広げる", source: "https://ja.wikipedia.org/wiki/西突厥"}
+    - {from: 650, owner: "khazar", certainty: "uncertain", cause: "西突厥の崩壊の後、ハザールのカガン国が自立する", source: "https://ja.wikipedia.org/wiki/ハザール"}
+    - {from: 750, owner: "khazar", cause: "ハザールの都がヴォルガ川の河口のイティルに移る（8世紀半ば）"}
+    - {from: 969, owner: null, certainty: "uncertain", cause: "スヴャトスラフ1世がイティルを攻め落とし、ハザールのカガン国が崩れる（968/969年）", source: "https://ja.wikipedia.org/wiki/スヴャトスラフ1世"}
+
+- id: a6_volga_steppe
+  name: "ヴォルガ川中流・下流の草原（カルムイク・ヴォルゴグラード・サラトフ）"
+  until: 999
+  select:
+    pieces: [RUS-Kalmykia, RUS-Saratov_Oblast, RUS-Volgograd_Oblast]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "遊牧民の草原"}
+    - {from: 570, owner: "western_turkic", certainty: "uncertain", cause: "西突厥の支配が広がる"}
+    - {from: 650, owner: "khazar", certainty: "uncertain", cause: "ハザールのカガン国の草原"}
+    - {from: 969, owner: null, certainty: "uncertain", cause: "ハザールのカガン国が崩れる", note: "オグズ・ペチェネグの遊牧民の草原"}
+
+- id: a6_orenburg
+  name: "ウラル川の草原"
+  until: 999
+  select:
+    pieces: [RUS-Orenburg_Oblast]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "遊牧民の草原"}
+    - {from: 800, owner: "pechenegs", certainty: "uncertain", note: "ペチェネグのもとの遊牧地（ヴォルガ川とウラル川の間）"}
+    - {from: 895, owner: null, certainty: "uncertain", cause: "オグズとハザールに追われたペチェネグがヴォルガ川を西へ渡る", note: "オグズの遊牧地の北の端"}
+
+- id: a6_volga_bulgaria
+  name: "ヴォルガ・カマ川の合流点（ヴォルガ＝ブルガール）"
+  until: 999
+  select:
+    pieces: [RUS-Chuvashia, RUS-Tatarstan, RUS-Ulyanovsk_Oblast]
+  timeline:
+    - {from: 476, owner: null, note: "フィン系の人々（イメンコヴォ文化）の地"}
+    - {from: 750, owner: "volga_bulgaria", overlord: "khazar", certainty: "uncertain", cause: "大ブルガリアの崩壊の後、ブルガール人がヴォルガ川中流に移り住む（ハザールに従う）", source: "https://ja.wikipedia.org/wiki/ヴォルガ・ブルガール"}
+    - {from: 900, owner: "volga_bulgaria", overlord: "khazar", cause: "アルムシュのもとでブルガール人の諸部族がまとまる。922年にイスラームを受け入れる"}
+    - {from: 965, owner: "volga_bulgaria", cause: "スヴャトスラフ1世がハザールを破り、ヴォルガ＝ブルガールはハザールの支配から離れる"}
+
+- id: a6_volga_bulgaria_outer
+  name: "サマラ・マリ・ウドムルト（ヴォルガ＝ブルガールの周り）"
+  until: 999
+  select:
+    pieces: [RUS-Mari_El, RUS-Samara_Oblast, RUS-Udmurtia]
+  timeline:
+    - {from: 476, owner: null, note: "フィン・ウゴル系の人々の地"}
+    - {from: 900, owner: "volga_bulgaria", overlord: "khazar", certainty: "uncertain", cause: "ヴォルガ＝ブルガールの勢力がおよぶ"}
+    - {from: 965, owner: "volga_bulgaria", certainty: "uncertain"}
+
+- id: a6_alania
+  name: "アラニア（北カフカス中部）"
+  until: 999
+  select:
+    pieces: [RUS-Kabardino_Balkaria, RUS-Karachay_Cherkessia, RUS-North_Ossetia_Alania]
+  timeline:
+    - {from: 476, owner: "alania", certainty: "uncertain", note: "イラン系のアラン人の諸部族（オセット人の祖先）"}
+    - {from: 900, owner: "alania", cause: "アラン人の王国がまとまり、ビザンツから正教を受け入れる（916年ごろ）", source: "https://en.wikipedia.org/wiki/Alania"}
+
+- id: a6_vainakh
+  name: "チェチェン・イングーシ"
+  until: 999
+  select:
+    pieces: [RUS-Chechnya, RUS-Ingushetia]
+  timeline:
+    - {from: 476, owner: "alania", certainty: "uncertain", note: "ヴァイナフ人の山地。アラン人の王国の東の端"}
+
+- id: a6_circassia
+  name: "チェルケス（ジフ・カソグ）"
+  until: 999
+  select:
+    adm1: ["RUS/Adygea"]
+    pieces: [RUS-Abinsky_District, RUS-Anapa_Urban_Okrug, RUS-Apsheronsky_District, RUS-Belorechensky_District, RUS-Krymsky_District, RUS-Kurganinsky_District, RUS-Labinsky_District, RUS-Mostovsky_District, RUS-Otradnensky_District, RUS-Resort_Town_of_Sochi_municipal_formation, RUS-Seversky_District, RUS-Tuapsinsky_District, RUS-x_15, RUS-x_24, RUS-x_27]
+  timeline:
+    - {from: 476, owner: "circassia", certainty: "uncertain", note: "ジフ人・カソグ人（チェルケス人の祖先）の地"}
+
+- id: a6_dagestan_khazar
+  name: "ダゲスタン北部・中部（バランジャル・セメンデル）"
+  until: 999
+  select:
+    pieces: [RUS-Babayurtovsky_District, RUS-Karabudakhkentsky_District, RUS-Kazbekovsky_District, RUS-Khasavyurtovsky_District, RUS-Kizilyurtovsky_District, RUS-Kizlyarsky_District, RUS-Kumtorkalinsky_District, RUS-Makhachkala_Urban_Okrug, RUS-Nogaysky_District, RUS-Novolaksky_District, RUS-Tarumovsky_District, RUS-x_12, RUS-x_19, RUS-x_20, RUS-x_22, RUS-x_7]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "サビルなどフン系の遊牧民の地（「フンの王国」）"}
+    - {from: 570, owner: "western_turkic", certainty: "uncertain", cause: "西突厥（ハザール）がカフカスの北に進む。627年には西突厥の軍がビザンツのヘラクレイオスと結んでササン朝のカフカスを攻めた", source: "https://ja.wikipedia.org/wiki/西突厥"}
+    - {from: 650, owner: "khazar", cause: "ハザールのカガン国の本拠（バランジャル・セメンデル）", source: "https://ja.wikipedia.org/wiki/ハザール"}
+    - {from: 965, owner: null, certainty: "uncertain", cause: "スヴャトスラフ1世がセメンデルを攻め、ハザールが崩れる"}
+
+- id: a6_derbent
+  name: "デルベント（鉄門）"
+  until: 999
+  select:
+    pieces: [RUS-Dagestanskiye_Ogni, RUS-Derbentsky_District, RUS-urban_okrug_of_Derbent]
+  timeline:
+    - {from: 476, owner: "sasanian", note: "ササン朝がカスピ海西岸の狭い道（「鉄門」）に城壁を築き、北の遊牧民を防ぐ"}
+    - {from: 652, owner: null, certainty: "uncertain", cause: "ササン朝の滅亡。デルベントはアラブとハザールが争う"}
+    - {from: 732, owner: "umayyad", cause: "ウマイヤ朝のマスラマがデルベントを取り、シリアのアラブ兵を住まわせる", source: "https://en.wikipedia.org/wiki/Derbent"}
+    - {from: 750, owner: "abbasid", cause: "アッバース朝の成立"}
+    - {from: 869, owner: "derbent_emirate", overlord: "abbasid", cause: "ハーシム家がデルベントのアミールとして世襲する", source: "https://en.wikipedia.org/wiki/Hashimids_(Derbent)"}
+    - {from: 900, owner: "derbent_emirate", cause: "デルベントのハーシム家もシルヴァン・シャーと同じく10世紀初めにカリフから自立する", source: "https://en.wikipedia.org/wiki/Hashimids_(Derbent)"}
+
+- id: a6_sarir
+  name: "サリール（アヴァール人の山地）"
+  until: 999
+  select:
+    pieces: [RUS-Akhvakhsky_District, RUS-Botlikhsky_District, RUS-Charodinsky_District, RUS-Gumbetovsky_District, RUS-Gunibsky_District, RUS-Khunzakhsky_District, RUS-Shamilsky_District, RUS-Tlyaratinsky_District, RUS-Tsumadinsky_District, RUS-Tsuntinsky_District, RUS-Untsukulsky_District]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "アヴァール人の山地"}
+    - {from: 550, owner: "sarir", certainty: "uncertain", cause: "ササン朝のホスロー1世のころ、アヴァール人の山地に「玉座の主」の王国サリールが生まれる（伝承）", source: "https://en.wikipedia.org/wiki/Sarir"}
+
+- id: a6_dagestan_south
+  name: "ダゲスタン南部の山地（ラク・ダルギン・レズギン）"
+  until: 999
+  select:
+    pieces: [RUS-Agulsky_District, RUS-Akhtynsky_District, RUS-Akushinsky_District, RUS-Buynaksky_District, RUS-Dakhadayevsky_District, RUS-Dokuzparinsky_District, RUS-Gergebilsky_District, RUS-Kaytagsky_District, RUS-Khivsky_District, RUS-Kulinsky_District, RUS-Kurakhsky_District, RUS-Laksky_District, RUS-Levashinsky_District, RUS-Rutulsky_District, RUS-Sergokalinsky_District, RUS-Suleyman_Stalsky_District, RUS-Tabasaransky_District, RUS-x_21]
+  timeline:
+    - {from: 476, owner: null, certainty: "uncertain", note: "ラク人・ダルギン人・レズギン人などの山地の小さな公国（ラクズ・カイタグ・グミクなど）。ササン朝・アラブのデルベントに従ったり離れたりした"}
+
+- id: a6_zakarpattia
+  name: "ザカルパッチャの平地（ウジホロド・ムカチェヴォ）"
+  until: 999
+  select:
+    pieces: [UKR-Berehove, UKR-Irshava, UKR-Mukachevo, UKR-Perechyn, UKR-Svaliava, UKR-Uzhhorod, UKR-Velykyy_Bereznyi, UKR-Volovets, UKR-Vynohradiv]
+  timeline:
+    - {from: 476, owner: "gepids", certainty: "uncertain", note: "ティサ川上流のゲピド人の地"}
+    - {from: 567, owner: "avar_khaganate", certainty: "uncertain", cause: "ランゴバルド人とアヴァール人がゲピド王国を滅ぼし、アヴァールがカルパティア盆地を支配する", source: "https://ja.wikipedia.org/wiki/アヴァール"}
+    - {from: 796, owner: null, certainty: "uncertain", cause: "アヴァールの本拠「リング」が陥落する（795–796年）", note: "スラヴ人の地"}
+    - {from: 895, owner: "hungary", certainty: "uncertain", cause: "マジャール人がヴェレツケ峠を越えてカルパティア盆地に入る", source: "https://ja.wikipedia.org/wiki/マジャル人"}
+
+- id: a6_maramures
+  name: "マラムレシュ（ティサ川源流の山地）"
+  until: 999
+  select:
+    pieces: [UKR-Khust, UKR-Mizhhiria, UKR-Rakhiv, UKR-Tiachiv]
+  timeline:
+    - {from: 476, owner: null, note: "森林の山地"}
+    - {from: 895, owner: "hungary", certainty: "uncertain", cause: "マジャール人のカルパティア盆地への移住。北東の山地は森林の国境地帯"}

@@ -721,16 +721,16 @@ const cities = readYaml("cities.yaml");
     for (const k of c.capital ?? []) checkPolity(k.polity, `cities.yaml の ${c.id}`);
     normImages(c, `cities.yaml の ${c.id}`);
   }
-  // 建設年（founded）がなく、1453 年より前の人口推計もない都市は、1453 年より前の地図では
-  // 「最初の推計年の 150 年前」（首都になった年がそれより前ならその年）から描く。1453 年以降の表示は変えない。
-  // （後世の都市や、後世の大きな人口が中世の地図に出ないようにするため。docs/data-format.md の「都市」）
+  // 建設年（founded）がない都市は「最初の人口推計年の 150 年前」（首都になった年がそれより前ならその年）から描く。
+  // ただし 1453 年からは必ず描く（1453 年以降の表示は変えない）。
+  // （後世の都市や、後世の大きな人口が古い時代の地図に出ないようにするため。docs/data-format.md の「都市」）
+  // 2026-12-02：以前は 1453 年より前の推計が1つでもある都市には効かなかった（その都市は表示範囲の初めから描かれた）。
   const UNKNOWN_SPAN = 150;
   const OLD_DATA_START = 1453;
   for (const c of cities) {
     if (c.founded != null) continue;
     const ys = Object.keys(c.pop ?? {}).map(Number);
     const first = ys.length ? Math.min(...ys) : Infinity;
-    if (first < OLD_DATA_START) continue;
     const capFrom = Math.min(...(c.capital ?? []).map((k) => k.from ?? -Infinity), Infinity);
     const from = Math.min(first - UNKNOWN_SPAN, OLD_DATA_START, capFrom);
     if (Number.isFinite(from) && from > meta.range[0]) c.founded = from;

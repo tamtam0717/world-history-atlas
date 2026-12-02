@@ -1,4 +1,5 @@
 # 言語（民族）の分布：東アジア（中国・台湾・日本・朝鮮・モンゴル）とシベリア・極東（1648–2025）
+# 476–999 は 2026-12-02 に A14 が追加（各地域の timeline の先頭の 476 年からの項目と、末尾の until: 999 の地域）。1000 年以後の値は変えていない。
 # 1000–1452 は 2026-11-29 に M14 が追加（各地域の timeline の先頭の 1000 年からの項目と、末尾の until: 1452 の地域）。1453 年以後の値は変えていない。
 # 形式は docs/language-format.md。「民族」でそろえる：回族は中国語を話すので chinese（宗教の地図でイスラーム）、
 # 満洲人は 19 世紀に多くが中国語に移ったが、民族として多い所は manchu_tungusic で示す。
@@ -10,6 +11,10 @@
   select:
     iso: [CHN]
   timeline:
+    - from: 476
+      main: chinese
+      note: 南北朝の時代。華北には五胡（鮮卑・匈奴・羯・氐・羌）が移り住み、北魏の孝文帝は鮮卑の言葉と服装を禁じて漢化を進めた（494–）。永嘉の乱以後の華北の人々の南への移住で、江南の開発が進んだ。
+      source: "https://ja.wikipedia.org/wiki/孝文帝"
     - from: 1000
       main: chinese
       note: 北宋の時代。華北では中原の言葉（のちの官話のもと）が話され、江南・福建・広東では呉語・閩語・粤語などの方言が話された。靖康の変（1126–27）の後、華北の人々が多く江南へ移った。
@@ -33,6 +38,9 @@
     adm1: ["CHN/Tibet Autonomous Region"]
     pieces: [CHN-Yushu, CHN-Guoluo, CHN-Huangnan, CHN-Hainanzhou, CHN-Ganzi, CHN-Aba, CHN-Gannan]
   timeline:
+    - from: 476
+      main: tibetan
+      note: ヤルルン谷の王家が 7 世紀にチベットを統一した（吐蕃）。東部（カム・アムド）には羌などチベット・ビルマ系の諸族が住み、吐蕃の征服でチベット語化が進んだ。
     - from: 1000
       main: tibetan
     - from: 1453
@@ -46,6 +54,9 @@
   select:
     pieces: [CHN-Diqing]
   timeline:
+    - from: 476
+      main: tibetan
+      minor: tibeto_burman
     - from: 1000
       main: tibetan
       minor: tibeto_burman
@@ -61,6 +72,14 @@
   select:
     pieces: [CHN-Haibei]
   timeline:
+    - from: 476
+      main: tibeto_burman
+      minor: mongolian
+      note: 吐谷渾の地。
+    - from: 670
+      main: tibetan
+      minor: tibeto_burman
+      note: 吐蕃の支配。
     - from: 1000
       main: tibetan
     - from: 1453
@@ -78,6 +97,14 @@
   select:
     pieces: [CHN-Haixi, CHN-Geermu]
   timeline:
+    - from: 476
+      main: tibeto_burman
+      minor: mongolian
+      note: 吐谷渾（鮮卑系の王族が羌などを治めた国）。
+    - from: 670
+      main: tibetan
+      minor: tibeto_burman
+      note: 吐蕃が吐谷渾を滅ぼし（663）、チベット人の牧地になった。
     - from: 1000
       main: tibetan
       note: 吐谷渾の故地。チベット人の牧地。
@@ -101,6 +128,14 @@
   select:
     pieces: [CHN-Xining, CHN-Haidong]
   timeline:
+    - from: 476
+      main: chinese
+      minor: tibeto_burman
+      note: 湟水の谷（鄯州）。漢人と羌・吐谷渾が住んだ。
+    - from: 763
+      main: tibetan
+      minor: chinese
+      note: 吐蕃が隴右を奪った（763 年ごろ）。
     - from: 1000
       main: tibetan
       minor: chinese
@@ -120,6 +155,14 @@
   select:
     pieces: [CHN-Linxia]
   timeline:
+    - from: 476
+      main: chinese
+      minor: tibeto_burman
+      note: 河州（枹罕）。
+    - from: 763
+      main: tibetan
+      minor: chinese
+      note: 吐蕃の支配（763 年ごろから）。
     - from: 1000
       main: tibetan
       minor: chinese
@@ -142,6 +185,14 @@
   select:
     pieces: [CHN-Kashi, CHN-Hetian, CHN-Akesu, CHN-Tulufan, CHN-Hami]
   timeline:
+    - from: 476
+      main: tocharian
+      note: タリム盆地北辺のオアシス（クチャ・カラシャール・トゥルファン）ではトカラ語（印欧語族）、南辺のホータン・カシュガルではサカ系の言葉（コータン語・トゥムシュク語）が話された。ソグド人の商人も多い。
+      source: "https://ja.wikipedia.org/wiki/トカラ語"
+    - from: 900
+      main: uyghur
+      minor: tocharian
+      note: 9 世紀半ばからウイグル人が移り住み、テュルク語化が進んだ。
     - from: 1000
       main: uyghur
       note: カシュガルはカラ＝ハン朝のトルコ語、トゥルファンは天山ウイグル王国のウイグル語（古ウイグル語）の地。
@@ -156,6 +207,13 @@
   select:
     pieces: [CHN-Akesu]
   timeline:
+    - from: 476
+      main: tocharian
+      note: 亀茲（クチャ）・姑墨（アクス）。トカラ語 B（クチャ語）の地。
+    - from: 900
+      main: uyghur
+      minor: tocharian
+      note: 天山ウイグル王国の西部。テュルク語化が進んだ。
     - from: 1000
       main: uyghur
     - from: 1453
@@ -171,6 +229,18 @@
   select:
     pieces: [CHN-Hami]
   timeline:
+    - from: 476
+      main: old_turkic
+      minor: chinese
+      note: 伊吾（ハミ）。遊牧民の勢力の下にあった。
+    - from: 630
+      main: chinese
+      minor: old_turkic
+      note: 唐の伊州（630）。漢人とソグド人が住んだ。
+    - from: 850
+      main: uyghur
+      minor: chinese
+      note: 天山ウイグル王国の東部。
     - from: 1000
       main: uyghur
     - from: 1453
@@ -186,6 +256,13 @@
   select:
     pieces: [CHN-Kezileisu]
   timeline:
+    - from: 476
+      main: khotanese
+      note: カシュガルの北の山地と谷（アルトゥシュ）。
+    - from: 900
+      main: uyghur
+      minor: khotanese
+      note: カラ＝ハン朝のテュルク人（カルルク・ヤグマ）の地。
     - from: 1000
       main: uyghur
     - from: 1400
@@ -204,6 +281,13 @@
   select:
     pieces: [CHN-Bayinguoleng]
   timeline:
+    - from: 476
+      main: tocharian
+      note: 焉耆（カラシャール）。トカラ語 A（焉耆語）の地。
+    - from: 900
+      main: uyghur
+      minor: tocharian
+      note: 天山ウイグル王国の支配。テュルク語化が進んだ。
     - from: 1000
       main: uyghur
       note: クチャ（亀茲）・カラシャール（焉耆）でトカラ語が話されたのは 9 世紀ごろまでで、ウイグル語に代わった。
@@ -225,6 +309,9 @@
   select:
     pieces: [CHN-Yili]
   timeline:
+    - from: 476
+      main: old_turkic
+      note: 高車・西突厥・突騎施などテュルク系の遊牧民の地。
     - from: 1000
       main: uyghur
       note: カルルク・ヤグマなどトルコ系の人々の地。
@@ -257,6 +344,9 @@
   select:
     pieces: [CHN-Tacheng]
   timeline:
+    - from: 476
+      main: old_turkic
+      note: テュルク系の遊牧民の地。
     - from: 1000
       main: turkmen_kazakh
     - from: 1400
@@ -284,6 +374,9 @@
   select:
     pieces: [CHN-Aletai]
   timeline:
+    - from: 476
+      main: old_turkic
+      note: アルタイ山脈は突厥の故地。
     - from: 1000
       main: turkmen_kazakh
       note: ナイマン部（12 世紀）など、トルコ系・モンゴル系の遊牧民の地。
@@ -311,6 +404,8 @@
   select:
     pieces: [CHN-Boertala]
   timeline:
+    - from: 476
+      main: old_turkic
     - from: 1000
       main: turkmen_kazakh
     - from: 1400
@@ -332,6 +427,12 @@
   select:
     pieces: [CHN-Wulumuqi, CHN-Changji]
   timeline:
+    - from: 476
+      main: old_turkic
+      note: 遊牧民の地。唐は北庭都護府を置いた（702–790 年ごろ）。
+    - from: 850
+      main: uyghur
+      note: 天山ウイグル王国の夏の都（ビシュバリク）。
     - from: 1000
       main: uyghur
       note: ビシュバリク（北庭）は天山ウイグル王国の夏の都。
@@ -354,6 +455,8 @@
   select:
     pieces: [CHN-Shihezi, CHN-Kelamayi]
   timeline:
+    - from: 476
+      main: old_turkic
     - from: 1000
       main: turkmen_kazakh
       note: カルルク・キメクなどトルコ系の遊牧民の地。
@@ -384,6 +487,18 @@
   select:
     pieces: [CHN-Huhehaote, CHN-Baotou, CHN-Wulanchabu, CHN-Chifeng]
   timeline:
+    - from: 476
+      main: mongolian
+      minor: chinese
+      note: 北魏の故地（盛楽）と柔然の南辺。鮮卑・柔然の言葉はモンゴル系に近いと考えられる（説がある）。
+    - from: 552
+      main: old_turkic
+      minor: chinese
+      note: 突厥（東突厥）の地。唐は東突厥を降して（630）その民を陰山の南に住まわせた。
+    - from: 850
+      main: mongolian
+      minor: chinese
+      note: 室韋・タタル（モンゴル系）、契丹の地。
     - from: 1000
       main: mongolian
       note: 陰山の南北。阻卜（タタル）などモンゴル系の遊牧民と、陰山の北のオングト部（トルコ系とされる）が住んだ。
@@ -403,6 +518,17 @@
   select:
     pieces: [CHN-Bayannaoer]
   timeline:
+    - from: 476
+      main: mongolian
+      minor: chinese
+      note: 河套（後套）。
+    - from: 552
+      main: old_turkic
+      minor: chinese
+      note: 突厥の地。唐は西受降城などを築いた。
+    - from: 900
+      main: tangut
+      note: タングート（党項）が移り住んだ。
     - from: 1000
       main: tangut
       note: 河套（黄河の屈曲部）は西夏の領域。
@@ -422,6 +548,8 @@
   select:
     pieces: [CHN-Eerduosi, CHN-Wuhai, CHN-Tongliao]
   timeline:
+    - from: 476
+      main: mongolian
     - from: 1000
       main: mongolian
     - from: 1453
@@ -438,6 +566,8 @@
   select:
     pieces: [CHN-Xingan, CHN-Hulunbeier]
   timeline:
+    - from: 476
+      main: mongolian
     - from: 1000
       main: mongolian
       note: 室韋（モンゴル系）の諸部族の地。モンゴル部の祖先はアルグン川の流域から移ったとされる。
@@ -454,6 +584,15 @@
   select:
     pieces: [CHN-Xilinguole, CHN-Alashan]
   timeline:
+    - from: 476
+      main: mongolian
+      note: 柔然の地。
+    - from: 552
+      main: old_turkic
+      note: 突厥の地。
+    - from: 850
+      main: mongolian
+      note: 奚・契丹・タタルなどの地。
     - from: 1000
       main: mongolian
     - from: 1453
@@ -470,6 +609,9 @@
   select:
     adm1: ["CHN/Liaoning Province"]
   timeline:
+    - from: 476
+      main: chinese
+      note: 遼西・遼東。
     - from: 1000
       main: chinese
       minor: manchu_tungusic
@@ -489,6 +631,9 @@
   select:
     pieces: [CHN-Chengde, CHN-Chaoyang, CHN-Fuxin]
   timeline:
+    - from: 476
+      main: chinese
+      minor: khitan
     - from: 1000
       main: chinese
       minor: khitan
@@ -512,6 +657,8 @@
   select:
     pieces: [CHN-Changchun, CHN-Jilin, CHN-Siping, CHN-Liaoyuan, CHN-Tonghua, CHN-Baishan]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
       note: 女真人の地。完顔部の阿骨打が金を建て（1115）、女真文字を作らせた（1119）。
@@ -534,6 +681,10 @@
   select:
     pieces: [CHN-Baicheng, CHN-Songyuan]
   timeline:
+    - from: 476
+      main: manchu_tungusic
+      minor: mongolian
+      note: 夫余・勿吉（靺鞨）と室韋の地。
     - from: 1000
       main: khitan
       minor: manchu_tungusic
@@ -559,6 +710,8 @@
   select:
     pieces: [CHN-Yanbian]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
     - from: 1453
@@ -580,6 +733,8 @@
   select:
     adm1: ["CHN/Heilongjiang Province"]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
     - from: 1453
@@ -595,6 +750,9 @@
   select:
     pieces: [CHN-Qiqihaer]
   timeline:
+    - from: 476
+      main: mongolian
+      minor: manchu_tungusic
     - from: 1000
       main: mongolian
       minor: manchu_tungusic
@@ -612,6 +770,8 @@
   select:
     pieces: [CHN-Haerbin]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
     - from: 1453
@@ -630,6 +790,8 @@
   select:
     pieces: [CHN-Daxinganling, CHN-Heihe]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
     - from: 1453
@@ -646,6 +808,9 @@
   select:
     pieces: [CHN-Liangshan, CHN-Panzhihua]
   timeline:
+    - from: 476
+      main: tibeto_burman
+      minor: chinese
     - from: 1000
       main: tibeto_burman
       minor: chinese
@@ -662,6 +827,8 @@
   select:
     pieces: [CHN-Panzhihua]
   timeline:
+    - from: 476
+      main: tibeto_burman
     - from: 1000
       main: tibeto_burman
     - from: 1382
@@ -682,6 +849,9 @@
   select:
     pieces: [CHN-Nujiang, CHN-Lijiang]
   timeline:
+    - from: 476
+      main: tibeto_burman
+      minor: chinese
     - from: 1000
       main: tibeto_burman
       minor: chinese
@@ -698,6 +868,8 @@
   select:
     pieces: [CHN-Dali, CHN-Chuxiong, CHN-Honghe, CHN-Simao, CHN-Lincang]
   timeline:
+    - from: 476
+      main: tibeto_burman
     - from: 1000
       main: tibeto_burman
       note: 大理国の都の羊苴咩城（大理）。ペー人の地。
@@ -723,6 +895,8 @@
     pieces: [CHN-Kunming, CHN-Qujing, CHN-Yuxi, CHN-Baoshan]
   until: 1647
   timeline:
+    - from: 476
+      main: tibeto_burman
     - from: 1000
       main: tibeto_burman
       note: 大理国。ペー人（白族）・イ族などチベット・ビルマ系の言葉の地。
@@ -745,6 +919,9 @@
     pieces: [CHN-Guiyang, CHN-Anshun, CHN-Liupanshui]
   until: 1647
   timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: tibeto_burman
     - from: 1000
       main: zhuang_tai
       minor: tibeto_burman
@@ -769,6 +946,8 @@
   select:
     pieces: [CHN-Honghe, CHN-Simao, CHN-Lincang]
   timeline:
+    - from: 476
+      main: tibeto_burman
     - from: 1000
       main: tibeto_burman
     - from: 1453
@@ -787,6 +966,8 @@
   select:
     pieces: [CHN-Wenshan]
   timeline:
+    - from: 476
+      main: zhuang_tai
     - from: 1000
       main: zhuang_tai
     - from: 1453
@@ -804,6 +985,8 @@
   select:
     pieces: [CHN-Xishuangbanna]
   timeline:
+    - from: 476
+      main: zhuang_tai
     - from: 1000
       main: zhuang_tai
     - from: 1453
@@ -821,6 +1004,8 @@
   select:
     pieces: [CHN-Dehong]
   timeline:
+    - from: 476
+      main: zhuang_tai
     - from: 1000
       main: zhuang_tai
     - from: 1453
@@ -836,6 +1021,9 @@
   select:
     pieces: [CHN-Baise, CHN-Hechi, CHN-Chongzuo, CHN-Nanning, CHN-Laibin]
   timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: chinese
     - from: 1000
       main: zhuang_tai
       minor: chinese
@@ -852,6 +1040,9 @@
   select:
     pieces: [CHN-Liuzhou, CHN-Guigang]
   timeline:
+    - from: 476
+      main: chinese
+      minor: zhuang_tai
     - from: 1000
       main: chinese
       minor: zhuang_tai
@@ -866,6 +1057,10 @@
   select:
     pieces: [CHN-Sanya]
   timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: chinese
+      note: 海南島の南部。黎族（タイ・カダイ系）の地。
     - from: 1000
       main: chinese
       minor: zhuang_tai
@@ -881,6 +1076,9 @@
   select:
     pieces: [CHN-Qiandongnan]
   timeline:
+    - from: 476
+      main: hmong_mien
+      minor: zhuang_tai
     - from: 1000
       main: hmong_mien
       minor: zhuang_tai
@@ -897,6 +1095,9 @@
   select:
     pieces: [CHN-Qiannan, CHN-Qianxinan]
   timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: hmong_mien
     - from: 1000
       main: zhuang_tai
       minor: hmong_mien
@@ -916,6 +1117,9 @@
   select:
     pieces: [CHN-Qianxinan]
   timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: hmong_mien
     - from: 1000
       main: zhuang_tai
       minor: hmong_mien
@@ -933,6 +1137,9 @@
   select:
     pieces: [CHN-Xiangxi, CHN-Zhangjiajie, CHN-Enshi, CHN-Tongren]
   timeline:
+    - from: 476
+      main: chinese
+      minor: tibeto_burman
     - from: 1000
       main: chinese
       minor: tibeto_burman
@@ -949,6 +1156,8 @@
   select:
     pieces: [CHN-Bijie]
   timeline:
+    - from: 476
+      main: tibeto_burman
     - from: 1000
       main: tibeto_burman
       note: 水西の安氏（イ族）の地。明の時代も土司が治めた。
@@ -983,6 +1192,8 @@
   select:
     pieces: [TWN-Penghu, TWN-Kinmen, TWN-Matsu_Islands]
   timeline:
+    - from: 476
+      main: chinese
     - from: 1000
       main: chinese
     - from: 1453
@@ -995,6 +1206,8 @@
   select:
     pieces: [TWN-Tainan, TWN-Kaohsiung]
   timeline:
+    - from: 476
+      main: austronesian
     - from: 1000
       main: austronesian
     - from: 1453
@@ -1021,6 +1234,8 @@
   select:
     pieces: [TWN-Chiayi, TWN-Chiayi_County, TWN-Changhua_County, TWN-Yunlin_County, TWN-Pingtung_County]
   timeline:
+    - from: 476
+      main: austronesian
     - from: 1000
       main: austronesian
     - from: 1453
@@ -1039,6 +1254,8 @@
   select:
     pieces: [TWN-Taipei, TWN-New_Taipei, TWN-Keelung, TWN-Taoyuan, TWN-Hsinchu, TWN-Hsinchu_County, TWN-Miaoli_County, TWN-Taichung]
   timeline:
+    - from: 476
+      main: austronesian
     - from: 1000
       main: austronesian
     - from: 1453
@@ -1060,6 +1277,8 @@
   select:
     pieces: [TWN-Yilan_County]
   timeline:
+    - from: 476
+      main: austronesian
     - from: 1000
       main: austronesian
     - from: 1453
@@ -1077,6 +1296,8 @@
   select:
     pieces: [TWN-Nantou_County]
   timeline:
+    - from: 476
+      main: austronesian
     - from: 1000
       main: austronesian
     - from: 1453
@@ -1093,6 +1314,8 @@
   select:
     pieces: [TWN-Hualien_County, TWN-Taitung_County]
   timeline:
+    - from: 476
+      main: austronesian
     - from: 1000
       main: austronesian
     - from: 1453
@@ -1111,6 +1334,9 @@
   select:
     iso: [JPN]
   timeline:
+    - from: 476
+      main: japanese
+      note: 古墳時代。ヤマト政権が広がり、渡来人が漢字・儒教・仏教・技術を伝えた。
     - from: 1000
       main: japanese
     - from: 1453
@@ -1124,6 +1350,9 @@
   select:
     pieces: [JPN-Hokkaido]
   timeline:
+    - from: 476
+      main: ainu
+      note: 続縄文文化から擦文文化（7 世紀–）へ。アイヌの祖先とされる人々。北東の海岸にはオホーツク文化の人々も住んだ。
     - from: 1000
       main: ainu
       note: 擦文文化（7〜13 世紀）の人々がアイヌ文化の担い手になった。北東部の海岸にはオホーツク文化の人々（ニヴフ系とも）が住んだ（13 世紀ごろまで）。
@@ -1149,6 +1378,8 @@
   select:
     pieces: [JPN-Okinawa_Prefecture]
   timeline:
+    - from: 476
+      main: ryukyuan
     - from: 1000
       main: ryukyuan
     - from: 1453
@@ -1167,6 +1398,8 @@
   select:
     pieces: [JPN-Amami_Islands]
   timeline:
+    - from: 476
+      main: ryukyuan
     - from: 1000
       main: ryukyuan
     - from: 1453
@@ -1187,6 +1420,9 @@
   select:
     iso: [KOR, PRK]
   timeline:
+    - from: 476
+      main: korean
+      note: 高句麗・百済・新羅の三国（と加耶）。三国の言葉の関係には説がある。統一新羅の言葉が朝鮮語のもとになった。
     - from: 1000
       main: korean
       note: 高麗。都の開京（開城）の言葉が中世の朝鮮語のもとになった。
@@ -1207,6 +1443,22 @@
   select:
     iso: [MNG]
   timeline:
+    - from: 476
+      main: mongolian
+      note: 柔然の本拠。柔然の言葉はモンゴル系に近いと考えられる（説がある）。
+    - from: 552
+      main: old_turkic
+      note: 突厥（552–630、682–744）の本拠。オルホン川流域に突厥文字の碑文（キョル＝テギン碑など）が残る。
+      source: "https://ja.wikipedia.org/wiki/突厥"
+    - from: 744
+      main: old_turkic
+      note: ウイグル可汗国（744–840）。オルドバリクを都とした。
+    - from: 840
+      main: old_turkic
+      note: キルギスがウイグルを破り（840）、ウイグル人は天山・河西へ移った。
+    - from: 920
+      main: mongolian
+      note: 契丹の遠征（924）でキルギスが去り、タタル・ケレイト・メルキトなどモンゴル系の諸部族の地になった（年は目安）。
     - from: 1000
       main: mongolian
       note: ケレイト・メルキト・タタル・モンゴルなどの諸部族。西部のナイマン部はトルコ系とする説もある。
@@ -1221,6 +1473,9 @@
   select:
     pieces: [MNG-Bayan_Olgii]
   timeline:
+    - from: 476
+      main: old_turkic
+      note: アルタイ山脈。テュルク系の遊牧民の地。
     - from: 1000
       main: mongolian
     - from: 1453
@@ -1239,6 +1494,8 @@
   select:
     pieces: [RUS-Tyumen_Oblast]
   timeline:
+    - from: 476
+      main: ob_ugric
     - from: 1000
       main: ob_ugric
       minor: tatar
@@ -1269,6 +1526,10 @@
   select:
     pieces: [RUS-Omsk_Oblast, RUS-Novosibirsk_Oblast]
   timeline:
+    - from: 476
+      main: ob_ugric
+      minor: tatar
+      note: バラバ草原。ウゴル系・サモエード系の人々とテュルク系の遊牧民（目安）。
     - from: 1000
       main: tatar
     - from: 1453
@@ -1284,6 +1545,8 @@
   select:
     pieces: [RUS-Tomsk_Oblast]
   timeline:
+    - from: 476
+      main: samoyedic
     - from: 1000
       main: samoyedic
     - from: 1453
@@ -1303,6 +1566,8 @@
   select:
     pieces: [RUS-Krasnoyarsk_Krai]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
     - from: 1453
@@ -1323,6 +1588,8 @@
   select:
     pieces: [RUS-Kemerovo_Oblast, RUS-Altai_Krai]
   timeline:
+    - from: 476
+      main: siberian_turkic
     - from: 1000
       main: siberian_turkic
     - from: 1453
@@ -1338,6 +1605,8 @@
   select:
     pieces: [RUS-Altai_Republic]
   timeline:
+    - from: 476
+      main: siberian_turkic
     - from: 1000
       main: siberian_turkic
     - from: 1453
@@ -1354,6 +1623,8 @@
   select:
     pieces: [RUS-Khakassia]
   timeline:
+    - from: 476
+      main: siberian_turkic
     - from: 1000
       main: siberian_turkic
     - from: 1453
@@ -1373,6 +1644,8 @@
   select:
     pieces: [RUS-Tuva]
   timeline:
+    - from: 476
+      main: siberian_turkic
     - from: 1000
       main: siberian_turkic
     - from: 1453
@@ -1393,6 +1666,10 @@
   select:
     pieces: [RUS-Irkutsk_Oblast]
   timeline:
+    - from: 476
+      main: siberian_turkic
+      minor: manchu_tungusic
+      note: バイカル湖の西岸。骨利幹（クリカン、テュルク系。のちのヤクートの祖とされる）の地。
     - from: 1000
       main: buryat
       minor: manchu_tungusic
@@ -1414,6 +1691,10 @@
   select:
     pieces: [RUS-Buryatia]
   timeline:
+    - from: 476
+      main: siberian_turkic
+      minor: manchu_tungusic
+      note: バイカル湖の東岸。クリカンとツングース系の人々の地。
     - from: 1000
       main: buryat
     - from: 1453
@@ -1434,6 +1715,9 @@
   select:
     pieces: [RUS-Zabaykalsky_Krai]
   timeline:
+    - from: 476
+      main: buryat
+      minor: manchu_tungusic
     - from: 1000
       main: buryat
       minor: manchu_tungusic
@@ -1455,6 +1739,9 @@
   select:
     pieces: [RUS-Sakha_Republic]
   timeline:
+    - from: 476
+      main: manchu_tungusic
+      minor: paleosiberian
     - from: 1000
       main: manchu_tungusic
       minor: paleosiberian
@@ -1490,6 +1777,8 @@
   select:
     pieces: [RUS-Amur_Oblast, RUS-Primorsky_Krai, RUS-Khabarovsk_Krai, RUS-Jewish_Autonomous_Oblast]
   timeline:
+    - from: 476
+      main: manchu_tungusic
     - from: 1000
       main: manchu_tungusic
     - from: 1453
@@ -1506,6 +1795,9 @@
   select:
     pieces: [RUS-Magadan_Oblast]
   timeline:
+    - from: 476
+      main: paleosiberian
+      minor: manchu_tungusic
     - from: 1000
       main: paleosiberian
       minor: manchu_tungusic
@@ -1525,6 +1817,8 @@
   select:
     pieces: [RUS-Chukotka_Autonomous_Okrug]
   timeline:
+    - from: 476
+      main: paleosiberian
     - from: 1000
       main: paleosiberian
     - from: 1453
@@ -1542,6 +1836,8 @@
   select:
     pieces: [RUS-Kamchatka_Krai]
   timeline:
+    - from: 476
+      main: paleosiberian
     - from: 1000
       main: paleosiberian
     - from: 1453
@@ -1560,6 +1856,8 @@
   select:
     pieces: [RUS-Yamalo_Nenets_Autonomous_Okrug]
   timeline:
+    - from: 476
+      main: samoyedic
     - from: 1000
       main: samoyedic
     - from: 1453
@@ -1576,6 +1874,9 @@
   select:
     pieces: [RUS-Sakhalin_Oblast]
   timeline:
+    - from: 476
+      main: paleosiberian
+      minor: manchu_tungusic
     - from: 1000
       main: paleosiberian
       minor: manchu_tungusic
@@ -1595,6 +1896,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South]
   timeline:
+    - from: 476
+      main: paleosiberian
     - from: 1000
       main: paleosiberian
       note: オホーツク文化の人々（ニヴフ系とも）の地。
@@ -1621,6 +1924,8 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_North_Kurils]
   timeline:
+    - from: 476
+      main: paleosiberian
     - from: 1000
       main: paleosiberian
     - from: 1350
@@ -1642,6 +1947,9 @@
   select:
     pieces: [RUS-Sakhalin_Oblast_South_Kurils]
   timeline:
+    - from: 476
+      main: paleosiberian
+      minor: ainu
     - from: 1000
       main: paleosiberian
       minor: ainu
@@ -1672,6 +1980,8 @@
   select:
     pieces: [127-Senkakus, 123-Liancourt_Rocks, 125-Paracel_Is, 128-Spratly_Is]
   timeline:
+    - from: 476
+      main: other
     - from: 1000
       main: other
     - from: 1453
@@ -1688,6 +1998,8 @@
     pieces: [CHN-Hetian]
   until: 1452
   timeline:
+    - from: 476
+      main: khotanese
     - from: 1000
       main: khotanese
       note: ホータン王国の人々は、イラン系のコータン＝サカ語を話した。
@@ -1705,6 +2017,10 @@
     pieces: [CHN-Chifeng, CHN-Tongliao]
   until: 1452
   timeline:
+    - from: 476
+      main: khitan
+      note: シラ＝ムレン流域の契丹・庫莫奚（奚）の地。916 年に耶律阿保機が契丹国（遼）を建てた。
+      source: "https://ja.wikipedia.org/wiki/遼"
     - from: 1000
       main: khitan
       minor: chinese
@@ -1724,6 +2040,15 @@
     pieces: [CHN-Eerduosi, CHN-Wuhai]
   until: 1452
   timeline:
+    - from: 476
+      main: mongolian
+      minor: chinese
+      note: オルドス。鮮卑・匈奴の後裔と漢人。
+    - from: 750
+      main: tangut
+      minor: chinese
+      note: 唐は吐蕃に追われたタングート（党項）をオルドス（夏州・宥州）に移した（8 世紀）。のちの西夏のもと。
+      source: "https://ja.wikipedia.org/wiki/タングート"
     - from: 1000
       main: tangut
       minor: chinese
@@ -1738,6 +2063,13 @@
     pieces: [CHN-Alashan]
   until: 1452
   timeline:
+    - from: 476
+      main: mongolian
+      note: アラシャン。遊牧民の地。
+    - from: 552
+      main: old_turkic
+    - from: 850
+      main: tangut
     - from: 1000
       main: tangut
       note: 西夏の黒水城（カラ・ホト）。20 世紀初めにここで西夏文の文書が多く見つかった。
@@ -1750,6 +2082,13 @@
     pieces: [CHN-Yinchuan, CHN-Shizuishan, CHN-Wuzhong]
   until: 1452
   timeline:
+    - from: 476
+      main: chinese
+      note: 霊州（銀川の平野）。
+    - from: 800
+      main: chinese
+      minor: tangut
+      note: タングートが移り住んだ。
     - from: 1000
       main: tangut
       minor: chinese
@@ -1768,6 +2107,17 @@
     pieces: [CHN-Wuwei, CHN-Jinchang, CHN-Zhangye, CHN-Jiuquan, CHN-Jiayuguan]
   until: 1452
   timeline:
+    - from: 476
+      main: chinese
+      note: 河西回廊。漢人と、ソグド人の商人が住んだ。
+    - from: 786
+      main: chinese
+      minor: tibetan
+      note: 吐蕃が沙州（敦煌）を取り（786）、河西を治めた。
+    - from: 890
+      main: chinese
+      minor: uyghur
+      note: 帰義軍（848–）と甘州ウイグル（9 世紀末–）。
     - from: 1000
       main: chinese
       minor: uyghur
@@ -1785,6 +2135,13 @@
     pieces: [CHN-Yulin_Shaanxi]
   until: 1452
   timeline:
+    - from: 476
+      main: chinese
+      note: 陝北（夏州は 5 世紀初めに匈奴の赫連勃勃が都とした統万城）。
+    - from: 750
+      main: chinese
+      minor: tangut
+      note: タングート（党項）の拓跋氏が夏州を治めた（定難軍節度使、881–）。
     - from: 1000
       main: chinese
       minor: tangut
@@ -1798,6 +2155,8 @@
     pieces: [CHN-Zhaotong]
   until: 1452
   timeline:
+    - from: 476
+      main: tibeto_burman
     - from: 1000
       main: tibeto_burman
       note: 烏蒙部（イ族）の地。明の時代も土司が治めた。
@@ -1808,6 +2167,8 @@
     pieces: [JPN-Hokkaido_Wajinchi]
   until: 1452
   timeline:
+    - from: 476
+      main: ainu
     - from: 1000
       main: ainu
     - from: 1350
@@ -1824,6 +2185,9 @@
     pieces: [JPN-Aomori]
   until: 1452
   timeline:
+    - from: 476
+      main: ainu
+      note: 蝦夷（えみし）の地。アイヌ語の地名が多く残る（蝦夷の言葉は説がある）。
     - from: 1000
       main: japanese
       minor: ainu
@@ -1837,6 +2201,8 @@
     pieces: [JPN-Ogasawara_Islands]
   until: 1829   # 無人島。1830 年に欧米人とハワイの人々が父島に住みはじめる（それからは日本の値）
   timeline:
+    - from: 476
+      main: none
     - from: 1000
       main: none
       note: 無人島（人が住みはじめたのは 1830 年）。
@@ -1847,6 +2213,13 @@
     pieces: [PRK-North_Hamgyong, PRK-Ryanggang, PRK-Jagang]
   until: 1452
   timeline:
+    - from: 476
+      main: korean
+      note: 高句麗の北東部と沃沮の地（沃沮の言葉は高句麗に近いとされる）。
+    - from: 700
+      main: manchu_tungusic
+      minor: korean
+      note: 渤海（698–926）。靺鞨と高句麗の遺民の国。
     - from: 1000
       main: manchu_tungusic
       note: 女真人の地。
@@ -1861,6 +2234,13 @@
     pieces: [PRK-South_Hamgyong]
   until: 1452
   timeline:
+    - from: 476
+      main: korean
+      note: 東沃沮の地。高句麗の支配。
+    - from: 700
+      main: manchu_tungusic
+      minor: korean
+      note: 渤海の南京南海府の地。
     - from: 1000
       main: manchu_tungusic
       minor: korean
@@ -1869,3 +2249,142 @@
       main: korean
       minor: manchu_tungusic
       note: 高麗が双城総管府を取り戻した（1356）。
+
+# ---- 476–999 年だけの区分け（until: 999。1000 年以後は上の地域の記述が効く。A14、2026-12-02）----
+
+- id: lang_qinghai_pre
+  name: 青海の東部（海南・黄南、476–999）
+  select:
+    pieces: [CHN-Hainanzhou, CHN-Huangnan]
+  until: 999
+  timeline:
+    - from: 476
+      main: tibeto_burman
+      minor: mongolian
+      note: 吐谷渾（鮮卑系の王族が羌などを治めた国）の地。
+    - from: 670
+      main: tibetan
+      minor: tibeto_burman
+      note: 吐蕃が吐谷渾を滅ぼし（663）、チベット人の地になった。
+
+- id: lang_kashgar_pre
+  name: カシュガル（476–999）
+  select:
+    pieces: [CHN-Kashi]
+  until: 999
+  timeline:
+    - from: 476
+      main: khotanese
+      note: 疏勒（カシュガル）。サカ系の言葉（コータン語・トゥムシュク語に近い）とソグド語。
+    - from: 900
+      main: uyghur
+      minor: khotanese
+      note: カラ＝ハン朝（10 世紀）の本拠になり、テュルク語化が進んだ。
+
+- id: lang_turfan_pre
+  name: トゥルファン（476–999）
+  select:
+    pieces: [CHN-Tulufan]
+  until: 999
+  timeline:
+    - from: 476
+      main: chinese
+      minor: tocharian
+      note: 高昌。漢人の麴氏高昌国（498–640）、唐の西州（640–）。トカラ語・ソグド語を話す人々もいた。
+      source: "https://ja.wikipedia.org/wiki/高昌"
+    - from: 850
+      main: uyghur
+      minor: chinese
+      note: 天山ウイグル王国（西ウイグル、9 世紀半ば–）の都（高昌）。
+
+- id: lang_liaodong_east_pre
+  name: 遼東（遼河の東、476–999）
+  select:
+    pieces: [CHN-Shenyang, CHN-Fushun, CHN-Benxi, CHN-Dandong, CHN-Liaoyang, CHN-Anshan, CHN-Tieling, CHN-Yingkou, CHN-Dalian, CHN-Dalian_urban]
+  until: 999
+  timeline:
+    - from: 476
+      main: korean
+      minor: chinese
+      note: 高句麗が遼東を治めた（5 世紀初め–668）。高句麗の言葉と朝鮮語の関係には説がある。
+    - from: 700
+      main: chinese
+      minor: manchu_tungusic
+      note: 唐の安東都護府、のち渤海と唐の境の地。遼は渤海の遺民を遼東に移した（10 世紀）。
+
+- id: lang_jian_pre
+  name: 通化・白山（高句麗の故都の地、476–999）
+  select:
+    pieces: [CHN-Tonghua, CHN-Baishan]
+  until: 999
+  timeline:
+    - from: 476
+      main: korean
+      minor: manchu_tungusic
+      note: 高句麗の前の都・国内城（集安）の地。好太王碑（414）。427 年に都は平壌へ移った。
+      source: "https://ja.wikipedia.org/wiki/広開土王碑"
+    - from: 700
+      main: manchu_tungusic
+      minor: korean
+      note: 渤海の地。
+
+- id: lang_lingnan_pre
+  name: 嶺南の西部（広東西部・広西東部、476–999）
+  select:
+    pieces: [CHN-Maoming, CHN-Zhanjiang, CHN-Zhanjiang_urban, CHN-Yangjiang, CHN-Yunfu, CHN-Wuzhou, CHN-Yulin_Guangxi, CHN-Beihai, CHN-Qinzhou, CHN-Fangchenggang, CHN-Hezhou]
+  until: 999
+  timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: chinese
+      note: 俚・獠と呼ばれた人々（タイ・カダイ系とされる）の地。高涼の冼夫人（6 世紀）が俚の首長として南朝・隋に従った。
+      source: "https://ja.wikipedia.org/wiki/冼夫人"
+    - from: 800
+      main: chinese
+      minor: zhuang_tai
+      note: 唐の嶺南道。漢人の移住で中国語化が進んだ（年は目安）。
+
+- id: lang_hainan_pre
+  name: 海南島の北部（476–999）
+  select:
+    pieces: [CHN-Haikou]
+  until: 999
+  timeline:
+    - from: 476
+      main: zhuang_tai
+      minor: chinese
+      note: 黎族（タイ・カダイ系）の地。南朝・隋の崖州・珠崖郡。
+    - from: 800
+      main: chinese
+      minor: zhuang_tai
+      note: 唐の時代、北部の海岸に漢人が増えた（年は目安）。
+
+- id: lang_emishi_pre
+  name: 陸奥北部・出羽北部（岩手・秋田、476–999）
+  select:
+    pieces: [JPN-Iwate, JPN-Akita]
+  until: 999
+  timeline:
+    - from: 476
+      main: ainu
+      minor: japanese
+      note: 蝦夷（えみし）の地。アイヌ語の地名が多く残る（蝦夷の言葉は説がある）。
+    - from: 802
+      main: japanese
+      minor: ainu
+      note: 坂上田村麻呂が胆沢城（802）・志波城（803）を築き、アテルイが降った。蝦夷は俘囚として律令国家に組み込まれた。
+      source: "https://ja.wikipedia.org/wiki/阿弖流為"
+
+- id: lang_tohoku_south_pre
+  name: 陸奥南部・出羽南部（宮城・山形、476–999）
+  select:
+    pieces: [JPN-Miyagi, JPN-Yamagata]
+  until: 999
+  timeline:
+    - from: 476
+      main: japanese
+      minor: ainu
+      note: ヤマト政権の北の境。古墳は宮城県北部まで分布する。
+    - from: 724
+      main: japanese
+      note: 多賀城（724）が陸奥国府・鎮守府になった。
