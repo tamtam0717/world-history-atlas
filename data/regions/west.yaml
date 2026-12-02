@@ -5808,7 +5808,8 @@
     - {from: 1137, owner: "france", label: "アキテーヌ公領（王妃アリエノール）", cause: "アキテーヌ女公アリエノールがのちのフランス王ルイ7世と結婚する", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
     - {from: 1152, owner: "anjou", overlord: "france", cause: "ルイ7世と離婚したアリエノールがアンジュー伯アンリ（のちのヘンリ2世）と結婚", source: "ja.wikipedia: アリエノール・ダキテーヌ"}
     - {from: 1154, owner: "britain", overlord: "france", label: "アキテーヌ公領", cause: "1154年、アンジュー伯・ノルマンディー公・アキテーヌ公のアンリがイングランド王ヘンリ2世となる（アンジュー帝国）", source: "ja.wikipedia: アンジュー帝国"}
-    - {from: 1234, owner: "navarre", label: "", cause: "バス＝ナヴァール（ピレネー北側のナバラ）がナバラ王国の一部になる（12世紀末–13世紀前半）", note: "港町バイヨンヌとラブールは1451年までイングランド領ギュイエンヌ。ピースの大部分はバス＝ナヴァールなので、ナバラ王国の色で描く（1453年以降の描き方とそろえる）。年は要確認。", source: "https://en.wikipedia.org/wiki/Lower_Navarre"}
+    - {from: 1234, owner: "navarre", label: "低ナバラ（バイヨンヌはイングランド領）", cause: "バス＝ナヴァール（ピレネー北側のナバラ）がナバラ王国の一部になる（12世紀末–13世紀前半）", note: "港町バイヨンヌとラブールは1451年までイングランド領ギュイエンヌ。ピースの大部分はバス＝ナヴァールなので、ナバラ王国の色で描く（1453年以降の描き方とそろえる）。年は要確認。", source: "https://en.wikipedia.org/wiki/Lower_Navarre"}
+    - {from: 1451, owner: "navarre", label: "低ナバラ", cause: "バイヨンヌがフランス軍に降伏し（8月）、ラブールとともにフランス領になる", source: "https://en.wikipedia.org/wiki/Bayonne"}
 
 - id: m_fr_bearn
   name: "ベアルン"
@@ -6383,6 +6384,8 @@
   timeline:
     - {from: 1000, owner: "cordoba_caliphate", note: "後ウマイヤ朝（コルドバのカリフ国）。宰相マンスール（アルマンゾル）が実権を握り、北のキリスト教諸国に遠征を重ねた。", source: "ja.wikipedia: 後ウマイヤ朝"}
     - {from: 1031, owner: "taifa_toledo", cause: "後ウマイヤ朝の崩壊（1031年）で、アル＝アンダルスがタイファ（小王国）に分かれる", source: "ja.wikipedia: タイファ"}
+    - {from: 1085, owner: "taifa_valencia", certainty: "uncertain", label: "アル＝カーディルの領地", cause: "トレドを明け渡したアル＝カーディルが、クエンカを保ってバレンシアへ移る（1086年にカスティリャの後ろ盾でバレンシア王に）", source: "https://en.wikipedia.org/wiki/Yahya_al-Qadir"}
+    - {from: 1091, owner: "castile", certainty: "uncertain", cause: "セビーリャ王ムウタミドの嫁ザイダの持参地として、クエンカ・ウクレス・コンスエグラがアルフォンソ6世に渡る", source: "https://en.wikipedia.org/wiki/Zaida_of_Seville"}
     - {from: 1108, owner: "almoravid", cause: "ウクレスの戦いでムラービト朝がカスティリャを破る", source: "https://en.wikipedia.org/wiki/Battle_of_Ucl%C3%A9s_(1108)"}
     - {from: 1147, owner: "mardanish", cause: "ムラービト朝の崩壊", source: "https://en.wikipedia.org/wiki/Muhammad_ibn_Mardanish"}
     - {from: 1172, owner: "almohad", cause: "イブン・マルダニーシュの死で、その領地がムワッヒド朝に従う", source: "ja.wikipedia: ムワッヒド朝"}
@@ -6764,7 +6767,7 @@
     - {from: 1147, owner: "almohad", cause: "ムワッヒド朝がアル＝アンダルスに渡り、ムラービト朝の支配が崩れる", source: "ja.wikipedia: ムワッヒド朝"}
     - {from: 1158, owner: "portugal", cause: "アフォンソ1世がアルカセル・ド・サルを落とす", source: "ja.wikipedia: レコンキスタ"}
     - {from: 1191, owner: "almohad", cause: "ムワッヒド朝のヤアクーブ・マンスールの反撃で、テージョ川の南を失う", source: "ja.wikipedia: ムワッヒド朝"}
-    - {from: 1217, owner: "portugal", cause: "ポルトガルと第5回十字軍の艦隊がアルカセル・ド・サルを落とす", source: "https://en.wikipedia.org/wiki/Siege_of_Alc%C3%A1cer_do_Sal_(1217)"}
+    - {from: 1217, owner: "portugal", cause: "ポルトガルと、ダミエッタに向かう途中の十字軍の艦隊がアルカセル・ド・サルを落とす", source: "https://en.wikipedia.org/wiki/Siege_of_Alc%C3%A1cer_do_Sal_(1217)"}
 
 - id: m_pt_beira_s
   name: "ベイラ南部・アレンテージョ北部（カステロ・ブランコ・ポルタレグレ）"
@@ -6912,11 +6915,16 @@
   until: 1452
   select:
     pieces: [GBR-Powys]
+  note: "ピースは現代のポウィス州全体で、北半分（モントゴメリーシャー）がポウィス・ウェンウンウィン、南半分（ブレックノックシャー・ラドナーシャー）は1093年からおおむねマーチャー・ロードの地。分けられないので、12–13世紀はウェールズ人の君侯国として描き、label で南の辺境領を断った。"
   timeline:
     - {from: 1000, owner: "powys", note: "中部ウェールズのポウィス王国と南のブリハイニオグ。", source: "ja.wikipedia: ポウィス王国"}
     - {from: 1055, owner: "gwynedd", cause: "グリフィズ・アプ・ルウェリンがウェールズ全土を統一する", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
     - {from: 1063, owner: "powys", cause: "グリフィズが殺され、統一が崩れる", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Llywelyn"}
-    - {from: 1093, owner: "britain", label: "ウェールズ辺境領（マーチ）", cause: "ノルマン人の辺境諸侯（マーチャー・ロード）がブレコン・ラドナーを征服する", note: "北のポウィス・ウェンウンウィン（モントゴメリー）はウェールズ人の君主が残った。", source: "https://en.wikipedia.org/wiki/Welsh_Marches"}
+    - {from: 1093, owner: "britain", label: "ウェールズ辺境領（マーチ）", cause: "ノルマン人の辺境諸侯（マーチャー・ロード）がブレコン・ラドナーを征服し、シュルーズベリ伯ロジャー・ド・モンゴメリーがポウィスに攻め込む", source: "https://en.wikipedia.org/wiki/Welsh_Marches"}
+    - {from: 1102, owner: "powys", label: "ポウィス（南のブレコン・ラドナーはマーチャー・ロード）", cause: "ウェールズ人の反乱（1094–98）の後、シュルーズベリ伯ロベール・ド・ベレームが失脚し、ポウィスはブレディン家の君主（カドガン・アプ・ブレディンら）の手に戻る", source: "https://en.wikipedia.org/wiki/Kingdom_of_Powys"}
+    - {from: 1216, owner: "gwynedd", label: "ポウィス・ウェンウンウィン（大ルウェリンが支配）", cause: "大ルウェリンがグウェンウンウィンを追い、南ポウィスを押さえる（グウェンウンウィンは同年に亡命先で死去）", source: "https://en.wikipedia.org/wiki/Gwenwynwyn_ab_Owain"}
+    - {from: 1241, owner: "powys", label: "ポウィス・ウェンウンウィン（南のブレコン・ラドナーはマーチャー・ロード）", cause: "大ルウェリンの死（1240）の後、グリフィズ・アプ・グウェンウンウィンがイングランド王の後ろ盾で所領を取り戻す", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Gwenwynwyn"}
+    - {from: 1257, owner: "gwynedd", cause: "ルウェリン・アプ・グリフィズがグリフィズ・アプ・グウェンウンウィンを追う（グリフィズは1263年にルウェリンに臣従）", source: "https://en.wikipedia.org/wiki/Gruffydd_ap_Gwenwynwyn"}
     - {from: 1267, owner: "gwynedd", cause: "モントゴメリー条約でヘンリ3世がルウェリン・アプ・グリフィズを「ウェールズ大公」と認める", source: "https://en.wikipedia.org/wiki/Treaty_of_Montgomery"}
     - {from: 1277, owner: "britain", cause: "アベルコンウィ条約", source: "https://en.wikipedia.org/wiki/Treaty_of_Aberconwy"}
 
