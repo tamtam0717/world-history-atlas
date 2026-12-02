@@ -11,6 +11,9 @@
     regions: [france_kingdom, savoy_duchy, nice_county, avignon_comtat, corsica, monaco]
     iso: [FRA]
   timeline:
+    - from: 1000
+      main: french
+      note: "北フランスのオイル語（のちのフランス語）。ノルマンディーのノルマン人も10世紀のうちにフランス語化した。"
     - from: 1453
       main: french
     - from: 1648
@@ -28,6 +31,8 @@
     adm1: ["FRA/Occitanie"]
     exclude: [FRA-Perpignan, FRA-Ceret, FRA-Prades]
   timeline:
+    - from: 1000
+      main: occitan
     - from: 1453
       main: occitan
       note: "南フランスの民衆と町の言葉。"
@@ -54,6 +59,9 @@
   select:
     pieces: [FRA-Nice]
   timeline:
+    - from: 1000
+      main: occitan
+      minor: italian
     - from: 1453
       main: occitan
       minor: italian
@@ -73,6 +81,9 @@
   select:
     pieces: [FRA-Bayonne]
   timeline:
+    - from: 1000
+      main: basque
+      minor: occitan
     - from: 1453
       main: basque
       minor: occitan
@@ -90,6 +101,9 @@
   select:
     pieces: [FRA-Oloron_Sainte_Marie]
   timeline:
+    - from: 1000
+      main: occitan
+      minor: basque
     - from: 1453
       main: occitan
       minor: basque
@@ -108,6 +122,8 @@
   select:
     pieces: [FRA-Perpignan, FRA-Ceret, FRA-Prades]
   timeline:
+    - from: 1000
+      main: catalan
     - from: 1453
       main: catalan
     - from: 1648
@@ -126,6 +142,8 @@
   select:
     pieces: [FRA-Brest, FRA-Chateaulin, FRA-Quimper, FRA-Morlaix, FRA-Lannion, FRA-Guingamp, FRA-Lorient, FRA-Pontivy, FRA-Vannes]
   timeline:
+    - from: 1000
+      main: breton
     - from: 1453
       main: breton
     - from: 1648
@@ -149,6 +167,9 @@
   select:
     pieces: [FRA-Saint_Brieuc]
   timeline:
+    - from: 1000
+      main: breton
+      minor: french
     - from: 1453
       main: breton
       minor: french
@@ -167,6 +188,8 @@
   select:
     pieces: [FRA-Dunkerque]
   timeline:
+    - from: 1000
+      main: dutch
     - from: 1453
       main: dutch
     - from: 1648
@@ -185,6 +208,8 @@
   select:
     pieces: [FRA-Altkirch, FRA-Colmar, FRA-Mulhouse, FRA-Thann, FRA-Selestat, FRA-Molsheim, FRA-Haguenau, FRA-Saverne]
   timeline:
+    - from: 1000
+      main: german
     - from: 1453
       main: german
     - from: 1648
@@ -206,6 +231,8 @@
   select:
     pieces: [FRA-Strasbourg]
   timeline:
+    - from: 1000
+      main: german
     - from: 1453
       main: german
     - from: 1648
@@ -223,6 +250,9 @@
   select:
     pieces: [FRA-Forbach, FRA-Sarreguemines, FRA-Thionville, FRA-Sarrebourg]
   timeline:
+    - from: 1000
+      main: german
+      minor: french
     - from: 1453
       main: german
       minor: french
@@ -240,6 +270,9 @@
   select:
     pieces: [FRA-Metz]
   timeline:
+    - from: 1000
+      main: french
+      minor: german
     - from: 1453
       main: french
       minor: german
@@ -256,6 +289,8 @@
   select:
     regions: [corsica]
   timeline:
+    - from: 1000
+      main: italian
     - from: 1453
       main: italian
     - from: 1648
@@ -272,6 +307,9 @@
   select:
     regions: [monaco]
   timeline:
+    - from: 1000
+      main: italian
+      minor: occitan
     - from: 1453
       main: italian
       minor: occitan
@@ -295,6 +333,9 @@
     pieces: [ESP-Melilla]
   until: 1496
   timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
     - from: 1453
       main: berber
       minor: arabic
@@ -307,6 +348,11 @@
     pieces: [ESP-Ceuta]
   until: 1647
   timeline:
+    - from: 1000
+      main: arabic
+      minor: berber
+    - from: 1415
+      main: portuguese
     - from: 1453
       main: portuguese
       note: "1415年にポルトガルが攻略し、ポルトガル人の守備兵と住民の町となる。"
@@ -322,6 +368,9 @@
   select:
     iso: [ESP]
   timeline:
+    - from: 1000
+      main: spanish
+      note: "1000年ごろのキリスト教諸国のロマンス語（カスティーリャ語・アストゥリアス＝レオン語・ナバラ＝アラゴン語。地図ではまとめてスペイン語）。アル＝アンダルスの地域は別の区分けで示す。"
     - from: 1453
       main: spanish
     - from: 1648
@@ -337,6 +386,8 @@
   select:
     adm1: ["ESP/Cataluña/Catalunya"]
   timeline:
+    - from: 1000
+      main: catalan
     - from: 1453
       main: catalan
     - from: 1648
@@ -354,6 +405,19 @@
   select:
     adm1: ["ESP/Comunitat Valenciana"]
   timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1238
+      main: arabic
+      minor: catalan
+      note: "征服後、カタルーニャ人が町と沿岸に入植するが、農村はアラビア語のまま。"
+    - from: 1300
+      main: catalan
+      minor: arabic
     - from: 1453
       main: catalan
       minor: arabic
@@ -377,6 +441,11 @@
   select:
     adm1: ["ESP/Illes Balears"]
   timeline:
+    - from: 1000
+      main: arabic
+    - from: 1230
+      main: catalan
+      note: "ジャウマ1世の征服（1229）後のカタルーニャ人の入植。"
     - from: 1453
       main: catalan
     - from: 1648
@@ -392,6 +461,8 @@
   select:
     regions: [andorra]
   timeline:
+    - from: 1000
+      main: catalan
     - from: 1453
       main: catalan
     - from: 1648
@@ -402,6 +473,9 @@
   select:
     pieces: [ESP-Gipuzkoa, ESP-Bizkaia]
   timeline:
+    - from: 1000
+      main: basque
+      minor: spanish
     - from: 1453
       main: basque
       minor: spanish
@@ -420,6 +494,13 @@
   select:
     pieces: [ESP-Alava, ESP-Navarra]
   timeline:
+    - from: 1000
+      main: basque
+      minor: spanish
+      note: "バスク語はナバラ・アラバの大部分で話される（パンプローナのナバラ王国）。"
+    - from: 1350
+      main: spanish
+      minor: basque
     - from: 1453
       main: spanish
       minor: basque
@@ -436,6 +517,8 @@
   select:
     adm1: ["ESP/Galicia"]
   timeline:
+    - from: 1000
+      main: galician
     - from: 1453
       main: galician
     - from: 1648
@@ -453,6 +536,9 @@
     iso: [PRT]
     pieces: [PRT-RegiAo_AutA3noma_dos_AAores]   # アゾレス諸島（範囲外のピース）
   timeline:
+    - from: 1000
+      main: portuguese
+      note: "ドウロ川の北（ポルトゥカーレ伯領・ガリシア）のガリシア＝ポルトガル語。南のアル＝アンダルスの地域は別の区分けで示す。"
     - from: 1453
       main: portuguese
     - from: 1648
@@ -466,6 +552,10 @@
     adm1: ["GBR/England"]
     pieces: [GBR-Isles_of_Scilly]
   timeline:
+    - from: 1000
+      main: english
+      note: "古英語。北部・東部のデーンロウでは古ノルド語の影響が強い。ノルマン＝コンクエスト（1066）の後、王侯・貴族はフランス語（アングロ＝ノルマン語）を話し、14世紀に英語が公の言葉に戻る（中英語。チョーサー）。"
+      source: "https://ja.wikipedia.org/wiki/中英語"
     - from: 1453
       main: english
     - from: 1648
@@ -476,6 +566,11 @@
   select:
     pieces: [GBR-Cornwall]
   timeline:
+    - from: 1000
+      main: cornish
+    - from: 1300
+      main: cornish
+      minor: english
     - from: 1453
       main: cornish
       minor: english
@@ -499,6 +594,12 @@
   select:
     adm1: ["GBR/Wales"]
   timeline:
+    - from: 1000
+      main: welsh
+    - from: 1110
+      main: welsh
+      minor: english
+      note: "ノルマン人の辺境領主（マーチャー・ロード）の進出。南ペンブルックシャー・ガウアーにはイングランド人・フランドル人が入植し、町は英語が多い。"
     - from: 1453
       main: welsh
       minor: english
@@ -562,6 +663,8 @@
   select:
     pieces: [GBR-Cardiff, GBR-Newport, GBR-Vale_of_Glamorgan, GBR-Torfaen, GBR-Blaenau_Gwent, GBR-Caerphilly, GBR-Merthyr_Tydfil, GBR-Rhondda_Cynon_Taf, GBR-Bridgend]
   timeline:
+    - from: 1000
+      main: welsh
     - from: 1453
       main: welsh
     - from: 1648
@@ -600,6 +703,16 @@
   select:
     adm1: ["GBR/Scotland"]
   timeline:
+    - from: 1000
+      main: gaelic
+      note: "スコットランド（アルバ王国）の大部分はゲール語。"
+    - from: 1200
+      main: gaelic
+      minor: scots
+      note: "12世紀にデイヴィッド1世が建てた町（バラ）から英語（初期スコットランド語）が広がる。"
+      source: "https://ja.wikipedia.org/wiki/スコットランド語"
+    - from: 1400
+      main: scots
     - from: 1453
       main: scots
     - from: 1648
@@ -611,6 +724,12 @@
   select:
     pieces: [GBR-Dumfries_and_Galloway, GBR-South_Ayrshire]
   timeline:
+    - from: 1000
+      main: gaelic
+      note: "ギャロウェーはゲール語（ノルド・ゲール人）の地。"
+    - from: 1350
+      main: gaelic
+      minor: scots
     - from: 1453
       main: gaelic
       minor: scots
@@ -630,6 +749,15 @@
   select:
     pieces: [GBR-Highland]
   timeline:
+    - from: 1000
+      main: gaelic
+      minor: norwegian
+      note: "ケイスネス・サザランドの沿岸はノルド人の地（オークニー伯領）。"
+    - from: 1300
+      main: gaelic
+    - from: 1400
+      main: gaelic
+      minor: scots
     - from: 1453
       main: gaelic
       minor: scots
@@ -654,6 +782,13 @@
   select:
     pieces: [GBR-Na_h_Eileanan_Siar]
   timeline:
+    - from: 1000
+      main: gaelic
+      minor: norwegian
+      note: "ノルウェーに属する島々の王国（ノルド・ゲール人）。"
+    - from: 1266
+      main: gaelic
+      note: "パース条約（1266）でスコットランド領になる。"
     - from: 1453
       main: gaelic
     - from: 1648
@@ -669,6 +804,8 @@
   select:
     pieces: [GBR-Argyll_and_Bute]
   timeline:
+    - from: 1000
+      main: gaelic
     - from: 1453
       main: gaelic
     - from: 1648
@@ -688,6 +825,11 @@
   select:
     pieces: [GBR-Perth_and_Kinross, GBR-Stirling]
   timeline:
+    - from: 1000
+      main: gaelic
+    - from: 1400
+      main: scots
+      minor: gaelic
     - from: 1453
       main: scots
       minor: gaelic
@@ -718,6 +860,9 @@
     regions: [ireland]
     iso: [IRL]
   timeline:
+    - from: 1000
+      main: irish
+      note: "アイルランド語。ノルド人の町（ダブリン・ウォーターフォード・ウェックスフォード・リムリック）では古ノルド語も話された。"
     - from: 1453
       main: irish
       note: "「ゲール語の復興」。イングランド王の支配はダブリン周辺のペイルに限られ、アングロ＝ノルマン系の領主（フィッツジェラルド家など）もゲール語化している。"
@@ -745,6 +890,13 @@
     adm1: ["IRL/Leinster"]
     exclude: [IRL-ATHLONE_LEA_5, IRL-BALLYMAHON_LEA_6, IRL-GRANARD_LEA_5, IRL-LONGFORD_LEA_7, IRL-MOATE_LEA_4, IRL-MULLINGAR_LEA_6, IRL-KINNEGAD_LEA_5, IRL-BIRR_LEA_6, IRL-EDENDERRY_LEA_6, IRL-TULLAMORE_LEA_7, IRL-BORRIS_IN_OSSORY_MOUNTMELLICK_LEA_6, IRL-GRAIGUECULLEN_PORTARLINGTON_LEA_6, IRL-PORTLAOISE_LEA_7, IRL-CALLAN_THOMASTOWN_LEA_6, IRL-CASTLECOMER_LEA_6, IRL-KILKENNY_LEA_7, IRL-PILTOWN_LEA_5, IRL-CARLOW_LEA_7, IRL-MUINEBEAG_LEA_5, IRL-TULLOW_LEA_6]
   timeline:
+    - from: 1000
+      main: irish
+    - from: 1200
+      main: irish
+      minor: english
+      note: "アングロ＝ノルマン人の侵入（1169–71）後、東部に英語・フランス語を話す入植者が住む。"
+      source: "https://ja.wikipedia.org/wiki/ノルマン人のアイルランド侵攻"
     - from: 1453
       main: irish
       minor: english
@@ -765,6 +917,14 @@
   select:
     pieces: [IRL-ARTANE_WHITEHALL_LEA_6, IRL-BALLYFERMOT_DRIMNAGH_LEA_5, IRL-BALLYMUN_FINGLAS_LEA_6, IRL-CABRA_GLASNEVIN_LEA_7, IRL-CLONTARF_LEA_6, IRL-DONAGHMEDE_LEA_5, IRL-KIMMAGE_RATHMINES_LEA_6, IRL-NORTH_INNER_CITY_LEA_7, IRL-PEMBROKE_LEA_5, IRL-SOUTH_EAST_INNER_CITY_LEA_5, IRL-SOUTH_WEST_INNER_CITY_LEA_5, IRL-BLACKROCK_LEA_6, IRL-DUN_LAOGHAIRE_LEA_7, IRL-DUNDRUM_LEA_7, IRL-STILLORGAN_LEA_6, IRL-KILLINEY_SHANKILL_LEA_7, IRL-GLENCULLEN_SANDYFORD_LEA_7, IRL-RATHFARNHAM_TEMPLEOGUE_LEA_7, IRL-TALLAGHT_CENTRAL_LEA_6, IRL-TALLAGHT_SOUTH_LEA_5, IRL-FIRHOUSE_BOHERNABREENA_LEA_5, IRL-CLONDALKIN_LEA_7, IRL-PALMERSTOWN_FONTHILL_LEA_5, IRL-LUCAN_LEA_5, IRL-CASTLEKNOCK_LEA_6, IRL-BLANCHARDSTOWN_MULHUDDART_LEA_5, IRL-ONGAR_LEA_5, IRL-HOWTH_MALAHIDE_LEA_7, IRL-SWORDS_LEA_7]
   timeline:
+    - from: 1000
+      main: irish
+      minor: norwegian
+      note: "ダブリンはノルド人の王国（ヒベルノ＝ノルド人）。"
+    - from: 1171
+      main: english
+      minor: irish
+      note: "イングランド王ヘンリ2世がダブリンを押さえる（1171）。入植者の英語・フランス語の町になる。"
     - from: 1453
       main: english
       minor: irish
@@ -943,6 +1103,8 @@
     regions: [iceland]
     iso: [ISL]
   timeline:
+    - from: 1000
+      main: icelandic
     - from: 1453
       main: icelandic
     - from: 1648
@@ -955,6 +1117,9 @@
     regions: [malta_region]
     iso: [MLT]
   timeline:
+    - from: 1000
+      main: maltese
+      note: "シチリア・アラビア語（マルタ語のもと）。870年のアラブの征服の後、11世紀にムスリムが再び住んだ。"
     - from: 1453
       main: maltese
     - from: 1648
@@ -967,6 +1132,10 @@
   select:
     iso: [MAR, DZA, TUN, LBY, ESH, MRT, MLI]
   timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
+      note: "マグリブの住民の多数はベルベル語を話し、アラビア語は町と一部の平野。"
     - from: 1453
       main: arabic
     - from: 1648
@@ -978,6 +1147,14 @@
   select:
     adm1: ["MAR/Fez-Meknes", "MAR/Oriental", "MAR/Marrakech-Safi", "MAR/Tangier-Tetouan-Al Hoceima", "MAR/Rabat-Salé-Kenitra"]
   timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
+      note: "フェズ（イドリース朝の都）などの町はアラビア語。"
+    - from: 1300
+      main: arabic
+      minor: berber
+      note: "マリーン朝の時代にアラブ遊牧民が北部の平野（ガルブ・サイス）に広がる。"
     - from: 1453
       main: arabic
       minor: berber
@@ -993,6 +1170,11 @@
     pieces: [MAR-Al_Hoceima_Province, MAR-Province_de_Driouch, MAR-Province_de_Nador, MAR-Province_de_Khemisset, MAR-Province_d_El_Hajeb, MAR-Province_d_Ifrane, MAR-Province_de_Boulemane, MAR-Province_de_Sefrou, MAR-Al_Haouz_Province, MAR-Chichaoua_Province, MAR-Province_de_Figuig, MAR-Guelmim_Province, MAR-Sidi_Ifni_Province]
     exclude: [MAR-Province_de_Fquih_Ben_Saleh, MAR-Province_de_Khouribga]
   timeline:
+    - from: 1000
+      main: berber
+    - from: 1300
+      main: berber
+      minor: arabic
     - from: 1453
       main: berber
       minor: arabic
@@ -1007,6 +1189,18 @@
     adm1: ["MAR/Casablanca-Settat"]
     pieces: [MAR-Province_de_Fquih_Ben_Saleh, MAR-Province_de_Khouribga]
   timeline:
+    - from: 1000
+      main: berber
+      note: "タームスナー（大西洋岸の平野）のバルガワータ連合（ベルベル人）。"
+    - from: 1200
+      main: berber
+      minor: arabic
+      note: "ムワッヒド朝のヤアクーブ・マンスールがヒラール系のアラブ遊牧民をタームスナーに移す（1190年代）。"
+    - from: 1300
+      main: arabic
+      minor: berber
+    - from: 1400
+      main: arabic
     - from: 1453
       main: arabic
     - from: 1648
@@ -1025,6 +1219,8 @@
   select:
     pieces: [DZA-Tizi_Ouzou, DZA-Bejaia]
   timeline:
+    - from: 1000
+      main: berber
     - from: 1453
       main: berber
     - from: 1648
@@ -1036,6 +1232,14 @@
   select:
     pieces: [DZA-Bouira, DZA-Bordj_Bou_Arreidj, DZA-Satif, DZA-Boumerdes, DZA-Jijel, DZA-Oum_el_Bouaghi, DZA-Tebessa, DZA-Biskra, DZA-Chlef, DZA-Ouargla, DZA-Bechar]
   timeline:
+    - from: 1000
+      main: berber
+    - from: 1300
+      main: berber
+      minor: arabic
+    - from: 1400
+      main: arabic
+      minor: berber
     - from: 1453
       main: arabic
       minor: berber
@@ -1049,6 +1253,11 @@
   select:
     pieces: [DZA-Batna, DZA-Khenchela]
   timeline:
+    - from: 1000
+      main: berber
+    - from: 1300
+      main: berber
+      minor: arabic
     - from: 1453
       main: berber
       minor: arabic
@@ -1062,6 +1271,8 @@
   select:
     pieces: [DZA-Ghardaia]
   timeline:
+    - from: 1000
+      main: berber
     - from: 1453
       main: berber
       minor: arabic
@@ -1075,6 +1286,8 @@
   select:
     pieces: [DZA-Tamanghasset, DZA-Tamanghasset_2, DZA-Illizi, LBY-Ghat]
   timeline:
+    - from: 1000
+      main: berber
     - from: 1453
       main: berber
       minor: arabic
@@ -1088,6 +1301,9 @@
   select:
     pieces: [MLI-Tombouctou]
   timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
     - from: 1453
       main: berber
       minor: arabic
@@ -1163,6 +1379,9 @@
   select:
     regions: [oran]
   timeline:
+    - from: 1000
+      main: arabic
+      minor: berber
     - from: 1453
       main: arabic
     - from: 1509
@@ -1215,6 +1434,8 @@
   select:
     pieces: [TUN-Tunis]
   timeline:
+    - from: 1000
+      main: arabic
     - from: 1453
       main: arabic
     - from: 1648
@@ -1233,6 +1454,11 @@
   select:
     pieces: [TUN-Medenine, TUN-Tataouine]
   timeline:
+    - from: 1000
+      main: berber
+    - from: 1200
+      main: berber
+      minor: arabic
     - from: 1453
       main: arabic
       minor: berber
@@ -1246,6 +1472,11 @@
   select:
     pieces: [LBY-Mizdah, LBY-An_Nuqat_al_Khams, LBY-Ghadamis]
   timeline:
+    - from: 1000
+      main: berber
+    - from: 1100
+      main: berber
+      minor: arabic
     - from: 1453
       main: arabic
       minor: berber
@@ -1259,6 +1490,17 @@
   select:
     regions: [tripoli_regency]
   timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
+      note: "キレナイカ・トリポリタニアの住民の多くはベルベル人。トリポリなどの町はアラビア語。"
+    - from: 1060
+      main: arabic
+      minor: berber
+      note: "バヌー・スライム・バヌー・ヒラールの移住（1050年代）。"
+      source: "https://ja.wikipedia.org/wiki/バヌー・ヒラール"
+    - from: 1300
+      main: arabic
     - from: 1453
       main: arabic
     - from: 1648
@@ -1270,6 +1512,10 @@
   select:
     pieces: [LBY-Murzuq, LBY-Al_Kufrah]
   timeline:
+    - from: 1000
+      main: berber
+      minor: teda
+      note: "フェザーン（ザウィーラ）はベルベル人とテダ人の地。"
     - from: 1453
       main: arabic
       minor: teda
@@ -1284,6 +1530,12 @@
     regions: [egypt]
     iso: [EGY]
   timeline:
+    - from: 1000
+      main: arabic
+      minor: coptic
+      note: "下エジプトではアラビア語が広がる。コプト語は農村とキリスト教徒の間で話される。"
+    - from: 1300
+      main: arabic
     - from: 1453
       main: arabic
     - from: 1648
@@ -1313,6 +1565,13 @@
   select:
     pieces: [EGY-Aswan_Governorate]
   timeline:
+    - from: 1000
+      main: nubian
+      minor: arabic
+      note: "アスワンの南はキリスト教国マクリアの北部（ノバディア）。"
+    - from: 1350
+      main: arabic
+      minor: nubian
     - from: 1453
       main: arabic
       minor: nubian
@@ -1326,6 +1585,9 @@
   select:
     pieces: [EGY-Matrouh_Governorate]
   timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
     - from: 1453
       main: arabic
       minor: berber
@@ -1367,6 +1629,12 @@
     pieces: [ESP-Granada, ESP-Malaga, ESP-Almeria]
   until: 1647
   timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1126
+      main: arabic
     - from: 1453
       main: arabic
       note: "ナスル朝グラナダ王国。アラビア語（アンダルス方言）の地。"
@@ -1379,3 +1647,622 @@
       main: spanish
       note: "反乱の鎮圧後、モリスコはカスティリャ各地へ移され、カスティリャ語の入植者が村に入る。"
       source: "https://ja.wikipedia.org/wiki/アルプハラスの反乱"
+
+# ==== 1000–1452 年の区分け（M13 担当、2026-11-29）。until: 1452 の地域で、1453 年以降には効かない ====
+
+- id: lang_es_rioja_pre
+  name: ラ・リオハ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Rioja_La]
+  timeline:
+    - from: 1000
+      main: spanish
+      minor: basque
+      note: "上リオハではバスク語も話されていた。"
+    - from: 1250
+      main: spanish
+
+- id: lang_es_huesca_pre
+  name: ウエスカ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Huesca]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: spanish
+      note: "北の山地はアラゴン語（ロマンス語）、南の平野はムスリムの地。"
+    - from: 1096
+      main: spanish
+      minor: arabic
+    - from: 1200
+      main: spanish
+
+- id: lang_es_zaragoza_pre
+  name: サラゴサ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Zaragoza]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1118
+      main: spanish
+      minor: arabic
+      note: "征服後はアラゴン語。ムデハルもしだいにロマンス語を話すようになる。"
+    - from: 1300
+      main: spanish
+
+- id: lang_es_ebro_pre
+  name: リェイダ・タラゴナ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Lleida, ESP-Tarragona]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1149
+      main: catalan
+      minor: arabic
+      note: "征服後、カタルーニャ人が入植する。"
+    - from: 1250
+      main: catalan
+
+- id: lang_es_teruel_pre
+  name: テルエル（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Teruel]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1171
+      main: spanish
+      minor: arabic
+    - from: 1250
+      main: spanish
+
+- id: lang_es_duero_south_pre
+  name: ソリア・セゴビア・アビラ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Soria, ESP-Segovia, ESP-Avila]
+  timeline:
+    - from: 1000
+      main: spanish
+      minor: arabic
+      note: "人の少ない辺境。"
+    - from: 1088
+      main: spanish
+
+- id: lang_es_toledo_pre
+  name: トレド・マドリード・グアダラハラ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Toledo, ESP-Madrid, ESP-Guadalajara]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1085
+      main: spanish
+      minor: arabic
+      note: "征服後もトレドのモサラベは書き言葉にアラビア語を使った。"
+    - from: 1200
+      main: spanish
+
+- id: lang_es_cuenca_pre
+  name: クエンカ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Cuenca]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1177
+      main: spanish
+
+- id: lang_es_la_mancha_pre
+  name: シウダー・レアル・アルバセテ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Ciudad_Real, ESP-Albacete]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1212
+      main: spanish
+      minor: arabic
+    - from: 1250
+      main: spanish
+
+- id: lang_es_extremadura_pre
+  name: エストレマドゥーラ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Caceres, ESP-Badajoz]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1230
+      main: spanish
+      minor: arabic
+    - from: 1270
+      main: spanish
+
+- id: lang_es_cordoba_jaen_pre
+  name: コルドバ・ハエン（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Cordoba, ESP-Jaen]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1236
+      main: spanish
+      minor: arabic
+    - from: 1265
+      main: spanish
+      note: "北からの入植者のカスティーリャ語（アンダルシア方言のもと）。"
+
+- id: lang_es_seville_pre
+  name: セビーリャ・ウエルバ・カディス（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Sevilla, ESP-Huelva, ESP-Cadiz]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1248
+      main: spanish
+      minor: arabic
+    - from: 1265
+      main: spanish
+
+- id: lang_es_murcia_pre
+  name: ムルシア（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Murcia]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1266
+      main: spanish
+      minor: arabic
+      note: "カタルーニャ人とカスティーリャ人が入植する。"
+    - from: 1300
+      main: spanish
+
+- id: lang_es_menorca_pre
+  name: メノルカ（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Balears_Illes_Menorca]
+  timeline:
+    - from: 1000
+      main: arabic
+    - from: 1287
+      main: catalan
+
+- id: lang_es_canarias_pre
+  name: カナリア諸島（1000–1452）
+  until: 1452
+  select:
+    pieces: [ESP-Palmas_Las, ESP-Santa_Cruz_de_Tenerife]
+  timeline:
+    - from: 1000
+      main: berber
+      note: "先住民グアンチェ人などのベルベル系の言語。"
+
+- id: lang_pt_beira_pre
+  name: ベイラ（コインブラ・ヴィゼウ・アヴェイロ・グアルダ、1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Agueda, PRT-Albergaria_a_Velha, PRT-Anadia, PRT-Arouca, PRT-Aveiro, PRT-Castelo_de_Paiva, PRT-Estarreja, PRT-Ilhavo, PRT-Ilhavo_2, PRT-Mealhada, PRT-Murtosa, PRT-Oliveira_de_Azemeis, PRT-Oliveira_de_Frades, PRT-Oliveira_do_Bairro, PRT-Ovar, PRT-Santa_Maria_da_Feira, PRT-Sao_Joao_da_Madeira, PRT-Server_do_Vouga, PRT-Vagos, PRT-Vale_de_Cambra, PRT-Armamar, PRT-Carregal_do_Sal, PRT-Castro_Daire, PRT-Cinfaes, PRT-Lamego, PRT-Mangualde, PRT-Moimenta_da_Beira, PRT-Mortagua, PRT-Nelas, PRT-Oliveira_de_Frades_2, PRT-Penalva_do_Castelo, PRT-Penedono, PRT-Resende, PRT-Santa_Comba_Dao, PRT-Sao_Joao_da_Pesqueira, PRT-Sao_Pedro_do_Sul, PRT-Satao, PRT-Sernancelhe, PRT-Tabuaco, PRT-Tarouca, PRT-Tondela, PRT-Vila_Nova_de_Paiva, PRT-Viseu, PRT-Vouzela, PRT-Arganil, PRT-Cantanhede, PRT-Castanheira_de_Pera, PRT-Coimbra, PRT-Condeixa_a_Nova, PRT-Figueira_da_Foz, PRT-Gois, PRT-Lousa, PRT-Mira, PRT-Miranda_do_Corvo, PRT-Montemor_o_Velho, PRT-Oliveira_do_Hospital, PRT-Pampilhosa_da_Serra, PRT-Penacova, PRT-Penela, PRT-Soure, PRT-Tabua, PRT-Vila_Nova_de_Poiares, PRT-Aguiar_da_Beira, PRT-Almeida, PRT-Celorico_da_Beira, PRT-Figueira_de_Castelo_Rodrigo, PRT-Fornos_de_Algodres, PRT-Gouveia, PRT-Guarda, PRT-Manteigas, PRT-Meda, PRT-Pinhel, PRT-Sabugal, PRT-Seia, PRT-Trancoso, PRT-Vila_Nova_de_Foz_Coa]
+  timeline:
+    - from: 1000
+      main: mozarabic
+      minor: portuguese
+      note: "モサラベ語（アンダルスのロマンス語）とアラビア語の地。"
+    - from: 1064
+      main: portuguese
+      minor: mozarabic
+    - from: 1150
+      main: portuguese
+
+- id: lang_pt_tagus_pre
+  name: テージョ川流域（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Alenquer, PRT-Amadora, PRT-Arruda_dos_Vinhos, PRT-Azambuja, PRT-Cadaval, PRT-Cascais, PRT-Lisboa, PRT-Loures, PRT-Lourinha, PRT-Mafra, PRT-Odivelas, PRT-Oeiras, PRT-Sintra, PRT-Sobral_de_Monte_Agraco, PRT-Torres_Vedras, PRT-Vila_Franca_de_Xira, PRT-Abrantes, PRT-Alcanenena, PRT-Alcochete, PRT-Almeirim, PRT-Alpiarca, PRT-Benavente, PRT-Cartaxo, PRT-Chamusca, PRT-Constancia, PRT-Coruche, PRT-Entroncamento, PRT-Ferreira_do_Zezere, PRT-Golega, PRT-Macao, PRT-Ourem, PRT-Rio_Maior, PRT-Salvaterra_de_Magos, PRT-Santarem, PRT-Tomar, PRT-Torres_Novas, PRT-Vila_Nova_da_Barquinha, PRT-Alcobaca, PRT-Alvaiazere, PRT-Ansiao, PRT-Batalha, PRT-Bombarral, PRT-Caldas_da_Rainha, PRT-Figueiro_dos_Vinhos, PRT-Leiria, PRT-Marinha_Grande, PRT-Nazare, PRT-Obidos, PRT-Pedrogao_Grande, PRT-Peniche, PRT-Pombal, PRT-Porto_de_Mos]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1147
+      main: portuguese
+      minor: arabic
+    - from: 1250
+      main: portuguese
+
+- id: lang_pt_central_south_pre
+  name: セトゥーバル・カステロ・ブランコ・ポルタレグレ（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Alcacer_do_Sal, PRT-Almada, PRT-Barriero, PRT-Grandola, PRT-Moita, PRT-Montijo, PRT-Montijo_2, PRT-Palmela, PRT-Santiago_do_Cacem, PRT-Seixal, PRT-Sesimbra, PRT-Setubul, PRT-Sines, PRT-Belmonte, PRT-Castelo_Branco, PRT-Covilha, PRT-Fundao, PRT-Idanha_a_Nova, PRT-Oleiros, PRT-Penamacor, PRT-Proenca_a_Nova, PRT-Sardoal, PRT-Serta, PRT-Vila_Velha_de_Rodao, PRT-Vila_de_Rei, PRT-Alter_do_Chao, PRT-Arronches, PRT-Avis, PRT-Campo_Maior, PRT-Castelo_de_Vide, PRT-Crato, PRT-Elvas, PRT-Fronteira, PRT-Gaviao, PRT-Marvao, PRT-Monforte, PRT-Mora, PRT-Nisa, PRT-Ponte_de_Sor, PRT-Portalegre, PRT-Sousel, PRT-Vila_Vicosa]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1217
+      main: portuguese
+      minor: arabic
+    - from: 1270
+      main: portuguese
+
+- id: lang_pt_evora_pre
+  name: エヴォラ（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Alandroal, PRT-Arraiolos, PRT-Borba, PRT-Estremoz, PRT-Evora, PRT-Montemor_o_Novo, PRT-Mourao, PRT-Portel, PRT-Redondo, PRT-Reguengos_de_Monsaraz, PRT-Vendas_Novas, PRT-Viana_do_Alentejo]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1166
+      main: portuguese
+      minor: arabic
+    - from: 1250
+      main: portuguese
+
+- id: lang_pt_beja_pre
+  name: ベジャ（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Aljustrel, PRT-Almodovar, PRT-Alvito, PRT-Barrancos, PRT-Beja, PRT-Castro_Verde, PRT-Cuba, PRT-Ferriera_do_Alentejo, PRT-Mertola, PRT-Moura, PRT-Odemira, PRT-Ourique, PRT-Serpa, PRT-Vidigueira]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1234
+      main: portuguese
+      minor: arabic
+    - from: 1270
+      main: portuguese
+
+- id: lang_pt_algarve_pre
+  name: アルガルヴェ（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Albufeira, PRT-Alcoutim, PRT-Alijezur, PRT-Castro_Marim, PRT-Faro, PRT-Lagoa, PRT-Lagos, PRT-Loule, PRT-Monchique, PRT-Olhao, PRT-Portimao, PRT-Sao_Bras_de_Alportel, PRT-Silves, PRT-Tavira, PRT-Vila_Real_de_Santo_Antonio, PRT-Vila_do_Bispo]
+  timeline:
+    - from: 1000
+      main: arabic
+      minor: mozarabic
+      note: "アンダルスのアラビア語。ロマンス語（モサラベ語）も広く話される（二言語併用）。"
+    - from: 1150
+      main: arabic
+    - from: 1249
+      main: portuguese
+      minor: arabic
+    - from: 1300
+      main: portuguese
+
+- id: lang_pt_madeira_pre
+  name: マデイラ諸島（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-Calheta, PRT-Camara_de_Lobos, PRT-Funchal, PRT-Machico, PRT-Ponta_do_Sol, PRT-Porto_Moniz, PRT-Porto_Santo, PRT-Ribeira_Brava, PRT-Santa_Cruz, PRT-Santana, PRT-Sao_Vicente]
+  timeline:
+    - from: 1000
+      main: none
+      note: "無人島。"
+    - from: 1420
+      main: portuguese
+
+- id: lang_pt_azores_pre
+  name: アゾレス諸島（1000–1452）
+  until: 1452
+  select:
+    pieces: [PRT-RegiAo_AutA3noma_dos_AAores]
+  timeline:
+    - from: 1000
+      main: none
+      note: "無人島。"
+    - from: 1439
+      main: portuguese
+
+- id: lang_fr_breton_east_pre
+  name: 上ブルターニュ西部とゲランド（ブルトン語の後退、1000–1452）
+  until: 1452
+  select:
+    pieces: [FRA-Dinan, FRA-Saint_Malo, FRA-Redon, FRA-Saint_Nazaire]
+  timeline:
+    - from: 1000
+      main: breton
+      minor: french
+      note: "9–10世紀にはブルトン語がディナン・ルドン・ゲランドのあたりまで話されていた。"
+    - from: 1200
+      main: french
+      minor: breton
+      note: "ガロ語（オイル語）が広がり、ブルトン語の境は西へ下がる。"
+      source: "https://ja.wikipedia.org/wiki/ブルトン語"
+    - from: 1350
+      main: french
+
+- id: lang_fr_flemish_west_pre
+  name: サン＝トメール・カレー（フラマン語の後退、1000–1452）
+  until: 1452
+  select:
+    pieces: [FRA-Saint_Omer, FRA-Calais]
+  timeline:
+    - from: 1000
+      main: dutch
+      minor: french
+      note: "フランドル伯領の西部はフラマン語（オランダ語）の地。"
+    - from: 1250
+      main: french
+      minor: dutch
+    - from: 1400
+      main: french
+
+- id: lang_fr_boulonnais_pre
+  name: ブーローニュ（1000–1452）
+  until: 1452
+  select:
+    pieces: [FRA-Boulogne_sur_Mer]
+  timeline:
+    - from: 1000
+      main: french
+      minor: dutch
+    - from: 1200
+      main: french
+
+- id: lang_fr_poitou_pre
+  name: ポワトゥー・サントンジュ（1000–1452）
+  until: 1452
+  select:
+    pieces: [FRA-Poitiers, FRA-Chatellerault, FRA-Montmorillon, FRA-Niort, FRA-Bressuire, FRA-Parthenay, FRA-La_Rochelle, FRA-Rochefort, FRA-Saintes, FRA-Saint_Jean_d_Angely, FRA-Jonzac, FRA-Cognac, FRA-Angouleme]
+  timeline:
+    - from: 1000
+      main: occitan
+      minor: french
+      note: "ポワトゥー・サントンジュの言葉は、中世の初めにはオック語に近い特徴を持っていた。"
+    - from: 1200
+      main: french
+      minor: occitan
+      note: "11–13世紀に北のオイル語の影響で、オイル語（ポワトゥー＝サントンジュ語）になっていく。"
+      source: "https://fr.wikipedia.org/wiki/Poitevin-saintongeais"
+    - from: 1350
+      main: french
+
+- id: lang_cumbria_pre
+  name: カンブリア（1000–1452）
+  until: 1452
+  select:
+    pieces: [GBR-Cumbria]
+  timeline:
+    - from: 1000
+      main: english
+      minor: welsh
+      note: "ストラスクライド王国のカンブリア語（ウェールズ語に近いブリトン語）が残る。ノルド人とゲール人の入植もある。"
+    - from: 1100
+      main: english
+
+- id: lang_sc_lothian_pre
+  name: ロジアン・ボーダーズ（1000–1452）
+  until: 1452
+  select:
+    pieces: [GBR-City_of_Edinburgh, GBR-East_Lothian, GBR-Midlothian, GBR-West_Lothian, GBR-Scottish_Borders]
+  timeline:
+    - from: 1000
+      main: scots
+      note: "もとノーサンブリア王国の地。古英語の北部方言（のちのスコットランド語）。"
+
+- id: lang_sc_strathclyde_pre
+  name: クライド川流域（ストラスクライド、1000–1452）
+  until: 1452
+  select:
+    pieces: [GBR-Glasgow_City, GBR-East_Dunbartonshire, GBR-West_Dunbartonshire, GBR-Renfrewshire, GBR-East_Renfrewshire, GBR-Inverclyde, GBR-North_Lanarkshire, GBR-South_Lanarkshire, GBR-North_Ayrshire, GBR-East_Ayrshire]
+  timeline:
+    - from: 1000
+      main: welsh
+      minor: gaelic
+      note: "ストラスクライド王国のカンブリア語（ウェールズ語に近いブリトン語）。"
+    - from: 1100
+      main: gaelic
+      minor: scots
+      note: "カンブリア語は11世紀に消え、ゲール語と英語に替わる。"
+    - from: 1300
+      main: scots
+      minor: gaelic
+    - from: 1400
+      main: scots
+
+- id: lang_sc_east_pre
+  name: スコットランド東部（ファイフ・アンガス・アバディーン・マリ、1000–1452）
+  until: 1452
+  select:
+    pieces: [GBR-Fife, GBR-Dundee_City, GBR-Angus, GBR-Aberdeen_City, GBR-Aberdeenshire, GBR-Moray, GBR-Clackmannanshire, GBR-Falkirk]
+  timeline:
+    - from: 1000
+      main: gaelic
+    - from: 1200
+      main: gaelic
+      minor: scots
+      note: "町（バラ）と東海岸の低地から英語（スコットランド語）が広がる。"
+    - from: 1350
+      main: scots
+      minor: gaelic
+    - from: 1400
+      main: scots
+
+- id: lang_sc_northern_isles_pre
+  name: オークニー・シェトランド（1000–1452）
+  until: 1452
+  select:
+    pieces: [GBR-Orkney_Islands, GBR-Shetland_Islands]
+  timeline:
+    - from: 1000
+      main: norwegian
+      note: "ノルウェー王に属するオークニー伯領。ノルン語（古ノルド語の方言）が話される（スコットランドに渡るのは1468–69年）。"
+      source: "https://ja.wikipedia.org/wiki/ノルン語"
+
+- id: lang_tunisia_pre
+  name: チュニジア（1000–1452）
+  until: 1452
+  select:
+    pieces: [TUN-Ariana, TUN-Beja, TUN-Ben_Arous, TUN-Bizerte, TUN-El_Kef, TUN-Jendouba, TUN-Kairouan, TUN-Kasserine, TUN-Mahdia, TUN-Manouba, TUN-Monastir, TUN-Nabeul, TUN-Sfax, TUN-Sidi_Bouzid, TUN-Siliana, TUN-Sousse, TUN-Zaghouan, TUN-Gabes, TUN-Gafsa, TUN-Kebili, TUN-Tozeur]
+  timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
+      note: "イフリーキヤ（ズィール朝）。カイラワーン・チュニス・スースなどの町と沿岸はアラビア語。"
+    - from: 1100
+      main: arabic
+      minor: berber
+      note: "バヌー・ヒラール・バヌー・スライムの移住（1050年代〜）で平野のアラビア語化が進む。"
+      source: "https://ja.wikipedia.org/wiki/バヌー・ヒラール"
+    - from: 1300
+      main: arabic
+
+- id: lang_dz_east_pre
+  name: アルジェリア東部（コンスタンティーヌ・アンナバ、1000–1452）
+  until: 1452
+  select:
+    pieces: [DZA-Constantine, DZA-Guelma, DZA-Mila, DZA-Skikda, DZA-Souk_Ahras, DZA-El_Tarf, DZA-Annaba]
+  timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
+    - from: 1100
+      main: arabic
+      minor: berber
+      note: "バヌー・ヒラール・バヌー・スライムの移住（1050年代〜）で平野のアラビア語化が進む。"
+      source: "https://ja.wikipedia.org/wiki/バヌー・ヒラール"
+    - from: 1350
+      main: arabic
+
+- id: lang_dz_high_plains_pre
+  name: アルジェリアの高原（1000–1452）
+  until: 1452
+  select:
+    pieces: [DZA-Djelfa, DZA-Laghouat, DZA-M_Sila, DZA-El_Oued, DZA-El_Bayadh, DZA-Naama, DZA-Tiaret, DZA-Saiida, DZA-Tissemsilt]
+  timeline:
+    - from: 1000
+      main: berber
+      note: "ザナータ系などのベルベル人の遊牧・農耕の地。"
+    - from: 1150
+      main: berber
+      minor: arabic
+      note: "バヌー・ヒラール・バヌー・スライムの移住（1050年代〜）で平野のアラビア語化が進む。"
+      source: "https://ja.wikipedia.org/wiki/バヌー・ヒラール"
+    - from: 1250
+      main: arabic
+      minor: berber
+    - from: 1400
+      main: arabic
+
+- id: lang_dz_west_pre
+  name: アルジェリア西部・中部（トレムセン・オラン・アルジェ、1000–1452）
+  until: 1452
+  select:
+    pieces: [DZA-Tlemcen, DZA-Mascara, DZA-Relizane, DZA-Medea, DZA-Ain_Defla, DZA-Blida, DZA-Tipaza, DZA-Sidi_Bel_Abbes, DZA-Mostaganem, DZA-Ain_Temouchent, DZA-Alger]
+  timeline:
+    - from: 1000
+      main: berber
+      minor: arabic
+      note: "トレムセン・オラン・アルジェ（ズィール朝が建設）などの町はアラビア語。"
+    - from: 1250
+      main: arabic
+      minor: berber
+    - from: 1400
+      main: arabic
+
+- id: lang_dz_sahara_pre
+  name: アルジェリアのサハラ西部（アドラール・ティンドゥフ、1000–1452）
+  until: 1452
+  select:
+    pieces: [DZA-Adrar, DZA-Tindouf]
+  timeline:
+    - from: 1000
+      main: berber
+    - from: 1400
+      main: berber
+      minor: arabic
+
+- id: lang_west_sahara_pre
+  name: 西サハラ（1000–1452）
+  until: 1452
+  select:
+    pieces: [MAR-Assa_Zag_Province, MAR-Province_d_Es_Semara, MAR-Province_de_Tan_Tan, MAR-Tarfaya_Province, MAR-Oued_Ed_Dahab_Province, ESH-Western_Sahara, ESH-Western_Sahara_Saguia_el_Hamra, ESH-Western_Sahara_Tiris_al_Gharbiyya]
+  timeline:
+    - from: 1000
+      main: berber
+      note: "サンハージャ系のベルベル人（ラムトゥーナ・マスーファ。ムラービト朝のもと）。"
+    - from: 1350
+      main: berber
+      minor: arabic
+      note: "マアキル系のアラブ（バヌー・ハッサーン）がサハラ西部に入る（13–14世紀）。"
+      source: "https://en.wikipedia.org/wiki/Beni_Hassan"
+
+- id: lang_eg_upper_pre
+  name: 上エジプト（1000–1452）
+  until: 1452
+  select:
+    pieces: [EGY-Beni_Suef_Governorate, EGY-Faiyum_Governorate, EGY-Minya_Governate, EGY-Asyut_Governorate, EGY-Sohag_Governorate, EGY-Qena_Governorate, EGY-Luxor_Governate]
+  timeline:
+    - from: 1000
+      main: coptic
+      minor: arabic
+      note: "上エジプトの農村ではコプト語がまだ多く話される。"
+    - from: 1200
+      main: arabic
+      minor: coptic
+    - from: 1400
+      main: arabic
+      note: "コプト語は14世紀ごろには話し言葉としてほぼ消え、典礼の言葉になる。"
+      source: "https://ja.wikipedia.org/wiki/コプト語"
