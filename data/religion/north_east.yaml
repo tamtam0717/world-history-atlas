@@ -2096,28 +2096,37 @@
       minor: other
 
 - id: rel_ru_perm_pre
-  name: 大ペルミ（1000–1452）
-  until: 1452
+  name: 大ペルミ（1000–1462）
+  until: 1462   # 1463 年からは rel_russia の正教
   select:
     pieces: [RUS-Perm_Krai]
   timeline:
     - from: 1000
       main: other
       note: "コミ・ペルミャク人の地。キリスト教化は1460年代。"
+    - from: 1453
+      main: other
+      minor: orthodox
+      note: "ペルミの主教ピチリム・イオナがコミ・ペルミャク人に洗礼を授ける（1450–60年代）。"
+      source: "https://en.wikipedia.org/wiki/Great_Perm"
 
 - id: rel_ru_mordovia_pre
-  name: モルドヴィア（1000–1452）
-  until: 1452
+  name: モルドヴィア（1000–1647）
+  until: 1647   # 1648 年からは rel_russia
   select:
     pieces: [RUS-Republic_of_Mordovia]
   timeline:
     - from: 1000
       main: other
       note: "モルドヴィン人の古い信仰（キリスト教化は16–18世紀）。"
+    - from: 1552
+      main: other
+      minor: orthodox
+      note: "カザン＝ハン国の征服（1552年）の後、ロシア人の入植と正教の布教が進む。"
 
 - id: rel_ru_kurgan_pre
-  name: トボル川上流（クルガン、1000–1452）
-  until: 1452
+  name: トボル川上流（クルガン、1000–1647）
+  until: 1647   # ロシア人の入植は 1660 年代から（1648 年からは rel_russia）
   select:
     pieces: [RUS-Kurgan_Oblast]
   timeline:
@@ -2282,8 +2291,8 @@
       source: "https://ja.wikipedia.org/wiki/オーラヴ2世_(ノルウェー王)"
 
 - id: rel_finnmark_pre
-  name: トロムス・フィンマルク（1000–1452）
-  until: 1452
+  name: トロムス・フィンマルク（1000–1647）
+  until: 1647   # サーミ人の改宗は 17–18 世紀（1648 年からは rel_nordic のルター派）
   select:
     pieces: [NOR-Alta_nor, NOR-Balsfjord_nor, NOR-Bardu_nor, NOR-Berg_nor, NOR-Berlevag_nor, NOR-Batsfjord_nor, NOR-Deatnu_sme_1, NOR-Dyry_nor, NOR-Gamvik_nor, NOR-Gratangen_nor, NOR-Guovdageaidnu_sme_1, NOR-Hammerfest_nor, NOR-Harstad_nor, NOR-Hasvik_nor, NOR-Ibestad_nor, NOR-Karlsy_nor, NOR-Kvalsund_nor, NOR-Kvfjord_nor, NOR-Kvnangen_nor, NOR-Kara_johka_sme_1, NOR-Kafjord_nor_2, NOR-Lebesby_nor, NOR-Lenvik_nor, NOR-Loabak_sme_1, NOR-Loppa_nor, NOR-Lyngen_nor, NOR-Malselv_nor, NOR-Masy_nor, NOR-Nordkapp_nor, NOR-Nordreisa_nor, NOR-Omasvuotna_sme_2, NOR-Porsa_gu_sme_2, NOR-Salangen_nor, NOR-Skjervy_nor, NOR-Skanland_nor, NOR-Sr_Varanger_nor, NOR-Srreisa_nor, NOR-Tjeldsund_nor, NOR-Torsken_nor, NOR-Trany_nor, NOR-Troms_nor, NOR-Unjarga_sme_1, NOR-Vads_nor, NOR-Vard_nor]
   timeline:
@@ -2294,6 +2303,11 @@
       main: other
       minor: catholic
       note: "ヴァルドーフース城と教会（1307）など、沿岸のノルウェー人の漁村。"
+    - from: 1537
+      main: other
+      minor: lutheran
+      note: "デンマーク＝ノルウェーの宗教改革（1536–37年）。沿岸のノルウェー人の漁村はルター派に。内陸のサーミ人は古い信仰を保った（本格的な布教は18世紀のトマス・フォン・ヴェステンから）。"
+      source: "https://en.wikipedia.org/wiki/Thomas_von_Westen"
 
 - id: rel_gotaland_pre
   name: イェータランド（1000–1452）
@@ -2367,14 +2381,19 @@
       main: catholic
 
 - id: rel_lapland_se_pre
-  name: スウェーデン領ラップランド（1000–1452）
-  until: 1452
+  name: スウェーデン領ラップランド（1000–1647）
+  until: 1647   # 1648 年からは rel_nordic のルター派
   select:
     pieces: [SWE-Jokkmokk, SWE-Arjeplog, SWE-Arvidsjaur, SWE-Sorsele, SWE-Storuman, SWE-Vilhelmina, SWE-Dorotea, SWE-Lycksele, SWE-Mala, SWE-Asele, SWE-Haparanda, SWE-Overtornea, SWE-Pajala, SWE-Gallivare, SWE-Kiruna]
   timeline:
     - from: 1000
       main: other
       note: "サーミ人の古い信仰（ノアイディ）。キリスト教化は16–17世紀。"
+    - from: 1600
+      main: other
+      minor: lutheran
+      note: "カール9世・グスタフ2世アドルフがラップランドに教会と市場を置き（ユッカスヤルヴィ 1607、ヨックモック 1607 など）、サーミ人へのルター派の布教が始まる。"
+      source: "https://en.wikipedia.org/wiki/Christianization_of_the_Sami"
 
 - id: rel_fi_southwest_pre
   name: フィンランド南西部（1000–1452）
@@ -2423,8 +2442,8 @@
       main: catholic
 
 - id: rel_fi_karelia_north_pre
-  name: 北カレリア（1000–1452）
-  until: 1452
+  name: 北カレリア（1000–1647）
+  until: 1647   # 正教のカレリア人の地。1617 年のストルボヴォ条約でスウェーデン領になり、ルター派のサヴォ人が移り住む（1648 年からは rel_nordic）
   select:
     pieces: [FIN-Joensuun_seutukunta, FIN-Keski_Karjalan_seutukunta, FIN-Pielisen_Karjalan_seutukunta]
   timeline:
@@ -2436,6 +2455,11 @@
       note: "ノヴゴロドの勢力圏のカレリア人。ネーテボリ条約（1323）の後もノヴゴロド側。"
     - from: 1350
       main: orthodox
+    - from: 1630
+      main: lutheran
+      minor: orthodox
+      note: "ストルボヴォ条約（1617年）でスウェーデン領となり、正教のカレリア人の多くがロシア側へ逃れ、ルター派のサヴォ人・フィン人が移り住んだ。"
+      source: "https://en.wikipedia.org/wiki/Treaty_of_Stolbovo"
 
 - id: rel_fi_north_pre
   name: ポフヤンマー・カイヌー（1000–1452）
@@ -2453,14 +2477,19 @@
       main: catholic
 
 - id: rel_fi_lapland_pre
-  name: フィンランド・ラップランド（1000–1452）
-  until: 1452
+  name: フィンランド・ラップランド（1000–1647）
+  until: 1647   # 1648 年からは rel_nordic のルター派
   select:
     pieces: [FIN-Ita_Lapin_seutukunta, FIN-Kemi_Tornion_seutukunta, FIN-Pohjois_Lapin_seutukunta, FIN-Rovaniemen_seutukunta, FIN-Torniolaakson_seutukunta, FIN-Tunturi_Lapin_seutukunta]
   timeline:
     - from: 1000
       main: other
       note: "サーミ人の古い信仰。"
+    - from: 1600
+      main: other
+      minor: lutheran
+      note: "ケミ・トルニオの川沿いのフィン人の村（ルター派）から、サーミ人への布教が進む（ケミ・ラップランドの教会など、17世紀）。"
+      source: "https://en.wikipedia.org/wiki/Christianization_of_the_Sami"
 
 - id: rel_kz_west_central_asia_pre
   name: カスピ海北東岸（マンギシュラク・ウスチュルト、1000–1452）

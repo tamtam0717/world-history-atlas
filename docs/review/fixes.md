@@ -1082,3 +1082,40 @@ docs/review/1453_africa_oceania.md の政治・出来事の指摘への対応（
 
 ## ブハラ・ヒヴァの保護国の描き方（2026-11-27）
 植民地データの担当 C2 の指摘で、ロシアの保護国だったブハラ・アミール国（1868/1870–1917）とヒヴァ・ハン国（1873–1917）を、他の保護国にそろえて `certainty: indirect`（薄い色）＋ label にした（data/regions/ottoman.yaml。UZB 19・TKM 12・TJK 3 ピース）。サマルカンド（1868 年の直轄併合）は変えていない。
+
+## 1000–1452 の整合で 1453 年以降を直したもの（2026-12-02）
+
+docs/integration-notes-1000.md の「3. 1452→1453 の段差」。1453 年以降の既存データが史実に明らかに合わなかったものだけ直した。作業前の atlas.json（atlas_before_1000.json）と 1453–2025 の毎年・全ピースで照合し、変わったのは下のものだけ。
+
+### 所属
+- **タタールのくびき**（north_east.yaml の 19 地域：russia_muscovy・russia_moscow_city・russia_kaluga_tula・russia_yaroslavl・russia_komi・russia_perm・russia_novgorod_land・russia_novgorod_occupied・russia_velikie_luki・russia_nenets_nominal・russia_tver_land・russia_ryazan_land・russia_ryazan_south・ingria・ingria_ingria_west・ingria_south・ingria_south_ingria_west・kexholm_vyborg・finland_kexholm_pre）：1453–1479 年の項目に overlord: golden_horde を足し、1480 年に帯をはずす項目（cause：ウグラ河畔の対峙）を足した。owner は変えていない（RUS・FIN の 87 ピース）。
+- **シュレースヴィヒ北部**（schleswig_dk、DNK の 4 ピース）：1453–1459 年を holstein_schauenburg、1460 年に denmark（リーベ条約）。
+- **ゲッティンゲン**（DEU-Gottingen）：pre1453_gottingen_m を until: 1463 にして、1453–1462 年は gottingen、1463 年から hanover（カレンベルク）。
+- **コンスタンツ**（DEU-Konstanz）：pre1453_konstanz_m を until: 1465 にして、1453–1464 年は 1452 年と同じ（other_hre「コンスタンツ司教領・帝国都市コンスタンツ・ヘーガウの諸伯」）、1465 年から habsburg（ネレンブルク方伯領）。
+- **ポンペイ島**（FSM-Pohnpei）：pre1453_pohnpei を until: 1628 にして、1453–1627 年も saudeleur、1628 年から所属なし。政体 saudeleur の君主・情勢を 1627 年まで。
+- **クロアチア王国の副ラベル**（habsburg.yaml の croatia_south_hr・obrovac_1527・knin_1522・banija_hr・lika_hr・dalmatia_new_hr・krk_1480 の 1453 年の項目、102 ピース）：label「クロアチア王国」。1527 年からの王領ハンガリーの時代は既存と同じく副ラベルなし。
+
+### 宗教
+- カナリア諸島（ESP-Palmas_Las 1453–1482、ESP-Santa_Cruz_de_Tenerife 1453–1495）：other・minor カトリック（新しい地域 rel_es_gran_canaria_1453・rel_es_tenerife_1453）。
+- アルトヴィン・アルダハン・リゼ（1453–1647）：1453 正教 → 1550 minor スンナ派 → 1600 スンナ派・minor 正教（rel_ana_georgian_ne_1453）。
+- サーミの地（rel_finnmark_pre・rel_lapland_se_pre・rel_fi_lapland_pre を until: 1647）：古い信仰を main のまま、ノルウェー北部は 1537 年、スウェーデン・フィンランドは 1600 年から minor ルター派。
+- 北カレリア（rel_fi_karelia_north_pre を until: 1647）：正教、1630 年からルター派・minor 正教。
+- クルガン（rel_ru_kurgan_pre を until: 1647）、モルドヴィア（rel_ru_mordovia_pre を until: 1647、1552 年から minor 正教）、大ペルミ（rel_ru_perm_pre を until: 1462、1453 年から minor 正教）。
+- ハザーラジャート（rel_hazarajat）：1453 スンナ派 → 1520 minor シーア派 → 1580 シーア派・minor スンナ派。
+
+### 言語
+- オークニー・シェトランド（lang_northern_isles）：1453 ノルン語（norwegian）→ 1469 minor スコットランド語 → 1550 スコットランド語・minor ノルン語。
+- カナリア諸島：berber・minor スペイン語（lang_es_gran_canaria_1453 は 1482 年まで、lang_es_tenerife_1453 は 1495 年まで）。
+- ブルゲンラント（lang_burgenland_croat）：1453–1532 年は minor ハンガリー語、1533 年から minor クロアチア語（serbocroatian）。
+- イサーン（lang_isan・lang_buriram）：1453 クメール語（イサーンは minor ラーオ語）→ 1600 ラーオ語・minor クメール語。
+- スワート・ディール・ブネール・バジャウル（lang_swat_pre を until: 1514）：ダルド系・minor パシュトー語のまま、1515 年からパシュトー語。
+- テキサス中部（lang_texas_frontier）：1453 年をアサバスカン語族（アパッチ）に（コマンチは 1648 年の既存の値から）。
+- 小笠原（rel_ogasawara_pre・lang_ogasawara_pre を until: 1829）：1453–1829 年は main: none。
+
+### 潮流・都市
+- 1452 年で切れていた潮流（商業の復活・ハンザ同盟・ゴシック・スコラ学・托鉢修道会・異端と教会批判・黒死病と中世の危機・イスラームの学問と文化・スーフィズム）を 1453 年以降へ延ばした。宋学（朱子学）に江戸幕府の官学（日本の spread 1600–1870）を足し、明の spread を 1644 年まで。鎌倉新仏教を 1600 年まで（一向一揆）。
+- 都市：首里の首都を 1406 年からに（1453 年以降は同じ）。
+
+### 直さなかったもの（理由）
+- integration-notes-1000.md の 3 の「直さなかったもの」と 4 の「解消しなかった組」。1453 年の既存データの描き方（王国を一色で塗る・帝国の枠の範囲）によるもの、年代に説があるもの、1453 年以降の地図の色が変わるもの。
+
