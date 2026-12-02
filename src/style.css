@@ -1706,6 +1706,13 @@ body[data-layer="language"] .legend {
 .polity-card[hidden] {
   display: none;
 }
+/* スマホ：地図（WebGL）が動くたびに背景のぼかしを描き直すのは重い。背景はほぼ不透明（0.95）なので、ぼかしがなくても見た目はほとんど同じ */
+@media (max-width: 799px) {
+  .polity-card {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
 @keyframes card-in {
   from {
     opacity: 0;

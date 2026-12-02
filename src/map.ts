@@ -381,11 +381,12 @@ export class AtlasMap {
     }
     // 川の名前用：細かく曲がる線のままだと線に沿った文字が置けないので、強めに単純化した別のソースを使う
     map.addSource("rivers-lbl", { type: "geojson", data: EMPTY, tolerance: 8 });
-    map.addSource("modern-borders", { type: "geojson", data: this.modernBorders() });
+    // 現代の国境と国名は、現代の表示に切り替えたときに初めて作る（applyModern。最初の表示を軽くするため）
+    map.addSource("modern-borders", { type: "geojson", data: EMPTY });
     map.addSource("pending-borders", { type: "geojson", data: this.pendingBorders() });
     map.addSource("pending-labels", { type: "geojson", data: this.pendingLabels() });
     map.addSource("pending-coast", { type: "geojson", data: { type: "FeatureCollection", features: [this.pendingCoast(this.pending)] } });
-    map.addSource("modern-labels", { type: "geojson", data: this.modernLabels() });
+    map.addSource("modern-labels", { type: "geojson", data: EMPTY });
     map.addSource("modern-cities", { type: "geojson", data: this.modernCities() });
     map.addSource("seas", { type: "geojson", data: this.seas() });
 
@@ -876,15 +877,46 @@ export class AtlasMap {
       if (f && hasZoom(f)) this.zoomFilters.set(l.id, f);
     }
     const apply = () => {
+      clearTimeout(this.filterTimer);
+      this.filterTimer = 0;
       const z = Math.round(this.map.getZoom() * 10) / 10;
       if (z === this.lastFilterZoom) return;
       this.lastFilterZoom = z;
-      const sub = (x: unknown): unknown =>
-        Array.isArray(x) ? (x.length === 1 && x[0] === "zoom" ? z : x.map(sub)) : x;
-      for (const [id, f] of this.zoomFilters) this.map.setFilter(id, sub(f) as never);
+      this.lastFilterAt = performance.now();
+      for (const [id, f] of this.zoomFilters) this.map.setFilter(id, this.zoomSub(f) as never);
     };
-    this.map.on("zoom", apply);
+    // filter を変えるたびに、そのソースのタイルが作り直される。拡大・縮小の最中は間を空けて（最後の分は必ず）置き換える
+    const FILTER_GAP = 150;
+    this.map.on("zoom", () => {
+      if (this.filterTimer) return;
+      const wait = FILTER_GAP - (performance.now() - this.lastFilterAt);
+      if (wait <= 0) apply();
+      else this.filterTimer = window.setTimeout(apply, wait);
+    });
+    this.map.on("zoomend", apply);
     apply();
+  }
+  private filterTimer = 0;
+  private lastFilterAt = -Infinity;
+  /** filter の ["zoom"] を、いま置き換えに使っている拡大率に */
+  private zoomSub(x: unknown): unknown {
+    const z = Number.isNaN(this.lastFilterZoom) ? Math.round(this.map.getZoom() * 10) / 10 : this.lastFilterZoom;
+    const sub = (x: unknown): unknown => (Array.isArray(x) ? (x.length === 1 && x[0] === "zoom" ? z : x.map(sub)) : x);
+    return sub(x);
+  }
+  /**
+   * 川の filter（運河は開通年から）。年は「その年までに開通した運河のうち最も新しい年」にまとめ、運河の開通をまたがない限り
+   * filter を変えない（filter を変えると川のタイルが作り直されて重いため）。拡大率の置き換え（zoomFilters）にも登録する
+   */
+  private canalYears: number[] = [];
+  private setRiverFilters(year: number) {
+    let eff = 0;
+    for (const y of this.canalYears) if (y <= year) eff = Math.max(eff, y);
+    for (const [id, extra] of [["rivers", 0], ["rivers-label", 1.2]] as const) {
+      const f = this.riverFilter(eff, extra);
+      this.zoomFilters.set(id, f);
+      this.map.setFilter(id, this.zoomSub(f) as never);
+    }
   }
 
   render(year: number) {
@@ -945,19 +977,20 @@ export class AtlasMap {
 
     // 斜線（不確実・名目的・占領）と、国名ラベルの位置
     const certNames = idx.atlas.certainty;
-    const hatch: Feature[] = [];
+    const hatch: [string, Feature][] = [];
     // 政体ごとの多角形（どの結合結果の何番目か）
     const polys = new Map<number, { m: Merged; k: number; area: number }[]>();
     for (const [key, g] of groups) {
       if (g.owner < 0) continue;
       const m = this.merged(key, g.pieces);
-      if (HATCHED_CERT.has(certNames[g.cert])) hatch.push({ type: "Feature", properties: { pat: `hatch-${certNames[g.cert]}` }, geometry: m.geo });
+      if (HATCHED_CERT.has(certNames[g.cert])) hatch.push([key, { type: "Feature", properties: { pat: `hatch-${certNames[g.cert]}` }, geometry: m.geo }]);
       if (g.sub) continue;
       let list = polys.get(g.owner);
       if (!list) polys.set(g.owner, (list = []));
       polyAreas(m).forEach((area, k) => list.push({ m, k, area }));
     }
-    this.setData("hatch", { type: "FeatureCollection", features: hatch });
+    // 斜線の塊は重ならないので、塊ごとの増減だけを送る（毎年どこかの塊が変わり、全体を送り直すと重いため）
+    this.setDataKeyed("hatch", hatch);
     // 国名は首都のある塊に置く（植民地のほうが広い国でも、本国に名前が出るように）。
     // 首都のない塊のほうが広ければ、そこにも同じ名前を出す
     const capitals = this.capitalPoints(year);
@@ -1050,8 +1083,7 @@ export class AtlasMap {
     this.setData("suz", { type: "FeatureCollection", features: suz });
 
     this.setData("cities", this.historicCities(year));
-    this.map.setFilter("rivers", this.riverFilter(year));
-    this.map.setFilter("rivers-label", this.riverFilter(year, 1.2));
+    this.setRiverFilters(year);
     if (isDist(this.layer)) this.renderReligion(year);
     this.renderMovement();
     this.renderHighlight();
@@ -1097,9 +1129,12 @@ export class AtlasMap {
     const n = this.geoms.length;
     const count = new Map<number, number>();
     for (let i = 0; i < n; i++) if (this.ownerOf[i] >= 0) count.set(this.ownerOf[i], (count.get(this.ownerOf[i]) ?? 0) + 1);
+    const entries = new Map<number, TimelineEntry | null>();
     const entryOf = (r: number) => {
+      if (entries.has(r)) return entries.get(r)!;
       let cur: TimelineEntry | null = null;
       for (const e of regions[r]?.timeline ?? []) if (e.from <= year) cur = e;
+      entries.set(r, cur);
       return cur;
     };
     type Kind = "prot" | "mandate" | "colony" | "occ";
@@ -1205,14 +1240,14 @@ export class AtlasMap {
       }
     }
     // 少数派の斜線（同じ minor のピースを結合）
-    const hatch: Feature[] = [];
+    const hatch: [string, Feature][] = [];
     for (const [k, ps] of groups) {
       const [minor, sec10] = k.split(":");
       // 斜線も、世俗化の度合いに合わせて薄くする
       const op = 1 - secularFade(Number(sec10) / 10);
-      hatch.push({ type: "Feature", properties: { pat: `${key}-hatch-${minor}`, op }, geometry: this.merged(`${key}h${k}`, ps).geo });
+      hatch.push([`${key}${k}`, { type: "Feature", properties: { pat: `${key}-hatch-${minor}`, op }, geometry: this.merged(`${key}h${k}`, ps).geo }]);
     }
-    this.setData("rel-hatch", { type: "FeatureCollection", features: hatch });
+    this.setDataKeyed("rel-hatch", hatch);
 
     // 宗教・言語の境界（main の違うピースの間と、海岸線）
     const own = this.relMain;
@@ -1648,6 +1683,30 @@ export class AtlasMap {
     (this.map.getSource(source) as GeoJSONSource | undefined)?.setData(data);
   }
   private sentSig = new Map<string, string>();
+  /**
+   * 重ならない地物の集まりを、キーごとの増減だけ地図に送る（GeoJSONSource.updateData）。
+   * 地物の順番は変わることがあるので、重なりのない（描く順番で見た目の変わらない）ソースにだけ使う
+   */
+  private setDataKeyed(source: string, items: [string, Feature][]) {
+    let st = this.keyed.get(source);
+    if (!st) this.keyed.set(source, (st = { ids: new Map(), sent: new Map() }));
+    const add: Feature[] = [];
+    const seen = new Set<number>();
+    for (const [k, f] of items) {
+      let id = st.ids.get(k);
+      if (id === undefined) st.ids.set(k, (id = st.ids.size + 1));
+      seen.add(id);
+      const sig = this.dataSig({ type: "FeatureCollection", features: [f] });
+      if (st.sent.get(id) === sig) continue;
+      st.sent.set(id, sig);
+      add.push({ ...f, id });
+    }
+    const remove: number[] = [];
+    for (const id of st.sent.keys()) if (!seen.has(id)) remove.push(id);
+    for (const id of remove) st.sent.delete(id);
+    if (add.length || remove.length) (this.map.getSource(source) as GeoJSONSource | undefined)?.updateData({ add, remove });
+  }
+  private keyed = new Map<string, { ids: Map<string, number>; sent: Map<number, string> }>();
   private geoIds = new WeakMap<object, number>();
   private geoSeq = 0;
   /** データの中身を表す文字列：点は座標、それ以外の形はオブジェクトの同一性（キャッシュした結合結果などは同じオブジェクト）と、属性 */
@@ -1815,8 +1874,14 @@ export class AtlasMap {
     this.applyModern();
   }
 
+  private modernFilled = false;
   private applyModern() {
     const on = this.modernOn;
+    if (on && !this.modernFilled) {
+      this.modernFilled = true;
+      this.setData("modern-borders", this.modernBorders());
+      this.setData("modern-labels", this.modernLabels());
+    }
     const lb = this.labelsOn;
     const rel = isDist(this.layer);
     const set = (layers: string[], v: boolean) => {
@@ -2336,8 +2401,10 @@ export class AtlasMap {
     const [rivers, lakes] = await Promise.all([get("rivers.json"), get("lakes.json")]);
     if (lakes) this.setData("lakes", lakes);
     if (rivers) {
+      this.canalYears = [...new Set(rivers.features.map((f) => f.properties?.from).filter((y): y is number => typeof y === "number"))];
       this.setData("rivers", rivers);
       this.setData("rivers-lbl", rivers);
+      this.setRiverFilters(this.year);
     }
   }
 

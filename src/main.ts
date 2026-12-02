@@ -1040,6 +1040,8 @@ async function main() {
   await map.ready;
   mapReady = true;
   document.body.classList.add("ready");
+  // 国を初めて選んだときの「〇〇史」・節目の計算に使うピースの面積を、手の空いたときに計算しておく
+  polityMs.prepareAreas();
   // 植民地は地図の所属から求めるので、最初の描画が終わってから選び直す（URL で植民地を指定して開いたとき）
   if (state.colony) {
     colonyPieces = map.colonyPieces(state.colony);
