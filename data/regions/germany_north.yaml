@@ -3006,3 +3006,526 @@
     - {"from": 1000, "owner": "saxony_duchy", "overlord": "hre", "certainty": "uncertain", "note": "スラヴ人（ドラヴェーノ・ポラーブ人）の地（ヴェントラント）"}
     - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "ダンネンベルク伯領・リュヒョウ伯領", "cause": "ハインリヒ獅子公の失脚（ゲルンハウゼン文書）。ザクセン大公領が解体される"}
     - {"from": 1303, "owner": "celle", "overlord": "hre", "cause": "ダンネンベルク伯家の断絶でリューネブルク侯のものに", "source": "https://de.wikipedia.org/wiki/Grafschaft_Dannenberg"}
+
+# ================================================================ 476–999（担当 A2）
+# until: 999 の地域。1000年以降は上の地域（pre1453_*）の記述が効く。ピースのまとまりは初期中世の地方（docs/agent-brief-476-999.md）。最後の項目は1000年の値と同じ。
+
+- id: pre1000_ahr_m
+  name: "リブアリア（ケルン・アーヘン・下ライン）：アール川流域・クレーヴェ・ヴェーゼル・ジークブルク・ブランケンベルクなど"
+  until: 999
+  select:
+    pieces: [DEU-Ahrweiler, DEU-Duisburg_Kreisfreie_Stadt, DEU-Duren, DEU-Euskirchen, DEU-Heinsberg, DEU-Monchengladbach_Kreisfreie_Stadt, DEU-Viersen, DEU-Dusseldorf_Kreisfreie_Stadt, DEU-Leverkusen_Kreisfreie_Stadt, DEU-Mettmann, DEU-Mulheim_an_der_Ruhr_Kreisfreie_Stadt, DEU-Oberbergischer_Kreis, DEU-Remscheid_Kreisfreie_Stadt, DEU-Rheinisch_Bergischer_Kreis, DEU-Solingen_Kreisfreie_Stadt, DEU-Wuppertal_Kreisfreie_Stadt, DEU-Kleve, DEU-Oberhausen_Kreisfreie_Stadt, DEU-Wesel, DEU-Krefeld_Kreisfreie_Stadt, DEU-Rhein_Sieg_Kreis]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", note: "ケルンを都とするフランク人（ライン＝フランク、リブアリ＝フランク）の王国"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "下ロートリンゲン（諸伯・帝国教会領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_pleissenland_m
+  name: "ザーレ川の東（ゲーラ・アルテンブルク・フォークトラント）：アルテンブルク・ツヴィッカウ"
+  until: 999
+  select:
+    pieces: [DEU-Altenburger_Land, DEU-Zwickau]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: null, note: "テューリンゲン王国の滅亡後、ザーレ川の東は人口がまばらになった（国家なし）"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "ザーレ川・エルベ川の間にスラヴ人（ソルブ人）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", certainty: "uncertain", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "saxony", overlord: "hre", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_altmark_m
+  name: "アルトマルク"
+  until: 999
+  select:
+    pieces: [DEU-Altmarkkreis_Salzwedel, DEU-Stendal]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: "saxons", certainty: "uncertain", cause: "テューリンゲン王国の滅亡"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝がエルベ川・オーレ川の合流点まで進む", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "frankish_kingdom", cause: "ザクセン戦争の終わり。エルベ川下流までフランク王国の支配が固まる", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "brandenburg", overlord: "hre", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_oldenburg_m
+  name: "北ザクセン（ヴィグモディア・バルデンガウ）：エムスラント・オルデンブルク・デルメンホルスト・クロッペンブルクなど"
+  until: 999
+  select:
+    pieces: [DEU-Ammerland, DEU-Delmenhorst_Kreisfreie_Stadt, DEU-Oldenburg_Oldenburg_Kreisfreie_Stadt, DEU-Oldenburg_Landkreis, DEU-Bremerhaven_Kreisfreie_Stadt, DEU-Bremerhaven_Kreisfreie_Stadt_2, DEU-Cuxhaven, DEU-Osterholz, DEU-Stade, DEU-Stade_2, DEU-Celle, DEU-Gifhorn, DEU-Harburg, DEU-Heidekreis, DEU-Luneburg_Landkreis, DEU-Uelzen, DEU-Cloppenburg, DEU-Diepholz, DEU-Emsland, DEU-Grafschaft_Bentheim, DEU-Nienburg_Weser, DEU-Rotenburg_Wumme, DEU-Verden, DEU-Vechta]
+  timeline:
+    - {from: 476, owner: "saxons", certainty: "uncertain"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "ザクセン戦争。北部（ヴィグモディア・バルデンガウ）のザクセン人も服属し、ヴィレハドの布教が始まる。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "frankish_kingdom", cause: "ザクセン戦争の終わり。エルベ川下流までフランク王国の支配が固まる", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_anhalt_m
+  name: "ザーレ川・ムルデ川の間（アンハルト・ライプツィヒ）：アンハルト"
+  until: 999
+  select:
+    pieces: [DEU-Anhalt_Bitterfeld, DEU-Dessau_Rolau_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: null, note: "テューリンゲン王国の滅亡後、ザーレ川の東は人口がまばらになった（国家なし）"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "ザーレ川・エルベ川の間にスラヴ人（ソルブ人）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 929, owner: "east_francia", certainty: "uncertain", cause: "ハインリヒ1世がザーレ川とエルベ川の間のソルブ人を征服する", source: "https://ja.wikipedia.org/wiki/ハインリヒ1世_(ドイツ王)"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "saxony_duchy", overlord: "hre", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_east_frisia_m
+  name: "東フリースラント"
+  until: 999
+  select:
+    pieces: [DEU-Aurich, DEU-Emden_Kreisfreie_Stadt, DEU-Leer, DEU-Leer_2, DEU-Wittmund, DEU-Friesland_DE, DEU-Wesermarsch, DEU-Wilhelmshaven_Kreisfreie_Stadt, DEU-Wilhelmshaven_Kreisfreie_Stadt_2]
+  timeline:
+    - {from: 476, owner: "frisia", certainty: "uncertain"}
+    - {from: 785, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝がラウワース川の東のフリース人を従える", source: "https://ja.wikipedia.org/wiki/フリース人"}
+    - {from: 843, owner: "east_francia", certainty: "uncertain", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", certainty: "uncertain", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_barnim_m
+  name: "ハーフェル川・シュプレー川の北（プリグニッツ・ルピーン・テルトウ）"
+  until: 999
+  select:
+    pieces: [DEU-Barnim, DEU-Berlin, DEU-Teltow_Flaming, DEU-Jerichower_Land, DEU-Oberhavel, DEU-Ostprignitz_Ruppin, DEU-Prignitz]
+  timeline:
+    - {from: 476, owner: null, note: "ゲルマン系の住民の多くが移り去り、人口がまばらになった（国家なし。7世紀にスラヴ人が移り住む）"}
+    - {from: 650, owner: "lutici", certainty: "uncertain", cause: "スラヴ人の諸部族（リノネン族・シュプレヴァネン族など。ヴェレティ族の連合に近い）が住みつく", source: "https://ja.wikipedia.org/wiki/リュティチ族"}
+    - {from: 940, owner: "gero_march", overlord: "east_francia", certainty: "uncertain", cause: "辺境伯ゲロがエルベ川とオーダー川の間のスラヴ人を従える（948年ハーフェルベルク・ブランデンブルク司教座）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "brandenburg", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+    - {from: 983, owner: "lutici", certainty: "uncertain", cause: "スラヴ人の大反乱（983）。リュティチ族・オボトリート族がエルベ川の東の辺境から帝国の支配を追い出す", source: "https://de.wikipedia.org/wiki/Slawenaufstand_von_983"}
+
+- id: pre1000_upper_lusatia_m
+  name: "上ラウジッツ（ミルツェニ族の地）"
+  until: 999
+  select:
+    pieces: [DEU-Bautzen, DEU-Gorlitz]
+  timeline:
+    - {from: 476, owner: null, note: "シュプレー川上流の地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "スラヴ人（ソルブ人の一派ミルツェニ族）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 932, owner: "sorbs", overlord: "east_francia", certainty: "uncertain", cause: "ハインリヒ1世がルジッツィ族・ミルツェニ族に貢納させる", source: "https://de.wikipedia.org/wiki/Milzener"}
+    - {from: 962, owner: "sorbs", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 963, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロがエルベ川の東のソルブ人を従える"}
+    - {from: 965, owner: "saxony", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロの死後、辺境が分けられる。ミルツェニ族の地はマイセン辺境伯の勢力圏に（支配は不安定）"}
+    - {from: 990, owner: "saxony", overlord: "hre", cause: "マイセン辺境伯エッケハルト1世がミルツェニ族を従える", source: "https://de.wikipedia.org/wiki/Milzener"}
+
+- id: pre1000_ravensberg_m
+  name: "ザクセン（エンゲルン・オストファーレン）：オスナブリュック・カレンベルク（ハノーファー・ハーメルン）・グルーベンハーゲン（ノルトハイム）など"
+  until: 999
+  select:
+    pieces: [DEU-Bielefeld_Kreisfreie_Stadt, DEU-Gutersloh, DEU-Herford, DEU-Braunschweig_Kreisfreie_Stadt, DEU-Helmstedt, DEU-Wolfenbuttel, DEU-Wolfsburg_Kreisfreie_Stadt, DEU-Gottingen, DEU-Hameln_Pyrmont, DEU-Region_Hannover, DEU-Hildesheim, DEU-Peine, DEU-Salzgitter_Kreisfreie_Stadt, DEU-Holzminden, DEU-Hoxter, DEU-Paderborn, DEU-Lippe, DEU-Minden_Lubbecke, DEU-Northeim, DEU-Osnabruck_Kreisfreie_Stadt, DEU-Osnabruck_Landkreis, DEU-Schaumburg]
+  timeline:
+    - {from: 476, owner: "saxons", certainty: "uncertain"}
+    - {from: 776, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝のザクセン戦争。ヴェストファーレン・エンゲルン・オストファーレンのザクセン人が服属を誓う（776年リップシュプリンゲ、777年パーダーボルンの集会）。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 785, owner: "frankish_kingdom", cause: "ザクセン人の指導者ヴィドゥキントが降伏し、洗礼を受ける", source: "https://ja.wikipedia.org/wiki/ヴィドゥキント"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_mark_m
+  name: "ヴェストファーレン（ブルクテリ族の地）"
+  until: 999
+  select:
+    pieces: [DEU-Bochum_Kreisfreie_Stadt, DEU-Ennepe_Ruhr_Kreis, DEU-Hagen_Kreisfreie_Stadt, DEU-Hamm_Kreisfreie_Stadt, DEU-Herne_Kreisfreie_Stadt, DEU-Markischer_Kreis, DEU-Unna, DEU-Borken, DEU-Coesfeld, DEU-Munster_Kreisfreie_Stadt, DEU-Steinfurt, DEU-Warendorf, DEU-Bottrop_Kreisfreie_Stadt, DEU-Gelsenkirchen_Kreisfreie_Stadt, DEU-Recklinghausen, DEU-Dortmund_Kreisfreie_Stadt, DEU-Hochsauerlandkreis, DEU-Olpe, DEU-Soest]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "ブルクテリ族などフランク系の人々の地"}
+    - {from: 508, owner: "frankish_kingdom", certainty: "uncertain", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 695, owner: "saxons", certainty: "uncertain", cause: "ザクセン人がブルクテリ族の地（リッペ川流域・ミュンスターラント）を征服する", source: "https://de.wikipedia.org/wiki/Brukterer"}
+    - {from: 776, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝のザクセン戦争。ヴェストファーレン・エンゲルン・オストファーレンのザクセン人が服属を誓う（776年リップシュプリンゲ、777年パーダーボルンの集会）。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 785, owner: "frankish_kingdom", cause: "ザクセン人の指導者ヴィドゥキントが降伏し、洗礼を受ける", source: "https://ja.wikipedia.org/wiki/ヴィドゥキント"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_cologne_l_m
+  name: "リブアリア（ケルン・アーヘン・下ライン）：ケルン・ケルン大司教領（ライン左岸）"
+  until: 999
+  select:
+    pieces: [DEU-Bonn_Kreisfreie_Stadt, DEU-Rhein_Erft_Kreis, DEU-Rhein_Kreis_Neuss, DEU-Koln_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", note: "ケルンを都とするフランク人（ライン＝フランク、リブアリ＝フランク）の王国"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 953, owner: "cologne", overlord: "east_francia", cause: "ケルン大司教ブルーノ（オットー1世の弟）がロタリンギア大公を兼ね、大司教の世俗の支配が始まる", source: "https://ja.wikipedia.org/wiki/ブルーノ_(ケルン大司教)"}
+    - {from: 962, owner: "cologne", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: pre1000_havelland_m
+  name: "ハーフェルラント（ヘヴェル族の地）"
+  until: 999
+  select:
+    pieces: [DEU-Brandenburg_an_der_Havel_Kreisfreie_Stadt, DEU-Havelland, DEU-Potsdam_Kreisfreie_Stadt, DEU-Potsdam_Mittelmark]
+  timeline:
+    - {from: 476, owner: null, note: "ゲルマン系の住民の多くが移り去り、人口がまばらになった（国家なし。7世紀にスラヴ人が移り住む）"}
+    - {from: 650, owner: "hevelli", certainty: "uncertain", cause: "スラヴ人（ヘヴェル族）がハーフェル川流域に住みつく", source: "https://de.wikipedia.org/wiki/Heveller"}
+    - {from: 800, owner: "hevelli", cause: "ブランデンブルク（ブレンナボル）を中心とするヘヴェル族の侯国"}
+    - {from: 929, owner: "hevelli", overlord: "east_francia", cause: "ハインリヒ1世が凍った湖を渡ってブランデンブルク（ブレンナボル）を落とし、ヘヴェル族に貢納させる", source: "https://de.wikipedia.org/wiki/Heveller"}
+    - {from: 940, owner: "gero_march", overlord: "east_francia", cause: "ヘヴェル族の侯トゥグミルがブランデンブルクを明け渡し、辺境伯ゲロの支配下に（948年ブランデンブルク司教座）", source: "https://de.wikipedia.org/wiki/Tugumir"}
+    - {from: 962, owner: "gero_march", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "brandenburg", overlord: "hre", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+    - {from: 983, owner: "hevelli", cause: "スラヴ人の大反乱（983）。リュティチ族・オボトリート族がエルベ川の東の辺境から帝国の支配を追い出す", source: "https://de.wikipedia.org/wiki/Slawenaufstand_von_983"}
+
+- id: pre1000_bremen_c_m
+  name: "北ザクセン（ヴィグモディア・バルデンガウ）：ブレーメン"
+  until: 999
+  select:
+    pieces: [DEU-Bremen_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "saxons", certainty: "uncertain"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "ザクセン戦争。北部（ヴィグモディア・バルデンガウ）のザクセン人も服属し、ヴィレハドの布教が始まる。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "frankish_kingdom", cause: "ザクセン戦争の終わり。エルベ川下流までフランク王国の支配が固まる", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "bremen_archbishopric", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_naumburg_m
+  name: "テューリンゲン：ナウムブルク・ツァイツ・ヴァイセンフェルス"
+  until: 999
+  select:
+    pieces: [DEU-Burgenlandkreis]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "frankish_kingdom", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 908, owner: "saxony_duchy", overlord: "east_francia", cause: "テューリンゲン辺境伯ブルヒャルトがマジャール人との戦いで戦死し、テューリンゲンはリウドルフ家（ザクセン大公）の支配下に入る", source: "https://de.wikipedia.org/wiki/Burchard_(Thüringen)"}
+    - {from: 962, owner: "saxony", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_borde_m
+  name: "北テューリンゲン（ノルトテューリンガウ）"
+  until: 999
+  select:
+    pieces: [DEU-Borde, DEU-Salzlandkreis, DEU-Harz, DEU-Mansfeld_Sudharz, DEU-Saalekreis]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "saxons", certainty: "uncertain", cause: "テューリンゲン王国の滅亡で、ウンストルト川の北（北テューリンゲン）はザクセン人の地となる", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝がエルベ川・オーレ川の合流点まで進み、東部のザクセン人を従える", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "frankish_kingdom", cause: "ザクセン戦争の終わり。エルベ川下流までフランク王国の支配が固まる", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_chemnitz_m
+  name: "エルツ山地（ミリクィディの森）"
+  until: 999
+  select:
+    pieces: [DEU-Chemnitz_Kreisfreie_Stadt, DEU-Erzgebirgskreis]
+  timeline:
+    - {from: 476, owner: null, note: "エルツ山地の深い森（ミリクィディ）。ほとんど人が住まず、どの国家の支配も及ばなかった"}
+    - {from: 965, owner: "saxony", overlord: "hre", certainty: "uncertain", cause: "マイセン辺境伯領が置かれ、その南の森林が辺境伯の勢力圏に入る（人の住みつきは12世紀から）", source: "https://ja.wikipedia.org/wiki/マイセン辺境伯領"}
+
+- id: pre1000_cottbus_m
+  name: "下ラウジッツ（ルジッツィ族の地）"
+  until: 999
+  select:
+    pieces: [DEU-Cottbus_Kreisfreie_Stadt, DEU-Dahme_Spreewald, DEU-Oberspreewald_Lausitz, DEU-Spree_Neie, DEU-Elbe_Elster]
+  timeline:
+    - {from: 476, owner: null, note: "シュプレー川流域の地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "スラヴ人（ソルブ人の一派ルジッツィ族）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 932, owner: "sorbs", overlord: "east_francia", certainty: "uncertain", cause: "ハインリヒ1世がルジッツィ族・ミルツェニ族に貢納させる", source: "https://de.wikipedia.org/wiki/Lusizi"}
+    - {from: 962, owner: "sorbs", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 963, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロがルジッツィ族を征服し、ポーランドのミェシュコ1世を破る", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 965, owner: "lusatia_march", overlord: "hre", cause: "辺境伯ゲロの死後、辺境が分けられ、オドが東辺境伯領（のちのラウジッツ辺境伯領）を受け継ぐ", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_dithmarschen_m
+  name: "ノルトアルビンギア（ホルシュタイン）"
+  until: 999
+  select:
+    pieces: [DEU-Dithmarschen, DEU-Dithmarschen_2, DEU-Hamburg, DEU-Hamburg_2, DEU-Kiel_Kreisfreie_Stadt, DEU-Kiel_Kreisfreie_Stadt_2, DEU-Neumunster_Kreisfreie_Stadt, DEU-Rendsburg_Eckernforde, DEU-Segeberg, DEU-Steinburg, DEU-Steinburg_2, DEU-Stormarn, DEU-Pinneberg, DEU-Pinneberg_2]
+  timeline:
+    - {from: 476, owner: "saxons", certainty: "uncertain"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "ザクセン戦争。北部（ヴィグモディア・バルデンガウ）のザクセン人も服属し、ヴィレハドの布教が始まる。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "obodrites", certainty: "uncertain", cause: "カール大帝がエルベ川以北（ノルトアルビンギア）のザクセン人を強制移住させ、土地を同盟者のオボトリート族に与える", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 811, owner: "frankish_kingdom", cause: "フランク軍がエルベ川以北を取り戻し（809年エーゼスフェルトの城塞）、ハイリゲン条約でデーン人との境をアイダー川とする", source: "https://de.wikipedia.org/wiki/Nordalbingien"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_dresden_kreisfreie_stadt
+  name: "マイセン（ダレミンツィ族の地）"
+  until: 999
+  select:
+    pieces: [DEU-Dresden_Kreisfreie_Stadt, DEU-Meien, DEU-Mittelsachsen, DEU-Sachsische_Schweiz_Osterzgebirge]
+  timeline:
+    - {from: 476, owner: null, note: "エルベ川中流の地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "エルベ川中流にスラヴ人（ソルブ人の一派ダレミンツィ族）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 929, owner: "east_francia", certainty: "uncertain", cause: "ハインリヒ1世がダレミンツィ族の拠点ガーナを落とし、マイセンに城を築く", source: "https://ja.wikipedia.org/wiki/マイセン"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", certainty: "uncertain", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "saxony", overlord: "hre", cause: "辺境伯ゲロの死後、辺境が分けられ、マイセン辺境伯領が置かれる（968年マイセン司教座）", source: "https://ja.wikipedia.org/wiki/マイセン辺境伯領"}
+
+- id: pre1000_leipzig
+  name: "ザーレ川・ムルデ川の間（アンハルト・ライプツィヒ）：マイセン・ライプツィヒ"
+  until: 999
+  select:
+    pieces: [DEU-Leipzig, DEU-Leipzig_Kreisfreie_Stadt, DEU-Nordsachsen]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: null, note: "テューリンゲン王国の滅亡後、ザーレ川の東は人口がまばらになった（国家なし）"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "ザーレ川・エルベ川の間にスラヴ人（ソルブ人）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 929, owner: "east_francia", certainty: "uncertain", cause: "ハインリヒ1世がザーレ川とエルベ川の間のソルブ人を征服する", source: "https://ja.wikipedia.org/wiki/ハインリヒ1世_(ドイツ王)"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "saxony", overlord: "hre", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_eichsfeld_m
+  name: "テューリンゲン：アイヒスフェルト"
+  until: 999
+  select:
+    pieces: [DEU-Eichsfeld]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "frankish_kingdom", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 908, owner: "saxony_duchy", overlord: "east_francia", cause: "テューリンゲン辺境伯ブルヒャルトがマジャール人との戦いで戦死し、テューリンゲンはリウドルフ家（ザクセン大公）の支配下に入る", source: "https://de.wikipedia.org/wiki/Burchard_(Thüringen)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_thuringia_w
+  name: "テューリンゲン：シュヴァルツブルク・ヴァイマル・イェーナ・西テューリンゲン（ヴァルトブルク・ゴータ）"
+  until: 999
+  select:
+    pieces: [DEU-Eisenach_Kreisfreie_Stadt, DEU-Gotha, DEU-Sommerda, DEU-Unstrut_Hainich_Kreis, DEU-Wartburgkreis, DEU-Ilm_Kreis, DEU-Kyffhauserkreis, DEU-Saalfeld_Rudolstadt, DEU-Jena_Kreisfreie_Stadt, DEU-Saale_Holzland_Kreis, DEU-Weimar_Kreisfreie_Stadt, DEU-Weimarer_Land]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "frankish_kingdom", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 908, owner: "saxony_duchy", overlord: "east_francia", cause: "テューリンゲン辺境伯ブルヒャルトがマジャール人との戦いで戦死し、テューリンゲンはリウドルフ家（ザクセン大公）の支配下に入る", source: "https://de.wikipedia.org/wiki/Burchard_(Thüringen)"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "テューリンゲン", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_erfurt_m
+  name: "テューリンゲン：エアフルト"
+  until: 999
+  select:
+    pieces: [DEU-Erfurt_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "frankish_kingdom", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 908, owner: "saxony_duchy", overlord: "east_francia", cause: "テューリンゲン辺境伯ブルヒャルトがマジャール人との戦いで戦死し、テューリンゲンはリウドルフ家（ザクセン大公）の支配下に入る", source: "https://de.wikipedia.org/wiki/Burchard_(Thüringen)"}
+    - {from: 962, owner: "mainz", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_essen_m
+  name: "リブアリア（ケルン・アーヘン・下ライン）：エッセン"
+  until: 999
+  select:
+    pieces: [DEU-Essen_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", note: "ケルンを都とするフランク人（ライン＝フランク、リブアリ＝フランク）の王国"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "エッセン帝国修道院", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_schleswig_s
+  name: "シュレースヴィヒ"
+  until: 999
+  select:
+    pieces: [DEU-Flensburg_Kreisfreie_Stadt, DEU-Flensburg_Kreisfreie_Stadt_2, DEU-Rendsburg_Eckernforde_2, DEU-Schleswig_Flensburg, DEU-Schleswig_Flensburg_2, DEU-Nordfriesland]
+  timeline:
+    - {from: 476, owner: null, note: "アングル人・ジュート人の多くがブリテン島へ渡り、人口がまばらになった（国家なし）"}
+    - {from: 700, owner: "denmark", certainty: "uncertain", cause: "デーン人の王権がユトランド半島の南部に及ぶ（ダーネヴィルケの最初の土塁は8世紀前半）", source: "https://ja.wikipedia.org/wiki/ダーネヴィアケ"}
+    - {from: 811, owner: "denmark", cause: "ハイリゲン条約でフランク王国とデーン人の境がアイダー川と決まる", source: "https://de.wikipedia.org/wiki/Friede_von_Heiligen"}
+    - {from: 974, owner: "hre", certainty: "occupied", label: "シュレースヴィヒ辺境領（帝国の占領）", cause: "オットー2世がダーネヴィルケを破り、ハイタブ（ヘーゼビュー）を占める", source: "https://de.wikipedia.org/wiki/Mark_Schleswig"}
+    - {from: 983, owner: "denmark", cause: "デンマーク王ハーラル青歯王がダーネヴィルケとハイタブを取り返す", source: "https://de.wikipedia.org/wiki/Mark_Schleswig"}
+
+- id: pre1000_lebus_m
+  name: "レブス地方（オーダー川の西）"
+  until: 999
+  select:
+    pieces: [DEU-Frankfurt_Oder_Kreisfreie_Stadt, DEU-Markisch_Oderland, DEU-Oder_Spree]
+  timeline:
+    - {from: 476, owner: null, note: "ゲルマン系の住民の多くが移り去り、人口がまばらになった（国家なし。7世紀にスラヴ人が移り住む）"}
+    - {from: 650, owner: "lutici", certainty: "uncertain", cause: "スラヴ人（レブジ族）がオーダー川中流に住みつく", note: "レブジ族をヴェレティ族の連合の一部として描いた（要確認）"}
+    - {from: 963, owner: "lutici", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロがオーダー川まで進み、ポーランドのミェシュコ1世を破る", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 983, owner: "lutici", certainty: "uncertain", cause: "スラヴ人の大反乱（983）。リュティチ族・オボトリート族がエルベ川の東の辺境から帝国の支配を追い出す", source: "https://de.wikipedia.org/wiki/Slawenaufstand_von_983"}
+    - {from: 990, owner: "poland", cause: "ポーランドのミェシュコ1世がオーダー川の両岸のレブス（ルブシュ）地方を支配する（年は要確認）", source: "https://de.wikipedia.org/wiki/Land_Lebus"}
+
+- id: pre1000_vogte_m
+  name: "ザーレ川の東（ゲーラ・アルテンブルク・フォークトラント）：ゲーラ・ヴァイダ（フォークトの地）"
+  until: 999
+  select:
+    pieces: [DEU-Gera_Kreisfreie_Stadt, DEU-Greiz, DEU-Saale_Orla_Kreis]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: null, note: "テューリンゲン王国の滅亡後、ザーレ川の東は人口がまばらになった（国家なし）"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "ザーレ川・エルベ川の間にスラヴ人（ソルブ人）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", certainty: "uncertain", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "other_hre", overlord: "hre", label: "テューリンゲン", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_goslar_m
+  name: "ザクセン（エンゲルン・オストファーレン）：ゴスラー（ハルツ）"
+  until: 999
+  select:
+    pieces: [DEU-Goslar]
+  timeline:
+    - {from: 476, owner: "saxons", certainty: "uncertain"}
+    - {from: 776, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝のザクセン戦争。ヴェストファーレン・エンゲルン・オストファーレンのザクセン人が服属を誓う（776年リップシュプリンゲ、777年パーダーボルンの集会）。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 785, owner: "frankish_kingdom", cause: "ザクセン人の指導者ヴィドゥキントが降伏し、洗礼を受ける", source: "https://ja.wikipedia.org/wiki/ヴィドゥキント"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "imperial_domain", overlord: "hre", label: "ゴスラー（王宮と銀山）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_halle_saale_kreisfreie_stadt
+  name: "ハレ"
+  until: 999
+  select:
+    pieces: [DEU-Halle_Saale_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: null, note: "テューリンゲン王国の滅亡後、ザーレ川の東は人口がまばらになった（国家なし）"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "ザーレ川・エルベ川の間にスラヴ人（ソルブ人）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 929, owner: "east_francia", certainty: "uncertain", cause: "ハインリヒ1世がザーレ川とエルベ川の間のソルブ人を征服する", source: "https://ja.wikipedia.org/wiki/ハインリヒ1世_(ドイツ王)"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "saxony_duchy", overlord: "hre", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+    - {from: 968, owner: "magdeburg", overlord: "hre", cause: "マクデブルク大司教座が置かれ、ハレ（ギービヒェンシュタイン）が大司教に与えられる", source: "https://ja.wikipedia.org/wiki/マクデブルク大司教"}
+
+- id: pre1000_magdeburg_kreisfreie_stadt
+  name: "マクデブルク"
+  until: 999
+  select:
+    pieces: [DEU-Magdeburg_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "saxons", certainty: "uncertain", cause: "テューリンゲン王国の滅亡で、ウンストルト川の北（北テューリンゲン）はザクセン人の地となる", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "カール大帝がエルベ川・オーレ川の合流点まで進み、東部のザクセン人を従える", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "frankish_kingdom", cause: "ザクセン戦争の終わり。エルベ川下流までフランク王国の支配が固まる", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 968, owner: "magdeburg", overlord: "hre", cause: "マクデブルク大司教座が置かれる（オットー1世がエルベ川の東の布教の中心とした）", source: "https://ja.wikipedia.org/wiki/マクデブルク大司教"}
+
+- id: pre1000_lauenburg
+  name: "オボトリート族の地（メクレンブルク西部・ヴァグリア）"
+  until: 999
+  select:
+    pieces: [DEU-Herzogtum_Lauenburg, DEU-Ludwigslust_Parchim, DEU-Schwerin_Kreisfreie_Stadt, DEU-Lubeck_Kreisfreie_Stadt, DEU-Nordwestmecklenburg, DEU-Ostholstein, DEU-Ostholstein_2, DEU-Plon]
+  timeline:
+    - {from: 476, owner: null, note: "ゲルマン系の住民の多くが移り去り、人口がまばらになった（国家なし。7世紀にスラヴ人が移り住む）"}
+    - {from: 650, owner: "obodrites", certainty: "uncertain", cause: "スラヴ人（オボトリート族）がエルベ川下流の東に住みつく", source: "https://ja.wikipedia.org/wiki/オボトリート族"}
+    - {from: 789, owner: "obodrites", cause: "オボトリート族の王ヴィツァンがカール大帝のヴィルツィ遠征に同盟者として加わる", source: "https://ja.wikipedia.org/wiki/オボトリート族"}
+    - {from: 936, owner: "obodrites", overlord: "east_francia", cause: "オットー1世がヘルマン・ビルングをエルベ川下流の辺境（ビルング辺境伯領）の指揮官とし、オボトリート族に貢納させる", source: "https://de.wikipedia.org/wiki/Billunger_Mark"}
+    - {from: 962, owner: "obodrites", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 983, owner: "obodrites", cause: "スラヴ人の大反乱（983）。リュティチ族・オボトリート族がエルベ川の東の辺境から帝国の支配を追い出す", source: "https://de.wikipedia.org/wiki/Slawenaufstand_von_983"}
+
+- id: pre1000_werle_m
+  name: "ヴェレティ族の地（メクレンブルク東部・フォアポンメルン）"
+  until: 999
+  select:
+    pieces: [DEU-Landkreis_Rostock, DEU-Mecklenburgische_Seenplatte, DEU-Rostock_Kreisfreie_Stadt, DEU-Rostock_Kreisfreie_Stadt_2, DEU-Uckermark, DEU-Vorpommern_Greifswald, DEU-Vorpommern_Greifswald_2]
+  timeline:
+    - {from: 476, owner: null, note: "ゲルマン系の住民の多くが移り去り、人口がまばらになった（国家なし。7世紀にスラヴ人が移り住む）"}
+    - {from: 650, owner: "lutici", certainty: "uncertain", cause: "スラヴ人（ヴェレティ族、フランク人の呼び名でヴィルツィ）が住みつく", source: "https://ja.wikipedia.org/wiki/リュティチ族"}
+    - {from: 955, owner: "lutici", overlord: "east_francia", certainty: "uncertain", cause: "レックニッツ川の戦いでオットー1世がスラヴ人の反乱軍を破り、ヴェレティ族に貢納させる", source: "https://de.wikipedia.org/wiki/Schlacht_an_der_Raxa"}
+    - {from: 962, owner: "lutici", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 983, owner: "lutici", certainty: "uncertain", cause: "スラヴ人の大反乱（983）。リュティチ族・オボトリート族がエルベ川の東の辺境から帝国の支配を追い出す", source: "https://de.wikipedia.org/wiki/Slawenaufstand_von_983"}
+
+- id: pre1000_dannenberg_m
+  name: "北ザクセン（ヴィグモディア・バルデンガウ）：ダンネンベルク（ヴェントラント）"
+  until: 999
+  select:
+    pieces: [DEU-Luchow_Dannenberg]
+  timeline:
+    - {from: 476, owner: "saxons", certainty: "uncertain"}
+    - {from: 780, owner: "frankish_kingdom", certainty: "uncertain", cause: "ザクセン戦争。北部（ヴィグモディア・バルデンガウ）のザクセン人も服属し、ヴィレハドの布教が始まる。反乱が続く", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 804, owner: "frankish_kingdom", cause: "ザクセン戦争の終わり。エルベ川下流までフランク王国の支配が固まる", source: "https://ja.wikipedia.org/wiki/ザクセン戦争"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 880, owner: "saxony_duchy", overlord: "east_francia", cause: "リウドルフ家のオットー（貴顕公）がザクセン大公となる", source: "https://ja.wikipedia.org/wiki/オットー_(ザクセン公)"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_nordhausen_m
+  name: "テューリンゲン：ノルトハウゼン"
+  until: 999
+  select:
+    pieces: [DEU-Nordhausen]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom"}
+    - {from: 531, owner: "frankish_kingdom", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 908, owner: "saxony_duchy", overlord: "east_francia", cause: "テューリンゲン辺境伯ブルヒャルトがマジャール人との戦いで戦死し、テューリンゲンはリウドルフ家（ザクセン大公）の支配下に入る", source: "https://de.wikipedia.org/wiki/Burchard_(Thüringen)"}
+    - {from: 962, owner: "imperial_domain", overlord: "hre", label: "ノルトハウゼン（王領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_aachen_m
+  name: "リブアリア（ケルン・アーヘン・下ライン）：アーヘン"
+  until: 999
+  select:
+    pieces: [DEU-Stadteregion_Aachen]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", note: "ケルンを都とするフランク人（ライン＝フランク、リブアリ＝フランク）の王国"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "imperial_domain", overlord: "hre", label: "アーヘン（カール大帝の王宮）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_vogtland_m
+  name: "ザーレ川の東（ゲーラ・アルテンブルク・フォークトラント）：フォークトラント（プラウエン）"
+  until: 999
+  select:
+    pieces: [DEU-Vogtlandkreis]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: null, note: "テューリンゲン王国の滅亡後、ザーレ川の東は人口がまばらになった（国家なし）"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "ザーレ川・エルベ川の間にスラヴ人（ソルブ人）が移り住む", source: "https://ja.wikipedia.org/wiki/ソルブ人"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", certainty: "uncertain", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "imperial_domain", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+
+- id: pre1000_rugen_m
+  name: "リューゲン島（ラーニ人の地）"
+  until: 999
+  select:
+    pieces: [DEU-Vorpommern_Rugen, DEU-Vorpommern_Rugen_2]
+  timeline:
+    - {from: 476, owner: null, note: "ゲルマン系の住民の多くが移り去り、人口がまばらになった（国家なし。7世紀にスラヴ人が移り住む）"}
+    - {from: 650, owner: "rugen", certainty: "uncertain", cause: "スラヴ人（ラーニ人）がリューゲン島に住みつく", source: "https://de.wikipedia.org/wiki/Ranen"}
+    - {from: 800, owner: "rugen", cause: "アルコナの神殿を中心とするラーニ人の勢力がまとまる"}
+
+- id: pre1000_wittenberg_m
+  name: "ヴィッテンベルク"
+  until: 999
+  select:
+    pieces: [DEU-Wittenberg]
+  timeline:
+    - {from: 476, owner: null, note: "エルベ川中流の地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 600, owner: "sorbs", certainty: "uncertain", cause: "エルベ川中流にスラヴ人が移り住む"}
+    - {from: 937, owner: "gero_march", overlord: "east_francia", certainty: "uncertain", cause: "オットー1世がゲロを辺境伯とし、ザーレ川とエルベ川の東のスラヴ人の地を治めさせる（ゲロの辺境伯領）", source: "https://de.wikipedia.org/wiki/Gero_(Ostmark)"}
+    - {from: 962, owner: "gero_march", overlord: "hre", certainty: "uncertain", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 965, owner: "brandenburg", overlord: "hre", certainty: "uncertain", cause: "辺境伯ゲロの死。辺境が北辺境伯領（ノルトマルク）・東辺境伯領（ラウジッツ）・マイセンなどに分けられる", source: "https://de.wikipedia.org/wiki/Sächsische_Ostmark"}
+    - {from: 983, owner: "lutici", certainty: "uncertain", cause: "スラヴ人の大反乱（983）。リュティチ族・オボトリート族がエルベ川の東の辺境から帝国の支配を追い出す", source: "https://de.wikipedia.org/wiki/Slawenaufstand_von_983"}

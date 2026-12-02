@@ -7440,3 +7440,353 @@
     - {"from": 1000, "owner": "franconia", "overlord": "hre"}
     - {"from": 1180, "owner": "other_hre", "overlord": "hre", "label": "マインツ・ヴュルツブルクの領地・帝国都市モースバッハ"}
     - {"from": 1330, "owner": "palatinate", "overlord": "hre", "cause": "帝国都市モースバッハなどがプファルツに質入れされる（14世紀）"}
+
+# ================================================================ 476–999（担当 A2）
+# until: 999 の地域。1000年以降は上の地域（pre1453_*）の記述が効く。ピースのまとまりは初期中世の地方（docs/agent-brief-476-999.md）。最後の項目は1000年の値と同じ。
+
+- id: pre1000_ingolstadt_m
+  name: "バイエルン（ドナウ川の南）：アプタイラント・インゴルシュタット・ローゼンハイム・シュトラウビング・ケルハイムなど"
+  until: 999
+  select:
+    pieces: [DEU-Aichach_Friedberg, DEU-Ingolstadt_Kreisfreie_Stadt, DEU-Neuburg_Schrobenhausen, DEU-Pfaffenhofen_a_d_Ilm, DEU-Rosenheim_Kreisfreie_Stadt, DEU-Rosenheim_Landkreis, DEU-Altotting, DEU-Erding, DEU-Landshut_Kreisfreie_Stadt, DEU-Landshut_Landkreis, DEU-Muhldorf_a_Inn, DEU-Passau_Landkreis, DEU-Rottal_Inn, DEU-Traunstein, DEU-Bad_Tolz_Wolfratshausen, DEU-Dachau, DEU-Ebersberg, DEU-Freising, DEU-Furstenfeldbruck, DEU-Landsberg_am_Lech, DEU-Miesbach, DEU-Munchen_Kreisfreie_Stadt, DEU-Munchen_Landkreis, DEU-Starnberg, DEU-Weilheim_Schongau, DEU-Berchtesgadener_Land, DEU-Deggendorf, DEU-Dingolfing_Landau, DEU-Regen, DEU-Freyung_Grafenau, DEU-Garmisch_Partenkirchen, DEU-Kelheim, DEU-Straubing_Kreisfreie_Stadt, DEU-Straubing_Bogen, DEU-Regensburg_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "odoacer_kingdom", certainty: "uncertain", note: "ラエティア第二属州の東部とノリクムの北部（聖セヴェリヌスの時代）。488年にオドアケルはドナウ川沿いのローマ系住民をイタリアへ引き上げさせた"}
+    - {from: 493, owner: "ostrogothic_kingdom", certainty: "uncertain", cause: "テオドリックがオドアケルを倒し、ラエティアも東ゴート王国の支配下に", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 536, owner: "frankish_kingdom", certainty: "uncertain", cause: "東ゴート王国がアラマンニアとラエティアをフランク王国に譲る（ユスティニアヌスの軍との戦争のため）", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 555, owner: "bavaria", overlord: "frankish_kingdom", cause: "アギロルフィング家のガリバルド1世がフランク王のもとでバイエルン大公として現れる", source: "https://ja.wikipedia.org/wiki/アギロルフィング家"}
+    - {from: 788, owner: "frankish_kingdom", cause: "カール大帝がバイエルン大公タシロ3世を廃し、バイエルンを直接治める", source: "https://ja.wikipedia.org/wiki/タシロ3世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 907, owner: "bavaria", overlord: "east_francia", cause: "辺境伯ルイトポルトがプレスブルクの戦いでマジャール人に敗れて戦死し、子のアルヌルフ（悪公）がバイエルン大公となる", source: "https://ja.wikipedia.org/wiki/アルヌルフ_(バイエルン公)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_ulm_m
+  name: "アラマンニア（シュヴァーベン）"
+  until: 999
+  select:
+    pieces: [DEU-Alb_Donau_Kreis, DEU-Ulm_Stadtkreis, DEU-Biberach, DEU-Ravensburg, DEU-Bodenseekreis, DEU-Breisgau_Hochschwarzwald, DEU-Freiburg_im_Breisgau_Stadtkreis, DEU-Boblingen, DEU-Tubingen_Landkreis, DEU-Calw, DEU-Dillingen_a_d_Donau, DEU-Donau_Ries, DEU-Emmendingen, DEU-Esslingen, DEU-Freudenstadt, DEU-Goppingen, DEU-Gunzburg, DEU-Neu_Ulm, DEU-Heidenheim, DEU-Konstanz, DEU-Ludwigsburg, DEU-Lorrach, DEU-Ortenaukreis, DEU-Ostalbkreis, DEU-Rems_Murr_Kreis, DEU-Stuttgart_Stadtkreis, DEU-Reutlingen, DEU-Rottweil, DEU-Schwarzwald_Baar_Kreis, DEU-Sigmaringen, DEU-Tuttlingen, DEU-Unterallgau, DEU-Waldshut, DEU-Zollernalbkreis]
+  timeline:
+    - {from: 476, owner: "alamanni"}
+    - {from: 506, owner: "alamanni", overlord: "ostrogothic_kingdom", cause: "クローヴィスに敗れたアラマンニ人の南部が、東ゴート王テオドリックの保護下に入る", source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 536, owner: "swabia", overlord: "frankish_kingdom", cause: "東ゴート王国がアラマンニアとラエティアをフランク王国に譲る（ユスティニアヌスの軍との戦争のため）", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 746, owner: "frankish_kingdom", cause: "カンシュタットの血の裁判。宮宰カールマンがアラマンニアの貴族を処刑し、大公領を廃する", source: "https://de.wikipedia.org/wiki/Blutgericht_zu_Cannstatt"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 917, owner: "swabia", overlord: "east_francia", cause: "ブルヒャルト2世がシュヴァーベン大公となる（915年に大公を称したエルヒャンガーは917年に処刑された）", source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 962, owner: "swabia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_altenkirchen_m
+  name: "ヘッセン：ギーセン・ザイン・ザンクト・ゴアール（カッツェンエルンボーゲン下伯領）など"
+  until: 999
+  select:
+    pieces: [DEU-Altenkirchen_Westerwald, DEU-Gieen_Landkreis, DEU-Hochtaunuskreis, DEU-Limburg_Weilburg, DEU-Rheingau_Taunus_Kreis, DEU-Wiesbaden_Kreisfreie_Stadt, DEU-Kassel_Kreisfreie_Stadt, DEU-Kassel_Landkreis, DEU-Marburg_Biedenkopf, DEU-Schwalm_Eder_Kreis, DEU-Werra_Meiner_Kreis, DEU-Lahn_Dill_Kreis, DEU-Siegen_Wittgenstein, DEU-Neuwied, DEU-Rhein_Lahn_Kreis, DEU-Vogelsbergkreis]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "フランク系のヘッセン人（カッティ族の後裔）の地"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_palatinate_m
+  name: "ライン中流・マイン下流（マインツ・ヴォルムス）：オッフェンバッハ（イーゼンブルク）・オーデンヴァルト（エアバッハ）・クロイツナッハ（スポンハイム前部伯領）など"
+  until: 999
+  select:
+    pieces: [DEU-Alzey_Worms, DEU-Frankenthal_Pfalz_Kreisfreie_Stadt, DEU-Ludwigshafen_am_Rhein_Kreisfreie_Stadt, DEU-Neustadt_an_der_Weinstrae_Kreisfreie_Stadt, DEU-Rhein_Pfalz_Kreis, DEU-Bad_Durkheim, DEU-Donnersbergkreis, DEU-Bad_Kreuznach, DEU-Darmstadt_Kreisfreie_Stadt, DEU-Darmstadt_Dieburg, DEU-Gro_Gerau, DEU-Germersheim, DEU-Sudliche_Weinstrae, DEU-Kaiserslautern_Kreisfreie_Stadt, DEU-Kaiserslautern_Landkreis, DEU-Landau_in_der_Pfalz_Kreisfreie_Stadt, DEU-Main_Kinzig_Kreis, DEU-Main_Taunus_Kreis, DEU-Miltenberg, DEU-Odenwaldkreis, DEU-Offenbach_am_Main_Kreisfreie_Stadt, DEU-Offenbach_Landkreis, DEU-Speyer_Kreisfreie_Stadt, DEU-Wetteraukreis, DEU-Worms_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "alamanni", certainty: "uncertain", note: "ブルグンド人が去った5世紀半ばから、アラマンニ人がライン川中流・マイン川下流に広がった"}
+    - {from: 496, owner: "frankish_kingdom", cause: "トルビアク（ツュルピッヒ）の戦いでクローヴィスがアラマンニ人を破る", source: "https://ja.wikipedia.org/wiki/トルビアックの戦い"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約。マインツ・ヴォルムス・シュパイアーの司教区はライン川の西も東フランク王ルートヴィヒ2世（ドイツ人王）のものに", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_upper_palatinate_m
+  name: "ノルトガウ（上プファルツ）"
+  until: 999
+  select:
+    pieces: [DEU-Amberg_Kreisfreie_Stadt, DEU-Neumarkt_i_d_OPf, DEU-Neustadt_a_d_Waldnaab, DEU-Regensburg_Landkreis, DEU-Schwandorf, DEU-Weiden_i_d_Opf_Kreisfreie_Stadt, DEU-Amberg_Sulzbach, DEU-Cham, DEU-Eichstatt, DEU-Nurnberger_Land, DEU-Tirschenreuth]
+  timeline:
+    - {from: 476, owner: null, note: "ドナウ川の北の森林の多い地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 600, owner: "bavaria", overlord: "frankish_kingdom", certainty: "uncertain", cause: "バイエルン人がドナウ川の北（ノルトガウ）へ広がる"}
+    - {from: 788, owner: "frankish_kingdom", cause: "カール大帝がバイエルン大公タシロ3世を廃する", source: "https://ja.wikipedia.org/wiki/タシロ3世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 907, owner: "bavaria", overlord: "east_francia", cause: "アルヌルフ（悪公）がバイエルン大公となる", source: "https://ja.wikipedia.org/wiki/アルヌルフ_(バイエルン公)"}
+    - {from: 962, owner: "bavaria", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_ansbach_m
+  name: "ミッテルフランケン（アンスバッハ・ニュルンベルク）"
+  until: 999
+  select:
+    pieces: [DEU-Ansbach_Kreisfreie_Stadt, DEU-Ansbach_Landkreis, DEU-Erlangen_Kreisfreie_Stadt, DEU-Furth_Kreisfreie_Stadt, DEU-Furth_Landkreis, DEU-Roth, DEU-Schwabach_Kreisfreie_Stadt, DEU-Weienburg_Gunzenhausen, DEU-Neustadt_a_d_Aisch_Bad_Windsheim, DEU-Nurnberg_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "alamanni", certainty: "uncertain"}
+    - {from: 506, owner: "frankish_kingdom", certainty: "uncertain", cause: "クローヴィスがアラマンニ人を再び破り、アラマンニアの北部（ネッカー川下流・マイン川流域）を併せる", source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_aschaffenburg_m
+  name: "ライン中流・マイン下流（マインツ・ヴォルムス）：アシャッフェンブルク・マインツ・ビンゲン"
+  until: 999
+  select:
+    pieces: [DEU-Aschaffenburg_Kreisfreie_Stadt, DEU-Aschaffenburg_Landkreis, DEU-Mainz_Kreisfreie_Stadt, DEU-Mainz_Bingen]
+  timeline:
+    - {from: 476, owner: "alamanni", certainty: "uncertain", note: "ブルグンド人が去った5世紀半ばから、アラマンニ人がライン川中流・マイン川下流に広がった"}
+    - {from: 496, owner: "frankish_kingdom", cause: "トルビアク（ツュルピッヒ）の戦いでクローヴィスがアラマンニ人を破る", source: "https://ja.wikipedia.org/wiki/トルビアックの戦い"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約。マインツ・ヴォルムス・シュパイアーの司教区はライン川の西も東フランク王ルートヴィヒ2世（ドイツ人王）のものに", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "mainz", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_augsburg_c_m
+  name: "ラエティア西部（アウクスブルク・アルゴイ）"
+  until: 999
+  select:
+    pieces: [DEU-Augsburg_Kreisfreie_Stadt, DEU-Augsburg_Landkreis, DEU-Ostallgau, DEU-Kaufbeuren_Kreisfreie_Stadt, DEU-Memmingen_Kreisfreie_Stadt, DEU-Kempten_Allgau_Kreisfreie_Stadt, DEU-Oberallgau, DEU-Lindau_Bodensee]
+  timeline:
+    - {from: 476, owner: "odoacer_kingdom", certainty: "uncertain", note: "西ローマ帝国のラエティア第二属州（州都アウクスブルク）。アラマンニ人が入り込んでいた"}
+    - {from: 493, owner: "ostrogothic_kingdom", certainty: "uncertain", cause: "テオドリックがオドアケルを倒し、ラエティアも東ゴート王国の支配下に", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 536, owner: "swabia", overlord: "frankish_kingdom", cause: "東ゴート王国がアラマンニアとラエティアをフランク王国に譲る（ユスティニアヌスの軍との戦争のため）", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 746, owner: "frankish_kingdom", cause: "カンシュタットの血の裁判。宮宰カールマンがアラマンニアの貴族を処刑し、大公領を廃する", source: "https://de.wikipedia.org/wiki/Blutgericht_zu_Cannstatt"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 917, owner: "swabia", overlord: "east_francia", cause: "ブルヒャルト2世がシュヴァーベン大公となる（915年に大公を称したエルヒャンガーは917年に処刑された）", source: "https://ja.wikipedia.org/wiki/シュヴァーベン大公"}
+    - {from: 962, owner: "swabia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_mainfranken_m
+  name: "マインフランケン（ヴュルツブルク・バンベルク）：コーブルク・ヒルトブルクハウゼン・シュヴァインフルト・バンベルクなど"
+  until: 999
+  select:
+    pieces: [DEU-Bad_Kissingen, DEU-Haberge, DEU-Main_Spessart, DEU-Rhon_Grabfeld, DEU-Schweinfurt_Landkreis, DEU-Bamberg_Kreisfreie_Stadt, DEU-Bamberg_Landkreis, DEU-Erlangen_Hochstadt, DEU-Forchheim, DEU-Kronach, DEU-Coburg_Kreisfreie_Stadt, DEU-Coburg_Landkreis, DEU-Hildburghausen, DEU-Sonneberg, DEU-Lichtenfels, DEU-Schmalkalden_Meiningen, DEU-Suhl_Kreisfreie_Stadt, DEU-Schweinfurt_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: "frankish_kingdom", certainty: "uncertain", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_baden_m
+  name: "北バーデン・ネッカー下流"
+  until: 999
+  select:
+    pieces: [DEU-Baden_Baden_Stadtkreis, DEU-Rastatt, DEU-Enzkreis, DEU-Heidelberg_Stadtkreis, DEU-Mannheim_Stadtkreis, DEU-Rhein_Neckar_Kreis, DEU-Heilbronn_Landkreis, DEU-Heilbronn_Stadtkreis, DEU-Hohenlohekreis, DEU-Karlsruhe_Landkreis, DEU-Karlsruhe_Stadtkreis, DEU-Pforzheim_Stadtkreis, DEU-Main_Tauber_Kreis, DEU-Neckar_Odenwald_Kreis, DEU-Schwabisch_Hall]
+  timeline:
+    - {from: 476, owner: "alamanni"}
+    - {from: 506, owner: "frankish_kingdom", cause: "クローヴィスがアラマンニ人を再び破り、アラマンニアの北部（ネッカー川下流・マイン川流域）を併せる", source: "https://ja.wikipedia.org/wiki/アラマンニ人"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_bayreuth_m
+  name: "上フランケン東部（マイン上流）：クルムバッハ（プラッセンブルク）・バイロイト"
+  until: 999
+  select:
+    pieces: [DEU-Bayreuth_Kreisfreie_Stadt, DEU-Bayreuth_Landkreis, DEU-Kulmbach]
+  timeline:
+    - {from: 476, owner: null, note: "マイン川上流の森林の多い地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 650, owner: "frankish_kingdom", certainty: "uncertain", cause: "マイン川上流にスラヴ人（マイン＝ヴェンド人）が移り住み、フランク王国の支配下に入る", source: "https://de.wikipedia.org/wiki/Main-_und_Regnitzwenden"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_bergstrasse_m
+  name: "ライン中流・マイン下流（マインツ・ヴォルムス）：ベルクシュトラーセ（ロルシュ）"
+  until: 999
+  select:
+    pieces: [DEU-Bergstrae]
+  timeline:
+    - {from: 476, owner: "alamanni", certainty: "uncertain", note: "ブルグンド人が去った5世紀半ばから、アラマンニ人がライン川中流・マイン川下流に広がった"}
+    - {from: 496, owner: "frankish_kingdom", cause: "トルビアク（ツュルピッヒ）の戦いでクローヴィスがアラマンニ人を破る", source: "https://ja.wikipedia.org/wiki/トルビアックの戦い"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約。マインツ・ヴォルムス・シュパイアーの司教区はライン川の西も東フランク王ルートヴィヒ2世（ドイツ人王）のものに", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "ロルシュ帝国修道院", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_trier_m
+  name: "モーゼル・ザール（トリーア）：トリーア・モーゼル"
+  until: 999
+  select:
+    pieces: [DEU-Bernkastel_Wittlich, DEU-Trier_Kreisfreie_Stadt, DEU-Trier_Saarburg]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "トリーアでは470年代までローマの伯アルボガストが治め、480年ごろフランク人の支配下に入った"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "trier", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_birkenfeld_m
+  name: "モーゼル・ザール（トリーア）：アイフェル（ダウン）・クーゼル（フェルデンツ）・ザールブリュッケンなど"
+  until: 999
+  select:
+    pieces: [DEU-Birkenfeld, DEU-Kusel, DEU-Merzig_Wadern, DEU-St_Wendel, DEU-Neunkirchen, DEU-Regionalverband_Saarbrucken, DEU-Pirmasens_Kreisfreie_Stadt, DEU-Saarlouis, DEU-Saarpfalz_Kreis, DEU-Sudwestpfalz, DEU-Zweibrucken_Kreisfreie_Stadt, DEU-Vulkaneifel]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "トリーアでは470年代までローマの伯アルボガストが治め、480年ごろフランク人の支配下に入った"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 959, owner: "lorraine", overlord: "east_francia", cause: "ロタリンギアが上下に分けられ、上ロートリンゲン公国となる", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "lorraine", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+
+- id: pre1000_cochem_m
+  name: "モーゼル・ザール（トリーア）：コッヘム"
+  until: 999
+  select:
+    pieces: [DEU-Cochem_Zell]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "トリーアでは470年代までローマの伯アルボガストが治め、480年ごろフランク人の支配下に入った"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "ロートリンゲン宮中伯領（エッツォ家）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_bitburg_m
+  name: "モーゼル・ザール（トリーア）：ビットブルク・プリュム"
+  until: 999
+  select:
+    pieces: [DEU-Eifelkreis_Bitburg_Prum]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "トリーアでは470年代までローマの伯アルボガストが治め、480年ごろフランク人の支配下に入った"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "lotharingia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）", source: "https://ja.wikipedia.org/wiki/神聖ローマ帝国"}
+    - {from: 963, owner: "luxembourg", overlord: "hre", cause: "アルデンヌ家のジークフリートがルクセンブルク（リュシリンブルフク）の城を得る（ルクセンブルク伯家の始まり）", source: "https://ja.wikipedia.org/wiki/ルクセンブルク伯"}
+
+- id: pre1000_frankfurt_m
+  name: "ライン中流・マイン下流（マインツ・ヴォルムス）：フランクフルト"
+  until: 999
+  select:
+    pieces: [DEU-Frankfurt_am_Main_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "alamanni", certainty: "uncertain", note: "ブルグンド人が去った5世紀半ばから、アラマンニ人がライン川中流・マイン川下流に広がった"}
+    - {from: 496, owner: "frankish_kingdom", cause: "トルビアク（ツュルピッヒ）の戦いでクローヴィスがアラマンニ人を破る", source: "https://ja.wikipedia.org/wiki/トルビアックの戦い"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約。マインツ・ヴォルムス・シュパイアーの司教区はライン川の西も東フランク王ルートヴィヒ2世（ドイツ人王）のものに", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "imperial_domain", overlord: "hre", label: "フランクフルト（王宮）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_fulda_m
+  name: "ヘッセン：フルダ"
+  until: 999
+  select:
+    pieces: [DEU-Fulda]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "フランク系のヘッセン人（カッティ族の後裔）の地"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "fulda", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_hersfeld_m
+  name: "ヘッセン：ヘルスフェルト"
+  until: 999
+  select:
+    pieces: [DEU-Hersfeld_Rotenburg]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "フランク系のヘッセン人（カッティ族の後裔）の地"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "other_hre", overlord: "hre", label: "ヘルスフェルト帝国修道院", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_hof_m
+  name: "上フランケン東部（マイン上流）：ホーフ（レグニッツラント）・ヴンジーデル（六つの郡）"
+  until: 999
+  select:
+    pieces: [DEU-Hof_Kreisfreie_Stadt, DEU-Hof_Landkreis, DEU-Wunsiedel_i_Fichtelgebirge]
+  timeline:
+    - {from: 476, owner: null, note: "マイン川上流の森林の多い地。人口がまばらで、どの国家の支配も及ばなかった"}
+    - {from: 650, owner: "frankish_kingdom", certainty: "uncertain", cause: "マイン川上流にスラヴ人（マイン＝ヴェンド人）が移り住み、フランク王国の支配下に入る", source: "https://de.wikipedia.org/wiki/Main-_und_Regnitzwenden"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "bavaria", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_wurzburg_m
+  name: "マインフランケン（ヴュルツブルク・バンベルク）：ヴュルツブルク"
+  until: 999
+  select:
+    pieces: [DEU-Kitzingen, DEU-Wurzburg_Kreisfreie_Stadt, DEU-Wurzburg_Landkreis]
+  timeline:
+    - {from: 476, owner: "thuringian_kingdom", certainty: "uncertain"}
+    - {from: 531, owner: "frankish_kingdom", certainty: "uncertain", cause: "フランク王テウデリク1世とザクセン人がテューリンゲン王国を滅ぼす（ウンストルト川の戦い）", source: "https://ja.wikipedia.org/wiki/テューリンゲン王国"}
+    - {from: 641, owner: "thuringia", overlord: "frankish_kingdom", cause: "テューリンゲン大公ラドゥルフがアウストラシア王ジギベルト3世を破り、自立する（のちヘデン家の大公がヴュルツブルクも治める）", source: "https://de.wikipedia.org/wiki/Radulf_(Thüringen)"}
+    - {from: 719, owner: "frankish_kingdom", cause: "ヘデン家の大公が絶え、カール・マルテルのもとでフランク王国の直轄に", source: "https://de.wikipedia.org/wiki/Hedenen"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "wurzburg", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_koblenz_m
+  name: "モーゼル・ザール（トリーア）：コブレンツ・モンタバウア"
+  until: 999
+  select:
+    pieces: [DEU-Koblenz_Kreisfreie_Stadt, DEU-Mayen_Koblenz, DEU-Westerwaldkreis]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "トリーアでは470年代までローマの伯アルボガストが治め、480年ごろフランク人の支配下に入った"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "imperial_domain", overlord: "hre", label: "コブレンツ（王領）", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_passau_m
+  name: "バイエルン（ドナウ川の南）：パッサウ"
+  until: 999
+  select:
+    pieces: [DEU-Passau_Kreisfreie_Stadt]
+  timeline:
+    - {from: 476, owner: "odoacer_kingdom", certainty: "uncertain", note: "ラエティア第二属州の東部とノリクムの北部（聖セヴェリヌスの時代）。488年にオドアケルはドナウ川沿いのローマ系住民をイタリアへ引き上げさせた"}
+    - {from: 493, owner: "ostrogothic_kingdom", certainty: "uncertain", cause: "テオドリックがオドアケルを倒し、ラエティアも東ゴート王国の支配下に", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 536, owner: "frankish_kingdom", certainty: "uncertain", cause: "東ゴート王国がアラマンニアとラエティアをフランク王国に譲る（ユスティニアヌスの軍との戦争のため）", source: "https://ja.wikipedia.org/wiki/東ゴート王国"}
+    - {from: 555, owner: "bavaria", overlord: "frankish_kingdom", cause: "アギロルフィング家のガリバルド1世がフランク王のもとでバイエルン大公として現れる", source: "https://ja.wikipedia.org/wiki/アギロルフィング家"}
+    - {from: 788, owner: "frankish_kingdom", cause: "カール大帝がバイエルン大公タシロ3世を廃し、バイエルンを直接治める", source: "https://ja.wikipedia.org/wiki/タシロ3世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 907, owner: "bavaria", overlord: "east_francia", cause: "辺境伯ルイトポルトがプレスブルクの戦いでマジャール人に敗れて戦死し、子のアルヌルフ（悪公）がバイエルン大公となる", source: "https://ja.wikipedia.org/wiki/アルヌルフ_(バイエルン公)"}
+    - {from: 962, owner: "passau", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_hunsruck_m
+  name: "モーゼル・ザール（トリーア）：バッハラッハ・ジンメルン（フンスリュック）"
+  until: 999
+  select:
+    pieces: [DEU-Rhein_Hunsruck_Kreis]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "トリーアでは470年代までローマの伯アルボガストが治め、480年ごろフランク人の支配下に入った"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "middle_francia", cause: "ヴェルダン条約でロタール1世（皇帝）の中部フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 855, owner: "lotharingia", cause: "ロタール1世の死後の分割（プリュム条約）で、ロタール2世の王国（ロタリンギア）に", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 870, owner: "east_francia", cause: "メルセン条約でロタリンギアの東半分が東フランク王国に", source: "https://ja.wikipedia.org/wiki/メルセン条約"}
+    - {from: 895, owner: "lotharingia", overlord: "east_francia", cause: "皇帝アルヌルフが子ツヴェンティボルトをロタリンギア王とする", source: "https://de.wikipedia.org/wiki/Zwentibold"}
+    - {from: 900, owner: "east_francia", cause: "ツヴェンティボルトが貴族に殺され、ルートヴィヒ4世（幼童王）が直接治める"}
+    - {from: 911, owner: "west_francia", cause: "東フランクのカロリング家が絶え、ロタリンギアの貴族は西フランク王シャルル3世（単純王）を王とする", source: "https://ja.wikipedia.org/wiki/シャルル3世_(西フランク王)"}
+    - {from: 925, owner: "lotharingia", overlord: "east_francia", cause: "ハインリヒ1世がロタリンギアを取り、東フランク王国の大公領とする", source: "https://ja.wikipedia.org/wiki/ロタリンギア"}
+    - {from: 962, owner: "franconia", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
+
+- id: pre1000_waldeck_m
+  name: "ヘッセン：ヴァルデック"
+  until: 999
+  select:
+    pieces: [DEU-Waldeck_Frankenberg]
+  timeline:
+    - {from: 476, owner: "ripuarian_franks", certainty: "uncertain", note: "フランク系のヘッセン人（カッティ族の後裔）の地"}
+    - {from: 508, owner: "frankish_kingdom", cause: "クローヴィスがケルン王ジギベルトを殺させ、ケルンのフランク王国（ライン＝フランク）を併せる", source: "https://ja.wikipedia.org/wiki/クローヴィス1世"}
+    - {from: 843, owner: "east_francia", cause: "ヴェルダン条約でフランク王国が3つに分かれ、ルートヴィヒ2世（ドイツ人王）の東フランク王国に", source: "https://ja.wikipedia.org/wiki/ヴェルダン条約"}
+    - {from: 906, owner: "franconia", overlord: "east_francia", cause: "バーベンベルク家との争い（902–906）に勝ったコンラート家がフランケン大公となる（911年にコンラート1世が東フランク王に）", source: "https://ja.wikipedia.org/wiki/フランケン大公"}
+    - {from: 962, owner: "saxony_duchy", overlord: "hre", cause: "オットー1世の皇帝戴冠（神聖ローマ帝国の始まり）"}
