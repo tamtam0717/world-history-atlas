@@ -1662,7 +1662,7 @@ export class AtlasMap {
         adj.get(a)!.add(b);
       }
     });
-    // 現代の国の色は、最後の年（ふつうは 2025 年）の地図でその国の大部分を持つ政体の色にそろえる。
+    // 現代の国の色は、最後の年（data/meta.yaml の range の終わり。今は 2026 年）の地図でその国の大部分を持つ政体の色にそろえる。
     // 歴史の地図と切り替えても色が変わらないように。データのない国だけ、隣と重ならない色を割り当てる。
     const year = this.idx.atlas.range[1];
     const polities = this.idx.atlas.polities;
