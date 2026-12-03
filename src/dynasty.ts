@@ -768,6 +768,19 @@ export class DynastyChart {
     ctx.fillStyle = "rgba(43,38,32,0.14)";
     ctx.fillRect(0, axisH - 1, W, 1);
     const [y0, y1] = this.d.range;
+    // 虫眼鏡の範囲：目盛りの下に淡い帯（ここだけ 1 年ずつ広がっている）
+    {
+      const h = lens.h;
+      const a0 = lens.x(lens.c - h);
+      const a1 = lens.x(lens.c + h);
+      const g = ctx.createLinearGradient(a0, 0, a1, 0);
+      g.addColorStop(0, "rgba(138,59,42,0)");
+      g.addColorStop(0.2, "rgba(138,59,42,0.10)");
+      g.addColorStop(0.8, "rgba(138,59,42,0.10)");
+      g.addColorStop(1, "rgba(138,59,42,0)");
+      ctx.fillStyle = g;
+      ctx.fillRect(a0, axisH - 7, a1 - a0, 6);
+    }
     const font = `500 ${L.compact ? 10 : 11}px ${SANS}`;
     ctx.font = font;
     ctx.textBaseline = "alphabetic";
