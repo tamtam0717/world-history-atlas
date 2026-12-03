@@ -98,6 +98,21 @@
           <div id="hist-strip" class="hist-strip" hidden></div>
           <div id="milestone" class="milestone"></div>
           <div id="mv-band" class="mv-band"></div>
+          <!-- スマホだけ：年のボタンとスライダーの代わりの「親指のダイヤル」（src/dial.ts） -->
+          <div id="dial" class="dial" aria-label="年のダイヤル（左右に回して年を動かす）">
+            <canvas class="dial-canvas" aria-hidden="true"></canvas>
+            <div class="dial-year" role="button" aria-label="年（タップで年を入力）"><b></b><span>年</span></div>
+            <input class="dial-input" type="number" inputmode="numeric" enterkeyhint="go" aria-label="年を入力" hidden />
+            <div class="dial-event" aria-live="polite"></div>
+            <button class="dial-play" type="button" aria-label="再生">▶</button>
+            <button class="dial-help" type="button" aria-label="ダイヤルの使い方">?</button>
+            <div class="dial-hint" role="note" hidden>
+              <div><i class="dh-spin"></i><b>左右に回す</b>…1年ずつ。はじくと10年・100年</div>
+              <div><i class="dh-ms"></i><b>赤い目盛り</b>…節目（少し引っかかる）</div>
+              <div><i class="dh-side">‹ ›</i><b>左右をタップ</b>…±1年　<b>長押し</b>…前／次の節目</div>
+              <div><i class="dh-num">1648</i><b>年をタップ</b>…年を入力</div>
+            </div>
+          </div>
         </div>
         <div class="panel-body">
           <section id="events"></section>

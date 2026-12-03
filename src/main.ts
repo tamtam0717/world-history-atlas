@@ -9,6 +9,7 @@ import { PolityMilestones } from "./polity-milestones";
 import { Histories, sameUnit, type Stage, type StageInfo, type Unit } from "./history";
 import { Search } from "./search";
 import { setupSheet } from "./sheet";
+import { YearDial } from "./dial";
 import { setupShortcuts, toast } from "./shortcuts";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
@@ -97,7 +98,12 @@ async function main() {
   }
   $("#range-label").textContent = `${minYear}〜${maxYear}年`;
 
-  const sheet = setupSheet($("#panel"), $("#sheet-handle"));
+  /** スマホの「親指のダイヤル」（年の操作が使えるようになってから作る） */
+  let dial: YearDial | null = null;
+  const sheet = setupSheet($("#panel"), $("#sheet-handle"), {
+    // ダイヤルの上で始まったなぞり：円周の向きはダイヤル、半径の向き（上下）はシート
+    yieldTo: (t, x0, y0, dx, dy) => !!dial && !!t.closest("#dial") && dial.claims(x0, y0, dx, dy),
+  });
 
   const map = new AtlasMap($("#map"), topo, idx, {
     onSelect: (id) => selectPolity(id, false),
@@ -121,7 +127,8 @@ async function main() {
     },
   });
   const mobile = matchMedia("(max-width: 799px)");
-  const syncInset = () => map.setBottomInset(mobile.matches ? 150 : 0);
+  // スマホ：地図の下の余白は、下シートのいちばん低い高さ（ダイヤルを含む）
+  const syncInset = () => map.setBottomInset(mobile.matches ? Math.round(sheet.peekHeight() || 150) : 0);
   mobile.addEventListener("change", syncInset);
   syncInset();
   if (new URLSearchParams(location.search).get("debug") === "pieces") {
@@ -358,6 +365,7 @@ async function main() {
   function updateUi() {
     yearInput.value = String(state.year);
     slider.value = String(state.year);
+    dial?.sync(state.year);
     const dist = isDist(state.layer) ? state.layer : null;
     map.setSelected(state.polity, state.colony);
     map.setReligionSelected(dist && state.relPick ? state.relPick.region : -1);
@@ -523,6 +531,8 @@ async function main() {
   const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
   const histStrip = $("#hist-strip");
   let stripKey = "";
+  /** 「〇〇史」の帯の年ごとの色（ダイヤルの縁にも使う） */
+  let bandColors: (string | null)[] = [];
   function updateMilestones() {
     const { list, polity, colony, hist } = currentMs();
     const p = prevMs();
@@ -569,6 +579,7 @@ async function main() {
     nb.setAttribute("aria-label", pol ? `${name}の次の節目へ` : "次の節目へ");
     pb.title = p ? `${p.year} ${p.title}` : "";
     nb.title = n ? `${n.year} ${n.title}` : "";
+    dial?.invalidate();
   }
   /**
    * スライダーの下の「〇〇史」の帯：その年に舞台を最も広く持つ当事者の色を年の順に並べ（清・中華民国・中華人民共和国の時代が色で分かる）、
@@ -578,6 +589,7 @@ async function main() {
     histStrip.hidden = !hist;
     if (!hist) {
       stripKey = "";
+      bandColors = [];
       return;
     }
     const span = Math.max(1, maxYear - minYear);
@@ -586,6 +598,7 @@ async function main() {
     const key = `${hist.stage.key}|${state.anchor ? JSON.stringify(state.anchor) : ""}`;
     if (key === stripKey) return;
     stripKey = key;
+    bandColors = [];
     const stops: string[] = [];
     let cur = "";
     let from = minYear;
@@ -596,6 +609,7 @@ async function main() {
     for (let y = minYear; y <= maxYear + 1; y++) {
       const u = y <= maxYear ? hist.leaderAt(y) : null;
       const c = y > maxYear ? "#end" : u ? (histories.unitColor(u) ?? fallbackColor(u.kind === "polity" ? u.id : u.ref.parent)) : "";
+      if (y <= maxYear) bandColors.push(c || null);
       if (c !== cur || y > maxYear) {
         if (y > minYear) flush(y);
         cur = c;
@@ -651,22 +665,68 @@ async function main() {
 
   let timer = 0;
   const playBtn = $<HTMLButtonElement>("#play");
+  const dialPlay = $<HTMLButtonElement>("#dial .dial-play");
+  const playUi = (on: boolean) => {
+    for (const b of [playBtn, dialPlay]) {
+      b.textContent = on ? "❚❚" : "▶";
+      b.setAttribute("aria-label", on ? "停止" : "再生");
+      b.classList.toggle("playing", on);
+    }
+  };
   const stop = () => {
     clearInterval(timer);
     timer = 0;
-    playBtn.textContent = "▶";
-    playBtn.setAttribute("aria-label", "再生");
+    playUi(false);
   };
   playBtn.addEventListener("click", () => {
     if (timer) return stop();
     if (state.year >= maxYear) setYear(minYear);
-    playBtn.textContent = "❚❚";
-    playBtn.setAttribute("aria-label", "停止");
+    playUi(true);
     timer = window.setInterval(() => {
       if (state.year >= maxYear) return stop();
       setYear(state.year + 1, "step");
     }, 450);
   });
+
+  dialPlay.addEventListener("click", () => playBtn.click());
+
+  // ---- スマホ：親指のダイヤル（年のボタン・スライダーの代わり。src/dial.ts） ----
+  // その年のいちばん重要な出来事（重要度の小さい順、同じなら先に書いたもの）
+  const topEvent = new Map<number, { title: string; imp: number }>();
+  for (const e of atlas.events) {
+    const imp = e.importance ?? 2;
+    const cur = topEvent.get(e.year);
+    if (!cur || imp < cur.imp) topEvent.set(e.year, { title: e.title, imp });
+  }
+  dial = new YearDial(
+    $("#dial"),
+    {
+      range: [minYear, maxYear],
+      apply: (y, nav) => setYear(y, nav),
+      milestones: () => currentMs().list,
+      eventTitle: (y) => topEvent.get(y)?.title ?? null,
+      band: () => (stripKey && bandColors.length ? { key: stripKey, colors: bandColors } : null),
+      accent: () => {
+        const pol = state.polity ? idx.polityById.get(state.polity) : null;
+        return pol ? (pol.color ?? fallbackColor(pol.id)) : null;
+      },
+      onInteract: () => {
+        if (timer) stop();
+      },
+      onReveal: () => sheet.reveal(),
+    },
+    state.year,
+  );
+  dial.invalidate();
+  // スマホ：« » の行の前／次の節目を押すと、その節目へ（ダイヤルの長押しと同じ）
+  msLabel.addEventListener("click", (e) => {
+    if (!mobile.matches) return;
+    const t = e.target as Element;
+    const m = t.closest(".ms-prev") ? prevMs() : t.closest(".ms-next") ? nextMs() : null;
+    if (m) setYear(m.year);
+  });
+  sheet.refresh();
+  syncInset();
 
   $("#zoom-in").addEventListener("click", () => map.zoomBy(1.6));
   $("#zoom-out").addEventListener("click", () => map.zoomBy(1 / 1.6));
@@ -1020,6 +1080,7 @@ async function main() {
   }
   update();
   (window as unknown as { __atlas: unknown }).__atlas = map;
+  (window as unknown as { __dial: unknown }).__dial = dial; // 確認用（スマホのダイヤル）
   (window as unknown as { __polityMs: unknown }).__polityMs = polityMs; // 確認用（国の節目の一覧）
   // 確認用：「〇〇史」の今の舞台・当事者・節目
   (window as unknown as { __history: unknown }).__history = {
@@ -1030,6 +1091,7 @@ async function main() {
   await map.ready;
   mapReady = true;
   document.body.classList.add("ready");
+  if (mobile.matches) dial.intro();
   // 植民地は地図の所属から求めるので、最初の描画が終わってから選び直す（URL で植民地を指定して開いたとき）
   if (state.colony) {
     colonyPieces = map.colonyPieces(state.colony);
