@@ -2033,42 +2033,180 @@ body[data-layer="language"] .legend {
   font-weight: 400;
   color: var(--muted);
 }
-/* 帯：その年に舞台を最も広く持つ当事者の色を年の順に。刻みは節目、白い印は今の年 */
+/* 「〇〇史」の帯（src/stage-band.ts）：高さ 100% ＝ 舞台（現代の国の範囲）。当事者は濃く光沢、ほかは淡く、小国は斜線、所属なしは点描 */
 .hist-strip {
+  --sb-h: 44px;
   position: relative;
-  height: 7px;
-  margin: 0 8px 5px;
-  cursor: pointer;
+  margin: 2px 8px 4px;
+  user-select: none;
+  -webkit-user-select: none;
 }
 .hist-strip[hidden] {
   display: none;
 }
-.hist-strip .hs-bar {
-  position: absolute;
-  inset: 1px 0;
-  border-radius: 3px;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18) inset;
-  opacity: 0.9;
+.stage-band .sb-plot {
+  position: relative;
+  height: var(--sb-h);
+  cursor: pointer;
+  touch-action: pan-y;
+  border-radius: 5px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.8),
+    0 1px 3px -1px rgba(60, 45, 25, 0.22);
 }
-.hist-strip .hs-tick {
+.stage-band .sb-svg {
   position: absolute;
-  top: 3px;
-  bottom: 0;
-  width: 1px;
-  background: rgba(40, 30, 20, 0.28);
+  inset: 0;
+}
+.stage-band .sb-svg svg {
+  display: block;
+}
+.stage-band .sb-lab {
+  font-family: var(--serif);
+  font-weight: 700;
+  fill: #231e18;
+  text-anchor: middle;
+  paint-order: stroke;
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 2px;
   pointer-events: none;
 }
-.hist-strip .hs-now {
+.stage-band .sb-now,
+.stage-band .sb-hover {
   position: absolute;
-  top: -2px;
-  bottom: -2px;
-  left: var(--now);
+  top: -3px;
+  bottom: -3px;
+  pointer-events: none;
+}
+.stage-band .sb-now {
   width: 3px;
   margin-left: -1.5px;
   border-radius: 2px;
   background: #fff;
-  box-shadow: 0 0 0 1px rgba(40, 30, 20, 0.7);
+  box-shadow:
+    0 0 0 1px rgba(40, 30, 20, 0.75),
+    0 1px 4px rgba(40, 30, 20, 0.35);
+  transition: left 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.stage-band .sb-hover {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(43, 38, 32, 0.45);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.stage-band .sb-ticks {
+  position: relative;
+  height: 5px;
+  margin-top: 2px;
   pointer-events: none;
+}
+.stage-band .sb-ticks i {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 4px;
+  background: rgba(40, 30, 20, 0.34);
+}
+.sb-tip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 60;
+  min-width: 188px;
+  max-width: 270px;
+  padding: 9px 11px 8px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: rgba(251, 249, 244, 0.97);
+  box-shadow: 0 14px 34px -12px rgba(40, 28, 14, 0.4);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+.sb-tip.on {
+  opacity: 1;
+}
+.sb-tip h4 {
+  margin: 0 0 6px;
+  font-family: var(--serif);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+.sb-tip h4 small {
+  font-size: 11px;
+  font-weight: 400;
+}
+.sb-tip h4 span {
+  margin-left: auto;
+  padding-left: 10px;
+  font-family: var(--font);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.sb-tip .sb-row {
+  display: grid;
+  grid-template-columns: 10px 1fr auto;
+  gap: 7px;
+  align-items: center;
+  color: var(--muted);
+}
+.sb-tip .sb-row.mem {
+  color: var(--ink);
+  font-weight: 700;
+}
+.sb-tip .sb-row i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12) inset;
+}
+.sb-tip .sb-row span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sb-tip .sb-row em {
+  font-style: normal;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.sb-tip .sb-bar {
+  height: 3px;
+  margin: 1px 0 4px 17px;
+  border-radius: 2px;
+  background: #ebe5d8;
+  overflow: hidden;
+}
+.sb-tip .sb-bar b {
+  display: block;
+  height: 100%;
+  border-radius: 2px;
+}
+.sb-tip .sb-sum {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
+}
+@media (max-width: 799px) {
+  .hist-strip {
+    --sb-h: 40px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage-band .sb-now {
+    transition: none;
+  }
 }
 /* 右パネル：「〇〇史」に関係するもの（見出しの印は輪、行の左の帯は点線で薄め） */
 .panel-body li.rel-head.hist::before {
@@ -2081,6 +2219,19 @@ body[data-layer="language"] .legend {
 .panel-body li.related-hist {
   border-left: 3px dotted var(--rel, var(--accent));
   background: linear-gradient(90deg, color-mix(in srgb, var(--rel, transparent) 8%, transparent), transparent 60%);
+}
+.sb-tip .sb-row.sb-frame {
+  margin: -2px 0 5px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.sb-tip .sb-row.sb-frame i {
+  background: none;
+  box-shadow: none;
+  border: 1.2px dashed #5b6a88;
+  border-radius: 2px;
+  width: 10px;
+  height: 8px;
 }
 
 /* ---- 王朝と君主の年表（K キー／年表ボタン。src/dynasty.ts） ---- */

@@ -7,6 +7,7 @@ import { Panel, type ColonyCard, type PanelColony, type PanelHistory } from "./p
 import { sameColony, type ColonyRef } from "./colonies";
 import { PolityMilestones } from "./polity-milestones";
 import { Histories, sameUnit, type Stage, type StageInfo, type Unit } from "./history";
+import { StageBand } from "./stage-band";
 import { Search } from "./search";
 import { setupSheet } from "./sheet";
 import { YearDial } from "./dial";
@@ -576,10 +577,20 @@ async function main() {
   });
   const msLabel = $("#milestone");
   const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-  const histStrip = $("#hist-strip");
   let stripKey = "";
   /** 「〇〇史」の帯の年ごとの色（ダイヤルの縁にも使う） */
   let bandColors: (string | null)[] = [];
+  const stageBand = new StageBand($("#hist-strip"), {
+    idx,
+    range: [minYear, maxYear],
+    areas: () => polityMs.pieceAreas(),
+    onPick: (y, snap) => {
+      // 押しただけのときは、近い節目（帯の上で 1.5% 以内）があればそこへ
+      const near = snap ? currentMs().list.reduce<Ms | null>((b, m) => (!b || Math.abs(m.year - y) < Math.abs(b.year - y) ? m : b), null) : null;
+      setYear(near && Math.abs(near.year - y) <= (maxYear - minYear) * 0.015 ? near.year : y, snap ? "push" : "step");
+    },
+    onResize: () => sheet.refresh(),
+  });
   function updateMilestones() {
     const { list, polity, colony, hist } = currentMs();
     const p = prevMs();
@@ -629,53 +640,26 @@ async function main() {
     dial?.invalidate();
   }
   /**
-   * スライダーの下の「〇〇史」の帯：その年に舞台を最も広く持つ当事者の色を年の順に並べ（清・中華民国・中華人民共和国の時代が色で分かる）、
-   * 節目の年に細い刻み、今の年に印。押すとその年へ（いちばん近い節目に吸い付く）
+   * スライダーの下の「〇〇史」の帯（src/stage-band.ts）：舞台（現代の国の範囲）を年ごとにどの国がどれだけ持っていたかの積み上げ。
+   * 当事者は濃く、刻みは節目、白い印は今の年。押すとその年へ（いちばん近い節目に吸い付く）、なぞるとその年を追う
    */
   function renderHistStrip(hist: StageInfo | null, list: Ms[]) {
-    histStrip.hidden = !hist;
+    stageBand.set(hist, hist ? list.map((m) => m.year) : []);
+    stageBand.setYear(state.year);
     if (!hist) {
       stripKey = "";
       bandColors = [];
       return;
     }
-    const span = Math.max(1, maxYear - minYear);
-    const pct = (y: number) => (((y - minYear) / span) * 100).toFixed(2);
-    histStrip.style.setProperty("--now", `${pct(state.year)}%`);
     const key = `${hist.stage.key}|${state.anchor ? JSON.stringify(state.anchor) : ""}`;
     if (key === stripKey) return;
     stripKey = key;
     bandColors = [];
-    const stops: string[] = [];
-    let cur = "";
-    let from = minYear;
-    const flush = (to: number) => {
-      if (cur) stops.push(`${cur} ${pct(from)}% ${pct(to)}%`);
-      else stops.push(`transparent ${pct(from)}% ${pct(to)}%`);
-    };
-    for (let y = minYear; y <= maxYear + 1; y++) {
-      const u = y <= maxYear ? hist.leaderAt(y) : null;
-      const c = y > maxYear ? "#end" : u ? (histories.unitColor(u) ?? fallbackColor(u.kind === "polity" ? u.id : u.ref.parent)) : "";
-      if (y <= maxYear) bandColors.push(c || null);
-      if (c !== cur || y > maxYear) {
-        if (y > minYear) flush(y);
-        cur = c;
-        from = y;
-      }
+    for (let y = minYear; y <= maxYear; y++) {
+      const u = hist.leaderAt(y);
+      bandColors.push(u ? (histories.unitColor(u) ?? fallbackColor(u.kind === "polity" ? u.id : u.ref.parent)) : null);
     }
-    const ticks = list.map((m) => `<i class="hs-tick" style="left:${pct(m.year)}%"></i>`).join("");
-    histStrip.innerHTML = `<div class="hs-bar" style="background:linear-gradient(90deg, ${stops.join(", ")})"></div>${ticks}<i class="hs-now"></i>`;
-    histStrip.title = `${hist.stage.name}：色はその年に舞台を最も広く持つ国、刻みは節目`;
   }
-  histStrip.addEventListener("click", (e) => {
-    const r = histStrip.getBoundingClientRect();
-    const y = Math.round(minYear + ((e.clientX - r.left) / r.width) * (maxYear - minYear));
-    const list = currentMs().list;
-    // 近い節目（帯の上で 1.5% 以内）があればそこへ
-    const near = list.reduce<Ms | null>((b, m) => (!b || Math.abs(m.year - y) < Math.abs(b.year - y) ? m : b), null);
-    setYear(near && Math.abs(near.year - y) <= (maxYear - minYear) * 0.015 ? near.year : y);
-  });
-
   /** 右パネルの並べ替えに使う「〇〇史」の情報 */
   function panelHistory(): PanelHistory | null {
     const inf = stageInfo();
@@ -1144,6 +1128,7 @@ async function main() {
   (window as unknown as { __history: unknown }).__history = {
     histories,
     info: () => stageInfo(),
+    band: stageBand,
     state: () => ({ year: state.year, polity: state.polity, colony: state.colony, stage: state.stage?.key ?? null, name: state.stage?.name ?? null }),
   };
   await map.ready;
