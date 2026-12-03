@@ -1,0 +1,234 @@
+# 世界をめぐる流れ（人の流れ）。形式は docs/flows-format.md。
+
+- id: atlantic_slave_trade
+  name: 大西洋奴隷貿易（三角貿易）
+  kind: forced
+  movements: [atlantic_slave_trade, abolitionism]
+  color: "#7c2222"
+  weight: 1.0
+  volume:
+    - [1500, 0.005]
+    - [1525, 0.02]
+    - [1550, 0.03]
+    - [1575, 0.05]
+    - [1600, 0.1]
+    - [1625, 0.12]
+    - [1650, 0.13]
+    - [1675, 0.22]
+    - [1700, 0.38]
+    - [1725, 0.55]
+    - [1750, 0.75]
+    - [1765, 0.85]
+    - [1785, 1.0]
+    - [1795, 0.95]
+    - [1805, 0.88]
+    - [1810, 0.7]
+    - [1815, 0.65]
+    - [1825, 0.9]
+    - [1835, 0.75]
+    - [1845, 0.6]
+    - [1851, 0.15]
+    - [1860, 0.1]
+    - [1866, 0.02]
+  unit: アフリカから連れ出された人の数（年あたり。1780年代＝約9万人を1）
+  figures:
+    - {year: 1600, text: 1601〜50年にポルトガル船が運んだのは約44万人（Eltis）}
+    - {year: 1785, text: 最盛期の1780年代は年8〜9万人（Slave Voyages の推計）}
+    - {year: 1807, text: イギリスが奴隷貿易を禁止（アメリカ合衆国も翌年）}
+    - {year: 1825, text: 1820年代だけで約85万人。行き先はブラジルとキューバ}
+    - {year: 1850, text: ブラジルが奴隷貿易を禁止（エウゼビオ・デ・ケイロス法）}
+    - {year: 1866, text: キューバへの最後の航海}
+    - {year: 1867, text: 全体で約1250万人が船に乗せられ、約1070万人が大西洋を渡って生き延びた（Slave Voyages）}
+  text: >-
+    16〜19世紀に、およそ1250万人のアフリカの人々が奴隷として船に乗せられ、南北アメリカへ運ばれた（航海中に200万人近くが亡くなった）。
+    行き先の多くはブラジルとカリブ海の砂糖・コーヒーのプランテーション。ヨーロッパの港から繊維品・銃・酒をアフリカへ、
+    アフリカから人をアメリカへ、アメリカから砂糖・綿花などをヨーロッパへ運ぶ「三角貿易」の形をとった（ブラジルとアンゴラの間は直接の往復）。
+  uncertainty: >-
+    数は Slave Voyages（大西洋奴隷貿易データベース）の推計にもとづく概数。航路ごとの割合は、行き先の地域（ブラジル約45%、カリブ海の英仏領約40%、
+    スペイン領約10%、北アメリカ約4%）からの概数。三角貿易の物の流れ（細い線）は太さの目安。
+  source: "https://ja.wikipedia.org/wiki/大西洋奴隷貿易"
+  sources:
+    - {title: "Slave Voyages（Trans-Atlantic Slave Trade Database）", url: "https://www.slavevoyages.org/"}
+    - {title: "Atlantic slave trade", url: "https://en.wikipedia.org/wiki/Atlantic_slave_trade"}
+    - {title: "D. Eltis & D. Richardson, Atlas of the Transatlantic Slave Trade (2010)"}
+  routes:
+    - id: guinea_spanish
+      name: ギニア海岸・カボヴェルデ → カルタヘナ（スペイン領）
+      from: 1525
+      to: 1660
+      share: [[1525, 0.6], [1600, 0.5], [1640, 0.2], [1660, 0.05]]
+      via: [bissau, [-16.8, 11.0], [-35.0, 11.0], [-61.2, 11.6], caribbean_mid, cartagena]
+    - id: sao_tome_brazil
+      name: サントメ島・ギニア湾 → ペルナンブーコ
+      from: 1550
+      to: 1700
+      share: [[1550, 0.25], [1600, 0.25], [1650, 0.15], [1700, 0.05]]
+      via: [sao_tome_city, [-10.0, -3.0], off_brazil_ne, recife]
+    - id: angola_bahia
+      name: ルアンダ → バイーア（サルヴァドール）
+      from: 1575
+      to: 1850
+      share: [[1575, 0.15], [1620, 0.35], [1700, 0.25], [1750, 0.2], [1800, 0.15], [1830, 0.15], [1850, 0.08]]
+      via: [luanda, [8.0, -10.0], [-15.0, -14.0], off_salvador, salvador]
+    - id: angola_rio
+      name: ルアンダ・ベンゲラ → リオデジャネイロ
+      from: 1700
+      to: 1851
+      share: [[1700, 0.05], [1750, 0.15], [1800, 0.2], [1830, 0.35], [1850, 0.3], [1851, 0.0]]
+      via: [luanda, [5.0, -14.0], [-20.0, -21.0], off_cabo_frio, rio_de_janeiro]
+    - id: mozambique_brazil
+      name: モザンビーク → 喜望峰 → リオデジャネイロ
+      from: 1790
+      to: 1851
+      share: [[1790, 0.02], [1820, 0.08], [1840, 0.06], [1851, 0.0]]
+      via: [mozambique_island, mozambique_channel, off_natal, off_natal_s, off_agulhas, [0.0, -27.0], off_cabo_frio, rio_de_janeiro]
+    - id: bight_caribbean
+      name: 奴隷海岸・黄金海岸 → バルバドス → ジャマイカ（中間航路）
+      from: 1640
+      to: 1840
+      share: [[1640, 0.2], [1700, 0.5], [1750, 0.5], [1790, 0.45], [1807, 0.3], [1820, 0.08], [1840, 0.02]]
+      via: [ouidah, [0.5, 3.5], [-12.0, 3.0], [-30.0, 7.5], [-52.0, 12.6], off_barbados, bridgetown, [-65.0, 14.5], [-75.5, 16.5], [-76.8, 17.85], kingston_jm]
+    - id: biafra_saint_domingue
+      name: ビアフラ湾（ボニー） → サン＝ドマング
+      from: 1680
+      to: 1793
+      share: [[1680, 0.05], [1740, 0.15], [1789, 0.22], [1793, 0.0]]
+      via: [bonny, [5.0, 2.5], [-12.0, 3.0], [-30.0, 7.5], [-52.0, 12.6], st_lucia_channel, [-68.0, 16.0], [-73.0, 17.3], off_tiburon, windward_passage, off_tortuga, cap_haitien]
+    - id: to_cuba
+      name: 西アフリカ → キューバ（ハバナ）
+      from: 1790
+      to: 1866
+      share: [[1790, 0.05], [1810, 0.12], [1820, 0.25], [1840, 0.35], [1850, 0.55], [1866, 0.9]]
+      via: [ouidah, [0.5, 3.5], [-12.0, 3.0], [-30.0, 7.5], [-52.0, 12.6], st_lucia_channel, [-75.5, 16.5], caribbean_w, yucatan_channel, off_cabo_san_antonio, off_cuba_nw, havana]
+    - id: senegambia_carolina
+      name: セネガンビア → チャールストン（北アメリカ）
+      from: 1680
+      to: 1807
+      share: 0.05
+      via: [goree, [-25.0, 18.0], [-50.0, 26.0], [-70.0, 30.5], charleston]
+    - id: europe_africa
+      name: リヴァプール・ナント → 西アフリカ（繊維品・銃・酒）
+      from: 1660
+      to: 1807
+      share: 0.35
+      secondary: true
+      via: [liverpool, "~liverpool_bay", irish_sea, st_georges_channel, off_finisterre, off_canaries, off_cape_verde, [-14.5, 6.5], [-8.0, 3.6], [-2.0, 4.0], ouidah]
+    - id: americas_europe
+      name: カリブ海 → リヴァプール（砂糖・綿花・ラム酒）
+      from: 1660
+      to: 1807
+      share: 0.35
+      secondary: true
+      via: [kingston_jm, off_kingston, off_tiburon, windward_passage, off_inagua_e, caicos_passage, off_bahamas_e, [-60.0, 33.0], [-35.0, 45.0], [-12.0, 50.5], st_georges_channel, irish_sea, liverpool_bay, "~liverpool"]
+
+- id: european_emigration
+  name: ヨーロッパからの大移民
+  kind: people
+  movements: [mass_emigration, migration_multicultural]
+  color: "#2f5fb3"
+  weight: 1.1
+  volume:
+    - [1815, 0.02]
+    - [1830, 0.06]
+    - [1846, 0.18]
+    - [1852, 0.3]
+    - [1860, 0.2]
+    - [1870, 0.3]
+    - [1882, 0.55]
+    - [1890, 0.5]
+    - [1900, 0.65]
+    - [1907, 0.95]
+    - [1913, 1.0]
+    - [1915, 0.15]
+    - [1919, 0.2]
+    - [1921, 0.55]
+    - [1925, 0.35]
+    - [1930, 0.25]
+    - [1933, 0.07]
+    - [1939, 0.05]
+    - [1945, 0.03]
+    - [1950, 0.25]
+    - [1960, 0.15]
+    - [1970, 0.05]
+    - [1975, 0.0]
+  unit: ヨーロッパから他の大陸への移民の数（年あたり。1913年＝約150万人を1）
+  figures:
+    - {year: 1847, text: アイルランドのジャガイモ飢饉。1846〜55年に約200万人がアイルランドを離れる}
+    - {year: 1882, text: アメリカ合衆国への移民が年約79万人に}
+    - {year: 1907, text: 合衆国のエリス島を通った移民が年100万人を超える（1907年は約128万人）}
+    - {year: 1913, text: ヨーロッパからの移民は年約150万人で最多。1815〜1930年の合計は5000万人以上（Hatton & Williamson）}
+    - {year: 1924, text: 合衆国の移民法（出身国別の割り当て）で南・東ヨーロッパからの移民が激減}
+    - {year: 1950, text: 戦後はオーストラリア・カナダ・アルゼンチンへ（オーストラリアの援助移民など）}
+  text: >-
+    19世紀から20世紀初めに、5000万人以上がヨーロッパを離れ、アメリカ合衆国・カナダ・アルゼンチン・ブラジル・オーストラリアなどへ移った。
+    はじめはイギリス・アイルランド・ドイツ・北欧から、1880年代からはイタリア・東欧（ユダヤ人を含む）・スペイン・ポルトガルから。
+    人口の増加、農村の貧しさ、飢饉や迫害が人を押し出し、蒸気船と鉄道が大量の移動を可能にした。第一次世界大戦と合衆国の移民制限で大きく減った。
+  uncertainty: >-
+    数は Hatton & Williamson などの推計（各国の出国・入国の統計）からの概数。航路ごとの割合は、行き先（合衆国が約6割）と出港地の概数。
+    帰国した人（イタリア人などでは3〜4割）は差し引いていない。
+  source: "https://ja.wikipedia.org/wiki/移民"
+  sources:
+    - {title: "Age of Mass Migration", url: "https://en.wikipedia.org/wiki/Age_of_Mass_Migration"}
+    - {title: "European emigration", url: "https://en.wikipedia.org/wiki/European_emigration"}
+    - {title: "T. Hatton & J. Williamson, The Age of Mass Migration (1998)"}
+  routes:
+    - id: liverpool_new_york
+      name: リヴァプール → ニューヨーク（イギリス・アイルランド・北欧）
+      from: 1815
+      to: 1975
+      share: [[1815, 0.45], [1847, 0.55], [1860, 0.4], [1880, 0.3], [1900, 0.16], [1913, 0.12], [1930, 0.1], [1950, 0.05]]
+      via: [liverpool, "~liverpool_bay", irish_sea, st_georges_channel, off_cork, grand_banks_s, off_nantucket, off_sandy_hook, new_york]
+    - id: bremen_new_york
+      name: ブレーメン → ニューヨーク（ドイツ・東欧）
+      from: 1830
+      to: 1939
+      share: [[1830, 0.1], [1850, 0.3], [1880, 0.3], [1900, 0.22], [1913, 0.18], [1930, 0.12], [1939, 0.05]]
+      via: [bremen, "~weser_mouth", frisian_n, off_texel, north_sea_s, dover_strait, channel_west, grand_banks_s, off_nantucket, off_sandy_hook, new_york]
+    - id: hamburg_new_york
+      name: ハンブルク → ニューヨーク（東欧・ユダヤ人）
+      from: 1850
+      to: 1939
+      share: [[1850, 0.08], [1890, 0.15], [1913, 0.15], [1930, 0.08], [1939, 0.04]]
+      via: [hamburg, "~elbe_mouth", frisian_n, off_texel, north_sea_s, dover_strait, channel_west, grand_banks_s, off_nantucket, off_sandy_hook, new_york]
+    - id: naples_new_york
+      name: ナポリ → ニューヨーク（南イタリア）
+      from: 1870
+      to: 1970
+      share: [[1870, 0.02], [1880, 0.08], [1900, 0.22], [1913, 0.22], [1924, 0.12], [1930, 0.05], [1950, 0.04]]
+      via: [naples, tyrrhenian, off_sardinia_s, [1.0, 37.6], off_cabo_de_gata, gibraltar_strait, off_sao_vicente, [-27.0, 36.2], [-60.0, 39.0], off_sandy_hook, new_york]
+    - id: genoa_buenos_aires
+      name: ジェノヴァ → ブエノスアイレス（北イタリア）
+      from: 1860
+      to: 1975
+      share: [[1860, 0.03], [1890, 0.12], [1913, 0.15], [1925, 0.15], [1930, 0.1], [1950, 0.15], [1960, 0.08]]
+      via: [genoa, [8.0, 42.5], [7.6, 41.0], [7.8, 38.8], [1.0, 37.6], off_cabo_de_gata, gibraltar_strait, off_morocco, canaries_mid, off_canaries, off_cape_verde, equator_atlantic, [-30.0, -12.0], off_cabo_frio, off_rio_grande, off_punta_del_este, rio_de_la_plata, buenos_aires]
+    - id: iberia_brazil
+      name: リスボン・ガリシア → リオデジャネイロ（ポルトガル・スペイン）
+      from: 1850
+      to: 1975
+      share: [[1850, 0.05], [1890, 0.1], [1913, 0.12], [1930, 0.08], [1950, 0.12], [1960, 0.1]]
+      via: [lisbon, off_sao_vicente, off_canaries, off_cape_verde, equator_atlantic, [-33.0, -12.0], off_cabo_frio, rio_de_janeiro]
+    - id: liverpool_quebec
+      name: リヴァプール → ケベック（カナダ）
+      from: 1815
+      to: 1975
+      share: [[1815, 0.3], [1830, 0.35], [1850, 0.15], [1880, 0.06], [1905, 0.12], [1913, 0.14], [1930, 0.08], [1950, 0.12], [1960, 0.12]]
+      via: [liverpool, "~liverpool_bay", [-4.0, 54.2], [-4.4, 54.55], [-5.2, 54.75], north_channel, off_malin, [-40.0, 50.0], [-50.0, 45.8], [-57.5, 46.4], cabot_strait, gulf_st_lawrence, honguedo_strait, st_lawrence_estuary, "~quebec_city"]
+    - id: britain_australia
+      name: ロンドン → 喜望峰 → メルボルン・シドニー（オーストラリア）
+      from: 1830
+      to: 1975
+      share: [[1830, 0.03], [1852, 0.18], [1860, 0.08], [1880, 0.06], [1900, 0.03], [1913, 0.06], [1925, 0.05], [1950, 0.28], [1960, 0.3], [1970, 0.3]]
+      via: [london, "~thames_mouth", dover_strait, channel_west, off_finisterre, off_canaries, off_cape_verde, equator_atlantic, [-20.0, -30.0], [15.0, -40.0], brouwer_west, brouwer_east, off_cape_leeuwin, great_australian_bight, bass_strait_w, port_phillip, melbourne]
+    - id: melbourne_sydney
+      name: バス海峡 → シドニー
+      from: 1830
+      to: 1975
+      share: [[1830, 0.02], [1852, 0.08], [1880, 0.04], [1913, 0.04], [1950, 0.12], [1970, 0.12]]
+      via: [bass_strait_w, bass_strait_e, [150.6, -37.3], [151.6, -34.1], sydney]
+    - id: new_zealand
+      name: バス海峡 → ウェリントン（ニュージーランド）
+      from: 1840
+      to: 1975
+      share: [[1840, 0.01], [1865, 0.04], [1880, 0.03], [1913, 0.02], [1950, 0.03]]
+      via: [bass_strait_e, tasman_sea, off_farewell, cook_strait_w, cook_strait, wellington]

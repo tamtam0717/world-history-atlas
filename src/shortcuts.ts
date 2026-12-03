@@ -27,6 +27,8 @@ export interface ShortcutActions {
   toggleBand(): void;
   /** 王朝と君主の年表を開く／閉じる */
   toggleDynasty(): void;
+  /** 世界をめぐる流れ（data/flows）の表示を切り替える */
+  toggleFlows(): void;
   compare(on: boolean): void;
   focusSelected(): void;
   copyUrl(): void;
@@ -292,6 +294,9 @@ export function setupShortcuts(a: ShortcutActions) {
         return true;
       case "K":
         a.toggleDynasty();
+        return true;
+      case "J":
+        a.toggleFlows();
         return true;
       case "G":
         a.focusSelected();

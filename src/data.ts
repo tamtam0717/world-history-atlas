@@ -154,6 +154,23 @@ export interface History {
   note?: string;
 }
 
+/** 人物の索引（atlas.json の people。道筋などの本体は people.json を人物を選んだときに読む。src/people.ts） */
+export interface PersonIndex {
+  id: string;
+  name: string;
+  /** 別名（検索・出来事の文の中のリンク） */
+  aliases: string[];
+  en?: string;
+  born: number;
+  died: number;
+  /** 代表的な役割（検索の候補の補足） */
+  role: string;
+  /** 一生の役割の種類（線の色） */
+  kinds: string[];
+  /** 出来事の文の中の名前をリンクにしない（同じ名前の別人が多い人物） */
+  noText?: boolean;
+}
+
 /** [開始年, 所属政体 index, 上位政体 index, 確からしさ index, 地域 index] */
 export type PieceState = [number, number, number, number, number];
 
@@ -264,6 +281,57 @@ export interface Movement extends Sourced, Illustrated {
   text?: string;
 }
 
+// ---- 世界をめぐる流れ（docs/flows-format.md） ----
+
+export type FlowKind = "goods" | "people" | "forced";
+
+export interface FlowRoute {
+  id: string;
+  name: string;
+  from: number;
+  to: number;
+  /** その年の量のうち、この航路の割合（数か曲線） */
+  share: number | CurvePoint[];
+  /** 両方向に流れる（季節風の交易・シルクロード） */
+  both?: boolean;
+  /** 三角貿易の物の流れなど、細く淡く描く脇の流れ */
+  secondary?: boolean;
+  /** 陸路（キャラバン）だけの道 */
+  land?: boolean;
+  km: number;
+  /** [経度, 緯度, 経度, 緯度, ...]。経度は日付変更線をまたいでも連続（±180 を超えることがある） */
+  path: number[];
+}
+
+export interface FlowFigure {
+  year: number;
+  text: string;
+}
+
+export interface FlowSource {
+  title: string;
+  url?: string;
+}
+
+export interface Flow extends Sourced, Illustrated {
+  id: string;
+  name: string;
+  kind: FlowKind;
+  movements: string[];
+  color: string;
+  weight?: number;
+  /** 量の曲線（最盛期を 1 とした相対値） */
+  volume: CurvePoint[];
+  /** 勢いの曲線（省略時は量の変化の速さから求める） */
+  momentum?: CurvePoint[];
+  unit?: string;
+  figures: FlowFigure[];
+  text?: string;
+  uncertainty?: string;
+  sources: FlowSource[];
+  routes: FlowRoute[];
+}
+
 export interface Atlas {
   range: [number, number];
   certainty: string[];
@@ -288,6 +356,8 @@ export interface Atlas {
   movementRegions?: Record<string, number[]>;
   /** 潮流で使う政体の本国：政体 ID → [開始年|null, 終了年|null（両端を含む）, ピース index の一覧][] */
   movementHome?: Record<string, [number | null, number | null, number[]][]>;
+  /** 世界をめぐる流れ（data/flows。古い atlas.json にはない） */
+  flows?: Flow[];
   /** 植民地（古い atlas.json にはない） */
   colonies?: Colony[];
   /** 手で書いた「〇〇史」（data/histories。古い atlas.json にはない） */
@@ -298,6 +368,10 @@ export interface Atlas {
   polityCapitalIso?: Record<string, [number | null, number | null, string][]>;
   /** 本国（home_iso）の国コード：政体 ID → [開始年|null, 終了年|null（両端を含む）, 国コード[]][] */
   polityHomeIso?: Record<string, [number | null, number | null, string[]][]>;
+  /** 人物の索引（古い atlas.json にはない） */
+  people?: PersonIndex[];
+  /** 君主名 → 人物："政体ID|君主名" → 人物 ID */
+  personRulers?: Record<string, string>;
 }
 
 export class AtlasIndex {

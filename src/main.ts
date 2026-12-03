@@ -7,6 +7,7 @@ import { Panel, type ColonyCard, type PanelColony, type PanelHistory } from "./p
 import { sameColony, type ColonyRef } from "./colonies";
 import { PolityMilestones } from "./polity-milestones";
 import { Histories, sameUnit, type Stage, type StageInfo, type Unit } from "./history";
+import { StageBand } from "./stage-band";
 import { Search } from "./search";
 import { setupSheet } from "./sheet";
 import { YearDial } from "./dial";
@@ -15,6 +16,9 @@ import { setupAudio } from "./audio/control";
 import { DynastyChart } from "./dynasty";
 import { feature } from "topojson-client";
 import type { GeometryObject } from "topojson-specification";
+import { PersonMode } from "./people";
+import { setupPersonLinks } from "./person-links";
+import { FlowCard } from "./flow-card";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 
@@ -25,6 +29,7 @@ async function main() {
     fetch(`${base}data/atlas.json`).then((r) => r.json() as Promise<Atlas>),
   ]);
   const idx = new AtlasIndex(atlas);
+  setupPersonLinks(atlas.people);
   // 確認用：?range=1648-1914 で表示範囲を一時的に広げられる（データ作成中の年を見るため）
   const rangeParam = new URLSearchParams(location.search).get("range")?.split("-").map(Number);
   const [minYear, maxYear] =
@@ -46,6 +51,10 @@ async function main() {
     stage: null as Stage | null,
     /** 舞台を決めたときに選んだもの（その舞台に土地がある間は当事者として数える） */
     anchor: null as Unit | null,
+    /** 世界をめぐる流れ（data/flows）を表示しているか（J キー・「流れ」ボタン）。URL の fl=1 */
+    flowsOn: false,
+    /** 押して説明を出している流れ。URL の fw= */
+    flow: null as string | null,
   };
   /** 地図の最初の描画が終わったか（植民地の判定は地図の所属を使うので、それまでは植民地のカードを出さない） */
   let mapReady = false;
@@ -68,6 +77,9 @@ async function main() {
   const stageKey0 = hash.get("h");
   state.layer = parseLayer(hash.get("l"));
   if (hash.get("mv") && idx.movement(hash.get("mv"))) state.movement = hash.get("mv");
+  const flowById = (id: string | null | undefined) => (id ? (atlas.flows ?? []).find((f) => f.id === id) : undefined);
+  state.flowsOn = hash.get("fl") === "1";
+  if (flowById(hash.get("fw"))) state.flow = hash.get("fw");
 
   // ---- 履歴（戻る／進む） ----
   // 年のジャンプ・国の選択・表示の切り替えなどの「移動」を history.pushState で積む。
@@ -85,6 +97,11 @@ async function main() {
     /** 「〇〇史」の舞台の key と、舞台を決めたときに選んだもの */
     h?: string | null;
     a?: Unit | null;
+    /** 「人物の一生」で選んでいる人物（URL の who=） */
+    who?: string | null;
+    /** 流れの表示・説明を出している流れ */
+    fl?: boolean;
+    fw?: string | null;
     view?: { lon: number; lat: number; zoom: number };
   }
   const STEP_MS = 1200;
@@ -126,6 +143,7 @@ async function main() {
         }
       }
     },
+    onFlow: (id) => selectFlow(id),
     onPiece: (p) => {
       if (p) $("#debug-info").textContent = `${p.id}\t${p.name}\t${p.adm1 ?? ""}\t${p.adm2 ?? ""}`;
     },
@@ -144,12 +162,53 @@ async function main() {
     $("#polity"),
     $("#events"),
     idx,
-    (id) => selectPolity(id, true),
+    // カードの × ：国を選んでいないとき（人物のカード）は、人物の一生を閉じる
+    (id) => (id === null && !state.polity && state.blank == null && person.active ? exitPerson() : selectPolity(id, true)),
     (y) => setYear(y),
     (id) => selectMovement(id),
     (kind, regions) => map.flashRegions(kind, regions),
   );
   panel.range = [minYear, maxYear];
+  panel.onPerson = (id) => void selectPerson(id);
+
+  // ---- 人物の一生（src/people.ts）：道筋を地図に描き、立ち寄り先を再生でたどる ----
+  const person = new PersonMode({
+    map,
+    idx,
+    panel,
+    base,
+    range: [minYear, maxYear],
+    setYear: (y) => setYear(y, "step"),
+    avoid: () => cardAvoid(),
+    changed: () => updateUi(),
+    showCard: () => {
+      if (state.polity || state.blank != null) selectPolity(null, false);
+      else updateUi();
+    },
+    exit: () => exitPerson(),
+  });
+  $("#polity").addEventListener("click", (e) => person.handleCardClick(e));
+  /** 人物を選ぶ。今の年がその人の一生の外なら、最初の立ち寄り先の年へ移す */
+  async function selectPerson(id: string, fit = true) {
+    if (!person.index.has(id)) return;
+    stop();
+    if (modernBase) modernBtn.click();
+    if (state.layer !== "political") setLayer("political", false);
+    state.polity = null;
+    state.colony = null;
+    state.blank = null;
+    setStageFor(null);
+    const target = await person.enter(id, state.year, fit);
+    if (!restoring) markPush();
+    if (target != null && target !== state.year) setYear(Math.min(maxYear, Math.max(minYear, target)), nextNav);
+    else update();
+  }
+  function exitPerson() {
+    if (!person.active) return;
+    person.exit();
+    markPush();
+    updateUi();
+  }
 
   // ---- 国の情報カード（地図の左下に浮かぶ。スマホでは下シートの上） ----
   // PC：凡例（宗教・言語の表示では #rel-legend）のすぐ上に置き、左上のボタン類の下までに収める。
@@ -389,7 +448,9 @@ async function main() {
     map.setSelected(state.polity, state.colony);
     map.setReligionSelected(dist && state.relPick ? state.relPick.region : -1);
     map.setMovement(idx.movement(state.movement) ?? null);
+    syncFlows();
     map.flashRegions("political", null);
+    person.sync(state.year);
     panel.renderYear(state.year, {
       dist,
       movement: state.movement,
@@ -400,6 +461,7 @@ async function main() {
     if (dist) panel.renderReligion(state.relPick, state.year, dist);
     else if (!state.polity && state.blank != null) panel.renderBlank(map.blankInfo(state.blank), state.year);
     else if (state.colony && mapReady) panel.renderColony(colonyCard(state.colony), state.year);
+    else if (!state.polity && state.blank == null && person.active) person.renderCard();
     else panel.renderPolity(state.polity, state.year, state.polity ? map.overlordOf(state.polity) : null, state.polity ? map.indirectOf(state.polity) : null);
     band.render(state.year, state.movement);
     renderLegend();
@@ -416,6 +478,9 @@ async function main() {
     if (state.polity && state.stage) h.set("h", state.stage.key);
     if (state.layer !== "political") h.set("l", state.layer);
     if (state.movement) h.set("mv", state.movement);
+    if (person.id) h.set("who", person.id);
+    if (state.flowsOn) h.set("fl", "1");
+    if (state.flow) h.set("fw", state.flow);
     if (modernBase) h.set("m", "1");
     return `#${h}`;
   }
@@ -430,6 +495,9 @@ async function main() {
       c: state.colony,
       h: state.stage?.key ?? null,
       a: state.anchor,
+      who: person.id,
+      fl: state.flowsOn,
+      fw: state.flow,
       view: map.getView(),
     };
   }
@@ -504,6 +572,44 @@ async function main() {
     }
   }
 
+  // ---- 世界をめぐる流れ（data/flows、src/flows.ts） ----
+  // 表示（J キー・「流れ」ボタン）をオンにすると、その年に動いている流れをすべて描く。
+  // 潮流を選んだときは、その潮流に結びつく流れを（表示がオフでも）強調して描く。線を押すとその流れのカード
+  const flowBtn = $<HTMLButtonElement>("#flow-btn");
+  const flowCard = new FlowCard($("#flow-card"), idx, {
+    onClose: () => selectFlow(null),
+    setYear: (y) => setYear(y),
+    selectMovement: (id) => selectMovement(id, true),
+  });
+  /** 地図の流れ・カード・ボタンを今の状態に合わせる */
+  function syncFlows() {
+    const focus = (atlas.flows ?? []).filter((f) => f.id === state.flow || (state.movement && f.movements.includes(state.movement))).map((f) => f.id);
+    map.flows.setFocus(focus);
+    map.flows.setVisible(state.flowsOn);
+    const f = flowById(state.flow) ?? null;
+    if (f !== flowCard.flow) flowCard.show(f, state.year);
+    else flowCard.setYear(state.year);
+    flowBtn.classList.toggle("active", state.flowsOn);
+    flowBtn.setAttribute("aria-pressed", String(state.flowsOn));
+    // その年に流れがあるかを、ボタンの光の点で見せる（表示がオフのときも）
+    flowBtn.classList.toggle("has", map.flows.flowsAt(state.year).length > 0);
+  }
+  function toggleFlows(on = !state.flowsOn) {
+    state.flowsOn = on;
+    if (!on && state.flow && !state.movement) state.flow = null;
+    markPush();
+    updateUi();
+    const n = map.flows.flowsAt(state.year).length;
+    toast(on ? (n ? `世界をめぐる流れ（${state.year}年：${n}件。線を押すと説明。J で消す）` : `${state.year}年に描ける流れはありません（J で消す）`) : "流れの表示を消しました（J で表示）", 2200);
+  }
+  function selectFlow(id: string | null) {
+    if (id === state.flow) return;
+    state.flow = id;
+    markPush();
+    updateUi();
+  }
+  flowBtn.addEventListener("click", () => toggleFlows());
+
   // ---- 年の操作 ----
   const step = (d: number) => () => setYear(state.year + d, "step");
   $("#prev").addEventListener("click", step(-1));
@@ -576,10 +682,20 @@ async function main() {
   });
   const msLabel = $("#milestone");
   const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
-  const histStrip = $("#hist-strip");
   let stripKey = "";
   /** 「〇〇史」の帯の年ごとの色（ダイヤルの縁にも使う） */
   let bandColors: (string | null)[] = [];
+  const stageBand = new StageBand($("#hist-strip"), {
+    idx,
+    range: [minYear, maxYear],
+    areas: () => polityMs.pieceAreas(),
+    onPick: (y, snap) => {
+      // 押しただけのときは、近い節目（帯の上で 1.5% 以内）があればそこへ
+      const near = snap ? currentMs().list.reduce<Ms | null>((b, m) => (!b || Math.abs(m.year - y) < Math.abs(b.year - y) ? m : b), null) : null;
+      setYear(near && Math.abs(near.year - y) <= (maxYear - minYear) * 0.015 ? near.year : y, snap ? "push" : "step");
+    },
+    onResize: () => sheet.refresh(),
+  });
   function updateMilestones() {
     const { list, polity, colony, hist } = currentMs();
     const p = prevMs();
@@ -629,53 +745,26 @@ async function main() {
     dial?.invalidate();
   }
   /**
-   * スライダーの下の「〇〇史」の帯：その年に舞台を最も広く持つ当事者の色を年の順に並べ（清・中華民国・中華人民共和国の時代が色で分かる）、
-   * 節目の年に細い刻み、今の年に印。押すとその年へ（いちばん近い節目に吸い付く）
+   * スライダーの下の「〇〇史」の帯（src/stage-band.ts）：舞台（現代の国の範囲）を年ごとにどの国がどれだけ持っていたかの積み上げ。
+   * 当事者は濃く、刻みは節目、白い印は今の年。押すとその年へ（いちばん近い節目に吸い付く）、なぞるとその年を追う
    */
   function renderHistStrip(hist: StageInfo | null, list: Ms[]) {
-    histStrip.hidden = !hist;
+    stageBand.set(hist, hist ? list.map((m) => m.year) : []);
+    stageBand.setYear(state.year);
     if (!hist) {
       stripKey = "";
       bandColors = [];
       return;
     }
-    const span = Math.max(1, maxYear - minYear);
-    const pct = (y: number) => (((y - minYear) / span) * 100).toFixed(2);
-    histStrip.style.setProperty("--now", `${pct(state.year)}%`);
     const key = `${hist.stage.key}|${state.anchor ? JSON.stringify(state.anchor) : ""}`;
     if (key === stripKey) return;
     stripKey = key;
     bandColors = [];
-    const stops: string[] = [];
-    let cur = "";
-    let from = minYear;
-    const flush = (to: number) => {
-      if (cur) stops.push(`${cur} ${pct(from)}% ${pct(to)}%`);
-      else stops.push(`transparent ${pct(from)}% ${pct(to)}%`);
-    };
-    for (let y = minYear; y <= maxYear + 1; y++) {
-      const u = y <= maxYear ? hist.leaderAt(y) : null;
-      const c = y > maxYear ? "#end" : u ? (histories.unitColor(u) ?? fallbackColor(u.kind === "polity" ? u.id : u.ref.parent)) : "";
-      if (y <= maxYear) bandColors.push(c || null);
-      if (c !== cur || y > maxYear) {
-        if (y > minYear) flush(y);
-        cur = c;
-        from = y;
-      }
+    for (let y = minYear; y <= maxYear; y++) {
+      const u = hist.leaderAt(y);
+      bandColors.push(u ? (histories.unitColor(u) ?? fallbackColor(u.kind === "polity" ? u.id : u.ref.parent)) : null);
     }
-    const ticks = list.map((m) => `<i class="hs-tick" style="left:${pct(m.year)}%"></i>`).join("");
-    histStrip.innerHTML = `<div class="hs-bar" style="background:linear-gradient(90deg, ${stops.join(", ")})"></div>${ticks}<i class="hs-now"></i>`;
-    histStrip.title = `${hist.stage.name}：色はその年に舞台を最も広く持つ国、刻みは節目`;
   }
-  histStrip.addEventListener("click", (e) => {
-    const r = histStrip.getBoundingClientRect();
-    const y = Math.round(minYear + ((e.clientX - r.left) / r.width) * (maxYear - minYear));
-    const list = currentMs().list;
-    // 近い節目（帯の上で 1.5% 以内）があればそこへ
-    const near = list.reduce<Ms | null>((b, m) => (!b || Math.abs(m.year - y) < Math.abs(b.year - y) ? m : b), null);
-    setYear(near && Math.abs(near.year - y) <= (maxYear - minYear) * 0.015 ? near.year : y);
-  });
-
   /** 右パネルの並べ替えに使う「〇〇史」の情報 */
   function panelHistory(): PanelHistory | null {
     const inf = stageInfo();
@@ -727,6 +816,7 @@ async function main() {
   };
   playBtn.addEventListener("click", () => {
     if (timer) return stop();
+    person.stopPlay();
     if (state.year >= maxYear) setYear(minYear);
     playUi(true);
     timer = window.setInterval(() => {
@@ -950,6 +1040,10 @@ async function main() {
       selectPolity(id, true);
     },
     beforeJump: () => writeHistory("push", true),
+    selectPerson: (id) => {
+      nextNav = "replace";
+      void selectPerson(id);
+    },
     selectMovement: (id) => {
       nextNav = "replace";
       state.movement = null;
@@ -977,7 +1071,7 @@ async function main() {
       if (y !== undefined) setYear(y);
     },
     edgeYear: (w) => setYear(w === "first" ? minYear : maxYear),
-    togglePlay: () => playBtn.click(),
+    togglePlay: () => (person.active && !state.polity ? person.togglePlay() : playBtn.click()),
     startYearInput: (digit) => {
       yearInput.focus();
       yearInput.value = digit;
@@ -1003,6 +1097,7 @@ async function main() {
       return true;
     },
     toggleDynasty,
+    toggleFlows: () => toggleFlows(),
     toggleBand: () => {
       band.setCollapsed(!band.collapsed);
       toast(band.collapsed ? "潮流の年表を閉じました（T で開く）" : "潮流の年表");
@@ -1042,6 +1137,10 @@ async function main() {
       else fallback();
     },
     deselect: () => {
+      if (state.flow) {
+        selectFlow(null);
+        return true;
+      }
       if (isDist(state.layer) && state.relPick) {
         state.relPick = null;
         markPush();
@@ -1050,6 +1149,10 @@ async function main() {
       }
       if (state.polity) {
         selectPolity(null, false);
+        return true;
+      }
+      if (person.active) {
+        exitPerson();
         return true;
       }
       if (state.movement) {
@@ -1087,11 +1190,18 @@ async function main() {
       if (s.l !== state.layer) setLayer(s.l, false);
       state.relPick = isDist(s.l) ? (s.rp ?? null) : null;
       state.movement = s.mv && idx.movement(s.mv) ? s.mv : null;
+      state.flowsOn = !!s.fl;
+      state.flow = flowById(s.fw) ? s.fw! : null;
       if (s.m !== modernBase) {
         modernBase = s.m;
         applyModern();
       }
       if (s.view) map.setView(s.view);
+      const who = s.who && person.index.has(s.who) ? s.who : null;
+      if (who !== person.id) {
+        if (!who) person.exit();
+        else void person.enter(who, state.year, !s.view).then(() => updateUi());
+      }
       update();
     } finally {
       restoring = false;
@@ -1109,6 +1219,9 @@ async function main() {
       mv: h.get("mv"),
       c: h.get("p") && h.get("c") ? { parent: h.get("p")!, key: h.get("c")! } : null,
       h: h.get("h"),
+      who: h.get("who"),
+      fl: h.get("fl") === "1",
+      fw: h.get("fw"),
     };
   };
   window.addEventListener("popstate", (e) => {
@@ -1144,6 +1257,7 @@ async function main() {
   (window as unknown as { __history: unknown }).__history = {
     histories,
     info: () => stageInfo(),
+    band: stageBand,
     state: () => ({ year: state.year, polity: state.polity, colony: state.colony, stage: state.stage?.key ?? null, name: state.stage?.name ?? null }),
   };
   await map.ready;
@@ -1168,6 +1282,18 @@ async function main() {
   // URL で国を指定して開いたときも、その国へ寄る（カードに隠れない位置に）
   if (state.polity) map.focus(state.polity, cardAvoid(), state.colony);
   void map.loadWater(base);
+  // URL の who=（人物の一生）。道筋のデータはこのときに初めて読む
+  const who0 = hash.get("who");
+  if (who0 && person.index.has(who0)) {
+    restoring = true; // 開いたときの URL をそのまま保つ（履歴を積まない）
+    try {
+      const target = await person.enter(who0, state.year, !state.polity);
+      if (target != null) state.year = target;
+    } finally {
+      restoring = false;
+    }
+    update();
+  }
 }
 
 /** 地物の外接矩形の中心 [経度, 緯度]（王朝の年表で、中国本土・ヨーロッパ＝ロシアなどを絞るのに使う） */
