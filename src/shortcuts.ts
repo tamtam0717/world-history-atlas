@@ -25,6 +25,8 @@ export interface ShortcutActions {
   toggleLayer(layer: LayerKey, revert?: boolean): boolean;
   /** 潮流の年表（スライダーの下の帯）を開く／閉じる */
   toggleBand(): void;
+  /** 王朝と君主の年表を開く／閉じる */
+  toggleDynasty(): void;
   compare(on: boolean): void;
   focusSelected(): void;
   copyUrl(): void;
@@ -287,6 +289,9 @@ export function setupShortcuts(a: ShortcutActions) {
         return true;
       case "T":
         a.toggleBand();
+        return true;
+      case "K":
+        a.toggleDynasty();
         return true;
       case "G":
         a.focusSelected();

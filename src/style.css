@@ -847,6 +847,52 @@ body.debug #debug-info {
     display: none;
   }
 }
+/* 時代の音のスイッチ（PC は ? の左、スマホは右上の角）。オンで鳴っている間は音の波が静かに脈打つ */
+.sound-btn {
+  position: absolute;
+  top: 10px;
+  right: 46px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(251, 249, 244, 0.92);
+  color: var(--muted);
+  cursor: pointer;
+  z-index: 4;
+  transition: color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.sound-btn.on {
+  color: var(--accent);
+}
+.sound-btn.playing {
+  border-color: rgba(138, 59, 42, 0.45);
+  animation: sound-breathe 3.2s ease-in-out infinite;
+}
+@keyframes sound-breathe {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(138, 59, 42, 0.18);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(138, 59, 42, 0.08);
+  }
+}
+@media (hover: none) {
+  .sound-btn {
+    right: 10px;
+    width: 34px;
+    height: 34px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sound-btn.playing {
+    animation: none;
+  }
+}
 .help {
   position: absolute;
   top: 48px;
@@ -2035,4 +2081,522 @@ body[data-layer="language"] .legend {
 .panel-body li.related-hist {
   border-left: 3px dotted var(--rel, var(--accent));
   background: linear-gradient(90deg, color-mix(in srgb, var(--rel, transparent) 8%, transparent), transparent 60%);
+}
+
+/* ---- 王朝と君主の年表（K キー／年表ボタン。src/dynasty.ts） ---- */
+.zoom-buttons .dyn-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  margin-top: 6px;
+}
+.zoom-buttons .dyn-btn[aria-pressed="true"] {
+  background: #3b3530;
+  color: #fff;
+}
+.dyn {
+  position: absolute;
+  inset: 12px 12px 12px 56px;
+  z-index: 12;
+  display: flex;
+  flex-direction: column;
+  background: rgba(251, 249, 244, 0.97);
+  border: 1px solid rgba(74, 64, 56, 0.18);
+  border-radius: 14px;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 2px 6px rgba(43, 38, 32, 0.08),
+    0 28px 70px -18px rgba(43, 38, 32, 0.45);
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(10px) scale(0.985);
+  transform-origin: 30% 0;
+  transition:
+    opacity 0.22s ease,
+    transform 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.dyn.show {
+  opacity: 1;
+  transform: none;
+}
+.dyn[hidden] {
+  display: none;
+}
+.dyn-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 12px 8px 16px;
+  border-bottom: 1px solid rgba(74, 64, 56, 0.12);
+  background: linear-gradient(#fdfbf7, #f7f3ea);
+}
+.dyn-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  white-space: nowrap;
+}
+.dyn-title h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.dyn-range {
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.dyn-year {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.dyn-y {
+  min-width: 4.6em;
+  text-align: center;
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.dyn-step {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--ink);
+}
+.dyn-legend {
+  display: flex;
+  gap: 4px 14px;
+  flex-wrap: wrap;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+  font-size: 11px;
+  color: var(--muted);
+}
+.dyn-legend i {
+  display: inline-block;
+  width: 18px;
+  height: 10px;
+  margin-right: 5px;
+  vertical-align: -1px;
+  border-radius: 2px;
+}
+.dl-glow {
+  background: #fff4da;
+  border: 1px solid #b07012;
+  box-shadow: 0 0 6px 1px rgba(255, 196, 70, 0.9);
+}
+.dl-hatch {
+  background:
+    repeating-linear-gradient(135deg, rgba(43, 38, 32, 0.35) 0 1px, transparent 1px 4px),
+    #d9c7a8;
+}
+.dl-split {
+  background: linear-gradient(#9db7e0 0 54%, #fbf9f4 54% 62%, #e8b07a 62%);
+}
+.dyn-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  font-size: 22px;
+  color: var(--muted);
+  cursor: pointer;
+  border-radius: 50%;
+}
+.dyn-close:hover,
+.dyn-step:hover {
+  background: rgba(43, 38, 32, 0.06);
+}
+.dyn-scroll {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+}
+.dyn-canvas {
+  position: sticky;
+  top: 0;
+  display: block;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.dyn-hint {
+  padding: 5px 16px 7px;
+  font-size: 11px;
+  color: var(--muted);
+  border-top: 1px solid rgba(74, 64, 56, 0.1);
+  background: #f7f3ea;
+}
+.dyn-tip {
+  position: absolute;
+  z-index: 2;
+  max-width: 280px;
+  padding: 7px 10px 8px;
+  background: rgba(43, 38, 32, 0.94);
+  color: #fbf6ea;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  font-size: 11.5px;
+  line-height: 1.45;
+  pointer-events: none;
+}
+.dyn-tip[hidden] {
+  display: none;
+}
+.dyn-tip b {
+  display: block;
+  font-family: var(--serif);
+  font-size: 14px;
+}
+.dyn-tip span {
+  display: block;
+  color: #e3d6bd;
+}
+.dyn-tip em {
+  display: block;
+  font-style: normal;
+  color: #ffd27a;
+  font-variant-numeric: tabular-nums;
+}
+.dyn-tip small {
+  display: block;
+  margin-top: 2px;
+  color: #bfb29b;
+  font-size: 10.5px;
+}
+@media (max-width: 1100px) {
+  .dyn-legend {
+    display: none;
+  }
+}
+@media (max-width: 799px) {
+  .dyn {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    border-radius: 0;
+    border: none;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    transform: translateY(24px);
+  }
+  .dyn-head {
+    gap: 8px;
+    padding: 8px 6px 6px 12px;
+  }
+  .dyn-title {
+    flex-direction: column;
+    gap: 0;
+  }
+  .dyn-title h2 {
+    font-size: 15px;
+  }
+  .dyn-range {
+    font-size: 10px;
+  }
+  .dyn-year {
+    margin-left: auto;
+  }
+  .dyn-y {
+    font-size: 18px;
+    min-width: 4.2em;
+  }
+  .dyn-step {
+    width: 36px;
+    height: 36px;
+  }
+  .dyn-close {
+    width: 40px;
+    height: 40px;
+  }
+  .dyn-hint {
+    font-size: 10.5px;
+    padding: 5px 12px 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dyn {
+    transition: none;
+  }
+}
+@media (min-width: 800px) {
+  .dyn-hint {
+    display: none;
+  }
+}
+.dyn-legend .dl-tip {
+  color: var(--accent);
+}
+.dyn-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0.08;
+}
+/* ---- スマホ：親指のダイヤル（src/dial.ts）。年のボタンとスライダーの代わり。PC では出さない ---- */
+.dial {
+  display: none;
+}
+@media (max-width: 799px) {
+  .controls {
+    display: flex;
+    flex-direction: column;
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .controls .yearbar,
+  .controls #slider {
+    display: none;
+  }
+  .controls #milestone {
+    order: 1;
+    margin-top: 2px;
+  }
+  .controls #mv-band {
+    order: 2;
+  }
+  .controls #hist-strip {
+    order: 3;
+    margin-top: 5px;
+    margin-bottom: 0;
+  }
+  .controls .dial {
+    order: 4;
+  }
+  /* « » の行：前／次の節目を押すとその節目へ */
+  .milestone .ms-prev,
+  .milestone .ms-next {
+    cursor: pointer;
+    padding: 3px 0;
+    margin: -3px 0;
+  }
+  .dial {
+    display: block;
+    position: relative;
+    height: 132px;
+    margin: 2px -14px 0;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    cursor: grab;
+  }
+  /* 円盤は下へはみ出して描く（いちばん低い段階では画面の下端まで。上げたときは本文がその上に重なる） */
+  .dial-canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+  }
+  #panel .panel-body {
+    position: relative;
+    z-index: 1;
+    background: var(--panel);
+  }
+  .dial-year {
+    position: absolute;
+    left: 50%;
+    top: 50px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+    padding: 0 6px 1px;
+    font-family: var(--serif);
+    color: var(--ink);
+    white-space: nowrap;
+    border-bottom: 1.5px dotted rgba(90, 70, 45, 0.35);
+    transition: color 0.15s;
+  }
+  .dial-year b {
+    font-size: 36px;
+    line-height: 1;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.01em;
+  }
+  .dial-year span {
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .dial.on-ms .dial-year {
+    color: #b8331f;
+    text-shadow: 0 0 10px rgba(230, 80, 50, 0.35);
+    border-bottom-color: rgba(184, 51, 31, 0.5);
+  }
+  .dial.typing .dial-year {
+    visibility: hidden;
+  }
+  .dial-input {
+    position: absolute;
+    left: 50%;
+    top: 46px;
+    transform: translateX(-50%);
+    width: 4.4em;
+    height: 44px;
+    font: 700 30px var(--serif);
+    text-align: center;
+    color: var(--ink);
+    background: #fff;
+    border: 1.5px solid var(--accent);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(60, 40, 20, 0.2);
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+  .dial-input::-webkit-inner-spin-button,
+  .dial-input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  .dial-input:focus {
+    outline: none;
+  }
+  .dial-event {
+    position: absolute;
+    left: 22%;
+    right: 22%;
+    top: 93px;
+    font-size: 12px;
+    line-height: 1.32;
+    text-align: center;
+    color: #4a4238;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    transition: opacity 0.18s ease-out;
+  }
+  .dial-event.ms {
+    color: #a8301c;
+    font-weight: 700;
+  }
+  .dial-event.ms::before {
+    content: "◆ ";
+    font-size: 9px;
+    vertical-align: 1px;
+  }
+  .dial-event.none {
+    color: var(--muted);
+    opacity: 0.55;
+    font-size: 11px;
+  }
+  .dial-event.fast {
+    opacity: 0;
+    transition-duration: 0.08s;
+  }
+  .dial-play,
+  .dial-help {
+    position: absolute;
+    top: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--ink);
+    box-shadow: 0 1px 3px rgba(60, 40, 20, 0.15);
+    touch-action: manipulation;
+    padding: 0;
+    cursor: pointer;
+  }
+  .dial-play {
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    font-size: 12px;
+  }
+  .dial-play.playing {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .dial-help {
+    left: 14px;
+    width: 28px;
+    height: 28px;
+    top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  /* 使い方（初めて開いたときと ? を押したとき） */
+  .dial-hint {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: calc(100% + 8px);
+    z-index: 5;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(43, 38, 32, 0.93);
+    color: #f6f0e3;
+    font-size: 12px;
+    line-height: 1.5;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translateY(6px);
+    transition:
+      opacity 0.22s ease-out,
+      transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+  }
+  .dial-hint.show {
+    opacity: 1;
+    transform: none;
+  }
+  .dial-hint b {
+    color: #fff;
+  }
+  .dial-hint > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .dial-hint i {
+    flex: 0 0 34px;
+    font-style: normal;
+    text-align: center;
+    font-size: 11px;
+    color: #f0c9a8;
+  }
+  .dial-hint .dh-spin::before {
+    content: "⟲⟳";
+  }
+  .dial-hint .dh-ms::before {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: 12px;
+    border-radius: 2px;
+    background: #e0553a;
+    box-shadow: 0 0 6px #e0553a;
+    vertical-align: -2px;
+  }
+  .dial-hint .dh-num {
+    font-family: var(--serif);
+    font-weight: 700;
+    text-decoration: underline dotted;
+  }
 }
