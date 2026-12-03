@@ -10,6 +10,7 @@ import { Histories, sameUnit, type Stage, type StageInfo, type Unit } from "./hi
 import { Search } from "./search";
 import { setupSheet } from "./sheet";
 import { setupShortcuts, toast } from "./shortcuts";
+import { setupAudio } from "./audio/control";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 
@@ -960,6 +961,16 @@ async function main() {
       }
       return false;
     },
+  });
+
+  // 時代の音（地図の中心の文化圏の生成音楽。音源は鳴らすときに読み込む。V／スピーカーのボタン）
+  setupAudio({
+    atlas,
+    year: () => state.year,
+    view: () => map.getView(),
+    onMoveEnd: (cb) => map.onMoveEnd(cb),
+    mount: $("#map"),
+    toast: (t) => toast(t),
   });
 
   // 戻る／進む（ブラウザのボタン・スワイプ・⌘[ ⌘]）と、URL のハッシュを手で書き換えたとき（チャットからのリンクなど）
