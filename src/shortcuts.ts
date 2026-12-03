@@ -25,6 +25,8 @@ export interface ShortcutActions {
   toggleLayer(layer: LayerKey, revert?: boolean): boolean;
   /** 潮流の年表（スライダーの下の帯）を開く／閉じる */
   toggleBand(): void;
+  /** 世界をめぐる流れ（data/flows）の表示を切り替える */
+  toggleFlows(): void;
   compare(on: boolean): void;
   focusSelected(): void;
   copyUrl(): void;
@@ -287,6 +289,9 @@ export function setupShortcuts(a: ShortcutActions) {
         return true;
       case "T":
         a.toggleBand();
+        return true;
+      case "J":
+        a.toggleFlows();
         return true;
       case "G":
         a.focusSelected();

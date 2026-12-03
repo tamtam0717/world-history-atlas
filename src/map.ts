@@ -12,6 +12,7 @@ import type { Feature, FeatureCollection, Geometry, MultiPolygon as GeoMultiPoly
 import { AtlasIndex, cityCapitalOf, cityName, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type Polity, type ReligionEntry, type TimelineEntry } from "./data";
 import { assignColors, MODERN_NAMES, modernName } from "./modern";
 import { Colonies, labelName, type ColonyRef } from "./colonies";
+import { FlowLayer } from "./flows";
 
 type PieceProps = { id: string; name: string; iso: string; adm1?: string; adm2?: string };
 type PieceGeom = (Polygon<PieceProps> | MultiPolygon<PieceProps>) & { id?: string };
@@ -168,6 +169,8 @@ export interface MapCallbacks {
   onBlank?(piece: number): void;
   /** 分布（宗教・言語）の表示のときのクリック（何もない所なら null） */
   onReligion?(pick: ReligionPick | null): void;
+  /** 世界をめぐる流れ（data/flows）の線のクリック */
+  onFlow?(flowId: string): void;
 }
 
 export class AtlasMap {
@@ -206,6 +209,8 @@ export class AtlasMap {
   /** 地図上で広がりを見せている潮流 */
   private movement: Movement | null = null;
   private mvTimer = 0;
+  /** 世界をめぐる流れ（線と光の粒。src/flows.ts） */
+  readonly flows: FlowLayer;
   private baseZoom = 3;
   /** 歴史データ（政治）がまだ1つもないピース。現代の国境で淡く塗る */
   private pending: boolean[] = [];
@@ -261,6 +266,7 @@ export class AtlasMap {
       localIdeographFontFamily: LOCAL_FONT,
       fadeDuration: 0,
     });
+    this.flows = new FlowLayer(this.map, idx.atlas.flows ?? []);
     this.map.touchZoomRotate.disableRotation();
     this.map.keyboard.disable(); // キー操作は shortcuts.ts で扱う
     // 地球全体が見えるくらいの縮尺では、画面の端でピンチしても地球が回らないよう、画面の中央を中心に拡大・縮小する。
@@ -291,6 +297,12 @@ export class AtlasMap {
     });
 
     this.map.on("click", (e) => {
+      // 流れの線を押したときは、その流れの説明（国の選択より先）
+      const fid = this.loaded && !this.debug ? this.flows.hit(e.point) : null;
+      if (fid && this.cb.onFlow) {
+        this.cb.onFlow(fid);
+        return;
+      }
       const f = this.map.queryRenderedFeatures(e.point, { layers: [isDist(this.layer) ? "rel-fill" : "fill"] })[0];
       const i = f ? Number(f.id) : -1;
       if (this.debug) this.cb.onPiece?.(i >= 0 ? this.geoms[i].properties! : null);
@@ -844,6 +856,9 @@ export class AtlasMap {
         },
       });
     }
+
+    // 世界をめぐる流れ：海・都市・国の名前より下、国境・潮流の光より上
+    this.flows.setup("seas");
   }
 
   /**
@@ -874,6 +889,7 @@ export class AtlasMap {
 
   render(year: number) {
     this.year = year;
+    this.flows.setYear(year);
     if (!this.loaded) return;
     const idx = this.idx;
     const polities = idx.atlas.polities;
@@ -2214,6 +2230,15 @@ export class AtlasMap {
 
   private hover(point: maplibregl.Point, ev: MouseEvent) {
     if (!this.loaded || (ev as PointerEvent).pointerType === "touch" || matchMedia("(hover: none)").matches) return;
+    const flowText = this.flows.hoverText(point);
+    this.map.getCanvas().style.cursor = flowText ? "pointer" : "";
+    if (flowText) {
+      this.tooltip.textContent = flowText;
+      this.tooltip.style.display = "block";
+      this.tooltip.style.left = `${point.x + 14}px`;
+      this.tooltip.style.top = `${point.y + 14}px`;
+      return;
+    }
     const f = this.map.queryRenderedFeatures(point, { layers: [isDist(this.layer) ? "rel-fill" : this.modernOn ? "modern-fill" : "fill"] })[0];
     let text = "";
     if (f) {

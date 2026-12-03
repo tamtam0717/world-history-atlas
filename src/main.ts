@@ -10,6 +10,7 @@ import { Histories, sameUnit, type Stage, type StageInfo, type Unit } from "./hi
 import { Search } from "./search";
 import { setupSheet } from "./sheet";
 import { setupShortcuts, toast } from "./shortcuts";
+import { FlowCard } from "./flow-card";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 
@@ -41,6 +42,10 @@ async function main() {
     stage: null as Stage | null,
     /** 舞台を決めたときに選んだもの（その舞台に土地がある間は当事者として数える） */
     anchor: null as Unit | null,
+    /** 世界をめぐる流れ（data/flows）を表示しているか（J キー・「流れ」ボタン）。URL の fl=1 */
+    flowsOn: false,
+    /** 押して説明を出している流れ。URL の fw= */
+    flow: null as string | null,
   };
   /** 地図の最初の描画が終わったか（植民地の判定は地図の所属を使うので、それまでは植民地のカードを出さない） */
   let mapReady = false;
@@ -63,6 +68,9 @@ async function main() {
   const stageKey0 = hash.get("h");
   state.layer = parseLayer(hash.get("l"));
   if (hash.get("mv") && idx.movement(hash.get("mv"))) state.movement = hash.get("mv");
+  const flowById = (id: string | null | undefined) => (id ? (atlas.flows ?? []).find((f) => f.id === id) : undefined);
+  state.flowsOn = hash.get("fl") === "1";
+  if (flowById(hash.get("fw"))) state.flow = hash.get("fw");
 
   // ---- 履歴（戻る／進む） ----
   // 年のジャンプ・国の選択・表示の切り替えなどの「移動」を history.pushState で積む。
@@ -80,6 +88,9 @@ async function main() {
     /** 「〇〇史」の舞台の key と、舞台を決めたときに選んだもの */
     h?: string | null;
     a?: Unit | null;
+    /** 流れの表示・説明を出している流れ */
+    fl?: boolean;
+    fw?: string | null;
     view?: { lon: number; lat: number; zoom: number };
   }
   const STEP_MS = 1200;
@@ -116,6 +127,7 @@ async function main() {
         }
       }
     },
+    onFlow: (id) => selectFlow(id),
     onPiece: (p) => {
       if (p) $("#debug-info").textContent = `${p.id}\t${p.name}\t${p.adm1 ?? ""}\t${p.adm2 ?? ""}`;
     },
@@ -362,6 +374,7 @@ async function main() {
     map.setSelected(state.polity, state.colony);
     map.setReligionSelected(dist && state.relPick ? state.relPick.region : -1);
     map.setMovement(idx.movement(state.movement) ?? null);
+    syncFlows();
     map.flashRegions("political", null);
     panel.renderYear(state.year, {
       dist,
@@ -389,6 +402,8 @@ async function main() {
     if (state.polity && state.stage) h.set("h", state.stage.key);
     if (state.layer !== "political") h.set("l", state.layer);
     if (state.movement) h.set("mv", state.movement);
+    if (state.flowsOn) h.set("fl", "1");
+    if (state.flow) h.set("fw", state.flow);
     if (modernBase) h.set("m", "1");
     return `#${h}`;
   }
@@ -403,6 +418,8 @@ async function main() {
       c: state.colony,
       h: state.stage?.key ?? null,
       a: state.anchor,
+      fl: state.flowsOn,
+      fw: state.flow,
       view: map.getView(),
     };
   }
@@ -476,6 +493,44 @@ async function main() {
       requestAnimationFrame(() => document.querySelector("#events .mv.sel")?.scrollIntoView({ block: "nearest", behavior: "smooth" }));
     }
   }
+
+  // ---- 世界をめぐる流れ（data/flows、src/flows.ts） ----
+  // 表示（J キー・「流れ」ボタン）をオンにすると、その年に動いている流れをすべて描く。
+  // 潮流を選んだときは、その潮流に結びつく流れを（表示がオフでも）強調して描く。線を押すとその流れのカード
+  const flowBtn = $<HTMLButtonElement>("#flow-btn");
+  const flowCard = new FlowCard($("#flow-card"), idx, {
+    onClose: () => selectFlow(null),
+    setYear: (y) => setYear(y),
+    selectMovement: (id) => selectMovement(id, true),
+  });
+  /** 地図の流れ・カード・ボタンを今の状態に合わせる */
+  function syncFlows() {
+    const focus = (atlas.flows ?? []).filter((f) => f.id === state.flow || (state.movement && f.movements.includes(state.movement))).map((f) => f.id);
+    map.flows.setFocus(focus);
+    map.flows.setVisible(state.flowsOn);
+    const f = flowById(state.flow) ?? null;
+    if (f !== flowCard.flow) flowCard.show(f, state.year);
+    else flowCard.setYear(state.year);
+    flowBtn.classList.toggle("active", state.flowsOn);
+    flowBtn.setAttribute("aria-pressed", String(state.flowsOn));
+    // その年に流れがあるかを、ボタンの光の点で見せる（表示がオフのときも）
+    flowBtn.classList.toggle("has", map.flows.flowsAt(state.year).length > 0);
+  }
+  function toggleFlows(on = !state.flowsOn) {
+    state.flowsOn = on;
+    if (!on && state.flow && !state.movement) state.flow = null;
+    markPush();
+    updateUi();
+    const n = map.flows.flowsAt(state.year).length;
+    toast(on ? (n ? `世界をめぐる流れ（${state.year}年：${n}件。線を押すと説明。J で消す）` : `${state.year}年に描ける流れはありません（J で消す）`) : "流れの表示を消しました（J で表示）", 2200);
+  }
+  function selectFlow(id: string | null) {
+    if (id === state.flow) return;
+    state.flow = id;
+    markPush();
+    updateUi();
+  }
+  flowBtn.addEventListener("click", () => toggleFlows());
 
   // ---- 年の操作 ----
   const step = (d: number) => () => setYear(state.year + d, "step");
@@ -895,6 +950,7 @@ async function main() {
       );
       return true;
     },
+    toggleFlows: () => toggleFlows(),
     toggleBand: () => {
       band.setCollapsed(!band.collapsed);
       toast(band.collapsed ? "潮流の年表を閉じました（T で開く）" : "潮流の年表");
@@ -934,6 +990,10 @@ async function main() {
       else fallback();
     },
     deselect: () => {
+      if (state.flow) {
+        selectFlow(null);
+        return true;
+      }
       if (isDist(state.layer) && state.relPick) {
         state.relPick = null;
         markPush();
@@ -969,6 +1029,8 @@ async function main() {
       if (s.l !== state.layer) setLayer(s.l, false);
       state.relPick = isDist(s.l) ? (s.rp ?? null) : null;
       state.movement = s.mv && idx.movement(s.mv) ? s.mv : null;
+      state.flowsOn = !!s.fl;
+      state.flow = flowById(s.fw) ? s.fw! : null;
       if (s.m !== modernBase) {
         modernBase = s.m;
         applyModern();
@@ -991,6 +1053,8 @@ async function main() {
       mv: h.get("mv"),
       c: h.get("p") && h.get("c") ? { parent: h.get("p")!, key: h.get("c")! } : null,
       h: h.get("h"),
+      fl: h.get("fl") === "1",
+      fw: h.get("fw"),
     };
   };
   window.addEventListener("popstate", (e) => {
