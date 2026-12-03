@@ -1,0 +1,605 @@
+# 世界をめぐる流れ（物の流れ）。形式は docs/flows-format.md。
+# 量の曲線（volume）は「その流れの最盛期を 1 とした相対値」。数値の根拠は figures と sources に書いた。
+# 前近代（シルクロード・インド洋）は数量の統計がないので、曲線は通説の時代区分にもとづく目安（uncertainty に明記）。
+
+- id: american_silver
+  name: アメリカ大陸の銀
+  kind: goods
+  movements: [american_silver, commercial_revolution]
+  color: "#4f6688"
+  weight: 1.0
+  volume:
+    - [1545, 0.06]
+    - [1560, 0.18]
+    - [1575, 0.3]
+    - [1592, 0.45]
+    - [1620, 0.42]
+    - [1640, 0.36]
+    - [1660, 0.3]
+    - [1690, 0.32]
+    - [1720, 0.42]
+    - [1750, 0.6]
+    - [1780, 0.85]
+    - [1800, 1.0]
+    - [1809, 0.95]
+    - [1812, 0.6]
+    - [1821, 0.35]
+    - [1825, 0.1]
+  unit: スペイン領アメリカの銀の産出量（年あたり）
+  figures:
+    - {year: 1545, text: ポトシ銀山の発見（翌年メキシコのサカテカス）}
+    - {year: 1571, text: マニラ建設。アカプルコとの間のガレオン貿易が始まる}
+    - {year: 1590, text: 1年に約1100万ペソ（約270トン）がスペインに届いた（Walton）}
+    - {year: 1600, text: 1580〜1600年ごろの産出は年300トン前後（TePaske）}
+    - {year: 1790, text: 18世紀後半はメキシコの銀が急増し、植民地全体で年600〜900トン（TePaske）}
+    - {year: 1815, text: マニラ・ガレオンの最後の航海}
+  text: >-
+    ポトシ（ペルー副王領、今のボリビア）とメキシコの銀山の銀は、セビリャ（1717年からカディス）へ運ばれ、
+    戦費や輸入代金としてヨーロッパ中に広がった。その一部は喜望峰回りでアジアへ、また太平洋をマニラ・ガレオンで渡り、
+    銀を通貨とした明・清の中国へ流れこんだ。銀が世界の東西を初めて一つの経済で結んだ。
+  uncertainty: >-
+    曲線は銀の産出量の推計（TePaske 2010 など）の形をなぞった目安。密輸が多く、登録された輸送量より実際は多い。
+    航路ごとの割合（share）は Walton の推計（全体の約6割がヨーロッパへ、約16%がアカプルコから直接アジアへ）をもとにした概数。
+  source: "https://ja.wikipedia.org/wiki/ポトシ"
+  sources:
+    - {title: "Spanish treasure fleet（Walton の推計）", url: "https://en.wikipedia.org/wiki/Spanish_treasure_fleet"}
+    - {title: "Manila galleon", url: "https://en.wikipedia.org/wiki/Manila_galleon"}
+    - {title: "J. TePaske, A New World of Gold and Silver (2010)"}
+    - {title: "W. Barrett, World Bullion Flows, 1450–1800 (1990)"}
+    - {title: "D. Flynn & A. Giráldez, Born with a Silver Spoon (1995)"}
+  routes:
+    - id: peru
+      name: ペルーの銀（ポトシ → アリカ → パナマ地峡 → カルタヘナ → ハバナ）
+      from: 1545
+      to: 1739
+      share: [[1545, 0.75], [1600, 0.6], [1650, 0.45], [1700, 0.28], [1739, 0.18]]
+      via: [potosi, "~arica", off_peru_s, off_peru_c, callao, off_trujillo, off_punta_aguja, off_guayaquil, off_ecuador, gulf_of_panama, panama_city, "~portobelo", cartagena, caribbean_w, yucatan_channel, off_cabo_san_antonio, off_cuba_nw, havana]
+    - id: peru_horn
+      name: ペルーの銀（ホーン岬回りでカディスへ。ガレオン船団の廃止後）
+      from: 1740
+      to: 1820
+      share: 0.2
+      via: [potosi, "~arica", [-76.0, -30.0], [-78.0, -48.0], [-76.5, -53.5], [-70.5, -57.2], [-62.0, -55.3], [-56.0, -53.5], [-45.0, -38.0], [-30.0, -15.0], equator_atlantic, off_cape_verde, off_canaries, canaries_mid, off_morocco, cadiz]
+    - id: mexico
+      name: メキシコの銀（グアナフアト → ベラクルス → ハバナ）
+      from: 1548
+      to: 1820
+      share: [[1548, 0.2], [1600, 0.3], [1650, 0.38], [1700, 0.5], [1750, 0.6], [1800, 0.62]]
+      via: [guanajuato, "~mexico_city", "~veracruz", gulf_of_mexico, off_cuba_nw, havana]
+    - id: to_seville
+      name: ハバナ → セビリャ（大西洋の銀船団）
+      from: 1545
+      to: 1717
+      share: [[1545, 0.9], [1600, 0.85], [1650, 0.78], [1700, 0.7]]
+      via: [havana, florida_strait, off_hatteras, off_azores, off_sao_vicente, sanlucar, "~seville"]
+    - id: to_cadiz
+      name: ハバナ → カディス（1717年から）
+      from: 1718
+      to: 1820
+      share: [[1718, 0.7], [1760, 0.62], [1800, 0.6]]
+      via: [havana, florida_strait, off_hatteras, off_azores, off_sao_vicente, cadiz]
+    - id: manila_galleon
+      name: マニラ・ガレオン（アカプルコ → マニラ）
+      from: 1571
+      to: 1815
+      share: [[1571, 0.1], [1600, 0.2], [1650, 0.14], [1700, 0.1], [1750, 0.08], [1800, 0.05]]
+      via: [mexico_city, "~acapulco", off_acapulco, pacific_trade_e, pacific_trade_m, pacific_trade_w, off_guam, off_samar, san_bernardino, [124.0, 12.52], [123.6, 12.8], sibuyan_sea, verde_passage, [120.45, 13.7], manila_bay_mouth, manila]
+    - id: manila_china
+      name: マニラ → 福建（中国のジャンク船）
+      from: 1571
+      to: 1815
+      share: [[1571, 0.1], [1600, 0.2], [1650, 0.14], [1700, 0.1], [1750, 0.08], [1800, 0.05]]
+      via: [manila, manila_bay_mouth, [120.25, 14.3], [119.75, 15.0], [118.9, 21.5], yuegang]
+    - id: europe_asia
+      name: ヨーロッパ → 喜望峰回りでアジアへ（オランダ・イギリスの東インド会社）
+      from: 1600
+      to: 1820
+      share: [[1600, 0.05], [1650, 0.12], [1700, 0.18], [1750, 0.2], [1800, 0.15]]
+      via: [amsterdam, "~texel", north_sea_s, dover_strait, channel_west, off_finisterre, off_canaries, off_cape_verde, equator_atlantic, south_atlantic, off_cape_town, off_agulhas, brouwer_west, brouwer_east, [104.0, -8.0], sunda_strait, off_banten, jakarta, java_sea_w, gaspar_strait, off_pulau_tioman, off_champa, off_hainan, pearl_river_mouth, "~guangzhou"]
+
+- id: sugar
+  name: 砂糖
+  kind: goods
+  movements: [atlantic_slave_trade, columbian_exchange]
+  color: "#c98a1e"
+  weight: 0.95
+  volume:
+    - [1455, 0.001]
+    - [1500, 0.0006]
+    - [1520, 0.001]
+    - [1580, 0.003]
+    - [1630, 0.005]
+    - [1680, 0.01]
+    - [1720, 0.018]
+    - [1760, 0.03]
+    - [1789, 0.05]
+    - [1795, 0.035]
+    - [1820, 0.05]
+    - [1840, 0.09]
+    - [1860, 0.2]
+    - [1880, 0.3]
+    - [1900, 0.5]
+    - [1920, 0.9]
+    - [1925, 1.0]
+    - [1933, 0.55]
+    - [1950, 0.95]
+    - [1959, 0.95]
+  unit: 大西洋のプランテーションからヨーロッパ・北アメリカへの甘蔗糖の輸出（1925年ごろ＝約500万トンを1）
+  figures:
+    - {year: 1500, text: マデイラ島の砂糖は年2000〜3000トンほど}
+    - {year: 1610, text: ブラジル（ペルナンブーコ・バイーア）が世界最大の産地に。年1万トン前後}
+    - {year: 1700, text: カリブ海（バルバドス・ジャマイカ）とブラジルで年5〜6万トン}
+    - {year: 1789, text: サン＝ドマング（ハイチ）だけで年約8万トン。大西洋全体で約25万トン}
+    - {year: 1860, text: キューバが最大の産地に（年50万トン前後）}
+    - {year: 1925, text: キューバの砂糖は年500万トン前後。大部分がアメリカ合衆国へ}
+  text: >-
+    砂糖はマデイラ島・サントメ島で始まった奴隷労働のプランテーションとともに大西洋を渡り、ブラジル、ついでカリブ海の島々で
+    大量につくられた。ヨーロッパでは茶やコーヒーとともに庶民の日用品になり、その需要が大西洋奴隷貿易を支えた。
+    19世紀にはキューバが最大の産地となり、主な行き先はアメリカ合衆国に移った（1960年の禁輸で途絶える）。
+  uncertainty: >-
+    量は Deerr・Mintz などの産出・輸出の推計からの概数（桁の目安）。18世紀までの量は20世紀の1%以下なので、
+    地図の太さは量の平方根にして、初期の流れも見えるようにしている。ヨーロッパの甜菜糖、アジア・太平洋（ジャワ・ハワイなど）の砂糖は含めていない。
+  source: "https://ja.wikipedia.org/wiki/砂糖の歴史"
+  sources:
+    - {title: "History of sugar", url: "https://en.wikipedia.org/wiki/History_of_sugar"}
+    - {title: "Atlantic slave trade（Morgan：砂糖はイギリス最大の輸入品）", url: "https://en.wikipedia.org/wiki/Atlantic_slave_trade"}
+    - {title: "N. Deerr, The History of Sugar (1949–50)"}
+    - {title: "S. Mintz, Sweetness and Power (1985)（『甘さと権力』）"}
+  routes:
+    - id: madeira
+      name: マデイラ島 → リスボン
+      from: 1455
+      to: 1600
+      share: [[1455, 1.0], [1520, 0.6], [1560, 0.15], [1600, 0.05]]
+      via: [funchal, off_madeira, off_sao_vicente, lisbon]
+    - id: sao_tome
+      name: サントメ島 → リスボン
+      from: 1500
+      to: 1620
+      share: [[1500, 0.1], [1550, 0.4], [1580, 0.15], [1620, 0.03]]
+      via: [sao_tome_city, [3.0, 2.0], [-8.0, 3.2], [-14.0, 6.0], off_cape_verde, off_canaries, off_sao_vicente, lisbon]
+    - id: antwerp
+      name: リスボン → アントウェルペン（再輸出）
+      from: 1480
+      to: 1585
+      share: 0.5
+      secondary: true
+      via: [lisbon, off_sao_vicente, off_finisterre, channel_west, dover_strait, [3.3, 51.45], "~antwerp"]
+    - id: amsterdam
+      name: リスボン → アムステルダム（再輸出）
+      from: 1586
+      to: 1700
+      share: [[1586, 0.45], [1650, 0.3], [1700, 0.15]]
+      secondary: true
+      via: [lisbon, off_sao_vicente, off_finisterre, channel_west, dover_strait, north_sea_s, texel, "~amsterdam"]
+    - id: bahia
+      name: バイーア（サルヴァドール） → リスボン
+      from: 1560
+      to: 1900
+      share: [[1560, 0.15], [1600, 0.45], [1630, 0.45], [1680, 0.25], [1720, 0.14], [1760, 0.07], [1800, 0.06], [1850, 0.04], [1900, 0.01]]
+      via: [salvador, off_salvador, [-31.5, -5.0], [-29.0, 18.0], off_azores, off_sao_vicente, lisbon]
+    - id: pernambuco
+      name: ペルナンブーコ（レシフェ） → リスボン
+      from: 1560
+      to: 1900
+      share: [[1560, 0.15], [1600, 0.4], [1630, 0.4], [1680, 0.2], [1720, 0.1], [1760, 0.05], [1800, 0.04], [1850, 0.03], [1900, 0.01]]
+      via: [recife, [-31.5, -5.0], [-29.0, 18.0], off_azores, off_sao_vicente, lisbon]
+    - id: barbados
+      name: バルバドス → ロンドン
+      from: 1645
+      to: 1900
+      share: [[1645, 0.05], [1670, 0.25], [1700, 0.3], [1750, 0.18], [1790, 0.12], [1830, 0.08], [1860, 0.04], [1900, 0.01]]
+      via: [bridgetown, off_barbados, [-50.0, 25.0], [-35.0, 40.0], [-14.0, 49.0], channel_west, dover_strait, thames_mouth, "~london"]
+    - id: jamaica
+      name: ジャマイカ → ロンドン・ブリストル
+      from: 1665
+      to: 1900
+      share: [[1665, 0.02], [1700, 0.15], [1750, 0.25], [1790, 0.25], [1830, 0.15], [1860, 0.05], [1900, 0.01]]
+      via: [kingston_jm, off_kingston, off_tiburon, windward_passage, off_inagua_e, caicos_passage, off_bahamas_e, [-60.0, 33.0], [-35.0, 45.0], [-14.0, 49.0], channel_west, dover_strait, thames_mouth, "~london"]
+    - id: saint_domingue
+      name: サン＝ドマング → ボルドー・ナント
+      from: 1700
+      to: 1803
+      share: [[1700, 0.05], [1740, 0.25], [1789, 0.4], [1791, 0.35], [1793, 0.03], [1803, 0.0]]
+      via: [cap_haitien, [-71.5, 21.5], [-55.0, 33.0], [-25.0, 44.0], biscay, gironde, "~bordeaux"]
+    - id: cuba_us
+      name: キューバ（ハバナ） → ニューヨーク
+      from: 1790
+      to: 1959
+      share: [[1790, 0.03], [1820, 0.12], [1850, 0.35], [1880, 0.5], [1900, 0.6], [1925, 0.75], [1959, 0.75]]
+      via: [havana, florida_strait, off_hatteras, off_sandy_hook, new_york]
+    - id: cuba_europe
+      name: キューバ → ヨーロッパ
+      from: 1800
+      to: 1900
+      share: [[1800, 0.05], [1840, 0.18], [1870, 0.12], [1900, 0.03]]
+      secondary: true
+      via: [havana, florida_strait, [-60.0, 35.0], off_azores, off_finisterre, channel_west, dover_strait, thames_mouth, "~london"]
+
+- id: spices
+  name: 香辛料
+  kind: goods
+  movements: [indian_ocean_trade, age_of_discovery, age_of_commerce_asia]
+  color: "#b0472a"
+  weight: 0.85
+  volume:
+    - [500, 0.06]
+    - [640, 0.04]
+    - [800, 0.08]
+    - [1000, 0.1]
+    - [1100, 0.14]
+    - [1200, 0.2]
+    - [1300, 0.26]
+    - [1348, 0.2]
+    - [1400, 0.27]
+    - [1450, 0.3]
+    - [1498, 0.32]
+    - [1505, 0.3]
+    - [1550, 0.42]
+    - [1600, 0.55]
+    - [1650, 0.75]
+    - [1700, 0.85]
+    - [1750, 0.92]
+    - [1800, 1.0]
+  unit: ヨーロッパの胡椒・香辛料の輸入量（年あたり）
+  figures:
+    - {year: 1400, text: ヴェネツィアの香辛料船団が運んだ胡椒は年1000トン前後（Wake の推計）}
+    - {year: 1498, text: ヴァスコ・ダ・ガマがカリカットに到着}
+    - {year: 1520, text: ポルトガルの胡椒輸入は年2000トン前後}
+    - {year: 1560, text: 紅海・アレクサンドリア経由の道が復活し、ヴェネツィアの輸入がポルトガルに並ぶ}
+    - {year: 1621, text: オランダ東インド会社がバンダ諸島を征服し、ナツメグを独占}
+    - {year: 1700, text: ヨーロッパの胡椒輸入は年5000〜6000トン前後（Wake）}
+  text: >-
+    胡椒はインドのマラバール海岸、クローヴ（丁子）・ナツメグはモルッカ諸島・バンダ諸島でとれた。
+    中世にはムスリム商人が紅海・ペルシア湾まで運び、アレクサンドリア・ベイルートでヴェネツィア商人が買ってヨーロッパに売った。
+    1498年のインド航路の開拓で喜望峰回りの道が開かれ、17世紀にはオランダ東インド会社がバタヴィアを拠点に独占した。
+  uncertainty: >-
+    量は C. Wake（1979）の推計などからの概数。1500年以前は特に不確か。1800年ごろ以後は香辛料が茶・綿製品などに比べて小さな商品になったので、
+    ここでは描いていない（流れが止まったのではない）。航路ごとの割合は概数。
+  source: "https://ja.wikipedia.org/wiki/香辛料貿易"
+  sources:
+    - {title: "Spice trade", url: "https://en.wikipedia.org/wiki/Spice_trade"}
+    - {title: "C. Wake, The changing pattern of Europe's pepper and spice imports, ca 1400–1700 (1979)"}
+    - {title: "香辛料貿易（ウィキペディア）", url: "https://ja.wikipedia.org/wiki/香辛料貿易"}
+  routes:
+    - id: moluccas
+      name: バンダ諸島・アンボン → マラッカ
+      from: 1000
+      to: 1620
+      share: 0.3
+      via: [banda_neira, off_ambon, banda_sea, flores_sea, java_sea_e, java_sea_w, gaspar_strait, [105.6, 0.0], [104.9, 1.45], singapore_strait, singapore_strait_w, off_batu_pahat, malacca]
+    - id: malacca_malabar
+      name: マラッカ → マラバール海岸（カリカット）
+      from: 1000
+      to: 1620
+      share: 0.35
+      via: [malacca, malacca_strait_s, malacca_strait, malacca_strait_n, off_aceh, off_dondra, off_cape_comorin, off_kerala, calicut]
+    - id: red_sea
+      name: カリカット → アデン → 紅海 → カイロ → アレクサンドリア
+      from: 500
+      to: 1630
+      share: [[500, 0.6], [640, 0.3], [800, 0.3], [1000, 0.5], [1100, 0.65], [1200, 0.7], [1300, 0.75], [1450, 0.8], [1500, 0.8], [1505, 0.25], [1520, 0.25], [1550, 0.45], [1570, 0.45], [1600, 0.12], [1630, 0.0]]
+      via: [calicut, [62.0, 13.5], off_socotra_n, gulf_of_aden, aden, off_aden, bab_el_mandeb, red_sea_s, red_sea_mid, red_sea_n, strait_of_gubal, gulf_of_suez, suez, "~cairo", "~alexandria"]
+    - id: alexandria_venice
+      name: アレクサンドリア → ヴェネツィア
+      from: 1000
+      to: 1630
+      share: [[1000, 0.5], [1100, 0.65], [1200, 0.7], [1300, 0.75], [1450, 0.8], [1500, 0.8], [1505, 0.25], [1520, 0.25], [1550, 0.45], [1570, 0.45], [1600, 0.12], [1630, 0.0]]
+      via: [alexandria, off_alexandria, off_crete_s, off_crete_w, ionian, otranto, adriatic_mid, adriatic_n, venice]
+    - id: alexandria_constantinople
+      name: アレクサンドリア → コンスタンティノープル
+      from: 500
+      to: 999
+      share: [[500, 0.6], [640, 0.15], [999, 0.2]]
+      via: [alexandria, off_alexandria, kasos_strait, aegean_s, aegean_mid, [25.7, 38.4], aegean_n, dardanelles, dardanelles_n, marmara, istanbul]
+    - id: gulf
+      name: カリカット → ホルムズ → バスラ → バグダード → アレッポ → ベイルート
+      from: 750
+      to: 1600
+      share: [[750, 0.6], [900, 0.5], [1000, 0.4], [1200, 0.25], [1300, 0.2], [1500, 0.15], [1550, 0.2], [1600, 0.05]]
+      via: [calicut, off_malabar, off_goa, [66.0, 17.5], muscat, gulf_of_oman, gulf_of_oman_n, strait_of_hormuz, south_of_qeshm, persian_gulf, persian_gulf_n, "~basra", "~baghdad", "~aleppo", "~beirut"]
+    - id: beirut_venice
+      name: ベイルート → ヴェネツィア
+      from: 1000
+      to: 1600
+      share: [[1000, 0.4], [1200, 0.25], [1300, 0.2], [1500, 0.15], [1550, 0.2], [1600, 0.05]]
+      via: [beirut, med_east, off_crete_s, off_crete_w, ionian, otranto, adriatic_mid, adriatic_n, venice]
+    - id: portuguese_cape
+      name: コーチン → 喜望峰 → リスボン（ポルトガルのインド航路）
+      from: 1500
+      to: 1663
+      share: [[1500, 0.2], [1503, 0.65], [1520, 0.75], [1550, 0.5], [1600, 0.3], [1640, 0.12], [1663, 0.03]]
+      via: [cochin, [70.0, 5.0], [55.0, -9.0], [52.5, -24.0], [36.0, -37.0], off_agulhas, off_cape_town, st_helena, [-14.0, -7.0], [-28.0, 15.0], off_azores, off_sao_vicente, lisbon]
+    - id: voc_moluccas
+      name: バンダ諸島・アンボン → バタヴィア
+      from: 1600
+      to: 1800
+      share: 0.45
+      via: [banda_neira, off_ambon, banda_sea, flores_sea, java_sea_e, java_sea_w, jakarta]
+    - id: voc_cape
+      name: バタヴィア → 喜望峰 → アムステルダム（オランダ東インド会社）
+      from: 1600
+      to: 1800
+      share: [[1600, 0.2], [1620, 0.6], [1650, 0.7], [1700, 0.7], [1750, 0.65], [1800, 0.6]]
+      via: [jakarta, off_banten, sunda_strait, [104.8, -7.2], [90.0, -14.0], [60.0, -28.0], [36.0, -36.5], off_agulhas, off_cape_town, st_helena, [-18.0, 2.0], [-27.5, 12.0], [-30.0, 28.0], [-14.0, 47.0], channel_west, dover_strait, north_sea_s, texel, "~amsterdam"]
+    - id: eic_cape
+      name: マラバール海岸 → 喜望峰 → ロンドン（イギリス東インド会社）
+      from: 1650
+      to: 1800
+      share: [[1650, 0.05], [1700, 0.15], [1750, 0.25], [1800, 0.3]]
+      via: [cochin, [70.0, 0.0], [62.0, -22.0], [36.0, -36.5], off_agulhas, off_cape_town, st_helena, [-18.0, 2.0], [-27.5, 12.0], [-30.0, 28.0], [-14.0, 47.0], channel_west, dover_strait, thames_mouth, "~london"]
+
+- id: tea
+  name: 茶
+  kind: goods
+  movements: [free_trade, imperialism]
+  color: "#3d7a48"
+  weight: 0.85
+  volume:
+    - [1690, 0.0005]
+    - [1720, 0.004]
+    - [1750, 0.01]
+    - [1770, 0.025]
+    - [1784, 0.05]
+    - [1800, 0.06]
+    - [1830, 0.08]
+    - [1850, 0.13]
+    - [1860, 0.2]
+    - [1880, 0.38]
+    - [1900, 0.62]
+    - [1914, 0.75]
+    - [1930, 0.95]
+    - [1939, 1.0]
+    - [1944, 0.7]
+    - [1955, 1.0]
+    - [1960, 1.0]
+  unit: イギリス（とロシア）の茶の輸入量（1930年代＝約20万トンを1）
+  figures:
+    - {year: 1700, text: イギリス東インド会社の茶の輸入は年数十トン}
+    - {year: 1784, text: 減税法（茶の関税を大きく下げる）で、正規の輸入が年6000トン以上に}
+    - {year: 1800, text: 年約1万トン（2300万ポンド）。ほぼすべて広州から}
+    - {year: 1839, text: アッサムの茶が初めてロンドンで売られる}
+    - {year: 1869, text: スエズ運河の開通。快速帆船（ティー・クリッパー）から蒸気船へ}
+    - {year: 1888, text: イギリスの茶の輸入でインド産が中国産を上回る}
+    - {year: 1900, text: 年約13万トン。インド・セイロンが大部分を占める}
+    - {year: 1850, text: キャフタ経由のロシアの陸路の茶は年5000トン前後}
+  text: >-
+    茶は17世紀後半にオランダ・イギリスの東インド会社が広州から運び始め、18世紀にはイギリスの国民的な飲み物になった。
+    茶の代金の銀の流出を埋めるためのアヘンの密輸がアヘン戦争を招いた。19世紀半ばからはイギリスがインド（アッサム）・セイロンで
+    栽培を広げ、中国の茶に取って代わった。ロシアへはモンゴル・シベリアを越える陸路（キャフタ経由）で運ばれた。
+  uncertainty: >-
+    量はイギリスの輸入統計からの概数（18世紀は密輸が正規の輸入に並ぶほど多かったとされる）。ロシアの陸路の量はさらに不確か。
+    1960年以後は産地・市場が広がって一つの流れとして描けないので省いた。地図の太さは量の平方根。
+  source: "https://ja.wikipedia.org/wiki/茶の歴史"
+  sources:
+    - {title: "History of tea", url: "https://en.wikipedia.org/wiki/History_of_tea"}
+    - {title: "Tea in the United Kingdom", url: "https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom"}
+    - {title: "Commutation Act 1784", url: "https://en.wikipedia.org/wiki/Commutation_Act_1784"}
+    - {title: "Siberian Route（キャフタの茶の道）", url: "https://en.wikipedia.org/wiki/Siberian_Route"}
+    - {title: "角山栄『茶の世界史』（中公新書、1980）"}
+  routes:
+    - id: canton_cape
+      name: 広州 → 喜望峰 → ロンドン（東インド会社の船・ティー・クリッパー）
+      from: 1690
+      to: 1875
+      share: [[1690, 1.0], [1800, 0.88], [1850, 0.8], [1869, 0.6], [1875, 0.2]]
+      via: [guangzhou, "~pearl_river_mouth", off_hainan, off_champa, off_pulau_tioman, gaspar_strait, off_lampung, sunda_strait, [104.8, -7.2], [95.0, -14.0], [60.0, -30.0], [36.0, -36.5], off_agulhas, off_cape_town, st_helena, [-18.0, 2.0], [-27.5, 12.0], [-30.0, 28.0], [-14.0, 47.0], channel_west, dover_strait, thames_mouth, "~london"]
+    - id: canton_suez
+      name: 広州 → スエズ運河 → ロンドン
+      from: 1870
+      to: 1960
+      share: [[1870, 0.3], [1880, 0.3], [1890, 0.18], [1900, 0.08], [1930, 0.05], [1960, 0.04]]
+      via: [guangzhou, "~pearl_river_mouth", off_hainan, off_champa, off_pulau_tioman, [104.6, 1.8], singapore_strait, singapore_strait_w, off_batu_pahat, malacca_strait_s, malacca_strait, malacca_strait_n, off_aceh, off_dondra, arabian_sea, off_socotra_n, gulf_of_aden, bab_el_mandeb, red_sea_s, red_sea_n, strait_of_gubal, gulf_of_suez, suez, "~port_said", off_port_said, off_crete_s, off_capo_passero, sicily_channel, off_sardinia_s, [1.0, 37.6], off_cabo_de_gata, gibraltar_strait, off_sao_vicente, off_finisterre, channel_west, dover_strait, thames_mouth, "~london"]
+    - id: india_cape
+      name: カルカッタ → 喜望峰 → ロンドン（アッサムの茶）
+      from: 1839
+      to: 1869
+      share: [[1839, 0.01], [1860, 0.1], [1869, 0.15]]
+      via: [kolkata, "~hooghly_mouth", bay_of_bengal, off_trincomalee, off_sri_lanka_se, off_dondra, [70.0, -10.0], [50.0, -32.0], [36.0, -36.5], off_agulhas, off_cape_town, st_helena, [-18.0, 2.0], [-27.5, 12.0], [-30.0, 28.0], [-14.0, 47.0], channel_west, dover_strait, thames_mouth, "~london"]
+    - id: india_suez
+      name: カルカッタ → スエズ運河 → ロンドン
+      from: 1870
+      to: 1960
+      share: [[1870, 0.17], [1880, 0.4], [1888, 0.5], [1900, 0.55], [1930, 0.58], [1960, 0.55]]
+      via: [kolkata, "~hooghly_mouth", bay_of_bengal, off_trincomalee, off_sri_lanka_se, off_dondra, arabian_sea, off_socotra_n, gulf_of_aden, bab_el_mandeb, red_sea_s, red_sea_n, strait_of_gubal, gulf_of_suez, suez, "~port_said", off_port_said, off_crete_s, off_capo_passero, sicily_channel, off_sardinia_s, [1.0, 37.6], off_cabo_de_gata, gibraltar_strait, off_sao_vicente, off_finisterre, channel_west, dover_strait, thames_mouth, "~london"]
+    - id: ceylon
+      name: コロンボ → スエズ運河 → ロンドン（セイロンの茶）
+      from: 1880
+      to: 1960
+      share: [[1880, 0.02], [1890, 0.2], [1900, 0.3], [1930, 0.25], [1960, 0.25]]
+      via: [colombo, off_colombo, [70.0, 11.0], off_socotra_n, gulf_of_aden, bab_el_mandeb, red_sea_s, red_sea_n, strait_of_gubal, gulf_of_suez, suez, "~port_said", off_port_said, off_crete_s, off_capo_passero, sicily_channel, off_sardinia_s, [1.0, 37.6], off_cabo_de_gata, gibraltar_strait, off_sao_vicente, off_finisterre, channel_west, dover_strait, thames_mouth, "~london"]
+    - id: kyakhta
+      name: 漢口 → 張家口 → キャフタ → イルクーツク → モスクワ（シベリアの陸路）
+      from: 1730
+      to: 1905
+      mode: land
+      share: [[1730, 0.1], [1800, 0.15], [1850, 0.12], [1880, 0.05], [1900, 0.03], [1905, 0.0]]
+      via: [wuhan, zhangjiakou, ulaanbaatar, kyakhta, irkutsk, krasnoyarsk, tomsk, omsk, [65.5, 57.15], ekaterinburg, perm, kazan, nizhny_novgorod, moscow]
+
+- id: silk_road
+  name: シルクロード（オアシスの道・草原の道）
+  kind: goods
+  movements: [pax_mongolica, tang_cosmopolitan]
+  color: "#8a4f9e"
+  weight: 0.9
+  both: true
+  volume:
+    - [476, 0.35]
+    - [550, 0.5]
+    - [630, 0.7]
+    - [700, 0.9]
+    - [750, 1.0]
+    - [760, 0.6]
+    - [800, 0.5]
+    - [900, 0.35]
+    - [1000, 0.35]
+    - [1100, 0.4]
+    - [1200, 0.38]
+    - [1220, 0.3]
+    - [1260, 0.7]
+    - [1300, 0.95]
+    - [1340, 0.8]
+    - [1370, 0.4]
+    - [1400, 0.5]
+    - [1450, 0.4]
+    - [1500, 0.3]
+    - [1600, 0.18]
+    - [1700, 0.08]
+    - [1760, 0.0]
+  unit: 陸路の東西交易の盛んさ（目安）
+  figures:
+    - {year: 568, text: ソグド人の使節が突厥の使者としてコンスタンティノープルへ}
+    - {year: 751, text: タラス河畔の戦い}
+    - {year: 755, text: 安史の乱。唐が西域から退き、オアシスの道は細る}
+    - {year: 1275, text: マルコ・ポーロが大都（北京）に着いたとされる}
+    - {year: 1340, text: ペゴロッティ『商業の手引き』が、タナから大都までの道を「昼も夜も安全」と記す}
+    - {year: 1405, text: ティムールの死。サマルカンドは15世紀まで交易の中心}
+  text: >-
+    中国の絹・陶磁器と、西アジア・ヨーロッパの銀・ガラス・馬などが、オアシスの都市（敦煌・トゥルファン・サマルカンドなど）を
+    つないで運ばれた。担い手はソグド人、ついでウイグル人・ペルシア人・ムスリム商人。唐の最盛期と、モンゴル帝国が東西を一つにした
+    13〜14世紀（パクス＝モンゴリカ）に最も盛んになり、草原の道（カラコルム → サライ → 黒海）も使われた。
+    16世紀以後は海の道に主役を譲った。物も人も両方向に動いたので、光は両方向に流れる。
+  uncertainty: >-
+    陸路の交易量の統計はなく、曲線は通説の時代区分（唐の最盛期・安史の乱後の衰え・モンゴル時代の繁栄・海の道の台頭）にもとづく目安。
+    実際には決まった1本の道ではなく、多くの道筋の網の目だった。
+  source: "https://ja.wikipedia.org/wiki/シルクロード"
+  sources:
+    - {title: "Silk Road", url: "https://en.wikipedia.org/wiki/Silk_Road"}
+    - {title: "V. Hansen, The Silk Road: A New History (2012)"}
+    - {title: "F. B. Pegolotti, La pratica della mercatura (c.1340)"}
+    - {title: "森安孝夫『シルクロードと唐帝国』（講談社、2007）"}
+  routes:
+    - id: oasis
+      name: 長安 → 敦煌 → 天山南路 → サマルカンド → バグダード → アンティオキア
+      from: 476
+      to: 1760
+      mode: land
+      share: [[476, 1.0], [1250, 0.8], [1350, 0.7], [1500, 1.0]]
+      via: [xian, lanzhou, wuwei, jiuquan, dunhuang, hami, turpan, karashahr, kucha, aksu, kashgar, osh, samarkand, bukhara, merv, nishapur, rayy, hamadan, baghdad, aleppo, antioch]
+    - id: south_tarim
+      name: 敦煌 → ホータン → カシュガル（西域南道）
+      from: 476
+      to: 1000
+      mode: land
+      share: 0.35
+      via: [dunhuang, [88.9, 39.0], [85.5, 38.1], [82.7, 37.05], [79.92, 37.12], yarkand, kashgar]
+    - id: steppe
+      name: 大都 → カラコルム → アルマリク → サライ → タナ（草原の道）
+      from: 1240
+      to: 1370
+      mode: land
+      share: [[1240, 0.3], [1270, 0.5], [1330, 0.5], [1370, 0.2]]
+      via: [beijing, zhangjiakou, karakorum, [95.0, 46.5], [88.0, 45.5], almaliq, otrar, urgench, saraichik, sarai, azov]
+    - id: black_sea
+      name: タナ・カッファ → コンスタンティノープル → ジェノヴァ
+      from: 1260
+      to: 1450
+      share: [[1260, 0.3], [1300, 0.45], [1340, 0.4], [1370, 0.15], [1450, 0.05]]
+      via: [azov, [38.9, 47.08], [38.0, 46.9], [37.4, 46.4], [36.95, 45.6], kerch, off_kerch_s, kaffa, black_sea_mid, bosporus, istanbul, marmara, dardanelles_n, dardanelles, aegean_n, [25.7, 38.4], [24.65, 37.98], [24.6, 37.45], [24.0, 36.6], off_kythira, off_methoni, ionian, [15.4, 37.4], [15.62, 38.12], [15.5, 38.4], tyrrhenian, [9.5, 43.0], genoa]
+    - id: tabriz
+      name: レイ → タブリーズ → トレビゾンド（イル・ハン国の道）
+      from: 1260
+      to: 1460
+      mode: land
+      share: [[1260, 0.25], [1300, 0.35], [1400, 0.25], [1460, 0.1]]
+      via: [rayy, [49.5, 36.3], tabriz, erzurum, trabzon]
+
+- id: indian_ocean
+  name: インド洋の季節風交易
+  kind: goods
+  movements: [indian_ocean_trade, age_of_commerce_asia, sea_islamization]
+  color: "#1f7f8c"
+  weight: 1.0
+  both: true
+  volume:
+    - [500, 0.2]
+    - [700, 0.3]
+    - [800, 0.42]
+    - [880, 0.4]
+    - [1000, 0.5]
+    - [1100, 0.58]
+    - [1200, 0.65]
+    - [1300, 0.8]
+    - [1405, 0.9]
+    - [1450, 0.92]
+    - [1500, 1.0]
+    - [1600, 0.95]
+    - [1700, 0.85]
+    - [1750, 0.75]
+    - [1800, 0.6]
+    - [1850, 0.4]
+  unit: アジアの商人による季節風交易の盛んさ（目安）
+  figures:
+    - {year: 851, text: 『シナ・インド物語』がシーラーフから広州への航海を記す}
+    - {year: 878, text: 黄巣の乱で広州の外国商人が殺され、アラブ・ペルシアの船は中国に来なくなる}
+    - {year: 1330, text: イブン・バットゥータがキルワ・カリカット・泉州を訪れる（1330年代〜40年代）}
+    - {year: 1405, text: 鄭和の第1回の航海（1433年まで7回）}
+    - {year: 1511, text: ポルトガルがマラッカを占領}
+  text: >-
+    夏の南西の季節風と冬の北東の季節風を使って、帆船（ダウ船・ジャンク船）が往復した。アラブ・ペルシア・インド（グジャラート・タミル）・
+    スワヒリ・マレー・中国の商人が、綿織物・香辛料・陶磁器・金・象牙・馬などを運び、港町を通じてイスラーム教も広まった。
+    16世紀からはポルトガル、ついでオランダ・イギリスが加わったが、アジアの商人の交易は19世紀まで続いた。
+  uncertainty: >-
+    交易量の統計はなく、曲線は通説（アッバース朝・唐の時代の発展、宋・元の時代の繁栄、15〜16世紀の最盛期、19世紀の蒸気船と植民地化による変化）にもとづく目安。
+    季節風の交易は双方向なので、光は両方向に流れる。
+  source: "https://ja.wikipedia.org/wiki/海のシルクロード"
+  sources:
+    - {title: "Indian Ocean trade", url: "https://en.wikipedia.org/wiki/Indian_Ocean_trade"}
+    - {title: "K. N. Chaudhuri, Trade and Civilisation in the Indian Ocean (1985)"}
+    - {title: "家島彦一『海が創る文明』（朝日新聞社、1993）"}
+  routes:
+    - id: aden_cambay
+      name: アデン ↔ カンバート（グジャラート）
+      from: 600
+      to: 1850
+      share: 0.6
+      via: [aden, gulf_of_aden, off_socotra_n, arabian_sea, off_diu, gulf_of_cambay, "~cambay"]
+    - id: siraf
+      name: シーラーフ ↔ マラバール海岸（アッバース朝の時代）
+      from: 750
+      to: 1100
+      share: 0.7
+      via: [siraf, [52.6, 27.35], [54.2, 26.2], south_of_qeshm, strait_of_hormuz, gulf_of_oman_n, gulf_of_oman, muscat, [66.0, 17.5], off_goa, off_malabar, calicut]
+    - id: hormuz
+      name: ホルムズ ↔ マラバール海岸
+      from: 1300
+      to: 1850
+      share: 0.6
+      via: [hormuz, strait_of_hormuz, gulf_of_oman_n, gulf_of_oman, muscat, [66.0, 17.5], off_goa, off_malabar, calicut]
+    - id: swahili
+      name: キルワ ↔ モンバサ ↔ マリンディ ↔ アデン（スワヒリ海岸）
+      from: 900
+      to: 1850
+      share: 0.45
+      via: [kilwa, mafia_channel, [39.75, -7.0], zanzibar_channel, zanzibar_town, mombasa, [40.0, -3.7], malindi, off_mogadishu, off_hobyo, off_hafun, off_guardafui, gulf_of_aden, aden]
+    - id: malindi_calicut
+      name: マリンディ ↔ カリカット（季節風の横断）
+      from: 1000
+      to: 1850
+      share: 0.25
+      via: [malindi, [55.0, 2.0], [68.0, 8.5], calicut]
+    - id: malabar_malacca
+      name: カリカット ↔ マラッカ
+      from: 600
+      to: 1850
+      share: 0.7
+      via: [calicut, off_kerala, off_cape_comorin, off_dondra, off_aceh, malacca_strait_n, malacca_strait, malacca_strait_s, malacca]
+    - id: malacca_china
+      name: マラッカ ↔ 広州
+      from: 600
+      to: 1850
+      share: 0.6
+      via: [malacca, off_batu_pahat, singapore_strait_w, singapore_strait, [104.6, 1.8], off_pulau_tioman, off_champa, off_hainan, pearl_river_mouth, "~guangzhou"]
+    - id: quanzhou
+      name: 南シナ海 ↔ 泉州（宋・元の時代）
+      from: 1000
+      to: 1450
+      share: 0.5
+      via: [off_hainan, [116.0, 21.6], taiwan_strait, quanzhou]
+    - id: zheng_he
+      name: 鄭和の南海遠征（南京 → マラッカ → カリカット → ホルムズ）
+      from: 1405
+      to: 1433
+      share: 0.3
+      both: false
+      via: [nanjing, "~yangtze_mouth", off_zhejiang, taiwan_strait, [116.0, 21.6], off_hainan, off_champa, off_pulau_tioman, [104.6, 1.8], singapore_strait, singapore_strait_w, off_batu_pahat, malacca, malacca_strait_s, malacca_strait, malacca_strait_n, off_aceh, off_dondra, off_cape_comorin, off_kerala, calicut, [66.0, 17.5], muscat, gulf_of_oman, gulf_of_oman_n, strait_of_hormuz, hormuz]

@@ -9,6 +9,7 @@ data/
   polities/*.yaml      政体（国）
   regions/*.yaml       地域（ピースの集まり）と、その所属の変遷
   events/*.yaml        出来事
+  flows/*.yaml         世界をめぐる流れ（銀・砂糖・奴隷貿易・移民など。形式は docs/flows-format.md）
 ```
 
 ## 年の決まり

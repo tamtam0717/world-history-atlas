@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 import { buildPeople } from "./people.mjs";
+import { buildFlows } from "./build_flows.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -1000,6 +1001,9 @@ const capitalIso = new Map();
 }
 // ---- 人物の一生（data/people。docs/data-format.md の「人物」）。道筋は people.json に分け、人物を選んだときに読む ----
 const people = buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, events, range: meta.range });
+// ---- 世界をめぐる流れ（data/flows、docs/flows-format.md） ----
+const flows = buildFlows({ dataDir: DATA, loadDir, cities, movementIds, warn });
+
 const atlas = {
   generated: new Date().toISOString(),
   range: meta.range,
@@ -1018,6 +1022,7 @@ const atlas = {
   language,
   movements,
   movementRegions,
+  flows,
   colonies,
   histories,
   // 人物の索引（検索・リンク用。道筋は public/data/people.json）と、君主名 → 人物（"政体ID|君主名" → 人物 ID）
@@ -1071,7 +1076,7 @@ console.log(
 console.log(
   `言語：地域 ${lang.allRegions.length}（変遷あり ${lang.tlRegions.length}） / ピース ${language.pieceTimelines.filter((t) => t.length > 0).length}/${pieces.length} にデータあり`,
 );
-console.log(`潮流：${movements.length} / 植民地：${colonies.length} / 〇〇史：${histories.length} / 人物：${people.full.length}`);
+console.log(`潮流：${movements.length} / 流れ：${flows.length} / 植民地：${colonies.length} / 〇〇史：${histories.length} / 人物：${people.full.length}`);
 for (const w of warnings) console.warn("警告: " + w);
 if (missingYears) {
   for (const y of missingYears) {
