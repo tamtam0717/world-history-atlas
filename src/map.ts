@@ -2205,6 +2205,16 @@ export class AtlasMap {
     setTimeout(() => m.remove(), 3500);
   }
 
+  /** 地球儀の全体（見かけの直径が高さの frac 倍）が見える拡大率（人物の一生で、世界一周などの道筋を見せるとき） */
+  worldZoom(lat: number, frac = 0.86): number {
+    return Math.max(this.map.getMinZoom(), this.globeZoom(lat, frac));
+  }
+
+  /** MapLibre の地図そのもの（人物の道筋など、別のモジュールが自分のレイヤーを重ねるときに使う） */
+  get ml(): MLMap {
+    return this.map;
+  }
+
   setBottomInset(px: number) {
     if (px === this.bottomInset) return;
     this.bottomInset = px;

@@ -1,0 +1,252 @@
+# 人物の一生（1453〜1789年ごろに活躍した人物）。書き方は docs/data-format.md の「人物」
+# 海の移動は by: sea（陸地を避ける経路を自動で求める）。歴史上の航路が最短の道と違うところは via で通る点を足した。
+
+- id: columbus
+  name: コロンブス
+  aliases: [クリストファー＝コロンブス, クリストバル＝コロン]
+  en: Christopher Columbus
+  born: 1451
+  died: 1506
+  title: 航海者（大西洋横断）
+  summary: "ジェノヴァ出身の航海者。地球球体説にもとづき西回りでアジアをめざし、スペイン女王イサベルの援助で大西洋を横断して西インド諸島に着いた（1492）。4回の航海を行った。"
+  roles:
+    - {from: 1451, role: youth, label: 生い立ち}
+    - {from: 1476, role: trade, label: 船乗り・商人}
+    - {from: 1492, role: voyage, label: 提督（大西洋横断）}
+    - {from: 1493, role: ruler, label: 提督・インディアスの副王・総督}
+    - {from: 1500, role: exile, label: 逮捕・総督の解任}
+    - {from: 1502, role: voyage, label: 提督（第4回航海）}
+    - {from: 1504, role: voyage, label: 提督（晩年）}
+  stops:
+    - {year: 1451, city: genoa, text: "ジェノヴァの毛織物職人の家に生まれる。若くして船に乗った。"}
+    - {year: 1476, city: lisbon, by: sea, text: "乗っていた船団がポルトガル沖で襲われ、泳いでたどり着いたポルトガルに住む。"}
+    - {year: 1479, at: [-16.91, 32.65], place: マデイラ諸島, by: sea, text: "結婚してマデイラ諸島に住み、大西洋の航海を重ねる。トスカネリの地球球体説を知った。"}
+    - {year: 1484, city: lisbon, by: sea, text: "ポルトガル王ジョアン2世に西回り航海を提案するが、退けられる。"}
+    - {year: 1485, at: [-6.92, 37.21], place: パロス（ラ・ラビダ修道院）, by: sea, text: "スペインに移り、ラ・ラビダ修道院の修道士の助けで両王に近づく。"}
+    - {year: 1492, at: [-3.72, 37.19], place: サンタフェ（グラナダ）, text: "グラナダ陥落の後、イサベル女王とサンタフェ協約を結ぶ。", event: グラナダ陥落（レコンキスタの完了）}
+    - {year: 1492, at: [-6.92, 37.21], place: パロス, role: voyage, text: "8月3日、サンタ＝マリア号など3隻でパロス港を出航する。", major: true}
+    - {year: 1492, at: [-17.11, 28.09], place: カナリア諸島（ゴメラ島）, by: sea, text: "カナリア諸島で船を直し、9月6日に西へ向かう。"}
+    - {year: 1492, at: [-74.5, 24.05], place: サン・サルバドル島（グアナハニ）, by: sea, via: [[-40.0, 27.0]], text: "10月12日、バハマ諸島のグアナハニ島に上陸し、サン・サルバドルと名づける。そこをアジアの一部と信じた。", event: コロンブスのアメリカ到達, major: true}
+    - {year: 1492, at: [-75.68, 21.08], place: キューバ島, by: sea}
+    - {year: 1492, at: [-72.1, 19.75], place: エスパニョーラ島（ラ・ナビダ）, by: sea, text: "旗艦が座礁し、エスパニョーラ島に乗組員を残してラ・ナビダ砦を築く。", event: ラ・ナビダ砦}
+    - {year: 1493, city: lisbon, by: sea, via: [[-50.0, 35.0], [-27.2, 38.6]], text: "嵐でアゾレス諸島・リスボンに寄ってから帰る。"}
+    - {year: 1493, city: barcelona, text: "バルセロナで両王に迎えられ、「インディアス」の副王・総督に任じられる。", major: true}
+    - {year: 1493, city: cadiz, text: "17隻・1200人余りの大船団で第2回の航海に出る。"}
+    - {year: 1493, at: [-61.37, 15.42], place: ドミニカ島, by: sea, via: [[-17.1, 28.1]]}
+    - {year: 1494, at: [-71.08, 19.89], place: エスパニョーラ島（イサベラ）, by: sea, text: "植民地イサベラを建てるが、先住民の反抗と入植者の不満に悩む。", event: コロンブスの第2回航海とイサベラの建設}
+    - {year: 1496, city: cadiz, by: sea}
+    - {year: 1498, at: [-61.0, 10.1], place: トリニダード島, by: sea, via: [[-17.1, 28.1], [-23.5, 14.9]], text: "第3回の航海。カーボベルデから南寄りに渡り、トリニダード島に着く。"}
+    - {year: 1498, at: [-62.3, 10.6], place: パリア半島, by: sea, text: "南アメリカ大陸の岸に上陸する。オリノコ川の大量の水を見て、大陸があると考えた。", event: コロンブスが南アメリカ大陸に到達}
+    - {year: 1498, city: santo_domingo, by: sea}
+    - {year: 1500, city: cadiz, by: sea, role: exile, text: "失政をとがめられて総督を解任され、鎖につながれて本国へ送られる。"}
+    - {year: 1501, city: granada, text: "両王に釈放されるが、総督の地位は戻らなかった。"}
+    - {year: 1502, city: cadiz, role: voyage, text: "最後の第4回の航海に出る。"}
+    - {year: 1502, at: [-85.9, 16.45], place: ホンジュラス沖, by: sea, via: [[-61.0, 14.6]], text: "アジアへの海峡を探して中央アメリカの岸を南へたどる。", event: コロンブスの第4回航海}
+    - {year: 1503, at: [-80.85, 9.0], place: ベラグア（パナマ）, by: sea}
+    - {year: 1503, at: [-77.2, 18.44], place: ジャマイカ島, by: sea, text: "船が虫に食われて動けなくなり、ジャマイカ島に1年ほど取り残される。"}
+    - {year: 1504, city: santo_domingo, by: sea}
+    - {year: 1504, city: seville, by: sea, text: "スペインに帰る。後ろ盾のイサベル女王はその年に死んだ。"}
+    - {year: 1506, city: valladolid, text: "バリャドリードで死去。最後まで、着いた所をアジアだと信じていたといわれる。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/クリストファー・コロンブス"
+
+- id: vasco_da_gama
+  name: ヴァスコ＝ダ＝ガマ
+  aliases: [ヴァスコ・ダ・ガマ, バスコ＝ダ＝ガマ]
+  en: Vasco da Gama
+  born: 1460
+  died: 1524
+  title: 航海者（インド航路）
+  summary: "ポルトガルの航海者。喜望峰を回ってインド西岸のカリカットに着き（1498）、ヨーロッパからインドへの航路を開いた。"
+  roles:
+    - {from: 1460, role: youth, label: 生い立ち}
+    - {from: 1497, role: voyage, label: インド航路の艦隊司令}
+    - {from: 1503, role: trade, label: 貴族（ヴィディゲイラ伯）}
+    - {from: 1524, role: ruler, label: インド副王}
+  stops:
+    - {year: 1460, at: [-8.87, 37.96], place: シネス, text: "ポルトガル南部の港町シネスの貴族の家に生まれる（生年は1469年ごろとも）。"}
+    - {year: 1497, city: lisbon, role: voyage, text: "7月8日、4隻・約170人でリスボンを出航する。", major: true}
+    - {year: 1497, at: [-23.52, 14.92], place: カーボベルデ諸島, by: sea}
+    - {year: 1497, at: [18.0, -32.7], place: セントヘレナ湾, by: sea, via: [[-26.0, 0.0], [-30.0, -20.0], [-15.0, -33.0]], text: "陸地を離れて南大西洋を大きく回り（約3か月）、アフリカ南部の岸に戻る。"}
+    - {year: 1497, at: [18.47, -34.36], place: 喜望峰, by: sea, text: "11月22日に喜望峰を回る。"}
+    - {year: 1498, at: [40.74, -15.03], place: モザンビーク島, by: sea, text: "ムスリム商人の港に寄る。", event: ヴァスコ・ダ・ガマがモザンビーク島に寄港}
+    - {year: 1498, city: mombasa, by: sea}
+    - {year: 1498, city: malindi, by: sea, text: "マリンディの王と結び、インド洋を渡る水先案内人を得る。", event: ヴァスコ・ダ・ガマがマリンディに寄港}
+    - {year: 1498, city: calicut, by: sea, text: "5月20日、季節風に乗ってインド西岸のカリカットに着く。", event: ヴァスコ・ダ・ガマのインド到達, major: true}
+    - {year: 1499, city: mogadishu, by: sea, text: "帰路、逆風に苦しみながらアフリカに戻る。", event: ガマがモガディシュを砲撃}
+    - {year: 1499, city: malindi, by: sea}
+    - {year: 1499, city: lisbon, by: sea, text: "9月にリスボンへ帰る。乗組員の半数以上を失ったが、持ち帰った香辛料は航海の費用の何十倍もの利益になった。", major: true}
+    - {year: 1502, city: lisbon, text: "20隻の艦隊で第2回の航海に出る。"}
+    - {year: 1502, city: kilwa, by: sea, via: [[-26.0, 0.0], [-25.0, -25.0], [20.0, -37.0]], text: "キルワの王を脅して貢納させる。"}
+    - {year: 1502, city: calicut, by: sea, text: "カリカットを砲撃し、メッカ帰りの巡礼船を焼く。"}
+    - {year: 1503, city: cochin, by: sea, text: "コーチンに商館を置く。"}
+    - {year: 1503, city: lisbon, by: sea, via: [[20.0, -37.0], [-25.0, -25.0]], role: trade}
+    - {year: 1524, city: lisbon, role: ruler, text: "インド副王に任じられ、ふたたびインドへ向かう。"}
+    - {year: 1524, city: goa, by: sea, via: [[-26.0, 0.0], [-25.0, -25.0], [20.0, -37.0]], text: "ポルトガル領インドの中心ゴアに着き、腐敗した役人を改める。"}
+    - {year: 1524, city: cochin, by: sea, text: "12月24日、コーチンで病死する。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/ヴァスコ・ダ・ガマ"
+
+- id: magellan
+  name: マゼラン
+  aliases: [マガリャンイス, フェルナン＝デ＝マガリャンイス]
+  en: Ferdinand Magellan
+  born: 1480
+  died: 1521
+  title: 航海者（世界周航）
+  summary: "ポルトガル出身の航海者。スペイン王カルロス1世の援助で西回りで香辛料諸島（モルッカ諸島）をめざし、南米南端の海峡（マゼラン海峡）を抜けて太平洋を横断した。フィリピンで戦死したが、部下が帰国して初の世界周航を果たした。"
+  roles:
+    - {from: 1480, role: youth, label: 生い立ち}
+    - {from: 1505, role: conquest, label: ポルトガル軍の兵士（インド・マラッカ）}
+    - {from: 1513, role: conquest, label: モロッコ遠征の兵士}
+    - {from: 1517, role: trade, label: スペインに移る}
+    - {from: 1519, role: voyage, label: 西回り艦隊の司令}
+  stops:
+    - {year: 1480, at: [-7.57, 41.27], place: サブローザ（ポルトガル北部）, text: "ポルトガル北部の小貴族の家に生まれる（生地はポルトとも）。"}
+    - {year: 1492, city: lisbon, text: "リスボンの宮廷で王妃の小姓として仕え、航海術を学ぶ。"}
+    - {year: 1505, city: cochin, by: sea, via: [[-26.0, 0.0], [-25.0, -25.0], [20.0, -37.0]], text: "初代インド副王アルメイダの艦隊に加わってインドへ渡る。"}
+    - {year: 1509, at: [70.98, 20.71], place: ディーウ沖, by: sea, text: "ディーウ沖の海戦でマムルーク朝・グジャラートの艦隊と戦い、負傷する。", event: ディーウ沖の海戦}
+    - {year: 1511, city: malacca, by: sea, text: "アルブケルケのマラッカ占領に加わる。香辛料諸島のことを知った。"}
+    - {year: 1512, city: lisbon, by: sea, via: [[20.0, -37.0], [-25.0, -25.0]]}
+    - {year: 1513, at: [-8.34, 33.29], place: アザンムール（モロッコ）, by: sea, text: "モロッコ遠征で脚に傷を負う。のちに王の不興を買った。"}
+    - {year: 1517, city: seville, text: "ポルトガルを去ってスペインに移り、西回りで香辛料諸島へ行く計画をスペイン王カルロス1世に認めさせる（1518）。"}
+    - {year: 1519, at: [-6.35, 36.78], place: サンルーカル, role: voyage, text: "9月20日、5隻・約270人でサンルーカルを出航する。", major: true}
+    - {year: 1519, at: [-16.25, 28.47], place: テネリフェ島, by: sea}
+    - {year: 1519, city: rio_de_janeiro, by: sea, via: [[-17.0, 9.0], [-30.0, -5.0]], text: "大西洋を渡り、リオデジャネイロの湾に寄る。"}
+    - {year: 1520, at: [-56.4, -35.0], place: ラプラタ川の河口, by: sea, text: "大きな河口を海峡かと思って調べる。"}
+    - {year: 1520, at: [-67.72, -49.31], place: サン・フリアン湾, by: sea, text: "冬を越すあいだに起きた船長たちの反乱をしずめる。1隻を失った。"}
+    - {year: 1520, at: [-68.35, -52.35], place: マゼラン海峡の入り口, by: sea, text: "10月21日、南米南端の海峡の入り口を見つける。"}
+    - {year: 1520, at: [-74.7, -52.72], place: マゼラン海峡の出口, via: [[-69.6, -52.5], [-70.45, -52.72], [-70.9, -53.1], [-71.2, -53.75], [-71.5, -53.85], [-72.35, -53.55], [-73.2, -53.1], [-74.2, -52.85]], text: "1隻が逃げ帰るなか、38日かけて海峡を抜け、穏やかな大洋を「太平洋」と名づける。", major: true}
+    - {year: 1521, at: [144.66, 13.3], place: グアム島, by: sea, via: [[-76.0, -45.0], [-80.0, -33.0], [-110.0, -20.0], [-150.0, -5.0], [175.0, 10.0]], text: "壊血病と飢えに苦しみながら3か月余りで太平洋を横断し、グアム島に着く。", event: マゼランの艦隊がグアムに到達, major: true}
+    - {year: 1521, at: [125.08, 9.93], place: リマサワ島, by: sea, text: "フィリピンに着き、最初のミサを行う。"}
+    - {year: 1521, city: cebu, by: sea, text: "セブの王をキリスト教に改宗させる。"}
+    - {year: 1521, at: [123.98, 10.31], place: マクタン島, by: sea, text: "改宗を拒んだマクタン島の首長ラプラプと戦い、戦死する。残った部下はエルカーノに率いられて1522年にスペインへ帰り、初の世界周航を果たした。", event: マゼランがマクタン島の戦いで戦死}
+  source:
+    - "https://ja.wikipedia.org/wiki/フェルディナンド・マゼラン"
+
+- id: cortes
+  name: コルテス
+  aliases: [エルナン＝コルテス]
+  en: Hernán Cortés
+  born: 1485
+  died: 1547
+  title: 征服者（アステカ王国）
+  summary: "スペインの征服者（コンキスタドール）。わずかな兵で、アステカ王国と敵対する先住民と結んで都テノチティトランを攻め、アステカ王国を滅ぼした（1521）。"
+  roles:
+    - {from: 1485, role: youth, label: 生い立ち}
+    - {from: 1504, role: trade, label: 植民者（書記）}
+    - {from: 1511, role: conquest, label: 征服者（コンキスタドール）}
+    - {from: 1522, role: ruler, label: ヌエバ＝エスパーニャの総督}
+    - {from: 1528, role: trade, label: オアハカ盆地侯}
+  stops:
+    - {year: 1485, at: [-5.96, 38.96], place: メデジン（スペイン）, text: "エストレマドゥーラ地方の小貴族の家に生まれる。"}
+    - {year: 1499, at: [-5.66, 40.96], place: サラマンカ, role: study, text: "サラマンカで法律を学ぶが、2年でやめる。"}
+    - {year: 1504, city: santo_domingo, by: sea, via: [[-17.1, 28.1]], text: "新大陸に渡り、エスパニョーラ島で書記をする。"}
+    - {year: 1511, at: [-75.82, 20.02], place: キューバ島, by: sea, text: "ベラスケスのキューバ征服に加わる。"}
+    - {year: 1519, at: [-86.95, 20.5], place: コスメル島, by: sea, text: "ベラスケスの命令にそむき、約500人・11隻でメキシコへ向かう。", major: true}
+    - {year: 1519, at: [-92.65, 18.5], place: タバスコ, by: sea, text: "マヤ人の地で、のちに通訳となるマリンチェを得る。"}
+    - {year: 1519, city: veracruz, by: sea, text: "ベラクルスの町を建て、船を沈めて退路を断つ。"}
+    - {year: 1519, city: tlaxcala, text: "アステカと敵対するトラスカラと同盟する。"}
+    - {year: 1519, at: [-98.3, 19.06], place: チョルーラ, text: "チョルーラで住民を虐殺する。"}
+    - {year: 1519, city: mexico_city, place: テノチティトラン, text: "11月、モクテスマ2世に迎えられて湖上の都テノチティトランに入り、王を人質にとる。", event: コルテスがテノチティトランに入る, major: true}
+    - {year: 1520, at: [-98.75, 19.69], place: オトゥンバ, text: "住民の反乱で都を追われ、多くの兵を失う（悲しき夜）。オトゥンバで追撃を退けてトラスカラへ逃れた。", event: 悲しき夜（ノチェ・トリステ）}
+    - {year: 1520, city: tlaxcala}
+    - {year: 1521, city: mexico_city, place: テノチティトラン, text: "湖に船を浮かべて都を囲み、天然痘の流行もあって8月に陥落させる。アステカ王国は滅んだ。", event: テノチティトランの陥落（アステカ王国の滅亡）, major: true}
+    - {from: 1522, to: 1523, city: mexico_city, role: ruler, text: "廃墟の上にメキシコ市を建て、ヌエバ＝エスパーニャの総督となる。"}
+    - {year: 1525, at: [-91.5, 18.0], place: アカラン, role: conquest, text: "ホンジュラス遠征の途中、連れていたアステカ最後の王クアウテモックを処刑する。", event: クアウテモックの処刑}
+    - {year: 1525, at: [-85.95, 15.92], place: トルヒーヨ（ホンジュラス）}
+    - {year: 1526, city: veracruz, by: sea}
+    - {year: 1526, city: mexico_city, text: "メキシコ市に戻るが、総督の権限は奪われていた。"}
+    - {year: 1528, city: seville, by: sea, via: [[-82.4, 23.4], [-79.9, 25.2]], text: "スペインに帰って王に訴える。"}
+    - {year: 1529, city: toledo, text: "カルロス1世からオアハカ盆地侯の位を与えられる。"}
+    - {year: 1530, city: veracruz, by: sea, via: [[-17.1, 28.1]]}
+    - {year: 1530, at: [-99.23, 18.92], place: クエルナバカ, text: "クエルナバカに館を建てて住み、砂糖や銀の事業を営む。"}
+    - {year: 1535, at: [-99.89, 16.85], place: アカプルコ, text: "太平洋岸で船を造る。"}
+    - {year: 1535, at: [-110.31, 24.14], place: カリフォルニア半島（ラパス）, by: sea, role: voyage, text: "カリフォルニア半島に植民を試みるが失敗する。"}
+    - {year: 1536, at: [-99.23, 18.92], place: クエルナバカ, by: sea}
+    - {year: 1540, city: seville, by: sea, via: [[-96.0, 19.3], [-82.4, 23.4], [-79.9, 25.2]], text: "スペインに戻る。"}
+    - {year: 1541, at: [3.06, 36.75], place: アルジェ, by: sea, role: conquest, text: "カルロス1世のアルジェ遠征に加わるが、遠征は嵐で失敗する。"}
+    - {year: 1547, at: [-6.06, 37.38], place: カスティリェハ・デ・ラ・クエスタ, by: sea, text: "新大陸に帰れないまま、セビリャの近くで死去。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/エルナン・コルテス"
+
+- id: xavier
+  name: フランシスコ＝ザビエル
+  aliases: [ザビエル, フランシスコ・ザビエル]
+  en: Francis Xavier
+  born: 1506
+  died: 1552
+  title: イエズス会の宣教師
+  summary: "スペイン（ナバラ）出身のイエズス会の宣教師。ロヨラらとイエズス会をつくり、ポルトガル王の求めでインド・東南アジアで布教し、1549年に鹿児島に来て日本に初めてキリスト教を伝えた。"
+  roles:
+    - {from: 1506, role: youth, label: 生い立ち}
+    - {from: 1525, role: study, label: パリ大学の学生}
+    - {from: 1534, role: faith, label: イエズス会士}
+    - {from: 1541, role: faith, label: 宣教師（アジアへ）}
+  stops:
+    - {year: 1506, at: [-1.21, 42.59], place: ハビエル城（ナバラ）, text: "ナバラ王国のハビエル城に、貴族の子として生まれる。"}
+    - {year: 1525, city: paris, text: "パリ大学で学び、イグナティウス＝ロヨラと出会う。"}
+    - {year: 1534, city: paris, text: "ロヨラら7人でモンマルトルの丘で誓いを立てる（イエズス会の始まり）。", major: true}
+    - {year: 1537, city: venice, text: "ヴェネツィアで司祭になる。"}
+    - {year: 1538, city: rome, text: "ローマで活動する。1540年にイエズス会が教皇に認められた。", event: イエズス会の認可}
+    - {year: 1540, city: lisbon, text: "ポルトガル王ジョアン3世の求めで、アジアの布教に送られる。"}
+    - {year: 1541, at: [40.74, -15.03], place: モザンビーク島, by: sea, via: [[-26.0, 0.0], [-25.0, -25.0], [20.0, -37.0]], text: "4月にリスボンを出航し、モザンビークで冬を越す。"}
+    - {year: 1542, city: goa, by: sea, text: "5月、ポルトガル領インドの中心ゴアに着く。", event: ザビエルがゴアに到着, major: true}
+    - {year: 1543, at: [78.13, 8.79], place: 漁夫海岸（トゥティコリン）, by: sea, text: "南インドの漁民（パラヴァ人）の村々で布教する。"}
+    - {year: 1545, city: malacca, by: sea, text: "マラッカへ移る。"}
+    - {year: 1546, city: ambon, by: sea, text: "香辛料諸島（モルッカ諸島）のアンボン・テルナテで布教する。"}
+    - {year: 1546, city: ternate, by: sea}
+    - {year: 1547, city: malacca, by: sea, text: "マラッカで日本人アンジロー（ヤジロウ）に会い、日本への布教を決める。"}
+    - {year: 1548, city: goa, by: sea}
+    - {year: 1549, city: malacca, by: sea}
+    - {year: 1549, city: kagoshima, by: sea, text: "8月15日、アンジローの故郷鹿児島に上陸し、島津貴久の許しを得て布教する。", event: ザビエルが鹿児島に来る, major: true}
+    - {year: 1550, at: [129.55, 33.37], place: 平戸, by: sea, text: "ポルトガル船の来る平戸で布教する。"}
+    - {year: 1550, at: [131.47, 34.18], place: 山口}
+    - {year: 1551, city: kyoto, by: sea, text: "天皇に布教の許しを得ようと京都に行くが、戦乱で荒れていて会えなかった。"}
+    - {year: 1551, at: [131.47, 34.18], place: 山口, by: sea, text: "大内義隆の許しを得て、山口で布教する。"}
+    - {year: 1551, at: [131.61, 33.24], place: 豊後府内, by: sea, text: "大友義鎮（宗麟）に招かれる。11月に日本を離れた。"}
+    - {year: 1552, city: goa, by: sea, via: [[102.25, 2.19]], text: "インドに戻り、中国への布教を準備する。"}
+    - {year: 1552, at: [112.8, 21.72], place: 上川島, by: sea, text: "明は外国人の入国を許さず、広州の沖の上川島で中国に渡る機会を待つうちに、12月に病死する。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/フランシスコ・ザビエル"
+
+- id: peter_the_great
+  name: ピョートル1世
+  aliases: [ピョートル大帝]
+  en: Peter the Great
+  born: 1672
+  died: 1725
+  title: ロシア皇帝
+  summary: "ロシアのツァーリ（皇帝）。西欧を視察して技術・制度を取り入れ（西欧化）、北方戦争でスウェーデンを破ってバルト海に進出し、新都サンクト＝ペテルブルクを建てた。"
+  roles:
+    - {from: 1672, role: youth, label: 生い立ち}
+    - {from: 1682, role: ruler, label: ツァーリ}
+    - {from: 1697, role: study, label: 大使節団（偽名で西欧を学ぶ）}
+    - {from: 1698, role: ruler, label: ツァーリ}
+    - {from: 1721, role: ruler, label: ロシア皇帝（インペラートル）}
+  rulers: [russia]
+  stops:
+    - {year: 1672, city: moscow, text: "ツァーリのアレクセイの子としてモスクワに生まれる。"}
+    - {year: 1682, city: moscow, text: "10歳で異母兄イヴァン5世と共同のツァーリになる（実権は姉ソフィア）。", event: ピョートル1世の即位}
+    - {year: 1693, city: arkhangelsk, text: "ロシア唯一の海港アルハンゲリスクで海と船を知る。"}
+    - {year: 1696, city: azov, role: conquest, text: "艦隊を造ってオスマン帝国のアゾフを落とす。", event: ロシアのアゾフ占領}
+    - {year: 1697, city: riga, text: "約250人の大使節団に偽名で加わり、西欧へ出発する。", event: ピョートル1世の大使節団, major: true}
+    - {year: 1697, city: konigsberg}
+    - {year: 1697, city: amsterdam, text: "オランダの造船所で職人として働き、造船を学ぶ。"}
+    - {year: 1698, city: london, text: "イギリスで造船所・造幣局・議会を見学する。"}
+    - {year: 1698, city: vienna, via: [[4.3, 51.9]], text: "ウィーンを訪れるが、銃兵隊の反乱の報で急いで帰国する。"}
+    - {year: 1698, city: moscow, role: ruler, text: "銃兵隊を厳しく処罰し、貴族にひげを剃らせるなど西欧化を進める。"}
+    - {year: 1700, city: narva, role: conquest, text: "北方戦争を始めるが、スウェーデン王カール12世にナルヴァで大敗する。", event: 北方戦争（大北方戦争）はじまる}
+    - {year: 1703, city: st_petersburg, text: "ネヴァ川の河口に要塞を築き、新しい都サンクト＝ペテルブルクの建設を始める。", event: サンクト・ペテルブルクの建設, major: true}
+    - {year: 1709, city: poltava, role: conquest, text: "ポルタヴァの戦いでカール12世を破る。", event: ポルタヴァの戦い, major: true}
+    - {year: 1711, at: [28.2, 46.6], place: プルート川, role: conquest, text: "オスマン帝国との戦いで包囲され、アゾフを返して講和する。", event: プルート条約}
+    - {year: 1712, city: st_petersburg, text: "都をサンクト＝ペテルブルクに移す。"}
+    - {year: 1716, city: copenhagen}
+    - {year: 1717, city: amsterdam}
+    - {year: 1717, city: paris, text: "2度目の西欧旅行で、幼いルイ15世と会う。"}
+    - {year: 1721, city: st_petersburg, text: "ニスタット条約でバルト海東岸を得る。元老院から「皇帝（インペラートル）」の称号を受け、ロシア帝国が成立する。", event: ニスタット条約, major: true}
+    - {year: 1722, city: astrakhan, role: conquest}
+    - {year: 1722, city: derbent, by: sea, role: conquest, text: "カスピ海を渡ってペルシアに遠征し、デルベントを取る。", event: ピョートル1世のペルシア遠征}
+    - {year: 1725, city: st_petersburg, text: "サンクト＝ペテルブルクで死去。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/ピョートル1世"
