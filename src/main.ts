@@ -10,6 +10,9 @@ import { Histories, sameUnit, type Stage, type StageInfo, type Unit } from "./hi
 import { Search } from "./search";
 import { setupSheet } from "./sheet";
 import { setupShortcuts, toast } from "./shortcuts";
+import { DynastyChart } from "./dynasty";
+import { feature } from "topojson-client";
+import type { GeometryObject } from "topojson-specification";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 
@@ -354,8 +357,13 @@ async function main() {
     };
   }
 
+  /** 王朝と君主の年表（K。初めて開くまで作らない） */
+  let dynasty: DynastyChart | null = null;
+
   /** 地図以外（パネル・凡例・URL）を今の状態に合わせる */
   function updateUi() {
+    dynasty?.setYear(state.year);
+    dynasty?.setSelected(state.polity);
     yearInput.value = String(state.year);
     slider.value = String(state.year);
     const dist = isDist(state.layer) ? state.layer : null;
@@ -485,6 +493,34 @@ async function main() {
   const milestones = atlas.milestones ?? [];
   const polityMs = new PolityMilestones(topo, idx, [minYear, maxYear]);
   const histories = new Histories(topo, idx, map.colonies, polityMs, [minYear, maxYear]);
+
+  // ---- 王朝と君主の年表（K キー／年表ボタン） ----
+  const dynBtn = $("#dyn-btn");
+  function getDynasty(): DynastyChart {
+    if (dynasty) return dynasty;
+    const geoms = (topo.objects.pieces as unknown as { geometries: (GeometryObject & { properties?: { iso?: string } })[] }).geometries;
+    dynasty = new DynastyChart($("#map"), {
+      idx,
+      range: [minYear, maxYear],
+      input: () => ({
+        iso: (i) => geoms[i]?.properties?.iso ?? "",
+        areas: polityMs.pieceAreas(),
+        center: (i) => bboxCenter(feature(topo, geoms[i]) as unknown as GeoJSON.Feature),
+        colonyName: (i, y) => {
+          const c = map.colonies.dataAt(i, y);
+          return c ? map.colonies.nameOf({ parent: c.parent, key: c.id }, y) : null;
+        },
+      }),
+      onYear: (y, nav) => setYear(y, nav),
+      onSelect: (id) => selectPolity(id, true),
+      onToggle: (open) => dynBtn.setAttribute("aria-pressed", String(open)),
+    });
+    dynasty.setYear(state.year);
+    dynasty.setSelected(state.polity);
+    return dynasty;
+  }
+  const toggleDynasty = () => getDynasty().toggle();
+  dynBtn.addEventListener("click", toggleDynasty);
   type Ms = { year: number; title: string; detail?: string[]; terr?: string };
   /** 領土の増減の印（▲ 拡大・▼ 縮小。現れた／消えた年は ◆／◇） */
   const terrMark = (m: Ms) =>
@@ -895,6 +931,7 @@ async function main() {
       );
       return true;
     },
+    toggleDynasty,
     toggleBand: () => {
       band.setCollapsed(!band.collapsed);
       toast(band.collapsed ? "潮流の年表を閉じました（T で開く）" : "潮流の年表");
@@ -1045,6 +1082,24 @@ async function main() {
   // URL で国を指定して開いたときも、その国へ寄る（カードに隠れない位置に）
   if (state.polity) map.focus(state.polity, cardAvoid(), state.colony);
   void map.loadWater(base);
+}
+
+/** 地物の外接矩形の中心 [経度, 緯度]（王朝の年表で、中国本土・ヨーロッパ＝ロシアなどを絞るのに使う） */
+function bboxCenter(f: GeoJSON.Feature): [number, number] {
+  let w = Infinity;
+  let s = Infinity;
+  let e = -Infinity;
+  let n = -Infinity;
+  const g = f.geometry;
+  const polys = g?.type === "Polygon" ? [g.coordinates] : g?.type === "MultiPolygon" ? g.coordinates : [];
+  for (const p of polys)
+    for (const [x, y] of p[0] ?? []) {
+      if (x < w) w = x;
+      if (x > e) e = x;
+      if (y < s) s = y;
+      if (y > n) n = y;
+    }
+  return Number.isFinite(w) ? [(w + e) / 2, (s + n) / 2] : [0, 0];
 }
 
 main().catch((e) => {
