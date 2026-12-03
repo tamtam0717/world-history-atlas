@@ -154,6 +154,23 @@ export interface History {
   note?: string;
 }
 
+/** 人物の索引（atlas.json の people。道筋などの本体は people.json を人物を選んだときに読む。src/people.ts） */
+export interface PersonIndex {
+  id: string;
+  name: string;
+  /** 別名（検索・出来事の文の中のリンク） */
+  aliases: string[];
+  en?: string;
+  born: number;
+  died: number;
+  /** 代表的な役割（検索の候補の補足） */
+  role: string;
+  /** 一生の役割の種類（線の色） */
+  kinds: string[];
+  /** 出来事の文の中の名前をリンクにしない（同じ名前の別人が多い人物） */
+  noText?: boolean;
+}
+
 /** [開始年, 所属政体 index, 上位政体 index, 確からしさ index, 地域 index] */
 export type PieceState = [number, number, number, number, number];
 
@@ -298,6 +315,10 @@ export interface Atlas {
   polityCapitalIso?: Record<string, [number | null, number | null, string][]>;
   /** 本国（home_iso）の国コード：政体 ID → [開始年|null, 終了年|null（両端を含む）, 国コード[]][] */
   polityHomeIso?: Record<string, [number | null, number | null, string[]][]>;
+  /** 人物の索引（古い atlas.json にはない） */
+  people?: PersonIndex[];
+  /** 君主名 → 人物："政体ID|君主名" → 人物 ID */
+  personRulers?: Record<string, string>;
 }
 
 export class AtlasIndex {

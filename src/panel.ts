@@ -4,6 +4,7 @@
 import { AtlasIndex, curveAt, curveMax, sourcesOf, type BorderChange, type Colony, type Period, type CurvePoint, type DistKey, type HistEvent, type Movement, type Polity, type ReligionEntry, type Ruler } from "./data";
 import { MOVEMENT_COLORS, secularColor, secularText, type BlankInfo, type ReligionPick, type ViewProbe } from "./map";
 import { gallerySlot, hydrateImages, imageSlot, refKey, wikiRefs, type WikiRef } from "./images";
+import { linkPeople, personByName } from "./person-links";
 
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -14,7 +15,10 @@ const yearRange = (from: number, to?: number) => (to == null ? `${yl(from)}–` 
 /** 文章中の4桁の年（「1620年」「1756–63」の 1756 など）を、押せる年にする。text はエスケープ済みのもの */
 const linkYears = (html: string) =>
   html.replace(/(?<![\d.,，])(1[0-9]{3}|20[0-9]{2})(?=年|[–\-−〜~）)、。,，\s]|$)/g, (m) => yl(m));
-const escY = (s: unknown) => linkYears(esc(s));
+export const escY = (s: unknown) => linkYears(esc(s));
+/** escY に加えて、文の中の人物名を「人物の一生」へのリンクにする（year はその文の年） */
+const escYP = (s: unknown, year: number) => linkYears(linkPeople(esc(s), year));
+export { yearRange };
 
 const DIST_LABEL: Record<DistKey, string> = { religion: "宗教", language: "言語" };
 
@@ -137,6 +141,12 @@ export class Panel {
           this.onMovement(mv.getAttribute("data-movement") || null);
           return;
         }
+        const person = (e.target as Element).closest("[data-person]");
+        if (person) {
+          e.preventDefault();
+          this.onPerson(person.getAttribute("data-person")!);
+          return;
+        }
         const t = (e.target as Element).closest("[data-polity]");
         if (t) {
           e.preventDefault();
@@ -149,7 +159,7 @@ export class Panel {
     polityEl.addEventListener("click", (e) => {
       const t = e.target as Element;
       if (!matchMedia("(max-width: 799px)").matches) return;
-      if (t.closest("a, button, [data-year], [data-polity]") || !t.closest("[data-card-toggle]")) return;
+      if (t.closest("a, button, [data-year], [data-polity], [data-person]") || !t.closest("[data-card-toggle]")) return;
       polityEl.classList.toggle("expanded");
       polityEl.querySelector<HTMLElement>(".card-body")?.scrollTo(0, 0);
       this.onCardChange();
@@ -227,8 +237,8 @@ export class Panel {
     const ppAttr = e.pp?.length ? ` data-pp="${e.pp.join(",")}"` : "";
     const sortAttr = k == null ? "" : ` data-k="${k}" data-imp="${imp}"${ptsAttr(e.pts)}${terr}${psAttr}${ppAttr}`;
     return `<li class="event imp${imp}"${sortAttr}>${img}
-      <div class="ev-title">${date}${esc(e.title)}</div>
-      ${e.text ? `<div class="ev-text">${escY(e.text)}</div>` : ""}
+      <div class="ev-title">${date}${linkPeople(esc(e.title), e.year)}</div>
+      ${e.text ? `<div class="ev-text">${escYP(e.text, e.year)}</div>` : ""}
       ${galBelow}
       ${ps ? `<div class="ev-polities">${ps}</div>` : ""}
       ${srcList(e)}
@@ -485,7 +495,10 @@ export class Panel {
       <div class="mv-meta">${esc(MOVEMENT_KIND_LABEL[m.kind] ?? "")}${centers.length ? ` ・ 発信地：${centers.map(esc).join("・")}` : ""}</div>
       ${m.text ? `<p class="mv-text">${escY(m.text)}</p>` : ""}
       ${gallerySlot(wikiRefs(m.source), m.images, "g1", m.name)}
-      ${m.people?.length ? `<div class="mv-sub"><b>人物</b>${m.people.map((x) => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+      ${m.people?.length ? `<div class="mv-sub"><b>人物</b>${m.people.map((x) => {
+        const pp = personByName(x);
+        return pp ? `<a href="#" class="person-link" data-person="${esc(pp.id)}" title="${esc(pp.name)}の一生を地図でたどる">${esc(x)}</a>` : `<span>${esc(x)}</span>`;
+      }).join("")}</div>` : ""}
       ${m.works?.length ? `<div class="mv-sub"><b>作品</b>${m.works.map((x) => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
       ${evs ? `<div class="mv-sub mv-events"><b>関連する出来事</b><ul>${evs}</ul></div>` : ""}
       <p class="mv-hint">地図で、この年に盛んだった地域が光っています（発信地は脈打つ光）。</p>
@@ -595,7 +608,7 @@ export class Panel {
     // 折りたたんだとき（スマホ）の1〜2行：今の君主1人と、情勢の書き出し
     const r0 = rulers[0];
     const peek = [
-      r0 ? `<div class="pk-line"><span class="pk-label">君主</span><b>${esc(r0.name)}</b>${r0.title ? `<span class="title">${esc(r0.title)}</span>` : ""}${rulers.length > 1 ? `<span class="pk-more">ほか${rulers.length - 1}人</span>` : ""}</div>` : "",
+      r0 ? `<div class="pk-line"><span class="pk-label">君主</span>${this.rulerName(p, r0)}${r0.title ? `<span class="title">${esc(r0.title)}</span>` : ""}${rulers.length > 1 ? `<span class="pk-more">ほか${rulers.length - 1}人</span>` : ""}</div>` : "",
       periods[0] ? `<div class="pk-line pk-period">${esc(periods[0].text)}</div>` : "",
     ].join("");
     let body = `<h3>君主</h3>`;
@@ -603,15 +616,15 @@ export class Panel {
       ? `<ul class="rulers">${rulers
           .map(
             (r) =>
-              `<li class="ruler">${imageSlot(portraitRefs(p, r), "portrait", baseName(r.name))}<div class="r-body"><b>${esc(r.name)}</b>${
+              `<li class="ruler">${imageSlot(portraitRefs(p, r), "portrait", baseName(r.name))}<div class="r-body">${this.rulerName(p, r)}${
                 r.title ? `<span class="title">${esc(r.title)}</span>` : ""
-              }<span class="years">${yearRange(r.from, r.to)}</span>${r.note ? `<div class="note">${escY(r.note)}</div>` : ""}${srcList(r)}</div></li>`,
+              }<span class="years">${yearRange(r.from, r.to)}</span>${r.note ? `<div class="note">${escYP(r.note, year)}</div>` : ""}${srcList(r)}</div></li>`,
           )
           .join("")}</ul>`
       : `<p class="empty">データ未登録</p>`;
     body += `<h3>情勢</h3>`;
     body += periods.length
-      ? periods.map((x) => `<p class="period"><span class="years">${yearRange(x.from, x.to)}</span>${escY(x.text)}${srcList(x)}</p>${gallerySlot([], x.images, "gp", x.text.slice(0, 40))}`).join("")
+      ? periods.map((x) => `<p class="period"><span class="years">${yearRange(x.from, x.to)}</span>${escYP(x.text, year)}${srcList(x)}</p>${gallerySlot([], x.images, "gp", x.text.slice(0, 40))}`).join("")
       : `<p class="empty">データ未登録</p>`;
     if (p.note) body += `<p class="note">${escY(p.note)}</p>`;
     body += srcList(p);
@@ -691,7 +704,7 @@ export class Panel {
    */
   private openCard(key: string, head: string, peek: string, body: string) {
     const el = this.polityEl;
-    el.classList.remove("colony");
+    el.classList.remove("colony", "person");
     el.style.removeProperty("--pc");
     if (key !== this.cardKey) {
       el.classList.remove("expanded");
@@ -714,7 +727,7 @@ export class Panel {
   }
 
   private closeCard() {
-    this.polityEl.classList.remove("colony");
+    this.polityEl.classList.remove("colony", "person");
     this.polityEl.hidden = true;
     this.polityEl.innerHTML = "";
     this.polityEl.classList.remove("expanded");
@@ -724,6 +737,28 @@ export class Panel {
 
   /** カードの表示・中身・大きさが変わったとき（main.ts が地図の上の配置を合わせる） */
   onCardChange: () => void = () => {};
+
+  /** 人物名のリンク（data-person）を押したとき（main.ts が「人物の一生」を開く） */
+  onPerson: (id: string) => void = () => {};
+
+  /** 君主名。「人物の一生」のデータがある人物なら、押すとその人の一生を地図でたどるリンクにする */
+  private rulerName(p: Polity, r: Ruler): string {
+    const pid = this.idx.atlas.personRulers?.[`${p.id}|${r.name}`];
+    if (!pid) return `<b>${esc(r.name)}</b>`;
+    return `<a href="#" class="person-link ruler-person" data-person="${esc(pid)}" title="この人物の一生を地図でたどる"><b>${esc(r.name)}</b><i class="pl-ico" aria-hidden="true"></i></a>`;
+  }
+
+  /** ほかのモジュール（人物の一生）のカードを、同じ浮いたカードに出す。cls はカードに付けるクラス、vars は CSS 変数 */
+  renderCustom(key: string, head: string, peek: string, body: string, cls?: string, vars: Record<string, string> = {}) {
+    this.openCard(key, head, peek, body);
+    if (cls) this.polityEl.classList.add(cls);
+    for (const [k, v] of Object.entries(vars)) this.polityEl.style.setProperty(k, v);
+  }
+
+  /** いまカードに出しているもののキー（人物のカードかどうかの判定など） */
+  get currentCard(): string {
+    return this.cardKey;
+  }
 }
 
 // ---- 君主の肖像：どの記事の画像を使うか ----

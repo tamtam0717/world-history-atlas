@@ -1,0 +1,300 @@
+# 人物の一生（1789年以降に活躍した人物）。書き方は docs/data-format.md の「人物」
+
+- id: napoleon
+  name: ナポレオン＝ボナパルト
+  aliases: [ナポレオン, ナポレオン1世, ナポレオン・ボナパルト]
+  en: Napoleon Bonaparte
+  born: 1769
+  died: 1821
+  title: フランス皇帝
+  summary: "フランスの軍人・皇帝。革命期のイタリア遠征・エジプト遠征で名を上げ、ブリュメール18日のクーデタで権力を握った。皇帝としてヨーロッパの大半を支配したが、ロシア遠征に失敗して没落した。"
+  roles:
+    - {from: 1769, role: youth, label: 生い立ち}
+    - {from: 1785, role: conquest, label: 軍人（砲兵将校→将軍）}
+    - {from: 1799, role: ruler, label: 第一統領}
+    - {from: 1804, role: ruler, label: 皇帝}
+    - {from: 1814, role: exile, label: 流刑（エルバ島）}
+    - {from: 1815, role: exile, label: 流刑（セントヘレナ島）}
+  rulers: [france, cisalpine, rhine_confederation, switzerland, berg]
+  stops:
+    - {year: 1769, city: ajaccio, text: "コルシカ島のアジャクシオに生まれる。前年にコルシカはジェノヴァからフランスに譲られていた。"}
+    - {from: 1779, to: 1784, at: [4.53, 48.39], place: ブリエンヌ, by: sea, via: [[5.9, 43.1]], text: "ブリエンヌの幼年学校で学ぶ。"}
+    - {year: 1785, city: paris, text: "パリの陸軍士官学校を出て、砲兵少尉になる。"}
+    - {year: 1793, city: toulon, text: "トゥーロン攻囲戦でイギリス艦隊を退け、24歳で准将になる。", major: true}
+    - {year: 1795, city: paris, text: "ヴァンデミエールの王党派の反乱を大砲で鎮める。"}
+    - {year: 1796, at: [9.50, 45.31], place: ローディ, text: "イタリア遠征軍の司令官としてオーストリア軍を次々に破る。", event: ナポレオンのイタリア遠征, major: true}
+    - {year: 1797, at: [13.17, 46.02], place: カンポ＝フォルミオ, text: "オーストリアとカンポ＝フォルミオ条約を結ぶ。", event: カンポ・フォルミオ条約}
+    - {year: 1798, city: toulon, text: "イギリスとインドの連絡を断つため、エジプト遠征に出る。"}
+    - {year: 1798, city: valletta, place: マルタ島, by: sea, text: "途中、ヨハネ騎士団のマルタ島を占領する。", event: ナポレオンのマルタ占領}
+    - {year: 1798, city: alexandria, by: sea, text: "アレクサンドリアに上陸する。", event: ナポレオンのエジプト遠征}
+    - {year: 1798, city: cairo, text: "ピラミッドの戦いでマムルーク軍を破り、カイロに入る。ロゼッタ＝ストーンもこの遠征で見つかった。"}
+    - {year: 1799, city: acre, text: "シリアに進むが、アッコの攻略に失敗する。"}
+    - {year: 1799, at: [6.74, 43.42], place: フレジュス, by: sea, via: [[29.95, 31.5]], text: "軍を残してエジプトを抜け出し、フランスに帰る。"}
+    - {year: 1799, city: paris, role: ruler, text: "ブリュメール18日のクーデタで総裁政府を倒し、第一統領となる。", event: ブリュメール18日のクーデタ, major: true}
+    - {year: 1800, at: [8.65, 44.89], place: マレンゴ, role: conquest, via: [[7.17, 45.87]], text: "アルプスの大サン・ベルナール峠を越え、マレンゴでオーストリア軍を破る。", event: マレンゴの戦い}
+    - {year: 1804, city: paris, text: "ナポレオン法典（民法典）を公布し、国民投票を経て皇帝に即位する（ノートルダム大聖堂で戴冠）。", event: ナポレオンの皇帝即位・オーストリア帝国の成立, major: true}
+    - {year: 1805, at: [16.76, 49.13], place: アウステルリッツ, role: conquest, text: "トラファルガーの海戦には敗れたが、アウステルリッツの三帝会戦でオーストリア・ロシアを破る。", event: トラファルガーの海戦・アウステルリッツの三帝会戦, major: true}
+    - {year: 1806, at: [11.59, 50.93], place: イエナ, role: conquest, text: "イエナでプロイセン軍を破る。ライン同盟をつくり、神聖ローマ帝国は消滅した。", event: イエナ・アウエルシュテットの戦い}
+    - {year: 1806, city: berlin, text: "ベルリンで大陸封鎖令を出し、イギリスとの通商を禁じる。", event: 大陸封鎖令}
+    - {year: 1807, at: [21.88, 55.08], place: ティルジット, text: "ロシア皇帝アレクサンドル1世とティルジット条約を結ぶ。ワルシャワ大公国をつくった。", event: ティルジット条約}
+    - {year: 1808, city: madrid, role: conquest, text: "スペインに介入し、兄ジョゼフを王にする。民衆の抵抗（スペイン反乱）が始まった。"}
+    - {year: 1809, at: [16.56, 48.30], place: ヴァグラム, role: conquest, text: "ウィーンに入り、ヴァグラムの戦いでオーストリアを破る。"}
+    - {year: 1810, city: paris, text: "オーストリア皇女マリー＝ルイーズと結婚する。帝国は最大となった。", event: マリー・ルイーズとナポレオンの結婚}
+    - {year: 1812, at: [35.82, 55.52], place: ボロジノ, role: conquest, via: [[25.28, 54.69], [32.05, 54.78]], text: "大陸封鎖令を破ったロシアに60万の大軍で遠征する。", event: ナポレオンのロシア遠征, major: true}
+    - {year: 1812, city: moscow, role: conquest, text: "モスクワに入るが、町は大火で焼け、冬を前に退却する。大軍はほぼ壊滅した。"}
+    - {year: 1813, city: leipzig, role: conquest, via: [[32.05, 54.78], [28.5, 54.3], [25.28, 54.69]], text: "ライプツィヒの戦い（諸国民戦争）で同盟軍に敗れる。", event: ライプツィヒの戦い（諸国民戦争）}
+    - {year: 1814, at: [2.70, 48.40], place: フォンテーヌブロー, role: ruler, text: "同盟軍がパリに入り、フォンテーヌブローで退位する。", event: ナポレオンの退位とウィーン会議の開会}
+    - {year: 1814, at: [6.74, 43.42], place: フレジュス}
+    - {year: 1814, at: [10.33, 42.81], place: エルバ島, by: sea, text: "地中海のエルバ島に流される。"}
+    - {year: 1815, at: [7.07, 43.57], place: ゴルフ＝ジュアン, by: sea, role: ruler, label: 皇帝（百日天下）, text: "エルバ島を抜け出して南フランスに上陸する。"}
+    - {year: 1815, city: paris, role: ruler, label: 皇帝（百日天下）, text: "パリに入って皇帝に復位する（百日天下）。"}
+    - {year: 1815, at: [4.41, 50.68], place: ワーテルロー, role: ruler, label: 皇帝（百日天下）, text: "ワーテルローの戦いでイギリス・プロイセン軍に敗れる。", event: ウィーン議定書・ワーテルローの戦い, major: true}
+    - {year: 1815, at: [-1.17, 46.01], place: エクス島（ロシュフォール沖）, text: "アメリカへの亡命をあきらめ、イギリス軍艦に降伏する。"}
+    - {from: 1815, to: 1821, at: [-5.70, -15.96], place: セントヘレナ島, by: sea, text: "南大西洋の孤島セントヘレナに流され、回想を口述しながら1821年に死去した。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/ナポレオン・ボナパルト"
+
+- id: bolivar
+  name: シモン＝ボリバル
+  aliases: [ボリバル, シモン・ボリバル]
+  en: Simón Bolívar
+  born: 1783
+  died: 1830
+  title: 南米独立運動の指導者
+  summary: "南アメリカの独立運動の指導者（「解放者」）。ベネズエラ・コロンビア・エクアドル・ペルー・ボリビアのスペインからの独立を導き、大コロンビアの大統領となった。"
+  roles:
+    - {from: 1783, role: youth, label: 生い立ち}
+    - {from: 1799, role: study, label: ヨーロッパで学ぶ}
+    - {from: 1810, role: politics, label: 独立運動の使節}
+    - {from: 1812, role: conquest, label: 独立軍の指揮官}
+    - {from: 1815, role: exile, label: 亡命}
+    - {from: 1816, role: conquest, label: 独立軍の指揮官（「解放者」）}
+    - {from: 1819, role: ruler, label: 大コロンビアの大統領}
+  rulers: [gran_colombia, venezuela, peru, bolivia]
+  stops:
+    - {year: 1783, city: caracas, text: "カラカスの富裕なクリオーリョ（植民地生まれの白人）の家に生まれる。"}
+    - {year: 1799, city: veracruz, by: sea, text: "スペインへ留学に向かう。"}
+    - {year: 1799, city: havana, by: sea}
+    - {year: 1799, city: madrid, by: sea, via: [[-79.9, 25.2], [-3.46, 43.5]], text: "マドリードで学び、のちに結婚する。"}
+    - {year: 1802, city: caracas, by: sea, via: [[-9.0, 43.0]], text: "妻を連れて帰国するが、翌年妻は熱病で死ぬ。"}
+    - {year: 1804, city: paris, by: sea, via: [[-6.3, 36.5]], text: "パリでナポレオンの戴冠を見る。啓蒙思想を学んだ。"}
+    - {year: 1805, city: rome, text: "ローマのモンテ＝サクロの丘で、祖国の解放を誓う。", major: true}
+    - {year: 1807, city: caracas, by: sea, via: [[-6.3, 36.5]]}
+    - {year: 1810, city: london, by: sea, role: politics, text: "カラカスの自治政府の使節としてイギリスに支援を求める。"}
+    - {year: 1811, city: caracas, by: sea, text: "ベネズエラ第一共和国の独立宣言に加わる。", event: ベネズエラの独立宣言}
+    - {year: 1812, city: cartagena, by: sea, role: conquest, text: "共和国が崩れ、カルタヘナに逃れて「カルタヘナ宣言」を出す。"}
+    - {year: 1813, city: caracas, text: "アンデスを越えて攻め上り（感嘆すべき遠征）、カラカスに入って「解放者」と呼ばれる。", event: ボリバルの「感嘆すべき遠征」, major: true}
+    - {year: 1815, city: kingston_jm, by: sea, role: exile, text: "王党派に敗れてジャマイカに亡命し、「ジャマイカ書簡」で南アメリカの将来を説く。", event: ボリバルの「ジャマイカ書簡」}
+    - {year: 1816, at: [-73.75, 18.19], place: ハイチ（レカイ）, by: sea, role: exile, text: "独立したばかりのハイチの大統領ペシオンから、奴隷解放を条件に援助を受ける。", event: ハイチのペシオンがボリバルを援助}
+    - {year: 1817, city: ciudad_bolivar, place: アンゴストゥーラ, by: sea, via: [[-60.6, 8.9]], role: conquest, text: "オリノコ川流域のアンゴストゥーラを拠点にする。"}
+    - {year: 1819, city: ciudad_bolivar, place: アンゴストゥーラ, text: "アンゴストゥーラ会議を開き、大コロンビアの建国を宣言する。", event: アンゴストゥーラ会議と大コロンビアの成立}
+    - {year: 1819, at: [-72.6, 5.9], place: ピスバ峠（アンデス越え）, role: conquest, via: [[-69.5, 6.5]], text: "雨季の平原と雪のアンデスを越えて、ヌエバ＝グラナダに攻め込む。"}
+    - {year: 1819, at: [-73.4, 5.45], place: ボヤカ, role: conquest, text: "ボヤカの戦いでスペイン軍を破り、ボゴタに入る。", event: ボヤカの戦い, major: true}
+    - {year: 1819, city: bogota, role: ruler, text: "大コロンビアの大統領に選ばれる。"}
+    - {year: 1821, at: [-68.05, 10.04], place: カラボボ, role: conquest, text: "カラボボの戦いでベネズエラを解放する。", event: カラボボの戦い}
+    - {year: 1822, city: quito, text: "部下スクレのピチンチャの勝利の後、キトに入る。", event: ピチンチャの戦い}
+    - {year: 1822, city: guayaquil, text: "アルゼンチンから来た解放者サン＝マルティンと会談する。", event: グアヤキル会談}
+    - {year: 1823, city: lima, by: sea, text: "ペルーに渡り、独裁権を委ねられる。"}
+    - {year: 1824, at: [-75.98, -11.16], place: フニン, role: conquest, text: "フニンの戦いで勝つ。12月にスクレがアヤクチョで勝ち、スペインの支配はほぼ終わった。", event: フニンの戦い}
+    - {year: 1825, city: la_paz}
+    - {year: 1825, city: potosi, text: "銀山の町ポトシの山に立つ。アルト＝ペルーはボリバルの名をとってボリビアとして独立した。", event: ボリビアの独立}
+    - {year: 1826, city: lima}
+    - {year: 1827, city: bogota, via: [[-78.51, -0.22]], text: "大コロンビアの分裂を防ごうとボゴタに戻る。"}
+    - {year: 1828, city: bogota, text: "独裁権を握るが、暗殺されかける。"}
+    - {year: 1830, at: [-74.17, 11.22], place: サンタマルタ, via: [[-74.8, 9.2]], text: "大統領を辞め、亡命しようとしてカリブ海岸のサンタマルタで結核のため死去する。大コロンビアは解体した。", event: 大コロンビアの解体とボリバルの死}
+  source:
+    - "https://ja.wikipedia.org/wiki/シモン・ボリバル"
+
+- id: darwin
+  name: ダーウィン
+  aliases: [チャールズ＝ダーウィン]
+  en: Charles Darwin
+  born: 1809
+  died: 1882
+  title: 博物学者（進化論）
+  summary: "イギリスの博物学者。ビーグル号の世界周航（1831〜36）で各地の生物・化石・地質を調べ、『種の起源』（1859）で自然選択による進化論を発表した。"
+  roles:
+    - {from: 1809, role: youth, label: 生い立ち}
+    - {from: 1825, role: study, label: 医学・神学の学生}
+    - {from: 1831, role: voyage, label: ビーグル号の博物学者}
+    - {from: 1836, role: study, label: 博物学者}
+  stops:
+    - {year: 1809, at: [-2.75, 52.71], place: シュルーズベリー, text: "医師の家に生まれる。祖父は博物学者エラズマス＝ダーウィン。"}
+    - {year: 1825, city: edinburgh, text: "エディンバラ大学で医学を学ぶが、手術になじめずやめる。"}
+    - {year: 1828, at: [0.12, 52.2], place: ケンブリッジ, text: "ケンブリッジ大学で神学を学びながら、博物学に熱中する。"}
+    - {year: 1831, at: [-4.14, 50.37], place: プリマス, role: voyage, text: "12月27日、海軍の測量船ビーグル号に博物学者として乗り込み、出航する。", major: true}
+    - {year: 1832, at: [-23.51, 14.92], place: カーボベルデ諸島, by: sea}
+    - {year: 1832, city: salvador, place: バイア（サルヴァドール）, by: sea, text: "熱帯の森に感動する。奴隷制を目の当たりにした。"}
+    - {year: 1832, city: rio_de_janeiro, by: sea}
+    - {year: 1832, city: montevideo, by: sea}
+    - {year: 1832, at: [-62.27, -38.85], place: バイア・ブランカ, by: sea, text: "巨大な哺乳類（メガテリウムなど）の化石を掘り出す。"}
+    - {year: 1833, at: [-68.3, -55.0], place: ティエラ・デル・フエゴ, by: sea, text: "南米南端の先住民と出会う。"}
+    - {year: 1833, at: [-57.85, -51.69], place: フォークランド諸島, by: sea}
+    - {year: 1834, at: [-68.5, -50.1], place: サンタクルス川, by: sea}
+    - {year: 1834, at: [-70.95, -53.65], place: マゼラン海峡, by: sea}
+    - {year: 1834, city: valparaiso, by: sea, via: [[-71.3, -53.9], [-72.35, -53.55], [-73.2, -53.1], [-74.8, -52.6], [-75.6, -48.0], [-74.2, -42.0]]}
+    - {year: 1835, at: [-73.24, -39.81], place: バルディビア, by: sea, text: "大地震にあい、続いてコンセプシオンで陸地が隆起したのを確かめる。"}
+    - {year: 1835, at: [-68.83, -32.89], place: メンドーサ（アンデス越え）, via: [[-71.6, -33.05]], text: "アンデスを越え、高い山の上に海の貝の化石を見る。"}
+    - {year: 1835, city: lima, place: カヤオ（リマ）, by: sea, via: [[-71.62, -33.05]]}
+    - {year: 1835, at: [-89.6, -0.9], place: ガラパゴス諸島, by: sea, text: "9〜10月、島ごとに少しずつ違うフィンチ・マネシツグミ・ゾウガメを集める。のちに進化論の手がかりになった。", major: true}
+    - {year: 1835, at: [-149.57, -17.53], place: タヒチ島, by: sea}
+    - {year: 1835, at: [174.1, -35.27], place: ニュージーランド（アイランズ湾）, by: sea}
+    - {year: 1836, city: sydney, by: sea}
+    - {year: 1836, city: hobart, by: sea}
+    - {year: 1836, at: [117.88, -35.03], place: キング・ジョージ湾, by: sea}
+    - {year: 1836, at: [96.83, -12.12], place: ココス（キーリング）諸島, by: sea, text: "環礁を調べ、サンゴ礁のでき方の説を考える。"}
+    - {year: 1836, at: [57.5, -20.16], place: モーリシャス島, by: sea}
+    - {year: 1836, city: cape_town, by: sea, text: "天文学者ジョン＝ハーシェルに会う。"}
+    - {year: 1836, at: [-5.72, -15.92], place: セントヘレナ島, by: sea}
+    - {year: 1836, city: salvador, place: バイア（サルヴァドール）, by: sea}
+    - {year: 1836, at: [-27.22, 38.66], place: アゾレス諸島, by: sea}
+    - {year: 1836, at: [-5.07, 50.15], place: ファルマス, by: sea, text: "10月2日、5年ぶりにイギリスへ帰る。", major: true}
+    - {from: 1837, to: 1841, city: london, role: study, text: "ロンドンで標本を整理し、『ビーグル号航海記』を書く。種が変わっていくことを確信し、自然選択の考えをまとめる（1838）。"}
+    - {from: 1842, to: 1858, at: [0.05, 51.33], place: ダウン村, text: "ロンドン郊外のダウン村に移り、研究を続ける。"}
+    - {year: 1859, at: [0.05, 51.33], place: ダウン村, text: "ウォーレスの論文に促されて『種の起源』を出版し、大きな論争を起こす。", event: ダーウィン『種の起源』, major: true}
+    - {year: 1882, at: [0.05, 51.33], place: ダウン村, text: "ダウン村で死去。ウェストミンスター寺院に葬られた。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/チャールズ・ダーウィン"
+    - "https://ja.wikipedia.org/wiki/ビーグル号"
+
+- id: livingstone
+  name: リヴィングストン
+  aliases: [リビングストン, デイヴィッド＝リヴィングストン]
+  en: David Livingstone
+  born: 1813
+  died: 1873
+  title: 宣教師・探検家（アフリカ）
+  summary: "スコットランド出身の宣教師・探検家。アフリカ南部で布教しながら奥地を探検し、ヨーロッパ人として初めてアフリカ大陸を横断した。ヴィクトリアの滝を「発見」し、晩年はナイル川の水源を探した。"
+  roles:
+    - {from: 1813, role: youth, label: 生い立ち（紡績工場で働く）}
+    - {from: 1836, role: study, label: 医学・神学の学生}
+    - {from: 1841, role: faith, label: 宣教師・医師}
+    - {from: 1849, role: voyage, label: 探検家}
+    - {from: 1856, role: voyage, label: 探検家（英雄として帰国）}
+    - {from: 1866, role: voyage, label: 探検家（ナイルの水源を探す）}
+  stops:
+    - {year: 1813, at: [-4.1, 55.79], place: ブランタイア（スコットランド）, text: "貧しい家に生まれ、10歳から紡績工場で働きながら学ぶ。"}
+    - {year: 1836, city: glasgow, text: "グラスゴーで医学と神学を学ぶ。"}
+    - {year: 1840, city: london, text: "ロンドン伝道協会の宣教師になる。"}
+    - {year: 1841, city: cape_town, by: sea, role: faith, text: "アフリカ南部に渡る。"}
+    - {year: 1841, at: [23.43, -27.46], place: クルマン, via: [[25.6, -33.96]], text: "宣教の拠点クルマンに着く。"}
+    - {year: 1847, at: [25.67, -24.68], place: コロベン, text: "ツワナ人のもとで布教する。"}
+    - {year: 1849, at: [22.7, -20.45], place: ンガミ湖, role: voyage, text: "カラハリ砂漠を越えてンガミ湖に達する。"}
+    - {year: 1853, at: [23.85, -18.07], place: リニャンティ, text: "マコロロ人の王セケレトゥの援助で、大陸の西海岸への道を探す。"}
+    - {year: 1854, city: luanda, text: "大西洋岸のポルトガル領ルアンダに着く。"}
+    - {year: 1855, at: [25.86, -17.92], place: ヴィクトリアの滝, via: [[23.85, -18.07]], text: "ザンベジ川の大滝を見て、女王の名をとってヴィクトリアの滝と名づける。", event: リヴィングストンがヴィクトリアの滝に到達, major: true}
+    - {year: 1856, at: [33.59, -16.16], place: テテ}
+    - {year: 1856, at: [36.89, -17.88], place: ケリマネ, text: "インド洋岸に着き、大陸の横断を果たす。", major: true}
+    - {year: 1856, city: london, by: sea, text: "英雄として迎えられ、『南アフリカ伝道旅行記』を出す。"}
+    - {year: 1858, at: [33.59, -16.16], place: テテ（ザンベジ遠征）, by: sea, via: [[36.3, -18.9]], text: "政府の支援でザンベジ川の遠征隊を率いる。"}
+    - {year: 1859, at: [34.6, -14.0], place: ニアサ湖（マラウイ湖）, text: "ニアサ湖に達し、奴隷狩りのひどさを知る。"}
+    - {year: 1862, at: [35.6, -17.83], place: シュパンガ, text: "妻メアリーがマラリアで死ぬ。"}
+    - {year: 1864, city: mumbai, by: sea, via: [[36.3, -18.9]], text: "自分の小さな汽船でインド洋を渡ってボンベイへ行く。"}
+    - {year: 1864, city: london, by: sea}
+    - {year: 1866, at: [39.19, -6.16], place: ザンジバル, by: sea, text: "ナイル川の水源を探す最後の旅に出る。"}
+    - {year: 1867, at: [31.1, -8.76], place: タンガニーカ湖の南端}
+    - {year: 1868, at: [29.9, -11.1], place: バングウェウル湖}
+    - {year: 1869, city: ujiji, text: "病に苦しみながらタンガニーカ湖畔のウジジにたどり着く。"}
+    - {year: 1871, at: [26.2, -4.2], place: ニャングウェ（ルアラバ川）, text: "ルアラバ川をナイルの源と考えて下るが、奴隷商人による虐殺を目撃して引き返す。"}
+    - {year: 1871, city: ujiji, text: "11月、行方を捜しに来た記者スタンリーに会う（「リヴィングストン博士ですね」）。", event: スタンリーがウジジでリヴィングストンに会う, major: true}
+    - {year: 1872, at: [32.8, -5.02], place: タボラ, text: "スタンリーと別れ、探検を続ける。"}
+    - {year: 1873, at: [30.25, -12.2], place: チタンボ（バングウェウル湖の南）, text: "5月1日に死去。従者たちが遺体を海岸まで運び、ウェストミンスター寺院に葬られた。"}
+  source:
+    - "https://ja.wikipedia.org/wiki/デイヴィッド・リヴィングストン"
+
+- id: gandhi
+  name: ガンディー
+  aliases: [マハトマ＝ガンディー, ガンジー, マハトマ・ガンディー]
+  en: Mahatma Gandhi
+  born: 1869
+  died: 1948
+  title: インド独立運動の指導者
+  summary: "インドの民族運動の指導者。南アフリカでインド人の権利のために闘い、帰国後は国民会議派を率いて非暴力・不服従（サティヤーグラハ）の運動でイギリスからの独立をめざした。"
+  roles:
+    - {from: 1869, role: youth, label: 生い立ち}
+    - {from: 1888, role: study, label: ロンドンの法学生}
+    - {from: 1891, role: study, label: 弁護士}
+    - {from: 1894, role: politics, label: 南アフリカのインド人の運動の指導者}
+    - {from: 1915, role: politics, label: インド民族運動の指導者}
+  stops:
+    - {year: 1869, at: [69.6, 21.64], place: ポールバンダル, text: "グジャラートの小藩王国の宰相の家に生まれる。"}
+    - {year: 1876, at: [70.8, 22.3], place: ラージコート, text: "ラージコートで育ち、13歳で結婚する。"}
+    - {year: 1888, city: mumbai, place: ボンベイ}
+    - {year: 1888, city: london, by: sea, text: "ロンドンで法律を学び、弁護士の資格をとる。"}
+    - {year: 1891, city: mumbai, place: ボンベイ, by: sea, text: "帰国して弁護士を始めるが、うまくいかない。"}
+    - {year: 1893, city: durban, by: sea, text: "インド人商人の訴訟のため南アフリカに渡る。"}
+    - {year: 1893, city: pietermaritzburg, text: "一等車の切符を持ちながら、白人でないため列車から放り出される。人種差別と闘う決心をした。", major: true}
+    - {year: 1894, city: durban, text: "ナタール＝インド人会議をつくる。"}
+    - {year: 1906, city: johannesburg, text: "インド人の登録を強いる法律に反対し、非暴力の抵抗（サティヤーグラハ）を始める。", major: true}
+    - {year: 1914, city: cape_town, text: "インド人への差別を一部やめさせて、南アフリカを去る。"}
+    - {year: 1914, city: london, by: sea}
+    - {year: 1915, city: mumbai, place: ボンベイ, by: sea, text: "インドに帰り、民族運動に加わる。"}
+    - {year: 1915, city: ahmedabad, text: "アフマダーバードに道場（アーシュラム）を開く。"}
+    - {year: 1917, at: [84.92, 26.65], place: チャンパーラン, text: "藍の栽培を強いられた農民のため、初めてインドでサティヤーグラハを行う。", event: チャンパーランのサティヤーグラハ}
+    - {year: 1920, city: ahmedabad, text: "ローラット法とアムリットサル事件に抗議して、非協力運動を始める。", event: ガンディーの非協力運動, major: true}
+    - {year: 1922, city: pune, role: exile, text: "逮捕され、プネーのヤラヴァダ刑務所に入れられる（1924年に釈放）。"}
+    - {year: 1930, at: [72.81, 20.89], place: ダンディー, via: [[72.58, 23.06]], text: "イギリスの塩の専売に反対し、アフマダーバードから約390kmを歩いて海岸のダンディーで塩をつくる（塩の行進）。", event: 塩の行進, major: true}
+    - {year: 1930, city: pune, role: exile, text: "逮捕され、ヤラヴァダ刑務所に入れられる。"}
+    - {year: 1931, city: london, by: sea, text: "第2回英印円卓会議に国民会議派の代表として出る。"}
+    - {year: 1932, city: pune, by: sea, role: exile, text: "ふたたび投獄され、獄中で不可触民の分離選挙に反対して断食する。"}
+    - {year: 1936, at: [78.68, 20.73], place: ワルダー（セーヴァーグラム）, text: "中部インドの村に道場を移す。"}
+    - {year: 1942, city: mumbai, place: ボンベイ, text: "「インドから出て行け（クイット・インディア）」運動を呼びかけ、すぐに逮捕される。", event: 「インドから出て行け」運動}
+    - {from: 1942, to: 1944, city: pune, role: exile, text: "プネーのアーガー＝ハーン宮殿に監禁される。妻カストゥルバが獄中で死んだ。"}
+    - {year: 1946, at: [91.1, 22.87], place: ノアカリ, text: "ヒンドゥー教徒とムスリムの暴動が起きたベンガルの村々を歩いて和解を説く。"}
+    - {year: 1947, city: kolkata, place: カルカッタ, text: "独立の日を、宗教暴動をしずめるための断食で迎える。インドとパキスタンは分かれて独立した。", event: インド・パキスタンの分離独立, major: true}
+    - {year: 1948, city: new_delhi, text: "1月30日、デリーの祈りの集会でヒンドゥー教の過激派に暗殺される。", event: ガンディーの暗殺}
+  source:
+    - "https://ja.wikipedia.org/wiki/マハトマ・ガンディー"
+
+- id: mao_zedong
+  name: 毛沢東
+  en: Mao Zedong
+  born: 1893
+  died: 1976
+  title: 中華人民共和国の指導者
+  summary: "中国共産党の指導者。農村を拠点にした革命を進め、長征を経て党の指導権を握った。国共内戦に勝って中華人民共和国を建国し（1949）、大躍進や文化大革命を進めた。"
+  roles:
+    - {from: 1893, role: youth, label: 生い立ち}
+    - {from: 1911, role: study, label: 学生・教師}
+    - {from: 1921, role: politics, label: 共産党員}
+    - {from: 1927, role: conquest, label: 紅軍の指導者}
+    - {from: 1931, role: ruler, label: 中華ソヴィエト共和国の主席}
+    - {from: 1934, role: conquest, label: 長征}
+    - {from: 1936, role: ruler, label: 共産党の指導者}
+    - {from: 1949, role: ruler, label: 中華人民共和国の主席}
+  rulers: [chinese_soviet, prc]
+  stops:
+    - {year: 1893, at: [112.53, 27.92], place: 韶山, text: "湖南省韶山の豊かな農家に生まれる。"}
+    - {year: 1911, city: changsha, text: "長沙で学ぶ。辛亥革命が起き、半年ほど革命軍の兵士になった。"}
+    - {year: 1918, city: beijing, text: "北京大学の図書館で働き、李大釗のもとでマルクス主義に出会う。"}
+    - {year: 1919, city: changsha, text: "五・四運動のなか、長沙で雑誌を出して社会改革を訴える。"}
+    - {year: 1921, city: shanghai, role: politics, text: "上海での中国共産党の創立大会に湖南の代表として出る。", event: 中国共産党の結成, major: true}
+    - {year: 1924, city: guangzhou, text: "第1次国共合作のもとで国民党の幹部も務め、広州の農民運動講習所で教える。", event: 第1次国共合作}
+    - {year: 1927, city: changsha, text: "湖南の農民運動を調べて報告する。上海クーデタで国共合作が崩れ、秋収蜂起を率いるが失敗する。"}
+    - {year: 1927, at: [114.17, 26.57], place: 井崗山, text: "井崗山にこもって革命の根拠地をつくる。"}
+    - {year: 1931, city: ruijin, text: "瑞金に中華ソヴィエト共和国臨時政府をつくり、主席になる。", event: 中華ソヴィエト共和国臨時政府の成立, major: true}
+    - {year: 1934, at: [115.41, 25.95], place: 于都, text: "国民党軍に囲まれて根拠地を捨て、長征に出発する。", event: 長征, major: true}
+    - {year: 1934, at: [110.67, 25.61], place: 湘江, text: "湘江の渡河で大きな損害を出す。"}
+    - {year: 1935, at: [106.93, 27.7], place: 遵義, text: "遵義会議で党と軍の指導権を握る。", major: true}
+    - {year: 1935, at: [102.47, 26.27], place: 金沙江（皎平渡）, via: [[105.8, 28.1], [104.2, 26.6]], text: "赤水河を何度も渡って追撃をかわし、金沙江を渡る。"}
+    - {year: 1935, at: [102.23, 29.91], place: 瀘定橋, text: "大渡河の鎖の橋を奪って渡る。"}
+    - {year: 1935, at: [102.7, 30.85], place: 夾金山, text: "雪山を越える。"}
+    - {year: 1935, at: [103.6, 32.64], place: 松潘の大草原, text: "湿地の大草原を抜ける。"}
+    - {year: 1935, at: [103.85, 34.13], place: 臘子口}
+    - {year: 1935, at: [108.17, 36.93], place: 呉起鎮, text: "約1万2500kmを歩き、陝西北部に着いて長征を終える。出発時の8万余りの兵は数千に減っていた。"}
+    - {year: 1936, at: [108.77, 36.82], place: 保安, role: ruler, text: "保安で西安事件の報を受け、国民党と手を結ぶ方針をとる（抗日民族統一戦線）。", event: 西安事件}
+    - {from: 1937, to: 1944, city: yanan, text: "延安を拠点に日中戦争を戦い、党の思想を固める（整風運動）。"}
+    - {year: 1945, city: chongqing, text: "日本の降伏後、重慶で蔣介石と会談する（重慶交渉）。"}
+    - {year: 1946, city: yanan, text: "国共内戦が全面化する。", event: 国共内戦の全面化}
+    - {year: 1948, at: [113.95, 38.33], place: 西柏坡, text: "河北の西柏坡で内戦の大きな作戦を指揮する。"}
+    - {year: 1949, city: beijing, text: "10月1日、天安門の上で中華人民共和国の成立を宣言する。", event: 中華人民共和国の成立, major: true}
+    - {year: 1950, city: moscow, via: [[126.63, 45.75], [113.5, 52.03], [104.3, 52.29], [82.9, 55.03]], text: "シベリア鉄道でモスクワへ行き、スターリンと中ソ友好同盟相互援助条約を結ぶ。", event: 中ソ友好同盟相互援助条約}
+    - {year: 1950, city: beijing, via: [[82.9, 55.03], [104.3, 52.29], [113.5, 52.03], [126.63, 45.75]]}
+    - {year: 1958, city: beijing, text: "大躍進と人民公社を始める。数千万人ともいわれる餓死者を出した。", event: 大躍進と人民公社}
+    - {year: 1959, at: [115.98, 29.55], place: 廬山, text: "廬山会議で大躍進を批判した彭徳懐を失脚させる。国家主席は劉少奇に譲った。"}
+    - {year: 1966, city: wuhan, text: "長江を泳いで健在を示す。"}
+    - {year: 1966, city: beijing, text: "プロレタリア文化大革命を始め、紅衛兵を動員して劉少奇らを打倒する。", event: プロレタリア文化大革命, major: true}
+    - {year: 1972, city: beijing, text: "アメリカのニクソン大統領を迎える。", event: ニクソン訪中}
+    - {year: 1976, city: beijing, text: "9月9日、北京で死去。翌月、四人組が逮捕された。", event: 周恩来・毛沢東の死と四人組の逮捕}
+  source:
+    - "https://ja.wikipedia.org/wiki/毛沢東"
