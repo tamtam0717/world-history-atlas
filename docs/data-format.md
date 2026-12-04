@@ -357,7 +357,7 @@ indirect の使い道：
 - `text`：そこで何をしたか（1〜2文）。`event`：その年の出来事の題（data/events の title と完全一致。カードに出来事の年へのリンクが出る）。`polity`：任意。`major: true`：大事な立ち寄り先（地図に地名を常に出し、点を大きくする。最初と最後は自動で major）。
 - `role`・`label`：その立ち寄り先からの役割と表示名（省略すると roles のその年のもの）。役割はその区間の線の色になる。
 - 道の描き方：前の立ち寄り先からの道は、陸は大円（約 100 km ごとに点を足す）。`by: sea` は陸地を避ける海路を自動で求める（0.1 度の格子の A*。陸地はピースから作る）。思ったとおりの道にならないとき（どちらの岬を回るか、陸路の経由地など）は `via: [[経度, 緯度], ...]` で経由点を足す（海路は経由点ごとに求める）。
-- 求めた海路は data/generated/sea_routes.json に保存して commit する（次からは計算しない。使われなくなった経路は消える）。陸地の格子は .cache/landmask_0.1.bin（commit しない）。`PEOPLE_DEBUG=1 npm run data` で海路ごとの時間と、見つからなかった経路を表示する。
+- 求めた海路は data/generated/sea_routes.json に保存して commit する（戦役の `by: sea` と共有）（次からは計算しない。使われなくなった経路は消える）。陸地の格子は .cache/landmask_0.1.bin（commit しない）。`PEOPLE_DEBUG=1 npm run data` で海路ごとの時間と、見つからなかった経路を表示する。
 - 経度は前の点から 180 度以内に続けて出す（日付変更線をまたいでも途切れない）。画面で ±180 度で分けて描く。
 - `rulers` の照合：その政体の君主のうち、名前（括弧・＝・・・空白を除く）に name か aliases を含み、在位の始まりが生没年の中にあるもの。1人も当たらないと警告。
 - 文の中のリンク：name・aliases（2文字以上、2人以上に当てはまらないもの）が、出来事・情勢・君主の注記・潮流の人物の中に出てきたらリンクにする。名前の直後に数字・「世」・＝・・が続く（ナポレオン3世）、直前にカタカナ・＝・・がある（ルイ＝ナポレオン）、文の年が生年の 5 年前より前か没年の 60 年後より後、のときはリンクにしない（src/person-links.ts）。
@@ -378,6 +378,62 @@ indirect の使い道：
 | youth | 茶 #a38660 | 生い立ち |
 
 出力：atlas.json には一覧（`people`：id・名前・別名・生没年・代表の役割）と、君主名からの対応（`personRulers`：「政体ID|君主名」→ 人物 ID）だけを入れる。道筋の本体は public/data/people.json（npm run data で生成。commit しない）で、人物を選んだときに初めて読む。
+
+## 戦役（data/campaigns/*.yaml）
+
+「戦役の再生」：戦役を選ぶと、各軍の動きを日の単位で再生する。軍は「幅＝兵力」の帯（ミナールの図と同じ見せ方）で、進む軍は明るい帯、退く軍（`retreat`）は暗い帯＋白い破線。同じ道を進む両軍は、進む向きの右（1番目の側）と左（2番目の側）にずらして並べる。戦いは光の輪（勝った側の色）で、損害の大きさは残る点の大きさ。地図の年は再生中の日付に合わせて変わる。画面は src/campaigns.ts・campaigns.css、検証と道筋の生成は tools/campaigns.mjs。
+
+入口：検索（F）、右パネルの出来事の「▶ 戦役を再生」（出来事の題が `events` か battles の `event` と一致するもの）、人物のカードの「率いた戦役」（`leaders`）、URL `cmp=russia_1812`。操作：Space 再生／停止、Shift+←→ 段階・戦いごと、⌘←→ 大きな段階ごと（スマホはダイヤルの ‹ › と節目）、Esc で終わる。上の帯を押すとその日へ（瞬間移動せず、なめらかに寄せる）。
+
+```yaml
+- id: russia_1812                 # 英小文字・数字・_（URL の cmp= になる）
+  name: ナポレオンのロシア遠征
+  en: French invasion of Russia      # 検索用（任意）
+  aliases: [ロシア遠征]
+  war: ナポレオン戦争                 # カードの副題（任意）
+  start: "1812-06-24"               # 日付は "年-月-日"・"年-月"（15日とみなす）・年（7月1日とみなす）
+  end: "1812-12-30"
+  calendar: グレゴリオ暦              # 日付の暦（カードに出す。1582 年より前はユリウス暦で書く）
+  leaders: [napoleon]               # data/people の人物 ID（人物のカードから入れる）
+  summary: "……"
+  note: "……"                        # 兵力の数字の性格など、注意書き（任意）
+  events: [ナポレオンのロシア遠征]     # 関係する出来事の題（data/events と完全一致）
+  scale: 422000                     # 帯の幅の基準の兵力（省略すると最大の兵力）
+  sides:                            # 2つ（以上）の側。1番目は進む向きの右、2番目は左にずらす
+    - {id: grande_armee, name: 大陸軍, polities: [france], color: "#2f5fa6"}   # color は任意（省略すると政体の色を濃くしたもの）
+  phases:                           # 段階（日付の順。to はその日を含む）
+    - {from: "1812-06-24", to: "1812-07-27", title: ネマン川を渡る, major: true, text: "……"}
+  armies:
+    - id: ga_main
+      name: 大陸軍の本隊
+      side: grande_armee
+      polity: habsburg              # 任意。帯の色を側の色でなくこの政体の色に（同盟軍など）
+      color: "#…"                   # 任意
+      leader: ナポレオン              # 表示の名前（文字列）
+      note: "……"
+      minor: true                   # 任意。小さな別動隊（名前の札を小さく）
+      end: merge                    # 最後の点の後：hold（そのまま残る。既定）・merge（他の軍に合流して消える）・fade（消える）
+      route:
+        - {date: "1812-06-24", city: kaunas, place: コヴノ, strength: 340000, text: "……"}
+        - {date: "1812-10-26", at: [36.49, 55.21], place: ボロフスク, strength: 96000, retreat: true}
+        - {from: "1812-11-26", to: "1812-11-29", at: [28.37, 54.35], place: ストゥジャンカ, strength: 50000, strength_end: 28000, retreat: true}
+        - {date: "1630-07-06", at: [13.78, 54.14], place: ペーネミュンデ, strength: 13000, by: sea, via: [[19.2, 57.4]]}
+  battles:
+    - {date: "1812-09-07", at: [35.82, 55.52], place: ボロディノ, name: ボロディノの戦い, winner: grande_armee, major: true,
+       strength: {grande_armee: 130000, russia: 120000}, losses: {grande_armee: 30000, russia: 45000},
+       result: "大陸軍の辛勝", event: ナポレオンのロシア遠征, text: "……"}
+  temps:                            # 任意。気温（摂氏）。カードの温度計と、画面の霜の濃さになる
+    - {date: "1812-11-14", c: -26, place: スモレンスク}
+  sources: ["……"]
+```
+
+- 道の点（route）：`date` か `from`・`to`（とどまった期間。同じ場所に2点を置く）。場所は `city`（data/cities.yaml）か `at: [経度, 緯度]`、`place` は表示名。日付は軍ごとに順に並べ、戦役の start〜end の中に書く。
+- 兵力 `strength`：その点での兵数。点と点の間は日付で直線的に補う。`strength_end`：とどまった期間・戦いの終わりの兵力（戦いで減ったとき）。数字は確かなものだけでなく推定でもよいが、その性格を note かコメントに書く。
+- `retreat: true`：その点へ向かう道を「退く」として描く（暗い帯＋白い破線）。
+- 道の描き方：陸は大円（約 15 km ごとに点を足す）、`by: sea` は人物と同じ海路（data/generated/sea_routes.json を共有）、`via` は経由点。道の上の時間は距離に比例して配る。
+- 戦い battles：`kind` は battle（既定）・siege・sack・fire・crossing・treaty・event。`winner` は側の ID。`strength`・`losses` は側の ID ごと（任意。カードで兵力の棒と損害の斜線になる）。`major: true` は大きな戦い（再生が長く止まり、地図に名前が出る）。`event` は出来事の題（その年へのリンク）。
+- 再生の速さ：段階ごとに日数の平方根に合わせた時間（4〜17 秒）を割り当て、戦いの前後では遅くなる（大きな戦いは約 2.6 秒）。1 戦役は 2〜3 分。
+- 出力：atlas.json には一覧（`campaigns`：id・名前・別名・年・leaders・関係する出来事の題・側の名前と色）だけ。道筋の本体は public/data/campaigns.json（npm run data で生成。commit しない）で、戦役を選んだときに初めて読む。
 
 ## 出典
 
