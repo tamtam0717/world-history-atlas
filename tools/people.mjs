@@ -30,7 +30,7 @@ function haversine(a, b) {
   return 2 * R_EARTH * Math.asin(Math.min(1, Math.sqrt(s)));
 }
 /** 大円に沿った点列（a, b を含む）。step km ごと */
-function greatCircle(a, b, step = 100) {
+export function greatCircle(a, b, step = 100) {
   const d = haversine(a, b);
   const n = Math.max(1, Math.ceil(d / step));
   if (n === 1) return [a, b];
@@ -366,32 +366,50 @@ const normName = (s) =>
     .replace(/[（(][^）)]*[）)]/g, "")
     .replace(/[\s・･＝=\-‐]/g, "");
 
-export function buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, events, range }) {
+/**
+ * 海路の計算と保存（人物・戦役で共有する）。求めた海路は data/generated/sea_routes.json に保存して commit する。
+ * save() は今回使った海路だけを残して書き出す（使われなくなった経路は消える）。build_data.mjs が最後に 1 回呼ぶ。
+ */
+export function seaRoutes(ROOT, DATA) {
+  const routeFile = path.join(DATA, "generated", "sea_routes.json");
+  const routes = fs.existsSync(routeFile) ? JSON.parse(fs.readFileSync(routeFile, "utf8")) : {};
+  const used = {};
+  let router = null;
+  let computed = 0;
+  const t0 = Date.now();
+  return {
+    get(a, b) {
+      const key = crypto.createHash("sha1").update(JSON.stringify([round2(a), round2(b)])).digest("hex").slice(0, 16);
+      if (!(key in routes)) {
+        router ??= new SeaRouter(ROOT);
+        const t1 = Date.now();
+        const r = router.route(a, b);
+        if (process.env.PEOPLE_DEBUG) console.log(`  海路 ${JSON.stringify(a)} → ${JSON.stringify(b)}: ${Date.now() - t1}ms ${r ? r.length + "点" : "なし"}`);
+        routes[key] = r ? r.map(round2) : null;
+        computed++;
+        fs.writeFileSync(routeFile, JSON.stringify(routes)); // 途中で止めても、計算した分は残す
+      }
+      used[key] = routes[key];
+      return routes[key];
+    },
+    save() {
+      if (computed) console.log(`海路 ${computed} 本を計算しました（${((Date.now() - t0) / 1000).toFixed(1)} 秒。data/generated/sea_routes.json に保存）`);
+      // 使っている海路だけを保存（キーの順にそろえて、差分を小さく）
+      const sorted = Object.fromEntries(Object.keys(used).sort().map((k) => [k, used[k]]));
+      const text = JSON.stringify(sorted);
+      if (!fs.existsSync(routeFile) || fs.readFileSync(routeFile, "utf8") !== text) fs.writeFileSync(routeFile, text);
+    },
+  };
+}
+
+export function buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, events, range, sea }) {
   const raw = loadDir("people");
   if (!raw.length) return { index: [], rulers: {}, full: [] };
   const cityById = new Map(cities.map((c) => [c.id, c]));
   const polityById = new Map(polities.map((p) => [p.id, p]));
   const eventTitles = new Set(events.map((e) => e.title));
-  const routeFile = path.join(DATA, "generated", "sea_routes.json");
-  const routes = fs.existsSync(routeFile) ? JSON.parse(fs.readFileSync(routeFile, "utf8")) : {};
-  const usedRoutes = {};
-  let router = null;
-  let computed = 0;
-  const t0 = Date.now();
-  const seaRoute = (a, b) => {
-    const key = crypto.createHash("sha1").update(JSON.stringify([round2(a), round2(b)])).digest("hex").slice(0, 16);
-    if (!routes[key]) {
-      router ??= new SeaRouter(ROOT);
-      const t1 = Date.now();
-      const r = router.route(a, b);
-      if (process.env.PEOPLE_DEBUG) console.log(`  海路 ${JSON.stringify(a)} → ${JSON.stringify(b)}: ${Date.now() - t1}ms ${r ? r.length + "点" : "なし"}`);
-      routes[key] = r ? r.map(round2) : null;
-      computed++;
-      fs.writeFileSync(routeFile, JSON.stringify(routes)); // 途中で止めても、計算した分は残す
-    }
-    usedRoutes[key] = routes[key];
-    return routes[key];
-  };
+  sea ??= seaRoutes(ROOT, DATA);
+  const seaRoute = (a, b) => sea.get(a, b);
 
   const cityName = (c, y) => {
     for (const n of c.names ?? []) if ((n.from == null || y >= n.from) && (n.to == null || y <= n.to)) return n.name;
@@ -561,12 +579,5 @@ export function buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, event
     const first = stops[0];
     if (first && (first.y0 < range[0] || p.died < range[0])) warn(`${where}: 表示範囲（${range[0]}年〜）より前の人物です`);
   }
-  if (computed) {
-    console.log(`人物：海路 ${computed} 本を計算しました（${((Date.now() - t0) / 1000).toFixed(1)} 秒。data/generated/sea_routes.json に保存）`);
-  }
-  // 使っている海路だけを保存（キーの順にそろえて、差分を小さく）
-  const sorted = Object.fromEntries(Object.keys(usedRoutes).sort().map((k) => [k, usedRoutes[k]]));
-  const text = JSON.stringify(sorted);
-  if (!fs.existsSync(routeFile) || fs.readFileSync(routeFile, "utf8") !== text) fs.writeFileSync(routeFile, text);
   return { index, rulers, full };
 }
