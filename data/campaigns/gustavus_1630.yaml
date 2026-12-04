@@ -1,0 +1,209 @@
+# 戦役の再生：グスタフ＝アドルフのドイツ遠征（三十年戦争のスウェーデン戦争、1630〜1632年）。書き方は docs/data-format.md の「戦役」
+#
+# 日付：グレゴリオ暦（新暦）。当時のスウェーデン・プロテスタント側の史料はユリウス暦（旧暦。10 日前）で書くことが多い
+#   （上陸は旧暦 6月26日＝新暦 7月6日、リュッツェンは旧暦 11月6日＝新暦 11月16日）。
+# 兵力：戦いの兵力・損害は概説書（P. H. Wilson『The Thirty Years War: Europe's Tragedy』、G. Parker 編『The Thirty Years' War』、
+#   Wikipedia 英語版・ドイツ語版の各会戦の記事）の概数。行軍中の軍の兵力は、戦いの兵力から補った推定（守備隊の配置や新兵で大きく変わった）。
+#   スウェーデン軍はドイツ全体で 1631 年末に 8 万をこえたが、ここでは王の率いた主力だけを描く。
+
+- id: gustavus_1630
+  name: グスタフ＝アドルフのドイツ遠征（三十年戦争）
+  en: Swedish intervention in the Thirty Years' War
+  aliases: [スウェーデン戦争, 三十年戦争, グスタフ＝アドルフ, グスタフ＝アドルフ, ヴァレンシュタイン, ティリー, ブライテンフェルトの戦い, リュッツェンの戦い]
+  war: 三十年戦争（スウェーデン戦争）
+  start: "1630-06-27"
+  end: "1632-11-30"
+  calendar: グレゴリオ暦（新暦）
+  summary: "皇帝軍（ヴァレンシュタイン）がバルト海の岸まで進み、プロテスタント諸侯が追い詰められると、スウェーデン王グスタフ＝アドルフはフランスの資金援助を受けてドイツに上陸した。ブライテンフェルトの戦いでティリーの軍を破ってドイツの南まで攻め込み、呼び戻されたヴァレンシュタインとリュッツェンで戦って勝ったが、王自身は戦死した。"
+  note: "王の率いた主力軍だけを描く。行軍中の兵力は推定で、戦いの兵力（概説の概数）から補った。"
+  events:
+    - グスタフ＝アドルフがポンメルンに上陸
+    - マクデブルクの破壊
+    - ブライテンフェルトの戦い
+    - スウェーデン王グスタフ＝アドルフのマインツ入城
+    - レヒ川の戦い（ライン・アム・レヒ）
+    - アルテ・フェステの戦い
+    - リュッツェンの戦い
+  scale: 45000
+  sides:
+    - id: protestant
+      name: スウェーデンとプロテスタント諸侯
+      polities: [sweden, saxony]
+      color: "#2f5fa6"
+      note: "地図のスウェーデンの色（黄）が皇帝の色と近いので、軍の色はスウェーデンの旗の青、皇帝側は赤にした（ザクセン軍も同じ側の青の濃淡）。"
+    - id: imperial
+      name: 皇帝とカトリック連盟
+      polities: [habsburg, bavaria]
+      color: "#a8322d"
+      note: "皇帝軍（ヴァレンシュタイン）と、バイエルン公マクシミリアンの率いるカトリック連盟軍（ティリー）。"
+  phases:
+    - from: "1630-06-27"
+      to: "1630-12-31"
+      title: ポンメルン上陸
+      major: true
+      text: "スウェーデン王グスタフ＝アドルフは約 1万3千の兵を船に乗せ、7月6日にウーゼドム島のペーネミュンデに上陸した。シュテッティンを押さえてポンメルン公を同盟者とし、バルト海の岸を足場とした。この夏、皇帝は諸侯の求めでヴァレンシュタインを罷免した。"
+    - from: "1631-01-01"
+      to: "1631-05-20"
+      title: マクデブルクの破壊
+      major: true
+      text: "1月、フランスとバールヴァルデ条約を結び、資金の援助を得た。王はオーデル川をさかのぼってフランクフルトを攻め落としたが、ブランデンブルク・ザクセンが味方をためらう間に、ティリーの軍は王と結んだマクデブルクを囲み、5月20日に攻め落とした。町は焼け、住民の多くが死んだ。"
+    - from: "1631-05-21"
+      to: "1631-09-17"
+      title: ザクセンとの同盟とブライテンフェルトの戦い
+      major: true
+      text: "王はベルリンに兵を向けてブランデンブルク選帝侯を味方にし、エルベ川のヴェルベンの陣でティリーの攻撃を退けた。ティリーがザクセンに攻め込むと、ザクセン選帝侯もスウェーデンと結んだ。9月17日、ライプツィヒ北方のブライテンフェルトでティリーの軍を大破した。"
+    - from: "1631-09-18"
+      to: "1631-12-31"
+      title: 「坊主の小路」を南へ
+      text: "王はテューリンゲンを抜けて、司教領の多いマイン川・ライン川の地方（「坊主の小路」）へ進み、ヴュルツブルク・フランクフルトを経てマインツで冬を越した。ザクセン軍はボヘミアに入ってプラハを占領した。"
+    - from: "1632-01-01"
+      to: "1632-05-31"
+      title: バイエルン侵攻
+      major: true
+      text: "春、王はニュルンベルクからドナウ川へ進み、レヒ川の渡河の戦いでティリーを破った（ティリーは傷がもとで死んだ）。アウクスブルク・ミュンヘンに入った。窮した皇帝はヴァレンシュタインを呼び戻し、全権を与えた。"
+    - from: "1632-06-01"
+      to: "1632-09-21"
+      title: ニュルンベルクの対陣
+      text: "ヴァレンシュタインはプラハを取り戻し、バイエルン軍と合わさってニュルンベルクに迫った。両軍は町の内外に陣を築いてにらみ合い、飢えと病気で多くの兵を失った。9月3日、王はアルテ・フェステのヴァレンシュタインの陣を攻めたが落とせなかった。"
+    - from: "1632-09-22"
+      to: "1632-11-30"
+      title: リュッツェンの戦いと王の死
+      major: true
+      text: "ヴァレンシュタインは北のザクセンに入ってライプツィヒを取った。王は急いで後を追い、11月16日、ライプツィヒ西方のリュッツェンで戦った。霧の中で騎兵を率いた王は撃たれて死んだが、スウェーデン軍は戦場を保ち、ヴァレンシュタインはボヘミアへ退いた。"
+  armies:
+    - id: sw_main
+      name: スウェーデン主力軍（グスタフ＝アドルフ）
+      side: protestant
+      leader: グスタフ＝アドルフ（グスタフ2世アドルフ）
+      note: "兵力は推定（戦いの兵力から補った）。ブライテンフェルトの後は各地に守備隊と別の軍を残したので、王の率いた軍は全体の一部。"
+      route:
+        - {date: "1630-06-27", at: [18.65, 59.08], place: エルヴスナッベン（ストックホルムの南）, strength: 13000, text: "艦隊が出航する（風待ちで日数がかかった）。"}
+        - {date: "1630-07-06", at: [13.78, 54.14], place: ペーネミュンデ, strength: 13000, by: sea, via: [[19.20, 57.40], [14.40, 54.60]], text: "ウーゼドム島に上陸する。"}
+        - {date: "1630-07-20", city: stettin, place: シュテッティン, strength: 13000, text: "ポンメルン公の都を押さえる。"}
+        - {from: "1630-08", to: "1630-12", city: stettin, place: シュテッティン, strength: 18000, text: "援軍と新兵で軍を増やす。"}
+        - {date: "1631-01-02", at: [14.49, 53.25], place: グライフェンハーゲン, strength: 20000}
+        - {date: "1631-01-23", at: [14.49, 52.78], place: バールヴァルデ, strength: 20000}
+        - {date: "1631-02-15", at: [13.04, 53.91], place: デミン, strength: 18000}
+        - {date: "1631-04-13", at: [14.55, 52.34], place: フランクフルト（オーデル）, strength: 18000}
+        - {date: "1631-05-15", at: [13.20, 52.54], place: シュパンダウ, strength: 16000, text: "マクデブルクの救援に間に合わない。"}
+        - {date: "1631-06-21", city: berlin, place: ベルリン, strength: 16000, text: "大砲を向けてブランデンブルク選帝侯を同盟させる。"}
+        - {from: "1631-07-23", to: "1631-08-25", at: [11.98, 52.86], place: ヴェルベンの陣, strength: 16000}
+        - {date: "1631-09-15", at: [12.59, 51.59], place: デューベン, strength: 23000, text: "ザクセン軍と合流する。", via: [[12.42, 52.15]]}
+        - {date: "1631-09-17", at: [12.37, 51.42], place: ブライテンフェルト, strength: 23000}
+        - {date: "1631-09-21", city: halle, place: ハレ, strength: 22000}
+        - {date: "1631-10-02", city: erfurt, place: エアフルト, strength: 22000}
+        - {from: "1631-10-14", to: "1631-10-18", city: wurzburg, place: ヴュルツブルク, strength: 22000, text: "マリエンベルク要塞を攻め落とす。"}
+        - {date: "1631-11-27", city: frankfurt, place: フランクフルト（マイン）, strength: 25000}
+        - {date: "1631-12-17", at: [8.35, 49.86], place: オッペンハイム（ライン川の渡河）, strength: 25000}
+        - {from: "1631-12-23", to: "1632-03-04", city: mainz, place: マインツ, strength: 25000, strength_end: 30000, text: "冬営。王はここでドイツ全体の支配を構想した。"}
+        - {date: "1632-03-31", city: nuremberg, place: ニュルンベルク, strength: 35000}
+        - {date: "1632-04-07", at: [10.78, 48.72], place: ドナウヴェルト, strength: 37000}
+        - {date: "1632-04-15", at: [10.86, 48.69], place: レヒ川（ライン・アム・レヒ）, strength: 37000}
+        - {date: "1632-04-24", city: augsburg, place: アウクスブルク, strength: 36000}
+        - {from: "1632-04-29", to: "1632-05-04", at: [11.42, 48.76], place: インゴルシュタット, strength: 35000, text: "要塞を囲むが落とせない。"}
+        - {from: "1632-05-17", to: "1632-06-07", city: munich, place: ミュンヘン, strength: 30000, text: "バイエルン公の都に入る。"}
+        - {date: "1632-06-20", city: nuremberg, place: ニュルンベルク, strength: 18500, text: "町を囲む陣地を築く（多くの兵を南ドイツの守りに残した）。"}
+        - {date: "1632-08-31", city: nuremberg, place: ニュルンベルク, strength: 45000, text: "各地からの援軍が着く。"}
+        - {date: "1632-09-03", at: [10.94, 49.45], place: アルテ・フェステ, strength: 45000}
+        - {date: "1632-09-18", city: nuremberg, place: ニュルンベルク, strength: 40000, retreat: true}
+        - {date: "1632-10-08", city: neuburg, place: ノイブルク（ドナウ川）, strength: 20000, text: "南ドイツの守りを固める（主力の一部はフランケンに残す）。"}
+        - {date: "1632-10-28", city: erfurt, place: エアフルト, strength: 19000, text: "ヴァレンシュタインのザクセン侵入を知り、急いで北へ。"}
+        - {date: "1632-11-10", at: [11.81, 51.15], place: ナウムブルク, strength: 19000}
+        - {date: "1632-11-16", at: [12.14, 51.26], place: リュッツェン, strength: 19000, text: "王はこの戦いで戦死した。"}
+        - {date: "1632-11-20", city: leipzig, place: ライプツィヒ, strength: 13000, text: "ザクセン＝ヴァイマル公ベルンハルトが軍を率いる。"}
+    - id: sw_saxon
+      name: ザクセン軍（アルニム）
+      side: protestant
+      polity: saxony
+      leader: ザクセン選帝侯ヨハン＝ゲオルク1世、アルニム
+      minor: true
+      note: "兵力は概数（推定）。"
+      route:
+        - {date: "1631-09-10", at: [13.01, 51.56], place: トルガウ, strength: 18000}
+        - {date: "1631-09-15", at: [12.62, 51.58], place: デューベン, strength: 18000}
+        - {date: "1631-09-17", at: [12.40, 51.41], place: ブライテンフェルト, strength: 18000, strength_end: 14000}
+        - {date: "1631-09-20", at: [12.62, 51.58], place: デューベン, strength: 14000, retreat: true}
+        - {date: "1631-10-25", city: dresden, place: ドレスデン, strength: 16000}
+        - {date: "1631-11-15", city: prague, place: プラハ, strength: 16000, text: "ボヘミアの都を占領する。"}
+        - {date: "1632-05-25", city: prague, place: プラハ, strength: 14000}
+        - {date: "1632-06-15", city: dresden, place: ドレスデン, strength: 12000, retreat: true, text: "ヴァレンシュタインに追われてボヘミアから退く。"}
+    - id: im_tilly
+      name: カトリック連盟軍・皇帝軍（ティリー）
+      side: imperial
+      polity: bavaria
+      leader: ティリー
+      note: "兵力は概数（推定）。ブライテンフェルトの後、援軍で立て直した。"
+      route:
+        - {date: "1631-01-20", at: [14.55, 52.34], place: フランクフルト（オーデル）, strength: 20000}
+        - {date: "1631-03-19", at: [13.26, 53.56], place: ノイブランデンブルク, strength: 22000, text: "スウェーデン軍の守備隊を攻め落とす。"}
+        - {from: "1631-04-05", to: "1631-05-24", city: magdeburg, place: マクデブルク, strength: 25000}
+        - {date: "1631-07-28", at: [12.02, 52.80], place: ヴェルベンの前面, strength: 24000}
+        - {date: "1631-08-10", at: [11.46, 51.76], place: アッシャースレーベン（テューリンゲンへ）, strength: 24000, retreat: true}
+        - {date: "1631-09-05", at: [11.99, 51.36], place: メルゼブルク, strength: 33000, text: "フッガーらの援軍と合わさる。"}
+        - {date: "1631-09-15", city: leipzig, place: ライプツィヒ, strength: 33000}
+        - {date: "1631-09-17", at: [12.36, 51.40], place: ブライテンフェルト, strength: 31000, strength_end: 13000}
+        - {date: "1631-09-22", at: [11.05, 51.90], place: ハルバーシュタット, strength: 12000, retreat: true, via: [[11.97, 51.48]]}
+        - {date: "1631-10-20", city: fulda, place: フルダ, strength: 18000, text: "援軍と合わさって南へ。"}
+        - {date: "1631-12", city: nuremberg, place: ニュルンベルクの近く, strength: 20000}
+        - {date: "1632-03-09", city: bamberg, place: バンベルク, strength: 22000, text: "スウェーデン軍の守備隊を破る。"}
+        - {date: "1632-04-10", at: [10.95, 48.70], place: ライン・アム・レヒ, strength: 22000}
+        - {date: "1632-04-15", at: [10.95, 48.69], place: レヒ川, strength: 22000, strength_end: 18000}
+        - {date: "1632-04-20", at: [11.42, 48.76], place: インゴルシュタット, strength: 18000, retreat: true, text: "ティリーは4月30日にここで死んだ。軍はバイエルン公が率いる。"}
+        - {date: "1632-05-20", at: [12.10, 49.00], place: レーゲンスブルク, strength: 15000, retreat: true}
+        - {date: "1632-07-01", at: [12.37, 50.08], place: エーガー, strength: 15000, text: "ヴァレンシュタインの軍と合わさる。"}
+      end: merge
+    - id: im_wallenstein
+      name: 皇帝軍（ヴァレンシュタイン）
+      side: imperial
+      polity: habsburg
+      leader: ヴァレンシュタイン
+      note: "1632年4月に皇帝から全権を得て、自分の名で集めた傭兵軍。兵力は概数（推定）。"
+      route:
+        - {date: "1632-04-13", at: [16.05, 48.86], place: ズノイモ（モラヴィア）, strength: 30000, text: "ゲラースドルフの協定で総司令官に戻る。"}
+        - {date: "1632-05-25", city: prague, place: プラハ, strength: 35000, text: "ザクセン軍からプラハを取り戻す。"}
+        - {date: "1632-07-01", at: [12.37, 50.08], place: エーガー, strength: 50000, text: "バイエルン軍と合わさる。"}
+        - {from: "1632-07-16", to: "1632-09-21", at: [10.93, 49.44], place: ツィルンドルフの陣（アルテ・フェステ）, strength: 55000, strength_end: 40000}
+        - {date: "1632-10-10", city: bamberg, place: バンベルク, strength: 32000}
+        - {date: "1632-10-20", at: [10.96, 50.26], place: コーブルク, strength: 30000}
+        - {date: "1632-11-01", city: leipzig, place: ライプツィヒ, strength: 26000, text: "ザクセンに入ってライプツィヒを取る。"}
+        - {date: "1632-11-14", at: [11.97, 51.20], place: ヴァイセンフェルス, strength: 24000, text: "パッペンハイムの軍をハレへ分ける。"}
+        - {date: "1632-11-16", at: [12.16, 51.27], place: リュッツェン, strength: 19000, strength_end: 13000}
+        - {date: "1632-11-17", city: leipzig, place: ライプツィヒ, strength: 13000, retreat: true}
+        - {date: "1632-11-30", city: prague, place: ボヘミア（プラハ）, strength: 13000, retreat: true}
+    - id: im_pappenheim
+      name: パッペンハイムの騎兵
+      side: imperial
+      polity: habsburg
+      leader: パッペンハイム
+      minor: true
+      note: "ハレへ分けた約 5,800（騎兵約 3,000 が先に戦場に戻った）。"
+      route:
+        - {date: "1632-11-14", at: [11.97, 51.20], place: ヴァイセンフェルス, strength: 5800}
+        - {date: "1632-11-15", city: halle, place: ハレ, strength: 5800}
+        - {date: "1632-11-16", at: [12.18, 51.28], place: リュッツェン, strength: 3000, text: "昼に戦場に着くが、パッペンハイムはすぐに撃たれて死んだ。"}
+      end: merge
+  battles:
+    - {date: "1630-07-06", at: [13.78, 54.14], place: ペーネミュンデ, name: ポンメルン上陸, kind: crossing, event: グスタフ＝アドルフがポンメルンに上陸, text: "スウェーデン軍約 1万3千が上陸した。王は上陸すると最初にひざまずいて祈ったと伝えられる。"}
+    - {date: "1631-01-23", at: [14.49, 52.78], place: バールヴァルデ, name: バールヴァルデ条約, kind: treaty, text: "カトリックのフランス（宰相リシュリュー）が、プロテスタントのスウェーデンに年 40 万ターラーの資金を約束した。宗教より国の利害が先に立つ戦争になったことを示す。"}
+    - {date: "1631-04-13", at: [14.55, 52.34], place: フランクフルト（オーデル）, name: フランクフルト（オーデル）の攻略, kind: siege, winner: protestant, text: "王が皇帝軍の守る町を攻め落とした。"}
+    - {date: "1631-03-19", at: [13.26, 53.56], place: ノイブランデンブルク, name: ノイブランデンブルクの陥落, kind: siege, winner: imperial, text: "ティリーがスウェーデン軍の守備隊を攻め落とし、ほとんどを殺した。スウェーデン軍は報復として4月にフランクフルト（オーダー）を落とした。"}
+    - {from: "1631-04-05", to: "1631-05-20", city: magdeburg, place: マクデブルク, name: マクデブルクの破壊, kind: sack, winner: imperial, major: true, event: マクデブルクの破壊, text: "王と結んだマクデブルクをティリーとパッペンハイムの軍が攻め落とした。町は火に包まれ、住民約 3万のうち 2万ほどが死んだとされる。プロテスタントの人々に衝撃を与え、諸侯がスウェーデンに付くきっかけとなった。"}
+    - {date: "1631-07-28", at: [11.98, 52.86], place: ヴェルベン, name: ヴェルベンの陣の攻防, winner: protestant, text: "エルベ川のほとりの王の陣地をティリーが攻めたが、退けられた。"}
+    - {date: "1631-09-17", at: [12.37, 51.42], place: ブライテンフェルト, name: ブライテンフェルトの戦い, winner: protestant, major: true, event: ブライテンフェルトの戦い, strength: {protestant: 41000, imperial: 31000}, losses: {protestant: 5100, imperial: 13600}, result: "スウェーデン軍の大勝", text: "ザクセン軍はすぐに崩れて逃げたが、横に薄く広がったスウェーデン軍の小さな部隊が素早く向きを変え、大砲と銃の斉射で、厚い方陣（テルシオ）を組んだティリーの軍を打ち破った。プロテスタント側の最初の大勝利。損害の数は戦死・捕虜を含む概数。"}
+    - {from: "1631-10-14", to: "1631-10-18", city: wurzburg, place: ヴュルツブルク, name: マリエンベルク要塞の攻略, kind: siege, winner: protestant, text: "司教の要塞を攻め落とし、多くの財宝と書物がスウェーデンに運ばれた。"}
+    - {date: "1631-11-15", city: prague, place: プラハ, name: ザクセン軍のプラハ占領, kind: event, winner: protestant, text: "ザクセン軍がボヘミアに入り、プラハを占領した。"}
+    - {from: "1631-12-17", to: "1631-12-23", city: mainz, place: マインツ, name: マインツ入城, kind: event, winner: protestant, event: スウェーデン王グスタフ＝アドルフのマインツ入城, text: "王はオッペンハイムでライン川を渡り、選帝侯・大司教の町マインツに入って冬を越した。"}
+    - {date: "1632-04-15", at: [10.88, 48.69], place: レヒ川, name: レヒ川の戦い（ライン・アム・レヒ）, winner: protestant, major: true, event: レヒ川の戦い（ライン・アム・レヒ）, strength: {protestant: 37000, imperial: 22000}, losses: {protestant: 2000, imperial: 3000}, result: "スウェーデン軍の勝利。ティリーは重傷で死去", text: "王は煙の幕と大砲の援護で、増水したレヒ川に橋を架けて渡った。ティリーは足を撃たれ、4月30日にインゴルシュタットで死んだ。バイエルンへの道が開いた。"}
+    - {date: "1632-05-17", city: munich, place: ミュンヘン, name: ミュンヘン入城, kind: event, winner: protestant, text: "バイエルン公マクシミリアンの都にスウェーデン軍が入った。"}
+    - {date: "1632-05-25", city: prague, place: プラハ, name: ヴァレンシュタインのプラハ奪回, kind: event, winner: imperial, text: "呼び戻されたヴァレンシュタインがザクセン軍を追い出した。"}
+    - {date: "1632-09-03", at: [10.94, 49.45], place: アルテ・フェステ, name: アルテ・フェステの戦い, winner: imperial, major: true, event: アルテ・フェステの戦い, strength: {protestant: 45000, imperial: 55000}, losses: {protestant: 2400, imperial: 1000}, result: "ヴァレンシュタインの陣を落とせず", text: "王は丘の上の古城（アルテ・フェステ）を中心にしたヴァレンシュタインの陣地を攻めたが落とせなかった。ニュルンベルクの対陣で両軍は飢えと病気で兵を失い、2週間後に陣を引き払った。兵力・損害は概数。"}
+    - {date: "1632-11-01", city: leipzig, place: ライプツィヒ, name: ヴァレンシュタインのライプツィヒ占領, kind: event, winner: imperial, text: "ヴァレンシュタインがザクセンに入り、ライプツィヒを取った。"}
+    - {date: "1632-11-16", at: [12.14, 51.26], place: リュッツェン, name: リュッツェンの戦い, winner: protestant, major: true, event: リュッツェンの戦い, strength: {protestant: 19000, imperial: 22000}, losses: {protestant: 6000, imperial: 6000}, result: "スウェーデン軍が戦場を保つ。グスタフ＝アドルフの戦死", text: "霧の中、騎兵を率いて前に出た王が撃たれて死んだ。ザクセン＝ヴァイマル公ベルンハルトが指揮を継いで戦い、夕方、ヴァレンシュタインは大砲を残して退いた。皇帝軍のパッペンハイムも戦死した。兵力・損害は概数（皇帝軍はパッペンハイムの騎兵を含む）。"}
+  sources:
+    - "https://ja.wikipedia.org/wiki/スウェーデン戦争_(三十年戦争)"
+    - "https://ja.wikipedia.org/wiki/ブライテンフェルトの戦い_(1631年)"
+    - "https://ja.wikipedia.org/wiki/リュッツェンの戦い_(1632年)"
+    - "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War"
+    - "https://de.wikipedia.org/wiki/Schlacht_bei_Rain_am_Lech"
+    - "https://de.wikipedia.org/wiki/Schlacht_an_der_Alten_Veste"
+    - "P. H. Wilson, The Thirty Years War: Europe's Tragedy (2009)"

@@ -1,0 +1,303 @@
+# 戦役の再生：ナポレオンのロシア遠征（1812年）。書き方は docs/data-format.md の「戦役」
+#
+# 兵力（軍の帯の幅）について：
+#   大陸軍の本隊と北の側面軍（ポロツク方面）は、ミナールの図（1869年、Carte figurative des pertes successives en hommes de l'Armée Française
+#   dans la campagne de Russie 1812-1813）の数字を使った。数字の地点への割り当ては M. Friendly らが図から読み取ったデータ（経緯度つき）による。
+#   ミナールは本隊を 422,000 人（ネマン川を渡った兵。うち 60,000 が北の側面へ、22,000 が北西へ分かれる）から描き、モスクワ到着を 100,000、
+#   コヴノに戻った兵を 4,000（＋北から戻った 6,000）とする。ボロディノの戦いの損害を図の上で別に描いていないなど、単純化がある。
+#   近年の研究では、ネマン川を渡った第一線はおよそ 45 万、後続を含めて 60 万を超え、生還者は数万とされる（A. Zamoyski, D. Lieven など）。
+#   そのため、戦いの兵力・損害（battles の strength・losses）は近年の概説の概数で書き、本隊の帯の数字と合わない所がある。
+#   ロシア軍・南北の側面軍の兵力は、概説書（D. Lieven『Russia Against Napoleon』、Wikipedia 英語版の各会戦の記事）の概数で、推定を含む。
+# 日付はグレゴリオ暦（ロシアの史料のユリウス暦より 12 日後）。
+
+- id: russia_1812
+  name: ナポレオンのロシア遠征
+  en: French invasion of Russia
+  aliases: [ロシア遠征, 1812年のロシア遠征, ロシア戦役, 祖国戦争]
+  war: ナポレオン戦争
+  start: "1812-06-24"
+  end: "1812-12-30"
+  leaders: [napoleon]
+  calendar: グレゴリオ暦
+  summary: "大陸封鎖令を破ったロシアを屈服させるため、ナポレオンは同盟国の兵を合わせた大陸軍を率いてネマン川を越えた。ロシア軍は決戦を避けて退き、ボロディノの戦いの後、ナポレオンはモスクワに入ったが、町は大火で焼け、和平も得られなかった。10月に退却を始めた大陸軍は、飢えと寒さとコサックの追撃でほとんど消え去った。"
+  note: "軍の帯の幅は兵力に比例する（ミナールの図と同じ見せ方）。大陸軍の本隊と北の側面軍の兵力はミナールの図の数字で、戦いの兵力（近年の研究の概数）と合わない所がある。ロシア軍の兵力は推定。"
+  events: [ナポレオンのロシア遠征]
+  scale: 422000
+  sides:
+    - id: grande_armee
+      name: フランス帝国と同盟国（大陸軍）
+      polities: [france]
+      note: "フランス兵は半分ほどで、ライン同盟のドイツ諸国・ワルシャワ大公国・イタリア・オーストリア・プロイセンなどの兵が加わった。"
+    - id: russia
+      name: ロシア帝国
+      polities: [russia]
+      color: "#a8322d"
+      note: "地図のロシア帝国の色（茶）の上でも見えるよう、軍の色は赤にした。"
+  phases:
+    - from: "1812-06-24"
+      to: "1812-07-27"
+      title: ネマン川を渡る
+      major: true
+      text: "6月24日、大陸軍はコヴノでネマン川を渡った。ロシア軍は第1西方軍（バルクライ＝ド＝トーリ）と第2西方軍（バグラチオン）に分かれており、ナポレオンは各個に撃破しようとしたが、両軍は東へ退いた。暑さと補給の遅れで、戦わずに多くの兵と馬が失われた。"
+    - from: "1812-07-28"
+      to: "1812-08-18"
+      title: ヴィテブスクからスモレンスクへ
+      major: true
+      text: "ロシアの両軍はスモレンスクで合流した。8月16〜18日のスモレンスクの戦いで町は焼け、ロシア軍はさらに東へ退いた。北ではポロツク、南ではゴロデチノで側面の戦いが続いた。"
+    - from: "1812-08-19"
+      to: "1812-09-07"
+      title: モスクワへの道とボロディノの戦い
+      major: true
+      text: "退却続きに不満が高まり、老将クトゥーゾフが総司令官となった。9月7日、モスクワの西約 110 km のボロディノで両軍はこの戦争最大の決戦を戦い、1日で 7 万人前後が死傷した。ロシア軍は退いたが、軍は失われなかった。"
+    - from: "1812-09-08"
+      to: "1812-10-18"
+      title: モスクワの占領と大火
+      major: true
+      text: "9月14日、ナポレオンは住民の去ったモスクワに入った。その夜から町は燃え、4分の3が焼けた。皇帝アレクサンドル1世は和平に応じず、クトゥーゾフは南のタルチノで軍を立て直した。"
+    - from: "1812-10-19"
+      to: "1812-11-08"
+      title: 退却の始まり
+      major: true
+      text: "10月19日、大陸軍はモスクワを出た。南の豊かな地方を通って退こうとしたが、マロヤロスラヴェツの戦いの後、来た道（荒らされたスモレンスク街道）を戻ることになった。11月に入ると寒さが厳しくなり、馬が倒れて大砲や車を捨てていった。"
+    - from: "1812-11-09"
+      to: "1812-11-25"
+      title: 冬の退却（スモレンスク・クラスノイ）
+      text: "スモレンスクの倉庫も足りず、軍は飢えたまま西へ急いだ。クラスノイで退路を断とうとするロシア軍との戦いが続き、ネイの後衛はほとんど失われた。南からチチャゴフのドナウ軍がベレジナ川のボリソフの橋を押さえた。"
+    - from: "1812-11-26"
+      to: "1812-11-29"
+      title: ベレジナ川の渡河
+      major: true
+      text: "工兵が凍える川に入ってストゥジャンカに2本の橋を架け、残った兵が3日かけて渡った。両岸からロシア軍が攻め、最後に橋が焼かれたとき、多くの落伍者と避難民が東岸に取り残された。"
+    - from: "1812-11-30"
+      to: "1812-12-14"
+      title: 壊滅
+      major: true
+      text: "零下 30 度を下回る寒さの中、軍は統制を失った。ナポレオンは12月5日にスモルゴニで軍を離れてパリに急いだ。ヴィルナの倉庫は略奪され、12月14日、ネイの後衛がコヴノでネマン川を渡って遠征は終わった。"
+    - from: "1812-12-15"
+      to: "1812-12-30"
+      title: プロイセン軍の離反（タウロッゲン協定）
+      text: "リガを囲んでいたマクドナルドの軍も退いた。12月30日、その中のプロイセン軍の司令官ヨルクがタウロッゲンでロシア軍と中立の協定を結び、翌年のプロイセンの対仏参戦（解放戦争）のきっかけとなった。"
+  armies:
+    - id: ga_main
+      name: 大陸軍の本隊
+      side: grande_armee
+      leader: ナポレオン
+      note: "親衛隊・第1・3・4・5・8軍団と騎兵予備（ミナールの図の本隊）。"
+      route:
+        - {date: "1812-06-24", city: kaunas, place: コヴノ, strength: 340000, text: "ネマン川を渡る（ミナールの図では北の側面に分かれる兵と合わせて 422,000）。"}
+        - {date: "1812-06-28", city: vilnius, place: ヴィルナ, strength: 320000, text: "ヴィルナに入る。ナポレオンは7月16日までここにとどまる。"}
+        - {date: "1812-07-18", at: [27.69, 55.14], place: グルボコエ, strength: 300000}
+        - {date: "1812-07-24", at: [29.45, 55.05], place: ベシェンコヴィチ, strength: 240000}
+        - {date: "1812-07-28", at: [30.20, 55.19], place: ヴィテブスク, strength: 180000, text: "ヴィテブスクに入る。暑さと病気で兵が減り、8月13日まで休む。"}
+        - {date: "1812-08-13", at: [30.20, 55.19], place: ヴィテブスク, strength: 175000}
+        - {date: "1812-08-14", at: [31.42, 54.56], place: クラスノイ, strength: 150000, via: [[30.92, 54.71]], text: "ラサスナでドニエプル川を渡り、南岸からスモレンスクへ回り込む。"}
+        - {date: "1812-08-17", city: smolensk, place: スモレンスク, strength: 145000}
+        - {date: "1812-08-25", at: [33.30, 54.92], place: ドロゴブージ, strength: 140000}
+        - {date: "1812-08-29", at: [34.30, 55.21], place: ヴャジマ, strength: 127100}
+        - {date: "1812-09-01", at: [35.00, 55.55], place: グジャツク, strength: 127100}
+        - {from: "1812-09-05", to: "1812-09-07", at: [35.82, 55.52], place: ボロディノ, strength: 127100, strength_end: 100000, text: "ミナールの図はヴャジマの 127,100 からモジャイスクの 100,000 へ減らしている。その減りをボロディノの戦いに置いた。"}
+        - {date: "1812-09-09", at: [36.03, 55.50], place: モジャイスク, strength: 100000}
+        - {date: "1812-09-14", city: moscow, place: モスクワ, strength: 100000, text: "住民の去ったモスクワに入る。"}
+        - {date: "1812-10-19", city: moscow, place: モスクワ, strength: 100000, text: "モスクワを出る。"}
+        - {date: "1812-10-22", at: [36.83, 55.38], place: フォミンスコエ, strength: 98000, text: "南西の新カルーガ街道へ向かう。"}
+        - {date: "1812-10-24", at: [36.47, 55.01], place: マロヤロスラヴェツ, strength: 96000}
+        - {date: "1812-10-26", at: [36.49, 55.21], place: ボロフスク, strength: 96000, retreat: true, text: "南への道をあきらめ、来た道（スモレンスク街道）へ戻る。"}
+        - {date: "1812-10-31", at: [35.00, 55.55], place: グジャツク, strength: 87000, retreat: true, via: [[36.03, 55.50]]}
+        - {date: "1812-11-03", at: [34.30, 55.21], place: ヴャジマ, strength: 55000, retreat: true}
+        - {date: "1812-11-06", at: [33.30, 54.92], place: ドロゴブージ, strength: 37000, retreat: true, text: "初めての大雪。"}
+        - {from: "1812-11-09", to: "1812-11-14", city: smolensk, place: スモレンスク, strength: 24000, retreat: true, text: "倉庫は足りず、飢えた兵が奪い合った。"}
+        - {date: "1812-11-17", at: [31.42, 54.56], place: クラスノイ, strength: 22000, retreat: true}
+        - {date: "1812-11-20", at: [30.42, 54.51], place: オルシャ, strength: 20000, retreat: true}
+        - {date: "1812-11-23", at: [29.27, 54.33], place: ボーブル, strength: 20000, retreat: true, text: "北のポロツク方面から退いてきた軍（約 30,000）が合流する。"}
+        - {date: "1812-11-25", at: [28.50, 54.23], place: ボリソフ, strength: 50000, retreat: true}
+        - {from: "1812-11-26", to: "1812-11-29", at: [28.37, 54.35], place: ストゥジャンカ（ベレジナ川）, strength: 50000, strength_end: 28000, retreat: true, text: "ベレジナ川を渡る。"}
+        - {date: "1812-12-01", at: [27.83, 54.42], place: プレシチェニツィ, strength: 22000, retreat: true}
+        - {date: "1812-12-03", at: [26.85, 54.31], place: モロデチノ, strength: 12000, retreat: true}
+        - {date: "1812-12-05", at: [26.40, 54.48], place: スモルゴニ, strength: 14000, retreat: true, text: "ナポレオンが軍を離れ、そりでパリへ向かう（ミナールの数字は守備隊の合流で増える）。"}
+        - {from: "1812-12-08", to: "1812-12-10", city: vilnius, place: ヴィルナ, strength: 8000, retreat: true}
+        - {date: "1812-12-14", city: kaunas, place: コヴノ, strength: 4000, retreat: true, text: "ネイの後衛が最後にネマン川を渡る。"}
+    - id: ga_north
+      name: 北の側面軍（ウディノ・サン＝シール）
+      side: grande_armee
+      leader: ウディノ（第2軍団）、サン＝シール（第6軍団・バイエルン兵）
+      note: "ミナールの図で本隊から北に分かれる 60,000。のちヴィクトルの第9軍団も加わる。"
+      route:
+        - {date: "1812-06-24", city: kaunas, place: コヴノ, strength: 60000}
+        - {date: "1812-06-29", at: [24.76, 55.25], place: ヴィルコミール, strength: 60000}
+        - {date: "1812-07-14", at: [26.53, 55.87], place: ドゥナブルク, strength: 45000}
+        - {date: "1812-07-26", at: [28.78, 55.48], place: ポロツク, strength: 40000}
+        - {date: "1812-08-01", at: [28.47, 55.86], place: クリャスティツィ, strength: 37000}
+        - {date: "1812-08-17", at: [28.78, 55.48], place: ポロツク, strength: 33000, retreat: true}
+        - {date: "1812-10-20", at: [28.78, 55.48], place: ポロツク, strength: 33000}
+        - {date: "1812-10-31", at: [29.17, 54.86], place: チャシニキ, strength: 30000, retreat: true, text: "ヴィクトルの第9軍団と合わさる。"}
+        - {date: "1812-11-14", at: [29.65, 54.62], place: スモリャヌイ, strength: 30000, retreat: true}
+        - {date: "1812-11-23", at: [29.27, 54.33], place: ボーブル, strength: 30000, retreat: true, text: "本隊に合流する。"}
+      end: merge
+    - id: ga_macdonald
+      name: マクドナルドの軍（プロイセン兵を含む）
+      side: grande_armee
+      leader: マクドナルド（第10軍団）、ヨルク（プロイセン軍）
+      minor: true
+      note: "兵力は約 32,500（うちプロイセン兵約 20,000）。ミナールの図には描かれていない。"
+      route:
+        - {date: "1812-06-24", at: [21.88, 55.08], place: ティルジット, strength: 32500}
+        - {date: "1812-07-01", at: [23.13, 55.38], place: ロシエニ, strength: 32000}
+        - {date: "1812-07-20", city: mitau, place: ミタウ, strength: 30000}
+        - {from: "1812-08-01", to: "1812-12-18", at: [24.35, 56.80], place: リガの前面, strength: 28000, text: "リガを囲むが攻め落とせない。"}
+        - {date: "1812-12-30", at: [22.29, 55.25], place: タウロッゲン, strength: 25000, retreat: true, text: "プロイセン軍が離反し、マクドナルドは約 1 万でケーニヒスベルクへ退く。"}
+    - id: ga_south
+      name: シュヴァルツェンベルクの軍（オーストリア・ザクセン）
+      side: grande_armee
+      polity: habsburg
+      leader: シュヴァルツェンベルク（オーストリア補助軍団）、レニエ（第7軍団・ザクセン兵）
+      minor: true
+      note: "オーストリア兵約 34,000 とザクセン兵約 17,000。ミナールの図には描かれていない。日付の一部は月の概数。"
+      route:
+        - {date: "1812-07", at: [22.66, 52.40], place: ドロヒチン（ブグ川）, strength: 51000}
+        - {date: "1812-08-12", at: [24.75, 52.28], place: ゴロデチノ, strength: 45000}
+        - {date: "1812-09", at: [25.33, 50.90], place: ヴォルィーニ（ルーツクの北）, strength: 45000}
+        - {date: "1812-10", at: [23.70, 52.10], place: ブレスト＝リトフスク, strength: 42000, retreat: true}
+        - {date: "1812-11-15", at: [24.47, 53.16], place: ヴォルコヴィスク, strength: 40000}
+        - {date: "1812-12-15", at: [23.16, 53.13], place: ビャウィストク, strength: 35000, retreat: true}
+    - id: ru_1st
+      name: 第1西方軍（バルクライ＝ド＝トーリ）
+      side: russia
+      leader: バルクライ＝ド＝トーリ
+      note: "兵力は概数（推定）。7月にヴィトゲンシュタインの軍団（約 25,000）を北に分ける。"
+      route:
+        - {date: "1812-06-24", city: vilnius, place: ヴィルナ, strength: 127000}
+        - {date: "1812-06-30", at: [26.16, 55.14], place: スヴェンツィャヌイ, strength: 120000, retreat: true}
+        - {from: "1812-07-11", to: "1812-07-14", at: [28.00, 55.78], place: ドリッサの陣地, strength: 115000, strength_end: 90000, retreat: true}
+        - {date: "1812-07-18", at: [28.78, 55.48], place: ポロツク, strength: 88000, retreat: true}
+        - {date: "1812-07-26", at: [30.20, 55.19], place: ヴィテブスク, strength: 85000, retreat: true}
+        - {date: "1812-08-01", city: smolensk, place: スモレンスク, strength: 80000, retreat: true, text: "第2軍と合流する。"}
+        - {date: "1812-08-18", city: smolensk, place: スモレンスク, strength: 75000}
+      end: merge
+    - id: ru_2nd
+      name: 第2西方軍（バグラチオン）
+      side: russia
+      leader: バグラチオン
+      note: "兵力は概数（推定）。"
+      route:
+        - {date: "1812-06-24", at: [24.47, 53.16], place: ヴォルコヴィスク, strength: 48000}
+        - {date: "1812-06-29", at: [25.32, 53.09], place: スロニム, strength: 47000, retreat: true}
+        - {date: "1812-07-10", at: [26.47, 53.45], place: ミール, strength: 46000, retreat: true}
+        - {date: "1812-07-18", at: [29.22, 53.14], place: ボブルイスク, strength: 45000, retreat: true}
+        - {date: "1812-07-23", at: [30.32, 53.75], place: サルタノフカ（モギリョフの南）, strength: 45000}
+        - {date: "1812-07-25", at: [30.25, 53.52], place: ブィホフ, strength: 43000, retreat: true}
+        - {date: "1812-07-29", at: [31.72, 54.02], place: ムスチスラヴリ, strength: 42000, retreat: true}
+        - {date: "1812-08-03", city: smolensk, place: スモレンスク, strength: 42000, retreat: true, text: "第1軍と合流する。"}
+        - {date: "1812-08-18", city: smolensk, place: スモレンスク, strength: 40000}
+      end: merge
+    - id: ru_main
+      name: ロシア主力軍（クトゥーゾフ）
+      side: russia
+      leader: クトゥーゾフ（8月29日から。それまではバルクライ）
+      note: "第1・第2軍の合わさった軍。兵力は概数（推定）。ボロディノでは民兵・コサックを除いた正規兵の数。"
+      route:
+        - {date: "1812-08-18", city: smolensk, place: スモレンスク, strength: 115000}
+        - {date: "1812-08-24", at: [33.30, 54.92], place: ドロゴブージ, strength: 112000, retreat: true}
+        - {date: "1812-08-27", at: [34.30, 55.21], place: ヴャジマ, strength: 110000, retreat: true}
+        - {date: "1812-08-29", at: [34.98, 55.43], place: ツァリョヴォ＝ザイミシチェ, strength: 110000, retreat: true, text: "クトゥーゾフが着任する。"}
+        - {from: "1812-09-03", to: "1812-09-07", at: [35.85, 55.53], place: ボロディノ, strength: 120000, strength_end: 75000, retreat: true, text: "援軍を加えて陣を敷く。"}
+        - {date: "1812-09-09", at: [36.03, 55.50], place: モジャイスク, strength: 75000, retreat: true}
+        - {date: "1812-09-13", at: [37.47, 55.74], place: フィリ, strength: 75000, retreat: true, text: "フィリの軍議で、戦わずにモスクワを明け渡すと決める。"}
+        - {date: "1812-09-15", at: [37.95, 55.62], place: リャザン街道, strength: 72000, retreat: true, via: [[37.62, 55.75]]}
+        - {date: "1812-09-20", at: [37.30, 55.48], place: クラースナヤ・パフラ, strength: 72000, retreat: true, text: "敵の目を欺いて西へ回り込む（側面行軍）。"}
+        - {date: "1812-10-03", at: [36.97, 54.96], place: タルチノの陣, strength: 85000, text: "援軍と民兵を加えて立て直す。"}
+        - {date: "1812-10-18", at: [36.97, 54.96], place: タルチノの陣, strength: 110000}
+        - {from: "1812-10-24", to: "1812-10-25", at: [36.50, 54.97], place: マロヤロスラヴェツ, strength: 100000}
+        - {date: "1812-10-28", at: [35.86, 54.97], place: メディン, strength: 95000}
+        - {date: "1812-11-03", at: [34.45, 55.10], place: ヴャジマの南, strength: 85000, text: "街道と並んで南の道を進む（並行追撃）。"}
+        - {date: "1812-11-09", at: [33.17, 54.58], place: エリニャ, strength: 70000}
+        - {from: "1812-11-15", to: "1812-11-18", at: [31.45, 54.50], place: クラスノイ, strength: 60000}
+        - {date: "1812-11-24", at: [30.29, 54.32], place: コプィシ, strength: 50000}
+        - {date: "1812-12-12", city: vilnius, place: ヴィルナ, strength: 27500, via: [[28.50, 54.10], [27.56, 53.90]], text: "ヴィルナに着いた兵は、タルチノを出たときの 3 分の 1 以下（推定）。"}
+    - id: ru_wittgenstein
+      name: ヴィトゲンシュタインの軍団
+      side: russia
+      leader: ヴィトゲンシュタイン
+      minor: true
+      note: "サンクトペテルブルクへの道を守る。10 月にフィンランドからのシュタインハイルの軍団と民兵が加わる。兵力は概数（推定）。"
+      route:
+        - {date: "1812-06-24", at: [23.98, 55.29], place: ケダイニャイ, strength: 25000}
+        - {date: "1812-07-11", at: [28.00, 55.78], place: ドリッサの陣地, strength: 25000, retreat: true}
+        - {date: "1812-08-01", at: [28.47, 55.90], place: クリャスティツィ, strength: 23000}
+        - {date: "1812-08-18", at: [28.70, 55.55], place: ポロツクの北, strength: 20000, retreat: true}
+        - {date: "1812-09-25", at: [28.55, 55.85], place: ドリッサ川の陣, strength: 20000, retreat: true}
+        - {date: "1812-10-18", at: [28.72, 55.53], place: ポロツク, strength: 40000, text: "援軍を加えて攻める。"}
+        - {date: "1812-10-31", at: [29.20, 54.90], place: チャシニキ, strength: 35000}
+        - {date: "1812-11-14", at: [29.70, 54.65], place: スモリャヌイ, strength: 32000}
+        - {date: "1812-11-28", at: [28.42, 54.33], place: ストゥジャンカの東岸, strength: 30000}
+        - {date: "1812-12-12", city: vilnius, place: ヴィルナ, strength: 20000, via: [[26.85, 54.31]]}
+    - id: ru_tormasov
+      name: 第3西方軍（トルマソフ）
+      side: russia
+      leader: トルマソフ
+      minor: true
+      note: "兵力は概数（推定）。9 月にチチャゴフのドナウ軍と合わさる。"
+      route:
+        - {date: "1812-06-24", at: [25.33, 50.75], place: ルーツク, strength: 45000}
+        - {date: "1812-07-27", at: [24.36, 52.21], place: コブリン, strength: 40000}
+        - {date: "1812-08-12", at: [24.85, 52.22], place: ゴロデチノ, strength: 38000, retreat: true}
+        - {date: "1812-09-18", at: [25.33, 50.90], place: ヴォルィーニ（ルーツクの北）, strength: 35000, retreat: true, text: "チチャゴフのドナウ軍と合わさる。"}
+      end: merge
+    - id: ru_chichagov
+      name: ドナウ軍（チチャゴフ）
+      side: russia
+      leader: チチャゴフ
+      note: "ブカレスト条約（5月）でトルコとの戦争を終えて北へ来た軍。ベレジナへ向かったのは一部（約 32,000。推定）。"
+      route:
+        - {date: "1812-09-18", at: [25.40, 50.85], place: ヴォルィーニ（ルーツクの北）, strength: 60000}
+        - {date: "1812-10-29", at: [23.80, 52.10], place: ブレスト＝リトフスク, strength: 32000, text: "サッケンの軍を残して北へ。"}
+        - {date: "1812-11-08", at: [25.32, 53.09], place: スロニム, strength: 32000}
+        - {date: "1812-11-16", city: minsk, place: ミンスク, strength: 32000, text: "大陸軍の大きな倉庫のあるミンスクを取る。"}
+        - {date: "1812-11-21", at: [28.52, 54.22], place: ボリソフ, strength: 32000, text: "ベレジナ川の橋を押さえる（退却路をふさぐ）。"}
+        - {date: "1812-11-25", at: [28.70, 54.05], place: ザバシェヴィチ（南へおびき出される）, strength: 30000}
+        - {date: "1812-11-28", at: [28.30, 54.30], place: スタホフ（西岸）, strength: 28000}
+        - {date: "1812-12-10", city: vilnius, place: ヴィルナ, strength: 20000, via: [[26.85, 54.31]]}
+  battles:
+    - {date: "1812-06-24", city: kaunas, place: コヴノ, name: ネマン川の渡河, kind: crossing, text: "3本の舟橋で大陸軍がネマン川を渡る。宣戦の布告から2日後。"}
+    - {date: "1812-07-10", at: [26.47, 53.45], place: ミール, name: ミールの戦い, winner: russia, text: "バグラチオンの後衛のコサックが、ポーランド騎兵を破った（騎兵の戦い）。"}
+    - {date: "1812-07-23", at: [30.32, 53.75], place: サルタノフカ, name: サルタノフカの戦い, winner: grande_armee, strength: {grande_armee: 28000, russia: 20000}, losses: {grande_armee: 4000, russia: 2500}, text: "ダヴーがモギリョフでバグラチオンの道をふさいだ。バグラチオンは南へ回ってドニエプル川を渡り、スモレンスクへ向かった。"}
+    - {from: "1812-07-25", to: "1812-07-26", at: [29.95, 55.25], place: オストロヴノ, name: オストロヴノの戦い, winner: grande_armee, text: "ヴィテブスクの手前で、ロシア第1軍の後衛が大陸軍の前衛を食い止めた。バルクライは決戦を避けて退いた。"}
+    - {date: "1812-07-27", at: [24.36, 52.21], place: コブリン, name: コブリンの戦い, winner: russia, losses: {grande_armee: 5000}, text: "トルマソフがザクセン軍の旅団を囲んで降らせた。ロシア軍の最初の勝利。"}
+    - {from: "1812-07-30", to: "1812-08-01", at: [28.47, 55.88], place: クリャスティツィ, name: クリャスティツィの戦い, winner: russia, text: "ヴィトゲンシュタインがウディノの第2軍団を押し返し、ペテルブルクへの道を守った。"}
+    - {date: "1812-08-12", at: [24.80, 52.25], place: ゴロデチノ, name: ゴロデチノの戦い, winner: grande_armee, text: "シュヴァルツェンベルクとレニエがトルマソフを破った。南の戦線はしばらく動かなくなった。"}
+    - {date: "1812-08-14", at: [31.42, 54.56], place: クラスノイ, name: 第1次クラスノイの戦い, winner: grande_armee, text: "ネヴェロフスキーの師団がミュラとネイの騎兵の突撃に耐えながら退き、スモレンスクへの到着を1日遅らせた。"}
+    - {from: "1812-08-16", to: "1812-08-18", city: smolensk, place: スモレンスク, name: スモレンスクの戦い, winner: grande_armee, major: true, strength: {grande_armee: 175000, russia: 120000}, losses: {grande_armee: 10000, russia: 12000}, text: "兵力は町の周りに集まった両軍の全体（実際に戦ったのは大陸軍が約 5万）。ロシア軍は町を焼いて退いた。大陸軍は燃える町を得ただけで、ナポレオンはここで冬を越すか迷ったが、さらに東へ進んだ。"}
+    - {from: "1812-08-17", to: "1812-08-18", at: [28.78, 55.48], place: ポロツク, name: 第1次ポロツクの戦い, winner: grande_armee, text: "サン＝シールがヴィトゲンシュタインを退けた（サン＝シールはこの功で元帥に）。"}
+    - {date: "1812-08-19", at: [32.40, 54.85], place: ヴァルチナ, name: ヴァルチナ（ルビノ）の戦い, winner: russia, text: "スモレンスクから退くロシア軍の後衛が、ネイの追撃を食い止めた。"}
+    - {date: "1812-09-07", at: [35.82, 55.52], place: ボロディノ, name: ボロディノの戦い, winner: grande_armee, major: true, strength: {grande_armee: 130000, russia: 120000}, losses: {grande_armee: 30000, russia: 45000}, result: "大陸軍の辛勝（ロシア軍は退却）", text: "モスクワの西で行われたこの戦争最大の戦い。大陸軍は砲台と堡塁を奪ったが、ナポレオンは親衛隊を出さず、ロシア軍は秩序を保って退いた。バグラチオンは傷がもとで死んだ。兵力・損害は研究によって幅がある。"}
+    - {from: "1812-09-14", to: "1812-09-18", city: moscow, place: モスクワ, name: モスクワの大火, kind: fire, major: true, text: "大陸軍が入った夜から町が燃え、4日間でおよそ4分の3が焼けた。総督ロストプチンが火をつけさせたとする説が有力。"}
+    - {date: "1812-10-18", at: [36.98, 55.05], place: タルチノ（ヴィンコヴォ）, name: タルチノの戦い, winner: russia, text: "クトゥーゾフの軍がミュラの前衛を奇襲した。翌日、ナポレオンはモスクワを出た。"}
+    - {from: "1812-10-18", to: "1812-10-20", at: [28.78, 55.48], place: ポロツク, name: 第2次ポロツクの戦い, winner: russia, text: "援軍を得たヴィトゲンシュタインがポロツクを取り返した。北から退路がおびやかされた。"}
+    - {date: "1812-10-24", at: [36.47, 55.01], place: マロヤロスラヴェツ, name: マロヤロスラヴェツの戦い, winner: grande_armee, major: true, strength: {grande_armee: 24000, russia: 24000}, losses: {grande_armee: 5000, russia: 6000}, result: "町は大陸軍が保つが、南への道はふさがれた", text: "町は8回も持ち主が変わった。ナポレオンは南の豊かな地方を通るのをあきらめ、荒れたスモレンスク街道を戻ると決めた。退却の運命を決めた戦い。"}
+    - {date: "1812-11-03", at: [34.30, 55.21], place: ヴャジマ, name: ヴャジマの戦い, winner: russia, losses: {grande_armee: 7000, russia: 1800}, text: "ミロラドヴィチがダヴーの後衛を襲った。大陸軍は退却を急いだ。"}
+    - {date: "1812-10-31", at: [29.20, 54.87], place: チャシニキ, name: チャシニキの戦い, winner: russia, text: "ヴィトゲンシュタインがヴィクトールとウディノの軍を退けた。北から大陸軍の退路が近づかれた。"}
+    - {from: "1812-11-13", to: "1812-11-14", at: [30.06, 54.60], place: スモリャヌイ, name: スモリャヌイの戦い, winner: russia, text: "ヴィクトールとウディノはヴィトゲンシュタインを押し返せず、北の側面軍はベレジナ川へ退いた。"}
+    - {from: "1812-11-15", to: "1812-11-18", at: [31.42, 54.56], place: クラスノイ, name: クラスノイの戦い, winner: russia, major: true, losses: {grande_armee: 25000, russia: 5000}, text: "退路に回り込んだロシア軍に、大陸軍は軍団ごとに戦いながら抜けた。捕虜を含めて損害は大きく、ネイの後衛は 800 人ほどになってオルシャにたどり着いた。"}
+    - {date: "1812-11-16", city: minsk, place: ミンスク, name: ミンスクの陥落, kind: event, winner: russia, text: "チチャゴフが大陸軍の倉庫のあるミンスクを取った。"}
+    - {from: "1812-11-26", to: "1812-11-29", at: [28.37, 54.35], place: ストゥジャンカ, name: ベレジナ川の渡河, kind: crossing, major: true, strength: {grande_armee: 50000, russia: 60000}, losses: {grande_armee: 35000, russia: 10000}, result: "大陸軍の残りは逃れたが、多くが取り残された", text: "ボリソフの橋を失った大陸軍は、北のストゥジャンカに工兵が架けた2本の橋で渡った。両岸のロシア軍（チチャゴフ・ヴィトゲンシュタイン）と戦いながら渡り切ったが、29日朝に橋が焼かれ、落伍者と避難民が東岸に残された。損害は推定（戦闘員と落伍者を合わせて 2万5千〜4万）。"}
+    - {date: "1812-12-05", at: [26.40, 54.48], place: スモルゴニ, name: ナポレオンが軍を離れる, kind: event, text: "パリでのマレ将軍の陰謀の知らせを受けたナポレオンは、ミュラに軍を任せ、そりでパリへ急いだ（12月18日着）。"}
+    - {from: "1812-12-08", to: "1812-12-10", city: vilnius, place: ヴィルナ, name: ヴィルナでの崩壊, kind: event, winner: russia, text: "零下 30 度を下回る寒さで、倉庫に着いた兵は略奪に走り、病人・負傷者数万が残された。"}
+    - {date: "1812-12-14", city: kaunas, place: コヴノ, name: ネマン川の再渡河, kind: crossing, text: "ネイが最後の後衛を率いてネマン川を渡った。"}
+    - {date: "1812-12-30", at: [22.29, 55.25], place: タウロッゲン, name: タウロッゲン協定, kind: treaty, text: "プロイセン軍のヨルクが王の命令なしにロシア軍と中立を約束した。プロイセンが対仏同盟に移るきっかけとなった。"}
+  temps:
+    - {date: "1812-10-18", c: 0, place: モスクワ}
+    - {date: "1812-10-24", c: 0, place: マロヤロスラヴェツ（雨）}
+    - {date: "1812-11-09", c: -11, place: スモレンスク}
+    - {date: "1812-11-14", c: -26, place: スモレンスク}
+    - {date: "1812-11-24", c: -14, place: ボーブル}
+    - {date: "1812-11-28", c: -25, place: ベレジナ川}
+    - {date: "1812-12-01", c: -30, place: プレシチェニツィ}
+    - {date: "1812-12-06", c: -38, place: スモルゴニ}
+    - {date: "1812-12-07", c: -33, place: ヴィルナへの道}
+  sources:
+    - "ミナール「1812〜1813年のロシア戦役におけるフランス軍の兵の損失の図」（1869年）。数字の位置は M. Friendly, Minard's data（経緯度つきの読み取り）による"
+    - "https://ja.wikipedia.org/wiki/ロシア戦役"
+    - "https://en.wikipedia.org/wiki/French_invasion_of_Russia"
+    - "https://en.wikipedia.org/wiki/Battle_of_Borodino"
+    - "https://en.wikipedia.org/wiki/Battle_of_the_Berezina"
+    - "D. Lieven, Russia Against Napoleon (2009); A. Zamoyski, 1812: Napoleon's Fatal March on Moscow (2004)"
+    - "気温：ミナールの図の下段（列氏）を摂氏に換算（×1.25）"

@@ -17,6 +17,7 @@ import { DynastyChart } from "./dynasty";
 import { feature } from "topojson-client";
 import type { GeometryObject } from "topojson-specification";
 import { PersonMode } from "./people";
+import { CampaignMode } from "./campaigns";
 import { setupPersonLinks } from "./person-links";
 import { FlowCard } from "./flow-card";
 
@@ -63,6 +64,11 @@ async function main() {
   const hash = new URLSearchParams(location.hash.slice(1));
   const hy = Number(hash.get("y"));
   if (Number.isFinite(hy) && hy >= minYear && hy <= maxYear) state.year = hy;
+  // URL に戦役（cmp=）だけがあるときは、最初から戦役の始まりの年にしておく（ダイヤル・地図が別の年を経由しないように）
+  if (!hash.has("y") && hash.get("cmp")) {
+    const ci = (atlas.campaigns ?? []).find((c) => c.id === hash.get("cmp"));
+    if (ci && ci.y0 >= minYear && ci.y0 <= maxYear) state.year = ci.y0;
+  }
   if (hash.get("p") && idx.polityById.has(hash.get("p")!)) state.polity = hash.get("p");
   /** URL・履歴の植民地のキーを確かめる（データの ID か "~副ラベル"） */
   const parseColony = (p: string | null | undefined, c: string | null | undefined): ColonyRef | null => {
@@ -99,6 +105,8 @@ async function main() {
     a?: Unit | null;
     /** 「人物の一生」で選んでいる人物（URL の who=） */
     who?: string | null;
+    /** 「戦役の再生」で選んでいる戦役（URL の cmp=） */
+    cmp?: string | null;
     /** 流れの表示・説明を出している流れ */
     fl?: boolean;
     fw?: string | null;
@@ -163,13 +171,19 @@ async function main() {
     $("#events"),
     idx,
     // カードの × ：国を選んでいないとき（人物のカード）は、人物の一生を閉じる
-    (id) => (id === null && !state.polity && state.blank == null && person.active ? exitPerson() : selectPolity(id, true)),
+    (id) =>
+      id === null && !state.polity && state.blank == null && campaign.active
+        ? exitCampaign()
+        : id === null && !state.polity && state.blank == null && person.active
+          ? exitPerson()
+          : selectPolity(id, true),
     (y) => setYear(y),
     (id) => selectMovement(id),
     (kind, regions) => map.flashRegions(kind, regions),
   );
   panel.range = [minYear, maxYear];
   panel.onPerson = (id) => void selectPerson(id);
+  panel.onCampaign = (id) => void selectCampaign(id);
 
   // ---- 人物の一生（src/people.ts）：道筋を地図に描き、立ち寄り先を再生でたどる ----
   const person = new PersonMode({
@@ -198,6 +212,7 @@ async function main() {
     state.colony = null;
     state.blank = null;
     setStageFor(null);
+    if (campaign.active) campaign.exit();
     const target = await person.enter(id, state.year, fit);
     if (!restoring) markPush();
     if (target != null && target !== state.year) setYear(Math.min(maxYear, Math.max(minYear, target)), nextNav);
@@ -206,6 +221,47 @@ async function main() {
   function exitPerson() {
     if (!person.active) return;
     person.exit();
+    markPush();
+    updateUi();
+  }
+
+  // ---- 戦役の再生（src/campaigns.ts）：軍の動きを日付を進めながら地図で再生する ----
+  const campaign = new CampaignMode({
+    map,
+    idx,
+    panel,
+    base,
+    range: [minYear, maxYear],
+    setYear: (y) => setYear(y, "step"),
+    avoid: () => cardAvoid(),
+    changed: () => updateUi(),
+    showCard: () => {
+      if (state.polity || state.blank != null) selectPolity(null, false);
+      else updateUi();
+    },
+    exit: () => exitCampaign(),
+  });
+  $("#polity").addEventListener("click", (e) => campaign.handleCardClick(e));
+  /** 戦役を選ぶ。今の年が戦役の外なら、戦役の始まりの年へ移す */
+  async function selectCampaign(id: string, fit = true) {
+    if (!campaign.index.has(id)) return;
+    stop();
+    person.stopPlay();
+    if (modernBase) modernBtn.click();
+    if (state.layer !== "political") setLayer("political", false);
+    state.polity = null;
+    state.colony = null;
+    state.blank = null;
+    setStageFor(null);
+    if (person.active) person.exit();
+    const target = await campaign.enter(id, state.year, fit);
+    if (!restoring) markPush();
+    if (target != null && target !== state.year) setYear(Math.min(maxYear, Math.max(minYear, target)), nextNav);
+    else update();
+  }
+  function exitCampaign() {
+    if (!campaign.active) return;
+    campaign.exit();
     markPush();
     updateUi();
   }
@@ -444,6 +500,7 @@ async function main() {
     yearInput.value = String(state.year);
     slider.value = String(state.year);
     dial?.sync(state.year);
+    dial?.refreshCaption();
     const dist = isDist(state.layer) ? state.layer : null;
     map.setSelected(state.polity, state.colony);
     map.setReligionSelected(dist && state.relPick ? state.relPick.region : -1);
@@ -451,6 +508,7 @@ async function main() {
     syncFlows();
     map.flashRegions("political", null);
     person.sync(state.year);
+    campaign.sync(state.year);
     panel.renderYear(state.year, {
       dist,
       movement: state.movement,
@@ -461,6 +519,7 @@ async function main() {
     if (dist) panel.renderReligion(state.relPick, state.year, dist);
     else if (!state.polity && state.blank != null) panel.renderBlank(map.blankInfo(state.blank), state.year);
     else if (state.colony && mapReady) panel.renderColony(colonyCard(state.colony), state.year);
+    else if (!state.polity && state.blank == null && campaign.active) campaign.renderCard();
     else if (!state.polity && state.blank == null && person.active) person.renderCard();
     else panel.renderPolity(state.polity, state.year, state.polity ? map.overlordOf(state.polity) : null, state.polity ? map.indirectOf(state.polity) : null);
     band.render(state.year, state.movement);
@@ -479,6 +538,7 @@ async function main() {
     if (state.layer !== "political") h.set("l", state.layer);
     if (state.movement) h.set("mv", state.movement);
     if (person.id) h.set("who", person.id);
+    if (campaign.id) h.set("cmp", campaign.id);
     if (state.flowsOn) h.set("fl", "1");
     if (state.flow) h.set("fw", state.flow);
     if (modernBase) h.set("m", "1");
@@ -496,6 +556,7 @@ async function main() {
       h: state.stage?.key ?? null,
       a: state.anchor,
       who: person.id,
+      cmp: campaign.id,
       fl: state.flowsOn,
       fw: state.flow,
       view: map.getView(),
@@ -815,6 +876,8 @@ async function main() {
     playUi(false);
   };
   playBtn.addEventListener("click", () => {
+    // 戦役の再生中は、▶ は戦役の再生（日付が進む）
+    if (campaign.active) return campaign.togglePlay();
     if (timer) return stop();
     person.stopPlay();
     if (state.year >= maxYear) setYear(minYear);
@@ -842,6 +905,8 @@ async function main() {
       apply: (y, nav) => setYear(y, nav),
       milestones: () => currentMs().list,
       eventTitle: (y) => topEvent.get(y)?.title ?? null,
+      // 戦役の再生中は、その段階の名前
+      caption: (y) => (campaign.active ? campaign.caption(y) : null),
       band: () => (stripKey && bandColors.length ? { key: stripKey, colors: bandColors } : null),
       accent: () => {
         const pol = state.polity ? idx.polityById.get(state.polity) : null;
@@ -851,6 +916,19 @@ async function main() {
         if (timer) stop();
       },
       onReveal: () => sheet.reveal(),
+      // 戦役・人物の再生中は、左右のタップ・長押しで区切り・立ち寄り先へ
+      step: (d, major) => {
+        if (campaign.active) {
+          campaign.step(d, major);
+          return true;
+        }
+        if (person.active && !state.polity) {
+          if (major) person.stepMajor(d);
+          else person.stepStop(d);
+          return true;
+        }
+        return false;
+      },
     },
     state.year,
   );
@@ -1044,6 +1122,10 @@ async function main() {
       nextNav = "replace";
       void selectPerson(id);
     },
+    selectCampaign: (id) => {
+      nextNav = "replace";
+      void selectCampaign(id);
+    },
     selectMovement: (id) => {
       nextNav = "replace";
       state.movement = null;
@@ -1064,11 +1146,13 @@ async function main() {
     search,
     stepYear: (d) => setYear(state.year + d, Math.abs(d) === 1 ? "step" : "push"),
     milestone: (dir) => {
+      if (campaign.active) return campaign.step(dir, true);
       if (person.active && !state.polity) return person.stepMajor(dir);
       const m = dir < 0 ? prevMs() : nextMs();
       if (m) setYear(m.year);
     },
     nextEvent: (dir) => {
+      if (campaign.active) return campaign.step(dir);
       if (person.active && !state.polity) return person.stepStop(dir);
       const y = dir < 0 ? [...eventYears].reverse().find((v) => v < state.year) : eventYears.find((v) => v > state.year);
       if (y !== undefined) setYear(y, "push");
@@ -1078,7 +1162,7 @@ async function main() {
       if (y !== undefined) setYear(y);
     },
     edgeYear: (w) => setYear(w === "first" ? minYear : maxYear),
-    togglePlay: () => (person.active && !state.polity ? person.togglePlay() : playBtn.click()),
+    togglePlay: () => (campaign.active ? campaign.togglePlay() : person.active && !state.polity ? person.togglePlay() : playBtn.click()),
     startYearInput: (digit) => {
       yearInput.focus();
       yearInput.value = digit;
@@ -1158,6 +1242,10 @@ async function main() {
         selectPolity(null, false);
         return true;
       }
+      if (campaign.active) {
+        exitCampaign();
+        return true;
+      }
       if (person.active) {
         exitPerson();
         return true;
@@ -1209,6 +1297,11 @@ async function main() {
         if (!who) person.exit();
         else void person.enter(who, state.year, !s.view).then(() => updateUi());
       }
+      const cmp = s.cmp && campaign.index.has(s.cmp) ? s.cmp : null;
+      if (cmp !== campaign.id) {
+        if (!cmp) campaign.exit();
+        else void campaign.enter(cmp, state.year, !s.view).then(() => updateUi());
+      }
       update();
     } finally {
       restoring = false;
@@ -1227,6 +1320,7 @@ async function main() {
       c: h.get("p") && h.get("c") ? { parent: h.get("p")!, key: h.get("c")! } : null,
       h: h.get("h"),
       who: h.get("who"),
+      cmp: h.get("cmp"),
       fl: h.get("fl") === "1",
       fw: h.get("fw"),
     };
@@ -1301,6 +1395,19 @@ async function main() {
     }
     update();
   }
+  // URL の cmp=（戦役の再生）。軍の道筋のデータはこのときに初めて読む
+  const cmp0 = hash.get("cmp");
+  if (cmp0 && campaign.index.has(cmp0)) {
+    restoring = true;
+    try {
+      const target = await campaign.enter(cmp0, state.year, !state.polity);
+      if (target != null) state.year = target;
+    } finally {
+      restoring = false;
+    }
+    update();
+  }
+  (window as unknown as { __campaign: unknown }).__campaign = campaign; // 確認用
 }
 
 /** 地物の外接矩形の中心 [経度, 緯度]（王朝の年表で、中国本土・ヨーロッパ＝ロシアなどを絞るのに使う） */

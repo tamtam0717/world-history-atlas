@@ -816,6 +816,13 @@ export class PersonMode {
         })
         .join(" ")}</p>`;
     }
+    // 率いた戦役（「戦役の再生」へ）
+    const cmps = (this.d.idx.atlas.campaigns ?? []).filter((c) => c.leaders.includes(p.id));
+    if (cmps.length) {
+      body += `<p class="pp-pols pp-cmps"><span class="years">率いた戦役</span>${cmps
+        .map((c) => `<a href="#" class="cmp-link" data-campaign="${esc(c.id)}" title="地図で再生する">${esc(c.name)}</a>`)
+        .join("")}</p>`;
+    }
     body += `<h3>道のり</h3><ol class="pp-stops">${p.stops
       .map((x, i) => {
         const cls = i === this.cur && !after ? "now" : i < this.cur || after ? "past" : "future";

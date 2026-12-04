@@ -34,6 +34,8 @@ export interface DialOptions {
   milestones: () => DialMilestone[];
   /** その年のいちばん重要な出来事の題名 */
   eventTitle: (year: number) => string | null;
+  /** 任意。年の節目や出来事より優先して出す一行（戦役の再生中の段階名など） */
+  caption?: (year: number) => string | null;
   /** 「〇〇史」の帯（縁に当事者の色） */
   band: () => DialBand | null;
   /** 国を選んでいる間の色（針の色） */
@@ -42,6 +44,11 @@ export interface DialOptions {
   onInteract: () => void;
   /** 出来事の行をタップしたとき（パネルを引き上げる） */
   onReveal: () => void;
+  /**
+   * 左右のタップ（major=false）・長押し（major=true）を、年の代わりに別の区切りで受ける（戦役・人物の再生中）。
+   * 受けたら true（ダイヤルは回さない。年は setYear → sync で追いつく）
+   */
+  step?: (d: -1 | 1, major: boolean) => boolean;
 }
 
 type Mode = "idle" | "drag" | "anim";
@@ -177,6 +184,14 @@ export class YearDial {
       return;
     }
     this.animateTo(year, Math.abs(year - this.yd) > 40 ? 0.2 : 0.12, "external");
+  }
+
+  private lastCaption: string | null = null;
+  /** caption が変わったかもしれないとき（年は同じでも書き直す） */
+  refreshCaption() {
+    if (!this.opt.caption) return;
+    const cap = this.opt.caption(this.shown);
+    if (cap !== this.lastCaption && Number.isFinite(this.shown)) this.writeEvent();
   }
 
   /** 節目や「〇〇史」の帯が変わったかもしれないとき */
@@ -408,11 +423,13 @@ export class YearDial {
   private writeEvent() {
     this.eventStale = false;
     const yi = this.shown;
-    const isMs = this.msSet.has(yi);
-    const title = isMs ? this.msTitle.get(yi)! : this.opt.eventTitle(yi);
+    const cap = this.opt.caption?.(yi) ?? null;
+    const isMs = !cap && this.msSet.has(yi);
+    const title = cap ?? (isMs ? this.msTitle.get(yi)! : this.opt.eventTitle(yi));
+    this.lastCaption = cap;
     this.eventEl.textContent = title ?? "この年の主な出来事はありません";
     this.eventEl.classList.toggle("none", !title);
-    this.eventEl.classList.toggle("ms", isMs);
+    this.eventEl.classList.toggle("ms", isMs || !!cap);
     this.eventEl.classList.remove("fast");
   }
 
@@ -882,12 +899,14 @@ export class YearDial {
 
   /** ±1年（続けて押したときは、動いている先から数える） */
   private stepBy(d: number) {
+    if (this.opt.step?.(d < 0 ? -1 : 1, false)) return;
     const base = this.mode === "anim" && this.source === "user" ? this.target : Math.round(this.F(this.raw));
     this.animateTo(base + d, 0.09, "user");
   }
 
   /** 前／次の節目へ */
   private jumpMs(d: -1 | 1) {
+    if (this.opt.step?.(d, true)) return true;
     const base = this.mode === "anim" && this.source === "user" ? this.target : Math.round(this.F(this.raw));
     const ys = this.msYears;
     const m = d > 0 ? ys.find((y) => y > base) : [...ys].reverse().find((y) => y < base);

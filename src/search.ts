@@ -5,11 +5,12 @@ import { cityName, type AtlasIndex } from "./data";
 import type { AtlasMap } from "./map";
 import { MODERN_ALIASES_JA, MODERN_NAMES, MODERN_NAMES_EN } from "./modern";
 
-type Kind = "polity" | "person" | "movement" | "city" | "country" | "mcity" | "sea";
+type Kind = "polity" | "person" | "campaign" | "movement" | "city" | "country" | "mcity" | "sea";
 
 const KIND_LABEL: Record<Kind, string> = {
   polity: "国",
   person: "人物",
+  campaign: "戦役",
   movement: "潮流",
   city: "都市",
   country: "現代の国",
@@ -17,7 +18,7 @@ const KIND_LABEL: Record<Kind, string> = {
   sea: "海",
 };
 const SEA_LABEL: Record<string, string> = { ocean: "大洋", sea: "海", gulf: "湾", strait: "海峡" };
-const KIND_ORDER: Record<Kind, number> = { polity: 0, person: 0.2, movement: 0.5, city: 1, country: 2, mcity: 3, sea: 4 };
+const KIND_ORDER: Record<Kind, number> = { polity: 0, person: 0.2, campaign: 0.3, movement: 0.5, city: 1, country: 2, mcity: 3, sea: 4 };
 const MAX_RESULTS = 12;
 
 interface Item {
@@ -80,6 +81,8 @@ export interface SearchDeps {
   selectMovement?(id: string): void;
   /** 人物を選ぶ（「人物の一生」：道筋を地図に描く） */
   selectPerson?(id: string): void;
+  /** 戦役を選ぶ（「戦役の再生」：軍の動きを地図で再生する） */
+  selectCampaign?(id: string): void;
   /** 候補を選んで移動する直前（履歴に積むため） */
   beforeJump?(): void;
 }
@@ -207,6 +210,20 @@ export class Search {
           keys: norm([p.name, ...p.aliases, p.en ?? ""].filter(Boolean)),
           rank: 0,
           go: () => this.deps.selectPerson!(p.id),
+        });
+      }
+    }
+
+    // 戦役（「戦役の再生」のデータがあるもの。別名・英語名でも引ける）
+    if (this.deps.selectCampaign) {
+      for (const c of idx.atlas.campaigns ?? []) {
+        items.push({
+          kind: "campaign",
+          label: c.name,
+          sub: `${c.y0 === c.y1 ? c.y0 : `${c.y0}–${c.y1}`}年　▶ 地図で再生`,
+          keys: norm([c.name, ...c.aliases, c.en ?? ""].filter(Boolean)),
+          rank: 0,
+          go: () => this.deps.selectCampaign!(c.id),
         });
       }
     }

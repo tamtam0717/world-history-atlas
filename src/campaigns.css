@@ -1,0 +1,781 @@
+/* ---- 戦役の再生（src/campaigns.ts） ---- */
+
+/* 出来事・人物のカードの「▶ 戦役を再生」 */
+.cmp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  padding: 1px 8px 1px 6px;
+  border: 1px solid rgba(155, 58, 50, 0.35);
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: #7a2a22;
+  background: linear-gradient(180deg, #fff8f2, #f6e6da);
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: 1px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(120, 40, 20, 0.12);
+}
+.cmp-link::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 7px solid #b0402e;
+  border-top: 4.5px solid transparent;
+  border-bottom: 4.5px solid transparent;
+}
+.cmp-link:hover,
+.cmp-link:focus-visible {
+  background: linear-gradient(180deg, #fff, #f1d9c8);
+  border-color: rgba(155, 58, 50, 0.6);
+}
+.pp-cmps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  align-items: center;
+  font-size: 12px;
+}
+.pp-cmps .cmp-link {
+  margin-left: 0;
+  margin-right: 6px;
+}
+
+/* ---- 地図の上：軍の先頭（矢じり＋名前と兵力） ---- */
+.cmp-army {
+  --c: #345;
+  --w: 10px;
+  --ang: 0deg;
+  position: relative;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.cmp-army .ca-head {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--w) * 1.15 + 6px);
+  height: calc(var(--w) * 1.55 + 8px);
+  transform: translate(-50%, -50%) rotate(var(--ang)) translateX(10%);
+  background: var(--c);
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 26% 50%);
+  filter: drop-shadow(0 0 1.5px #fffdf7) drop-shadow(0 0 1.5px #fffdf7) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.cmp-army.moving .ca-head {
+  opacity: 1;
+}
+/* 止まっている軍（包囲・冬営・陣地）は丸 */
+.cmp-army::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--w) * 0.9 + 6px);
+  height: calc(var(--w) * 0.9 + 6px);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--c) 55%, #fff), var(--c) 65%);
+  box-shadow: 0 0 0 2px #fffdf7, 0 1px 4px rgba(0, 0, 0, 0.3);
+  transition: opacity 0.25s ease;
+}
+.cmp-army.moving::after {
+  opacity: 0;
+}
+.cmp-army .ca-tag {
+  position: absolute;
+  left: calc(var(--w) * 0.5 + 9px);
+  top: -9px;
+  display: flex;
+  gap: 5px;
+  align-items: baseline;
+  white-space: nowrap;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  line-height: 1.35;
+  color: #fff;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--c) 88%, #fff), color-mix(in srgb, var(--c) 88%, #000));
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+.cmp-army .ca-tag b {
+  font-weight: 600;
+}
+.cmp-army .ca-tag i {
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.92;
+}
+.cmp-army.minor .ca-tag b {
+  display: none;
+}
+.cmp-army.minor .ca-tag {
+  font-size: 10px;
+  padding: 1px 6px;
+  opacity: 0.9;
+}
+
+/* 札が重なるとき：名前を消して数字だけ */
+.cmp-army.crowd .ca-tag b {
+  display: none;
+}
+.cmp-army.flip .ca-tag {
+  left: auto;
+  right: calc(var(--w) * 0.5 + 9px);
+}
+
+/* ---- 戦いの光：勝った側の色で広がる輪 ---- */
+.cmp-flash {
+  --c: #e0a030;
+  position: relative;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.cmp-flash > span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.cmp-flash .cf-burst {
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(255, 244, 214, 0.95) 0%, color-mix(in srgb, var(--c) 55%, rgba(255, 180, 60, 0.5)) 22%, color-mix(in srgb, var(--c) 22%, transparent) 48%, transparent 70%);
+  animation: cf-burst 2.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.cmp-flash.major .cf-burst {
+  width: 190px;
+  height: 190px;
+}
+.cmp-flash .cf-ring {
+  width: 22px;
+  height: 22px;
+  border: 2.5px solid color-mix(in srgb, var(--c) 70%, #ffcf6a);
+  animation: cf-ring 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+.cmp-flash .cf-ring.r2 {
+  animation-delay: 0.6s;
+}
+.cmp-flash .cf-core {
+  width: 12px;
+  height: 12px;
+  background: radial-gradient(circle at 35% 35%, #fff 0 25%, #ffcf6a 50%, var(--c));
+  box-shadow: 0 0 12px 4px rgba(255, 200, 90, 0.8);
+}
+.cmp-flash .cf-tag {
+  left: 0;
+  top: -20px;
+  transform: translate(-50%, -100%);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  white-space: nowrap;
+  padding: 5px 11px 6px;
+  background: rgba(253, 251, 246, 0.96);
+  border: 1px solid color-mix(in srgb, var(--c) 45%, #d9cbb6);
+  box-shadow: 0 4px 16px rgba(60, 30, 10, 0.25);
+  animation: cf-tag 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.cmp-flash .cf-tag b {
+  font-family: var(--serif);
+  font-size: 14px;
+  color: #3a2418;
+}
+.cmp-flash .cf-tag span {
+  font-size: 11px;
+  color: #6a5a48;
+}
+.cmp-flash.k-crossing .cf-core,
+.cmp-flash.k-treaty .cf-core,
+.cmp-flash.k-event .cf-core {
+  background: radial-gradient(circle at 35% 35%, #fff 0 30%, #e8dcc6);
+  box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.8);
+}
+.cmp-flash.k-crossing .cf-burst,
+.cmp-flash.k-treaty .cf-burst,
+.cmp-flash.k-event .cf-burst {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.85) 0%, rgba(255, 250, 235, 0.35) 35%, transparent 65%);
+}
+.cmp-flash.k-fire .cf-burst {
+  background: radial-gradient(circle, rgba(255, 236, 170, 0.95) 0%, rgba(255, 120, 30, 0.7) 25%, rgba(200, 40, 10, 0.3) 50%, transparent 72%);
+  animation: cf-fire 1.1s ease-in-out infinite alternate;
+}
+@keyframes cf-burst {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+@keyframes cf-ring {
+  0% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(0.6);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(4.2);
+  }
+}
+@keyframes cf-tag {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -80%);
+  }
+}
+@keyframes cf-fire {
+  from {
+    opacity: 0.75;
+    transform: translate(-50%, -50%) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+}
+
+/* ---- 寒さ：地図の縁の霜 ---- */
+.cmp-frost {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  background:
+    radial-gradient(ellipse at center, transparent 48%, rgba(186, 216, 240, 0.32) 72%, rgba(214, 234, 250, 0.78) 100%);
+  box-shadow: inset 0 0 70px rgba(200, 228, 250, 0.7);
+}
+
+/* ---- 画面上部のバー（.person-bar の見た目を使う） ---- */
+.cmp-bar {
+  grid-template-columns: auto auto;
+}
+.cmp-bar .cb-icon {
+  align-self: center;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  background:
+    linear-gradient(45deg, transparent 43%, #7a2a22 43% 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, #7a2a22 43% 57%, transparent 57%);
+}
+.cmp-bar .cb-date {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #4a3a2a;
+}
+.cb-strip {
+  grid-column: 1 / -1;
+  position: relative;
+  display: block;
+  height: 14px;
+  margin: 2px 6px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  background: rgba(120, 100, 80, 0.08);
+}
+.cb-strip .cb-ph {
+  position: absolute;
+  top: 4px;
+  height: 6px;
+  background: #d9cbb6;
+  border-right: 1px solid #fffdf7;
+}
+.cb-strip .cb-ph.odd {
+  background: #e6dccb;
+}
+.cb-strip .cb-ph.major {
+  top: 3px;
+  height: 8px;
+  background: #c9b496;
+}
+.cb-strip .cb-ph.major.odd {
+  background: #d6c4a8;
+}
+.cb-strip .cb-bt {
+  position: absolute;
+  top: 1px;
+  width: 4px;
+  height: 12px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background: var(--c);
+  box-shadow: 0 0 0 1px #fffdf7;
+  opacity: 0.85;
+}
+.cb-strip .cb-bt.major {
+  top: -1px;
+  width: 6px;
+  height: 16px;
+  margin-left: -3px;
+  opacity: 1;
+}
+.cb-strip .cb-now {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  border: 2.5px solid #7a2a22;
+  box-shadow: 0 0 8px 2px rgba(176, 64, 46, 0.45);
+}
+
+/* ---- 戦役のカード ---- */
+.polity-card.campaign {
+  border-top: 5px solid #7a2a22;
+  background:
+    linear-gradient(180deg, rgba(176, 64, 46, 0.09), transparent 70px),
+    rgba(255, 255, 255, 0.96);
+}
+.cmp-swatch {
+  border-radius: 6px !important;
+  background: linear-gradient(135deg, var(--a) 0 48%, #fffdf7 48% 52%, var(--b) 52%) !important;
+  box-shadow: 0 0 0 2px #fff, 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+.cp-now {
+  margin: 8px 0;
+}
+.cp-now-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.cp-now-head .cp-date {
+  font-family: var(--serif);
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+  color: #3a2418;
+}
+.cp-now-head .cp-phase {
+  font-weight: 600;
+  color: #7a2a22;
+}
+.cp-now p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #3d362e;
+}
+.cp-battle {
+  --c: #a0782a;
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--c) 35%, #e4d8c6);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--c) 10%, #fffaf0), #fffdf8);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 8%, transparent);
+  animation: cpb-in 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes cpb-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+.cpb-head {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.cpb-head b {
+  font-family: var(--serif);
+  font-size: 15px;
+}
+.cpb-kind {
+  font-size: 10.5px;
+  padding: 0 6px;
+  border-radius: 999px;
+  color: #fff;
+  background: #8a3a2a;
+}
+.cp-battle.k-crossing .cpb-kind,
+.cp-battle.k-treaty .cpb-kind,
+.cp-battle.k-event .cpb-kind {
+  background: #7a7060;
+}
+.cpb-date {
+  font-size: 12px;
+  color: var(--muted);
+}
+.cpb-result {
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--c) 70%, #000);
+}
+.cp-battle p {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+/* 兵力と損害：兵力の帯の中に、損害の分を暗く */
+.cb-forces {
+  margin-top: 6px;
+  display: grid;
+  gap: 3px;
+}
+.cf-row {
+  display: grid;
+  grid-template-columns: 7.5em 1fr auto;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+}
+.cf-side {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #4a4238;
+}
+.cf-bar {
+  position: relative;
+  display: block;
+  height: 9px;
+  min-width: 3px;
+  border-radius: 2px;
+  background: var(--c);
+  justify-self: start;
+}
+.cf-bar i {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(135deg, #1e1410 0 3px, #4a2e22 3px 5px);
+  border-radius: 0 2px 2px 0;
+}
+.cf-n {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cf-loss {
+  margin-left: 5px;
+  color: #7a2a22;
+}
+.cp-temp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin: 6px 0;
+}
+.cp-temp[hidden] {
+  display: none;
+}
+.cp-thermo {
+  position: relative;
+  width: 90px;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #f2efe8, #dbe8f3);
+  overflow: hidden;
+}
+.cp-thermo i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, #9cc7ea, #2e78c2);
+  transition: width 0.3s ease;
+}
+.cp-temp-v {
+  font-weight: 600;
+  color: #2e5f8f;
+  font-variant-numeric: tabular-nums;
+}
+.cp-armies {
+  list-style: none;
+  margin: 4px 0 6px;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.cp-armies li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 70px 3.6em;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  transition: opacity 0.3s ease;
+}
+.cp-armies li.off {
+  opacity: 0.4;
+}
+.cp-armies .ca-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cp-armies .ca-name i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 5px;
+  border-radius: 2px;
+  background: var(--c);
+  vertical-align: 0;
+}
+.cp-armies .ca-bar {
+  height: 7px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+.cp-armies .ca-bar i {
+  display: block;
+  height: 100%;
+  background: var(--c);
+  transition: width 0.25s linear;
+}
+.cp-armies li.retreat .ca-bar i {
+  background: color-mix(in srgb, var(--c) 42%, #121212);
+}
+.cp-armies .ca-n {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #4a4238;
+}
+.cp-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 11px;
+  color: #5a5248;
+  margin: 4px 0 8px;
+}
+.cp-key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.cp-key i {
+  display: inline-block;
+  width: 16px;
+  height: 7px;
+  border-radius: 2px;
+}
+.cp-key i.retreat {
+  background: repeating-linear-gradient(90deg, #2a2420 0 5px, #fffdf7 5px 7px), #2a2420;
+  background-size: 100% 1.5px, auto;
+  background-position: 0 50%;
+  background-repeat: no-repeat;
+}
+.cp-key i.scale {
+  height: 7px;
+  background: #8a7a66;
+}
+.cp-phases {
+  list-style: none;
+  margin: 4px 0;
+  padding: 0;
+}
+.cp-phases li {
+  padding: 2px 0;
+  border-left: 3px solid #e2d8c8;
+  padding-left: 8px;
+}
+.cp-phases li.major {
+  border-left-color: #c9b496;
+}
+.cp-phases li.now {
+  border-left-color: #b0402e;
+  background: linear-gradient(90deg, rgba(176, 64, 46, 0.08), transparent);
+}
+.cp-phases li.future > a {
+  color: #8a8276;
+}
+.cp-phases > li > a {
+  display: flex;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  font-size: 12.5px;
+}
+.cp-phases .ps-year {
+  flex: none;
+  min-width: 7.5em;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.cp-phases .ps-place {
+  font-weight: 600;
+}
+.cp-bts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  margin: 1px 0 2px 7.5em;
+  padding-left: 8px;
+}
+.cp-bt {
+  font-size: 11.5px;
+  color: #8a7a66;
+  text-decoration: none;
+}
+.cp-bt::before {
+  content: "✕ ";
+  font-size: 9px;
+  color: #c9a88a;
+}
+.cp-bt.done {
+  color: #5a3a2a;
+}
+.cp-bt.major {
+  font-weight: 600;
+}
+.cp-note {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin: 4px 0;
+}
+.cp-src {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.cp-src ul {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+.cp-src a {
+  word-break: break-all;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cmp-flash .cf-burst,
+  .cmp-flash .cf-ring,
+  .cmp-flash .cf-tag {
+    animation: none;
+  }
+}
+
+/* ---- スマホ ---- */
+@media (max-width: 799px) {
+  body.campaign-mode .map-title {
+    visibility: hidden;
+  }
+  .cmp-bar .pb-ctrl [data-cp="fit"] {
+    display: none;
+  }
+  .cmp-bar .cb-icon {
+    position: absolute;
+    left: 3px;
+    top: 8px;
+    width: 11px;
+    height: 11px;
+  }
+  .cb-strip {
+    height: 18px;
+  }
+  .cb-strip .cb-ph {
+    top: 6px;
+  }
+  .cb-strip .cb-ph.major {
+    top: 5px;
+  }
+  .cb-strip .cb-bt {
+    top: 3px;
+  }
+  .cb-strip .cb-bt.major {
+    top: 1px;
+  }
+  .cmp-army .ca-tag {
+    font-size: 10px;
+    padding: 1px 6px;
+  }
+  .cmp-flash .cf-tag b {
+    font-size: 13px;
+  }
+}
+
+/* 戦役の名前が長くても日付は必ず見せる */
+.cmp-bar .pb-name {
+  min-width: 0;
+  max-width: 100%;
+}
+.cmp-bar .pb-name b {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 17em;
+}
+.cmp-bar .pb-name .cb-date {
+  flex: none;
+  overflow: visible;
+}
+@media (max-width: 799px) {
+  .cmp-bar .pb-name b {
+    max-width: 100%;
+  }
+  .cmp-bar .pb-name .cb-date {
+    font-size: 12px;
+  }
+}
+/* 画面の端に近い戦いの札は内側へ */
+.cmp-flash.tag-left .cf-tag {
+  transform: translate(calc(-100% + 24px), -100%);
+  align-items: flex-end;
+}
+.cmp-flash.tag-right .cf-tag {
+  transform: translate(-24px, -100%);
+  align-items: flex-start;
+}
+.cmp-flash.tag-below .cf-tag {
+  top: 20px;
+  transform: translate(-50%, 0);
+}
+.cmp-flash.tag-below.tag-left .cf-tag {
+  transform: translate(calc(-100% + 24px), 0);
+}
+.cmp-flash.tag-below.tag-right .cf-tag {
+  transform: translate(-24px, 0);
+}
+@media (max-width: 799px) {
+  /* スマホの戦いの札は 1 行（結果はカードに任せる）。地図を隠さないように */
+  .cmp-flash .cf-tag {
+    width: max-content;
+    max-width: min(62vw, 260px);
+    padding: 3px 9px 4px;
+    text-align: center;
+  }
+  .cmp-flash .cf-tag > span {
+    display: none;
+  }
+  /* 折りたたんだ戦役のカードは、名前（上の帯にもある）を小さく 1 行に */
+  .polity-card.campaign:not(.expanded) .card-head h2 {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-top: 6px;
+  }
+  .polity-card.campaign:not(.expanded) .card-head .meta {
+    display: none;
+  }
+  .polity-card.campaign:not(.expanded) .card-head .swatch.big {
+    margin-top: 7px;
+  }
+  .cmp-flash .cf-tag span {
+    font-size: 10.5px;
+  }
+}
