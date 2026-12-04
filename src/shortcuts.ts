@@ -13,6 +13,8 @@ export interface ShortcutActions {
   search: Search;
   stepYear(d: number): void;
   milestone(dir: -1 | 1): void;
+  /** 次／前の出来事（重要度を問わない。人物の一生では次／前の立ち寄り先） */
+  nextEvent(dir: -1 | 1): void;
   majorEvent(dir: -1 | 1): void;
   edgeYear(which: "first" | "last"): void;
   togglePlay(): void;
@@ -171,7 +173,7 @@ export function setupShortcuts(a: ShortcutActions) {
       return;
     }
 
-    // 矢印キー：修飾キーなし → パン、Option(Alt) → 1年（Shift で10年）、Command/Ctrl → ←→ 節目・↑↓ 最初／最後の年
+    // 矢印キー：修飾キーなし → パン（↑↓ は Shift で大きく）、Shift+←→ → 次／前の出来事、Option(Alt) → 1年（Shift で10年）、Command/Ctrl → ←→ 節目・↑↓ 最初／最後の年
     if (k in ARROWS) {
       clearPending();
       const horiz = k === "ArrowLeft" || k === "ArrowRight";
@@ -186,6 +188,8 @@ export function setupShortcuts(a: ShortcutActions) {
         }
         if (horiz) a.milestone(dir);
         else a.edgeYear(k === "ArrowUp" ? "first" : "last"); // Mac の「先頭／末尾へ」に合わせる
+      } else if (e.shiftKey && horiz && !e.ctrlKey && !e.metaKey) {
+        a.nextEvent(dir);
       } else if (!e.ctrlKey && !e.metaKey) {
         const f = e.shiftKey ? 2 : 1;
         if (!held.has(k)) {
