@@ -692,6 +692,21 @@ export class PersonMode {
     this.goStop(i, true);
   }
 
+  /** 大事な立ち寄り先（major・最初・最後）だけをたどる（⌘←→） */
+  stepMajor(d: -1 | 1) {
+    const p = this.person;
+    if (!p) return;
+    this.stopPlay();
+    const base = this.year > p.died ? p.stops.length : this.year < p.born ? -1 : this.cur;
+    const last = p.stops.length - 1;
+    for (let i = base + d; i >= 0 && i <= last; i += d) {
+      if (p.stops[i].major || i === 0 || i === last) {
+        this.goStop(i, true);
+        return;
+      }
+    }
+  }
+
   /** カードの中の操作（再生・立ち寄り先の一覧）も同じ処理で受ける */
   handleCardClick(e: Event): boolean {
     const b = (e.target as Element).closest<HTMLElement>("[data-pp]");

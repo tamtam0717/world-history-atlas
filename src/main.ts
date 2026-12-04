@@ -1053,6 +1053,7 @@ async function main() {
   $("#search-btn").addEventListener("click", () => search.toggle());
 
   // 重要度1の出来事がある年（[ ] で移動）
+  const eventYears = [...new Set(atlas.events.map((e) => e.year))].sort((a, b) => a - b);
   const majorYears = [...new Set(atlas.events.filter((e) => e.importance === 1).map((e) => e.year))].sort((a, b) => a - b);
   // B を押している間だけ、1つ前の節目の年を表示する
   const compareBadge = $("#compare-badge");
@@ -1063,8 +1064,14 @@ async function main() {
     search,
     stepYear: (d) => setYear(state.year + d, Math.abs(d) === 1 ? "step" : "push"),
     milestone: (dir) => {
+      if (person.active && !state.polity) return person.stepMajor(dir);
       const m = dir < 0 ? prevMs() : nextMs();
       if (m) setYear(m.year);
+    },
+    nextEvent: (dir) => {
+      if (person.active && !state.polity) return person.stepStop(dir);
+      const y = dir < 0 ? [...eventYears].reverse().find((v) => v < state.year) : eventYears.find((v) => v > state.year);
+      if (y !== undefined) setYear(y, "push");
     },
     majorEvent: (dir) => {
       const y = dir < 0 ? [...majorYears].reverse().find((v) => v < state.year) : majorYears.find((v) => v > state.year);
