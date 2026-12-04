@@ -122,6 +122,15 @@
   opacity: 0.9;
 }
 
+/* 札が重なるとき：名前を消して数字だけ */
+.cmp-army.crowd .ca-tag b {
+  display: none;
+}
+.cmp-army.flip .ca-tag {
+  left: auto;
+  right: calc(var(--w) * 0.5 + 9px);
+}
+
 /* ---- 戦いの光：勝った側の色で広がる輪 ---- */
 .cmp-flash {
   --c: #e0a030;

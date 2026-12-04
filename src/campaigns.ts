@@ -291,7 +291,7 @@ export class CampaignMode {
   private layersReady = false;
   private bar: HTMLElement;
   private frost: HTMLElement;
-  private markers = new Map<string, { m: Marker; el: HTMLElement }>();
+  private markers = new Map<string, { m: Marker; el: HTMLElement; s?: number; x?: number; y?: number }>();
   private flashes = new Map<number, Marker>();
   private phaseIdx = -1;
   private cardKey = "";
@@ -640,6 +640,7 @@ export class CampaignMode {
       }
       this.placeArmy(a, at, zf);
     }
+    if (trailDue || full) this.declutter();
     if (trailDue && (full || sig !== this.trailSig)) {
       (this.ml.getSource(SRC.trail) as GeoJSONSource).setData({ type: "FeatureCollection", features: trail });
       this.trailSig = sig;
@@ -699,6 +700,7 @@ export class CampaignMode {
       this.markers.set(a.id, mk);
     }
     mk.m.setLngLat([at.lon, at.lat]);
+    mk.s = at.s;
     const el = mk.el;
     const wpx = Math.max(7, widthOf(at.s, this.c!.scale) * zf);
     el.style.setProperty("--c", at.retreat ? shade(a.color, 0.42) : a.color);
@@ -729,6 +731,49 @@ export class CampaignMode {
     const i = el.querySelector("i")!;
     const ps = people(Math.round(at.s / 100) * 100);
     if (i.textContent !== ps) i.textContent = ps;
+  }
+
+  /** 軍の札が重なったら、兵力の小さい軍の札から名前を消す（数字だけにする） */
+  private declutter() {
+    const boxes: [number, number, number, number][] = [];
+    const hit = (b: [number, number, number, number]) => boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+    const list = [...this.markers.values()].sort((a, b) => (b.s ?? 0) - (a.s ?? 0));
+    for (const mk of list) {
+      const tag = mk.el.querySelector<HTMLElement>(".ca-tag");
+      if (!tag) continue;
+      const p = this.ml.project(mk.m.getLngLat());
+      const off = mk.m.getOffset();
+      const w = parseFloat(mk.el.style.getPropertyValue("--w")) || 8;
+      const x = p.x + off.x + w / 2 + 9;
+      const y = p.y + off.y - 9;
+      const name = (mk.el.querySelector("b")?.textContent ?? "").length;
+      const num = (mk.el.querySelector("i")?.textContent ?? "").length;
+      const minor = mk.el.classList.contains("minor");
+      const fs = minor ? 10 : 11;
+      const full: [number, number, number, number] = [x, y, x + 16 + (minor ? 0 : name * fs + 5) + num * fs * 0.62, y + 18];
+      const small: [number, number, number, number] = [x, y, x + 14 + num * fs * 0.62, y + 17];
+      // 札ごと隠すと軍が分からなくなるので、兵力の数字は必ず残す。右でぶつかるなら左に出す
+      const xl = p.x + off.x - w / 2 - 9;
+      const fullL: [number, number, number, number] = [xl - (full[2] - full[0]), y, xl, y + 18];
+      const smallL: [number, number, number, number] = [xl - (small[2] - small[0]), y, xl, y + 17];
+      let crowd = false;
+      let flip = false;
+      if (!hit(full)) boxes.push(full);
+      else if (!hit(fullL)) {
+        boxes.push(fullL);
+        flip = true;
+      } else if (!hit(small)) {
+        boxes.push(small);
+        crowd = true;
+      } else {
+        boxes.push(smallL);
+        crowd = flip = true;
+      }
+      mk.el.classList.toggle("crowd", crowd);
+      mk.el.classList.toggle("flip", flip);
+      // 軍の先頭の印も場所をとる
+      boxes.push([p.x + off.x - 6, p.y + off.y - 6, p.x + off.x + 6, p.y + off.y + 6]);
+    }
   }
 
   /** 戦いに差しかかったときの光 */
@@ -1007,7 +1052,9 @@ export class CampaignMode {
     }
     const avoid = this.d.avoid();
     const top = this.bar.hidden ? 60 : this.bar.getBoundingClientRect().bottom - m.getContainer().getBoundingClientRect().top + 16;
-    const padding = { top: Math.max(60, top), right: 40, bottom: 40 + avoid.bottom, left: 40 + avoid.left };
+    // 軍の札は先頭の右に出るので、右は広めにあける
+    const cw = m.getContainer().clientWidth;
+    const padding = { top: Math.max(60, top), right: Math.round(Math.min(150, cw * 0.14)) + 30, bottom: 40 + avoid.bottom, left: 40 + avoid.left };
     const cam = m.cameraForBounds(
       [
         [w, Math.max(-85, s)],
