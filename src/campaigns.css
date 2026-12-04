@@ -740,12 +740,40 @@
   transform: translate(-24px, -100%);
   align-items: flex-start;
 }
+.cmp-flash.tag-below .cf-tag {
+  top: 20px;
+  transform: translate(-50%, 0);
+}
+.cmp-flash.tag-below.tag-left .cf-tag {
+  transform: translate(calc(-100% + 24px), 0);
+}
+.cmp-flash.tag-below.tag-right .cf-tag {
+  transform: translate(-24px, 0);
+}
 @media (max-width: 799px) {
+  /* スマホの戦いの札は 1 行（結果はカードに任せる）。地図を隠さないように */
   .cmp-flash .cf-tag {
     width: max-content;
     max-width: min(62vw, 260px);
-    white-space: normal;
+    padding: 3px 9px 4px;
     text-align: center;
+  }
+  .cmp-flash .cf-tag > span {
+    display: none;
+  }
+  /* 折りたたんだ戦役のカードは、名前（上の帯にもある）を小さく 1 行に */
+  .polity-card.campaign:not(.expanded) .card-head h2 {
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-top: 6px;
+  }
+  .polity-card.campaign:not(.expanded) .card-head .meta {
+    display: none;
+  }
+  .polity-card.campaign:not(.expanded) .card-head .swatch.big {
+    margin-top: 7px;
   }
   .cmp-flash .cf-tag span {
     font-size: 10.5px;

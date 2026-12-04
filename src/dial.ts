@@ -34,6 +34,8 @@ export interface DialOptions {
   milestones: () => DialMilestone[];
   /** その年のいちばん重要な出来事の題名 */
   eventTitle: (year: number) => string | null;
+  /** 任意。年の節目や出来事より優先して出す一行（戦役の再生中の段階名など） */
+  caption?: (year: number) => string | null;
   /** 「〇〇史」の帯（縁に当事者の色） */
   band: () => DialBand | null;
   /** 国を選んでいる間の色（針の色） */
@@ -182,6 +184,14 @@ export class YearDial {
       return;
     }
     this.animateTo(year, Math.abs(year - this.yd) > 40 ? 0.2 : 0.12, "external");
+  }
+
+  private lastCaption: string | null = null;
+  /** caption が変わったかもしれないとき（年は同じでも書き直す） */
+  refreshCaption() {
+    if (!this.opt.caption) return;
+    const cap = this.opt.caption(this.shown);
+    if (cap !== this.lastCaption && Number.isFinite(this.shown)) this.writeEvent();
   }
 
   /** 節目や「〇〇史」の帯が変わったかもしれないとき */
@@ -413,11 +423,13 @@ export class YearDial {
   private writeEvent() {
     this.eventStale = false;
     const yi = this.shown;
-    const isMs = this.msSet.has(yi);
-    const title = isMs ? this.msTitle.get(yi)! : this.opt.eventTitle(yi);
+    const cap = this.opt.caption?.(yi) ?? null;
+    const isMs = !cap && this.msSet.has(yi);
+    const title = cap ?? (isMs ? this.msTitle.get(yi)! : this.opt.eventTitle(yi));
+    this.lastCaption = cap;
     this.eventEl.textContent = title ?? "この年の主な出来事はありません";
     this.eventEl.classList.toggle("none", !title);
-    this.eventEl.classList.toggle("ms", isMs);
+    this.eventEl.classList.toggle("ms", isMs || !!cap);
     this.eventEl.classList.remove("fast");
   }
 

@@ -133,6 +133,14 @@ function ymd(t: number): [number, number, number] {
   const d = new Date(Math.floor(t + 1e-6) * DAY);
   return [d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate()];
 }
+/** 戦いの日付（何日も続いたものは「〜終わりの日」まで。包囲が落ちた日と誤解されないように） */
+function battleDays(b: { t0: number; t1: number; prec: Prec }): string {
+  const a = formatDay(b.t0, b.prec);
+  if (!(b.t1 - b.t0 > 1)) return a;
+  const e = formatDay(b.t1, b.prec);
+  if (e === a) return a;
+  return `${a}〜${ymd(b.t0)[0] === ymd(b.t1)[0] ? e.replace(/^\d+年/, "") : e}`;
+}
 export function formatDay(t: number, prec: Prec = "day"): string {
   const [y, m, d] = ymd(t);
   if (prec === "year") return `${y}年`;
@@ -376,9 +384,11 @@ export class CampaignMode {
     this.userMovedPhase = -1;
     this.trailT = NaN;
     this.battleCount = -1;
+    this.barBottomKey = -1;
     this.render(true);
     if (fit) this.fitAll();
     document.body.classList.add("campaign-mode");
+    this.setVeil(true);
     const y = yearOfDay(T);
     return y !== year ? y : null;
   }
@@ -393,6 +403,11 @@ export class CampaignMode {
     this.bar.hidden = true;
     this.frost.style.opacity = "0";
     document.body.classList.remove("campaign-mode");
+    this.setVeil(false);
+  }
+  /** 戦役の間は国の塗りを白っぽく沈め、軍の帯を地図の色から浮かせる */
+  private setVeil(on: boolean) {
+    if (this.layersReady && this.ml.getLayer("cmp-veil")) this.ml.setLayoutProperty("cmp-veil", "visibility", on ? "visible" : "none");
   }
 
   private clearMap() {
@@ -410,6 +425,11 @@ export class CampaignMode {
     for (const id of Object.values(SRC)) m.addSource(id, { type: "geojson", data: EMPTY, tolerance: 0.15 });
     const before = m.getLayer("cities-dot") ? "cities-dot" : undefined;
     const lineLayout = { "line-cap": "round", "line-join": "round" } as const;
+    if (m.getSource("pieces"))
+      m.addLayer(
+        { id: "cmp-veil", type: "fill", source: "pieces", layout: { visibility: "none" }, paint: { "fill-color": "#f7f3ea", "fill-opacity": 0.55 } },
+        m.getLayer("lakes") ? "lakes" : before,
+      );
     // これからの道：淡い点線
     m.addLayer(
       {
@@ -504,6 +524,18 @@ export class CampaignMode {
     // 利用者が地図を動かしたら、その段階の間は自動で寄せない
     m.on("movestart", (e: { originalEvent?: Event }) => {
       if (e.originalEvent && this.c) this.userMovedPhase = this.phaseIdx;
+    });
+    m.on("moveend", () => {
+      if (this.c) this.placeFlashTags();
+    });
+    // 止まっている間に拡大・縮小したら、先頭の印の太さ・ずらしを帯に合わせ直す（1 フレームに 1 回）
+    let zoomRaf = 0;
+    m.on("zoom", () => {
+      if (!this.c || this.raf || zoomRaf) return;
+      zoomRaf = requestAnimationFrame(() => {
+        zoomRaf = 0;
+        if (this.c && !this.raf) this.render(false);
+      });
     });
     this.layersReady = true;
   }
@@ -687,6 +719,8 @@ export class CampaignMode {
     } else this.patchCard();
   }
   private mapYear = NaN;
+  private barBottomKey = -1;
+  private barBottom = 0;
 
   /** 軍の先頭（矢じり・名前・兵力） */
   private placeArmy(a: Army, at: ArmyAt, zf: number) {
@@ -702,7 +736,7 @@ export class CampaignMode {
     mk.m.setLngLat([at.lon, at.lat]);
     mk.s = at.s;
     const el = mk.el;
-    const wpx = Math.max(7, widthOf(at.s, this.c!.scale) * zf);
+    const wpx = Math.max(4, widthOf(at.s, this.c!.scale) * zf);
     el.style.setProperty("--c", at.retreat ? shade(a.color, 0.42) : a.color);
     el.style.setProperty("--w", `${wpx.toFixed(1)}px`);
     el.style.opacity = String(at.alpha);
@@ -785,15 +819,7 @@ export class CampaignMode {
     c.battles.forEach((b, i) => {
       if (r >= w.toReal(b.t0) - 0.15 && r <= w.toReal(b.t1) + (b.major ? 2.4 : 1.4)) want.add(i);
     });
-    // 画面の端に近い戦いは、札を内側へ寄せる
-    const cw = this.ml.getContainer().clientWidth;
     for (const [i, m] of this.flashes) {
-      if (want.has(i)) {
-        const x = this.ml.project(c.battles[i].at).x;
-        const el = m.getElement();
-        el.classList.toggle("tag-left", x > cw * 0.62);
-        el.classList.toggle("tag-right", x < cw * 0.3);
-      }
       if (!want.has(i)) {
         m.remove();
         this.flashes.delete(i);
@@ -806,9 +832,30 @@ export class CampaignMode {
       const win = b.winner ? c.sides.find((s) => s.id === b.winner) : null;
       el.className = `cmp-flash k-${b.kind}${b.major ? " major" : ""}`;
       el.style.setProperty("--c", win?.color ?? "#e0a030");
-      el.innerHTML = `<span class="cf-burst"></span><span class="cf-ring"></span><span class="cf-ring r2"></span><span class="cf-core"></span><span class="cf-tag"><b>${esc(b.name)}</b><span>${esc(formatDay(b.t0, b.prec))}${b.result ? `・${esc(b.result)}` : win ? `・${esc(win.name.replace(/（.*?）/g, ""))}の勝利` : ""}</span></span>`;
+      el.innerHTML = `<span class="cf-burst"></span><span class="cf-ring"></span><span class="cf-ring r2"></span><span class="cf-core"></span><span class="cf-tag"><b>${esc(b.name)}</b><span>${esc(battleDays(b))}${b.result ? `・${esc(b.result)}` : win ? `・${esc(win.name.replace(/（.*?）/g, ""))}の勝利` : ""}</span></span>`;
       const m = new maplibregl.Marker({ element: el }).setLngLat(b.at).addTo(this.ml);
       this.flashes.set(i, m);
+    }
+    this.placeFlashTags();
+  }
+  /** 画面の端に近い戦いの札は内側へ、上の帯に近いときは下へ出す */
+  private placeFlashTags() {
+    if (!this.flashes.size) return;
+    const box = this.ml.getContainer();
+    const cw = box.clientWidth;
+    const ch = box.clientHeight;
+    // 上の帯の下端（大きさが変わったときだけ測る）
+    if (this.barBottomKey !== cw * 10000 + ch) {
+      this.barBottomKey = cw * 10000 + ch;
+      this.barBottom = this.bar.hidden ? 0 : this.bar.getBoundingClientRect().bottom - box.getBoundingClientRect().top;
+    }
+    const topLimit = this.barBottom + 110;
+    for (const [i, m] of this.flashes) {
+      const q = this.ml.project(this.c!.battles[i].at);
+      const el = m.getElement();
+      el.classList.toggle("tag-left", q.x > cw * 0.62);
+      el.classList.toggle("tag-right", q.x < cw * 0.3);
+      el.classList.toggle("tag-below", q.y < topLimit);
     }
   }
 
@@ -985,6 +1032,14 @@ export class CampaignMode {
     this.startLoop();
   }
 
+  /** ダイヤルの下の一行：今の段階の名前（その年が戦役の中なら） */
+  caption(year: number): string | null {
+    const c = this.c;
+    if (!c || year !== yearOfDay(this.T)) return null;
+    const ph = c.phases[this.phaseIdx];
+    return ph ? ph.title : c.name;
+  }
+
   /** 年が変わったとき（main.ts の updateUi から）。ほかの操作で年が変わったら、その年の最初の区切りへ移る */
   sync(year: number) {
     if (!this.c) return;
@@ -1008,8 +1063,8 @@ export class CampaignMode {
     const c = this.c;
     if (!c) return;
     const pts: [number, number][] = [];
-    for (const a of c.armies) for (let i = 0; i < a.t.length; i++) pts.push([a.p[2 * i], a.p[2 * i + 1]]);
-    for (const b of c.battles) pts.push(b.at);
+    for (const a of c.armies) if (!a.minor) for (let i = 0; i < a.t.length; i++) pts.push([a.p[2 * i], a.p[2 * i + 1]]);
+    for (const b of c.battles) if (b.major) pts.push(b.at);
     this.fit(pts, 6, 1100);
   }
   /** 段階の間に軍が動く範囲が見えるように */
@@ -1017,15 +1072,27 @@ export class CampaignMode {
     const c = this.c!;
     const p = c.phases[pi];
     if (!p) return;
-    const pts: [number, number][] = [];
-    for (const a of c.armies) {
-      for (let i = 0; i < a.t.length; i++) if (a.t[i] >= p.t0 && a.t[i] <= p.t1) pts.push([a.p[2 * i], a.p[2 * i + 1]]);
-      for (const t of [p.t0, p.t1]) {
-        const at = this.armyAt(a, t);
-        if (at.on && at.alpha > 0.5) pts.push([at.lon, at.lat]);
+    // 主な軍のうち、この段階に動いた軍だけで範囲を決める（遠くで動かない別動隊に引っぱられないように）
+    const collect = (strict: boolean) => {
+      const pts: [number, number][] = [];
+      for (const a of c.armies) {
+        if (strict && a.minor) continue;
+        const own: [number, number][] = [];
+        for (let i = 0; i < a.t.length; i++) if (a.t[i] >= p.t0 && a.t[i] <= p.t1) own.push([a.p[2 * i], a.p[2 * i + 1]]);
+        for (const t of [p.t0, p.t1]) {
+          const at = this.armyAt(a, t);
+          if (at.on && at.alpha > 0.5) own.push([at.lon, at.lat]);
+        }
+        if (strict && !own.some((q) => Math.abs(q[0] - own[0][0]) + Math.abs(q[1] - own[0][1]) > 0.05)) continue;
+        pts.push(...own);
       }
-    }
-    for (const b of c.battles) if (b.t0 >= p.t0 && b.t0 <= p.t1) pts.push(b.at);
+      const bs = c.battles.filter((b) => b.t0 >= p.t0 && b.t0 <= p.t1);
+      const major = bs.filter((b) => b.major);
+      for (const b of strict && major.length ? major : bs) pts.push(b.at);
+      return pts;
+    };
+    let pts = collect(true);
+    if (pts.length < 2) pts = collect(false);
     if (pts.length) this.fit(pts, 7, 1500, 3);
   }
   private fit(pts: [number, number][], maxZoom: number, duration: number, minSpan = 0) {
@@ -1054,7 +1121,7 @@ export class CampaignMode {
     const top = this.bar.hidden ? 60 : this.bar.getBoundingClientRect().bottom - m.getContainer().getBoundingClientRect().top + 16;
     // 軍の札は先頭の右に出るので、右は広めにあける
     const cw = m.getContainer().clientWidth;
-    const padding = { top: Math.max(60, top), right: Math.round(Math.min(150, cw * 0.14)) + 30, bottom: 40 + avoid.bottom, left: 40 + avoid.left };
+    const padding = { top: Math.max(60, top) + 50, right: Math.round(Math.min(150, cw * 0.22)) + 30, bottom: 40 + avoid.bottom, left: Math.max(90, 40 + avoid.left) };
     const cam = m.cameraForBounds(
       [
         [w, Math.max(-85, s)],
@@ -1190,7 +1257,7 @@ export class CampaignMode {
     body += `<h3>軍と兵力</h3><ul class="cp-armies">${c.armies
       .map((a) => `<li data-army="${esc(a.id)}" style="--c:${esc(a.color)}"><span class="ca-name"><i></i>${esc(a.name)}</span><span class="ca-bar"><i></i></span><span class="ca-n"></span></li>`)
       .join("")}</ul>`;
-    body += `<div class="cp-key">${c.sides.map((s) => `<span><i style="background:${esc(s.color)}"></i>${esc(s.name)}</span>`).join("")}<span><i class="retreat"></i>退却</span><span><i class="scale" style="width:${(widthOf(c.scale / 4, c.scale) - 1.2).toFixed(0)}px"></i>帯の幅＝${esc(people(c.scale / 4))}人</span></div>`;
+    body += `<div class="cp-key">${c.sides.map((s) => `<span><i style="background:${esc(s.color)}"></i>${esc(s.name)}</span>`).join("")}<span><i class="retreat"></i>退却</span><span><i class="scale" style="width:${(widthOf(c.scale / 4, c.scale) - 1.2).toFixed(0)}px"></i>帯の幅＝${esc(people(c.scale / 4))}人</span><span class="muted">地図の国の色はその年の終わりの状態（戦いの前に占領が出ることがある）</span></div>`;
     // 段階と戦いの一覧
     body += `<h3>経過</h3><ol class="cp-phases">${c.phases
       .map((p, i) => {
@@ -1229,7 +1296,7 @@ export class CampaignMode {
         .join("")}</div>`;
     }
     return `<div class="cp-battle k-${esc(b.kind)}" style="--c:${esc(win?.color ?? "#a0782a")}">
-      <div class="cpb-head"><span class="cpb-kind">${esc(kindName[b.kind] ?? b.kind)}</span><b>${esc(b.name)}</b><span class="cpb-date">${esc(formatDay(b.t0, b.prec))}${b.t1 - b.t0 > 1 ? `〜${esc(formatDay(b.t1, b.prec).replace(/^\d+年/, ""))}` : ""}</span></div>
+      <div class="cpb-head"><span class="cpb-kind">${esc(kindName[b.kind] ?? b.kind)}</span><b>${esc(b.name)}</b><span class="cpb-date">${esc(battleDays(b))}</span></div>
       ${b.result || win ? `<div class="cpb-result">${esc(b.result ?? `${win!.name.replace(/（.*?）/g, "")}の勝利`)}</div>` : ""}
       ${rows}
       ${b.text ? `<p>${escY(b.text)}</p>` : ""}

@@ -61,6 +61,17 @@ export function deepen(hex) {
   return `#${hx(r)}${hx(g)}${hx(b)}`;
 }
 
+/** 同じ側の軍の色：色相は側の色のまま、明るさだけ変える（何番目の軍か） */
+const VARIANTS = [0, 0.3, -0.3, 0.5, -0.45, 0.15, -0.15];
+export function variant(hex, k) {
+  const m = String(hex ?? "").match(/^#([0-9a-f]{6})$/i);
+  if (!m) return hex;
+  const f = VARIANTS[k % VARIANTS.length];
+  const n = parseInt(m[1], 16);
+  const ch = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => Math.round(f >= 0 ? v + (255 - v) * f : v * (1 + f)));
+  return "#" + ch.map((v) => v.toString(16).padStart(2, "0")).join("");
+}
+
 const KINDS = ["battle", "siege", "sack", "fire", "crossing", "treaty", "event"];
 
 export function buildCampaigns({ loadDir, warn, cities, polities, events, people, sea, range }) {
@@ -136,6 +147,7 @@ export function buildCampaigns({ loadDir, warn, cities, polities, events, people
     }
     if (sides.length < 2) warn(`${where}: sides は 2 つ以上`);
     const sideColor = (id) => sides.find((s) => s.id === id)?.color ?? "#777";
+    const sideCount = new Map();
 
     // 段階
     const phases = [];
@@ -173,7 +185,10 @@ export function buildCampaigns({ loadDir, warn, cities, polities, events, people
       armyIds.add(a.id);
       if (!sideIds.has(a.side)) warn(`${w0}: side "${a.side}" は sides にありません`);
       if (a.polity && !polityById.has(a.polity)) warn(`${w0}: polity "${a.polity}" は未定義の政体です`);
-      const color = a.color ?? (a.polity ? deepen(polityById.get(a.polity)?.color) : sideColor(a.side));
+      // 帯の色相は側の色に固定（敵味方が一目で分かるように）。同じ側の何番目の軍かで明るさを変える
+      const nth = sideCount.get(a.side) ?? 0;
+      sideCount.set(a.side, nth + 1);
+      const color = a.color ?? variant(sideColor(a.side), nth);
       const P = []; // 点 [lon, lat]
       const Tt = []; // 時刻
       const S = []; // 兵力
@@ -215,6 +230,8 @@ export function buildCampaigns({ loadDir, warn, cities, polities, events, people
           const cum = [0];
           for (let q = 1; q < line.length; q++) cum.push(cum[q - 1] + Math.hypot((line[q][0] - line[q - 1][0]) * Math.cos((line[q][1] * Math.PI) / 180), line[q][1] - line[q - 1][1]));
           const L = cum[cum.length - 1] || 1;
+          // 時間をかけずに離れた場所へ移る（瞬間移動）のは書き間違い。約 5 km 以上を 0 日で動く点は警告
+          if (ta - lastT < 0.01 && cum[cum.length - 1] > 0.05) warn(`${w}（${pl.name}）: 前の点と同じ日に別の場所へ移っています（瞬間移動になります）`);
           const tStart = lastT;
           const sStart = lastS;
           for (let q = 1; q < line.length; q++) {

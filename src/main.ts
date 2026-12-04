@@ -500,6 +500,7 @@ async function main() {
     yearInput.value = String(state.year);
     slider.value = String(state.year);
     dial?.sync(state.year);
+    dial?.refreshCaption();
     const dist = isDist(state.layer) ? state.layer : null;
     map.setSelected(state.polity, state.colony);
     map.setReligionSelected(dist && state.relPick ? state.relPick.region : -1);
@@ -876,7 +877,7 @@ async function main() {
   };
   playBtn.addEventListener("click", () => {
     // 戦役の再生中は、▶ は戦役の再生（日付が進む）
-    if (campaign.active && !state.polity) return campaign.togglePlay();
+    if (campaign.active) return campaign.togglePlay();
     if (timer) return stop();
     person.stopPlay();
     if (state.year >= maxYear) setYear(minYear);
@@ -904,6 +905,8 @@ async function main() {
       apply: (y, nav) => setYear(y, nav),
       milestones: () => currentMs().list,
       eventTitle: (y) => topEvent.get(y)?.title ?? null,
+      // 戦役の再生中は、その段階の名前
+      caption: (y) => (campaign.active ? campaign.caption(y) : null),
       band: () => (stripKey && bandColors.length ? { key: stripKey, colors: bandColors } : null),
       accent: () => {
         const pol = state.polity ? idx.polityById.get(state.polity) : null;
@@ -915,7 +918,7 @@ async function main() {
       onReveal: () => sheet.reveal(),
       // 戦役・人物の再生中は、左右のタップ・長押しで区切り・立ち寄り先へ
       step: (d, major) => {
-        if (campaign.active && !state.polity) {
+        if (campaign.active) {
           campaign.step(d, major);
           return true;
         }
@@ -1143,13 +1146,13 @@ async function main() {
     search,
     stepYear: (d) => setYear(state.year + d, Math.abs(d) === 1 ? "step" : "push"),
     milestone: (dir) => {
-      if (campaign.active && !state.polity) return campaign.step(dir, true);
+      if (campaign.active) return campaign.step(dir, true);
       if (person.active && !state.polity) return person.stepMajor(dir);
       const m = dir < 0 ? prevMs() : nextMs();
       if (m) setYear(m.year);
     },
     nextEvent: (dir) => {
-      if (campaign.active && !state.polity) return campaign.step(dir);
+      if (campaign.active) return campaign.step(dir);
       if (person.active && !state.polity) return person.stepStop(dir);
       const y = dir < 0 ? [...eventYears].reverse().find((v) => v < state.year) : eventYears.find((v) => v > state.year);
       if (y !== undefined) setYear(y, "push");
@@ -1159,7 +1162,7 @@ async function main() {
       if (y !== undefined) setYear(y);
     },
     edgeYear: (w) => setYear(w === "first" ? minYear : maxYear),
-    togglePlay: () => (campaign.active && !state.polity ? campaign.togglePlay() : person.active && !state.polity ? person.togglePlay() : playBtn.click()),
+    togglePlay: () => (campaign.active ? campaign.togglePlay() : person.active && !state.polity ? person.togglePlay() : playBtn.click()),
     startYearInput: (digit) => {
       yearInput.focus();
       yearInput.value = digit;

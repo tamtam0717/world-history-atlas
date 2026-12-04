@@ -400,15 +400,15 @@ indirect の使い道：
   events: [ナポレオンのロシア遠征]     # 関係する出来事の題（data/events と完全一致）
   scale: 422000                     # 帯の幅の基準の兵力（省略すると最大の兵力）
   sides:                            # 2つ（以上）の側。1番目は進む向きの右、2番目は左にずらす
-    - {id: grande_armee, name: 大陸軍, polities: [france], color: "#2f5fa6"}   # color は任意（省略すると政体の色を濃くしたもの）
+    - {id: grande_armee, name: 大陸軍, polities: [france], color: "#2f5fa6"}   # color は任意（省略すると政体の色を濃くしたもの）。地図の国の色と紛れない色を選ぶ（再生中は国の塗りを白っぽく沈める）
   phases:                           # 段階（日付の順。to はその日を含む）
     - {from: "1812-06-24", to: "1812-07-27", title: ネマン川を渡る, major: true, text: "……"}
   armies:
     - id: ga_main
       name: 大陸軍の本隊
       side: grande_armee
-      polity: habsburg              # 任意。帯の色を側の色でなくこの政体の色に（同盟軍など）
-      color: "#…"                   # 任意
+      polity: habsburg              # 任意。どの国の軍か（記録用。帯の色は側の色で、同じ側の何番目の軍かで明るさが変わる）
+      color: "#…"                   # 任意（側の色をやめて指定するとき。敵味方の区別が崩れないように）
       leader: ナポレオン              # 表示の名前（文字列）
       note: "……"
       minor: true                   # 任意。小さな別動隊（名前の札を小さく）
