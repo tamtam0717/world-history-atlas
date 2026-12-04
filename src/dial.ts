@@ -42,6 +42,11 @@ export interface DialOptions {
   onInteract: () => void;
   /** 出来事の行をタップしたとき（パネルを引き上げる） */
   onReveal: () => void;
+  /**
+   * 左右のタップ（major=false）・長押し（major=true）を、年の代わりに別の区切りで受ける（戦役・人物の再生中）。
+   * 受けたら true（ダイヤルは回さない。年は setYear → sync で追いつく）
+   */
+  step?: (d: -1 | 1, major: boolean) => boolean;
 }
 
 type Mode = "idle" | "drag" | "anim";
@@ -882,12 +887,14 @@ export class YearDial {
 
   /** ±1年（続けて押したときは、動いている先から数える） */
   private stepBy(d: number) {
+    if (this.opt.step?.(d < 0 ? -1 : 1, false)) return;
     const base = this.mode === "anim" && this.source === "user" ? this.target : Math.round(this.F(this.raw));
     this.animateTo(base + d, 0.09, "user");
   }
 
   /** 前／次の節目へ */
   private jumpMs(d: -1 | 1) {
+    if (this.opt.step?.(d, true)) return true;
     const base = this.mode === "anim" && this.source === "user" ? this.target : Math.round(this.F(this.raw));
     const ys = this.msYears;
     const m = d > 0 ? ys.find((y) => y > base) : [...ys].reverse().find((y) => y < base);

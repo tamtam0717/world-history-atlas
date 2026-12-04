@@ -141,6 +141,12 @@ export class Panel {
           this.onMovement(mv.getAttribute("data-movement") || null);
           return;
         }
+        const cmp = (e.target as Element).closest("[data-campaign]");
+        if (cmp) {
+          e.preventDefault();
+          this.onCampaign(cmp.getAttribute("data-campaign")!);
+          return;
+        }
         const person = (e.target as Element).closest("[data-person]");
         if (person) {
           e.preventDefault();
@@ -237,7 +243,7 @@ export class Panel {
     const ppAttr = e.pp?.length ? ` data-pp="${e.pp.join(",")}"` : "";
     const sortAttr = k == null ? "" : ` data-k="${k}" data-imp="${imp}"${ptsAttr(e.pts)}${terr}${psAttr}${ppAttr}`;
     return `<li class="event imp${imp}"${sortAttr}>${img}
-      <div class="ev-title">${date}${linkPeople(esc(e.title), e.year)}</div>
+      <div class="ev-title">${date}${linkPeople(esc(e.title), e.year)}${this.campaignLink(e.title)}</div>
       ${e.text ? `<div class="ev-text">${escYP(e.text, e.year)}</div>` : ""}
       ${galBelow}
       ${ps ? `<div class="ev-polities">${ps}</div>` : ""}
@@ -740,6 +746,20 @@ export class Panel {
 
   /** 人物名のリンク（data-person）を押したとき（main.ts が「人物の一生」を開く） */
   onPerson: (id: string) => void = () => {};
+
+  /** 「▶ 戦役を再生」（data-campaign）を押したとき（main.ts が「戦役の再生」を開く） */
+  onCampaign: (id: string) => void = () => {};
+
+  /** 出来事の題 → その出来事を含む戦役（▶ を出す） */
+  private campaignByEvent: Map<string, { id: string; name: string }> | null = null;
+  private campaignLink(title: string): string {
+    if (!this.campaignByEvent) {
+      this.campaignByEvent = new Map();
+      for (const c of this.idx.atlas.campaigns ?? []) for (const t of c.events) if (!this.campaignByEvent.has(t)) this.campaignByEvent.set(t, c);
+    }
+    const c = this.campaignByEvent.get(title);
+    return c ? ` <a href="#" class="cmp-link" data-campaign="${esc(c.id)}" title="「${esc(c.name)}」を地図で再生する">戦役を再生</a>` : "";
+  }
 
   /** 君主名。「人物の一生」のデータがある人物なら、押すとその人の一生を地図でたどるリンクにする */
   private rulerName(p: Polity, r: Ruler): string {

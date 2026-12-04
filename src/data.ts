@@ -155,6 +155,21 @@ export interface History {
 }
 
 /** 人物の索引（atlas.json の people。道筋などの本体は people.json を人物を選んだときに読む。src/people.ts） */
+/** 戦役の一覧（「戦役の再生」。軍の道筋の本体は public/data/campaigns.json） */
+export interface CampaignIndex {
+  id: string;
+  name: string;
+  en?: string;
+  aliases: string[];
+  y0: number;
+  y1: number;
+  /** 率いた人物（data/people の ID。人物のカードに「率いた戦役」を出す） */
+  leaders: string[];
+  /** 関係する出来事の題（右パネルの出来事に ▶ を出す） */
+  events: string[];
+  sides: { name: string; color: string }[];
+}
+
 export interface PersonIndex {
   id: string;
   name: string;
@@ -372,6 +387,7 @@ export interface Atlas {
   people?: PersonIndex[];
   /** 君主名 → 人物："政体ID|君主名" → 人物 ID */
   personRulers?: Record<string, string>;
+  campaigns?: CampaignIndex[];
 }
 
 export class AtlasIndex {
