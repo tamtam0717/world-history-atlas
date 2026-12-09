@@ -316,11 +316,13 @@ export function buildCampaigns({ loadDir, warn, cities, polities, events, people
         for (const k of Object.keys(b[key] ?? {})) if (!sideIds.has(k)) warn(`${w}: ${key} の "${k}" は sides にありません`);
       }
       if (b.event && !eventTitles.has(b.event)) warn(`${w}: event "${b.event}" という題の出来事がありません`);
+      if (b.major && !b.en) warn(`${w}: 地図に名前を出す戦い（major）に英語表記 en がありません`);
       battles.push({
         t0: r2(d0[0]),
         t1: r2(d1[1] === "day" ? d1[0] + 0.99 : d1[0]),
         prec: d0[1],
         name: String(b.name ?? ""),
+        ...(b.en ? { en: String(b.en) } : {}),
         place: pl.name,
         at: pl.at,
         kind,

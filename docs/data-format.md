@@ -137,6 +137,7 @@ awk -F'\t' '$3=="DEU" && $6>9 && $6<10.5 && $7>50 && $7<51' data/generated/piece
 保護国・植民地など、宗主国の色で塗る地域に、元の国の名前を小さく出したいときに書く（例：`label: チュニジア`）。
 画面は「保護」などの記述から自動でも副ラベルを出すが、label を書けばそれが優先される。空文字（`label: ""`）なら出さない。
 地域が重なっている所では、その年に効いている（いちばん小さい）地域の項目に書く。
+英語表記モードで出す英語は data/labels_en.yaml の辞書に足す（下の「英語表記」）。
 
 ### certainty（確からしさ。省略時は certain）
 
@@ -434,6 +435,31 @@ indirect の使い道：
 - 戦い battles：`kind` は battle（既定）・siege・sack・fire・crossing・treaty・event。`winner` は側の ID。`strength`・`losses` は側の ID ごと（任意。カードで兵力の棒と損害の斜線になる）。`major: true` は大きな戦い（再生が長く止まり、地図に名前が出る）。`event` は出来事の題（その年へのリンク）。
 - 再生の速さ：段階ごとに日数の平方根に合わせた時間（4〜17 秒）を割り当て、戦いの前後では遅くなる（大きな戦いは約 2.6 秒）。1 戦役は 2〜3 分。
 - 出力：atlas.json には一覧（`campaigns`：id・名前・別名・年・leaders・関係する出来事の題・側の名前と色）だけ。道筋の本体は public/data/campaigns.json（npm run data で生成。commit しない）で、戦役を選んだときに初めて読む。
+
+## 英語表記（en。任意。英語表記モード＝E キー）
+
+地図に描く名前を英語にする「英語表記モード」（E キー・地図の右上の「あ/A」ボタン。設定は localStorage の `wha.lang`、
+共有リンクは `#lang=en`）で使う。英語にするのは地図の上の名前だけで、パネル・カードの文章は日本語のまま
+（国のカードは見出しの下に英語名を小さく出す）。英語表記がなければ日本語のまま出す（空にはしない）。
+
+| 対象 | 書く場所 |
+|---|---|
+| 政体の地図ラベル | 政体の `en:`（例 `en: Prussia`）。時期別の名前は `names` の項目に `en:`（`{to: 1700, name: …, short: ブランデンブルク, en: Brandenburg}`） |
+| 都市 | 都市の `en:`、時期別の名前は `names` の項目に `en:`（`{to: 1453, name: コンスタンティノープル, en: Constantinople}`） |
+| 海・海峡 | data/seas.yaml の各項目に `en:` |
+| 副ラベル（地域の `label:`） | data/labels_en.yaml の `labels`（label の1行目 → 英語）と `notes`（改行の後ろ → 英語） |
+| 川・湖 | data/labels_en.yaml の `rivers`・`lakes`（日本語名 → 英語。Natural Earth の name_en は使わない） |
+| 人物の立ち寄り先 | stops の `place_en:`（`city:` だけなら都市の英語名を使う） |
+| 戦役の主な戦い | battles の `en:`（地図に名前の出る `major: true` のもの） |
+| 現代の国名 | src/modern.ts の MODERN_NAMES_EN（先頭の名前） |
+
+- 政体の `en` は、日本語の地図ラベル（`short` があれば short）に合わせた**欧文の歴史地図でふつうの短い形**にする
+  （フランス → France、清 → Qing、ムガル帝国 → Mughal Empire、神聖ローマ帝国 → Holy Roman Empire）。
+- 時期別の名前で、地図ラベルが政体の既定（`short` か `name`）と違うものは、その項目にも `en` を書く（なければ日本語が出る）。
+- 都市は日本語の時期別の名前と同じ区切りで、その時代の英語の慣用名にする（コンスタンティノープル／イスタンブル → Constantinople／Istanbul）。
+- 自動の副ラベル（「○○の保護下」など）は英語では `protectorate of X`・`mandate of X`・`colony of X`・`occupied by X`（X は宗主国の英語ラベル）。
+- `npm run data` は種類ごとに英語表記の足りない数を出す（「英語表記：すべてあり（…）」または「英語表記：足りない …」と足りない名前の例）。
+  新しい政体・都市・label・川を足したら英語表記も足す。
 
 ## 出典
 

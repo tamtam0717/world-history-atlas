@@ -20,6 +20,7 @@ import { PersonMode } from "./people";
 import { CampaignMode } from "./campaigns";
 import { setupPersonLinks } from "./person-links";
 import { FlowCard } from "./flow-card";
+import { isEn, onLang, setLang } from "./lang";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 
@@ -62,6 +63,8 @@ async function main() {
   const LAYER_IDS: MapLayer[] = ["political", "religion", "language"];
   const parseLayer = (v: string | null): MapLayer => (LAYER_IDS.includes(v as MapLayer) ? (v as MapLayer) : "political");
   const hash = new URLSearchParams(location.hash.slice(1));
+  // 地図の英語表記（#lang=en で開いた共有リンクは英語で。保存している設定は変えない）
+  if (hash.get("lang") === "en") setLang("en", false);
   const hy = Number(hash.get("y"));
   if (Number.isFinite(hy) && hy >= minYear && hy <= maxYear) state.year = hy;
   // URL に戦役（cmp=）だけがあるときは、最初から戦役の始まりの年にしておく（ダイヤル・地図が別の年を経由しないように）
@@ -542,6 +545,7 @@ async function main() {
     if (state.flowsOn) h.set("fl", "1");
     if (state.flow) h.set("fw", state.flow);
     if (modernBase) h.set("m", "1");
+    if (isEn()) h.set("lang", "en");
     return `#${h}`;
   }
   function histState(): HistState {
@@ -966,24 +970,33 @@ async function main() {
     applyModern();
     writeHistory("push");
   });
-  document.addEventListener("keydown", (e) => {
-    if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
-    if ((e.target as Element).matches("input, textarea")) return;
-    if (e.key === "c" || e.key === "C") {
-      cHeld = true;
-      applyModern();
-    }
+  // ---- 地図の英語表記（E キー・「あ/A」ボタン。src/lang.ts） ----
+  const langBtn = $<HTMLButtonElement>("#lang-btn");
+  const paintLang = () => {
+    const en = isEn();
+    langBtn.classList.toggle("en", en);
+    langBtn.setAttribute("aria-pressed", String(en));
+    const label = en ? "地図の英語表記：オン。押すと日本語（E）" : "地図の英語表記：オフ。押すと英語（E）";
+    langBtn.setAttribute("aria-label", label);
+    langBtn.title = label;
+  };
+  function toggleLang() {
+    setLang(isEn() ? "ja" : "en");
+  }
+  langBtn.addEventListener("click", toggleLang);
+  onLang((l) => {
+    paintLang();
+    toast(l === "en" ? "地図の名前を英語で表示（E で日本語に戻す）" : "地図の名前を日本語で表示");
+    writeHistory("replace");
   });
-  document.addEventListener("keyup", (e) => {
-    if (e.key === "c" || e.key === "C") {
-      cHeld = false;
-      applyModern();
-    }
-  });
-  window.addEventListener("blur", () => {
-    cHeld = false;
+  paintLang();
+
+  // C キーの押し続け（短押しは地域めぐり）は src/shortcuts.ts が判定して holdModern を呼ぶ
+  const holdModern = (on: boolean) => {
+    if (cHeld === on) return;
+    cHeld = on;
     applyModern();
-  });
+  };
 
   // ---- 地図の種類（政治／宗教／言語）。分布を足すときは LAYERS に項目を増やし、map.ts の MapLayer・data.ts の DistKey に足す ----
   const LAYERS: { id: MapLayer; label: string; title: string }[] = [
@@ -1168,6 +1181,8 @@ async function main() {
       yearInput.value = digit;
     },
     toggleModern: () => modernBtn.click(),
+    holdModern,
+    toggleLang,
     toggleLayer: (layer, revert) => {
       // 長押しを離したときは、押したときに積んだ履歴を1つ戻して元の表示にする
       if (revert) {

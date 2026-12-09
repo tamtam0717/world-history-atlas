@@ -465,6 +465,15 @@ body.debug #debug-info {
   font-size: 12px;
   color: var(--muted);
 }
+/* 見出しの下の英語名（地図の英語表記と同じ名前）。控えめに */
+.card .name-en {
+  margin: -1px 0 2px;
+  font-size: 11.5px;
+  font-style: italic;
+  color: var(--muted);
+  opacity: 0.85;
+  letter-spacing: 0.01em;
+}
 .card .close {
   border: none;
   background: none;
@@ -893,6 +902,70 @@ body.debug #debug-info {
 @media (prefers-reduced-motion: reduce) {
   .sound-btn.playing {
     animation: none;
+  }
+}
+/* 地図の英語表記のスイッチ（E キー。PC は時代の音の左、スマホはその左）。「あ」と「A」を斜めに並べ、今の表記を濃く大きく */
+.lang-btn {
+  position: absolute;
+  top: 10px;
+  right: 80px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(251, 249, 244, 0.92);
+  color: var(--muted);
+  cursor: pointer;
+  z-index: 4;
+  font-family: inherit;
+  line-height: 1;
+  transition: border-color 0.3s;
+}
+.lang-btn span {
+  position: absolute;
+  font-weight: 700;
+  transition: font-size 0.25s, opacity 0.25s, color 0.25s;
+}
+.lang-btn .lb-ja {
+  left: 4px;
+  top: 4px;
+  font-size: 12px;
+  color: var(--accent);
+}
+.lang-btn .lb-en {
+  right: 5px;
+  bottom: 4px;
+  font-size: 9px;
+  opacity: 0.55;
+  font-family: "Noto Sans", system-ui, sans-serif;
+}
+.lang-btn.en {
+  border-color: rgba(138, 59, 42, 0.45);
+}
+.lang-btn.en .lb-ja {
+  font-size: 9px;
+  opacity: 0.55;
+  color: inherit;
+}
+.lang-btn.en .lb-en {
+  font-size: 13px;
+  opacity: 1;
+  color: var(--accent);
+}
+@media (hover: none) {
+  .lang-btn {
+    right: 50px;
+    width: 34px;
+    height: 34px;
+  }
+  .lang-btn .lb-ja {
+    left: 6px;
+    top: 6px;
+  }
+  .lang-btn .lb-en {
+    right: 7px;
+    bottom: 6px;
   }
 }
 .help {

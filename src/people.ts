@@ -12,6 +12,7 @@ import type { AtlasIndex, PersonIndex } from "./data";
 import type { AtlasMap } from "./map";
 import { escY, type Panel } from "./panel";
 import { imageSlot, wikiRefs } from "./images";
+import { isEn, onLang } from "./lang";
 import "./people.css";
 
 /** 役割ごとの色と名前（tools/people.mjs の ROLES と同じ並び） */
@@ -33,6 +34,8 @@ interface Stop {
   y0: number;
   y1: number;
   place: string;
+  /** 英語表記（英語表記モードの地図のラベル） */
+  place_en?: string;
   at: [number, number];
   text?: string;
   role: string;
@@ -355,7 +358,8 @@ export class PersonMode {
       source: SRC.stops,
       filter: ["==", ["get", "i"], -99],
       layout: {
-        "text-field": ["get", "label"],
+        // 英語表記モードでは label_en（src/lang.ts）
+        "text-field": ["get", isEn() ? "label_en" : "label"],
         "text-font": ["Noto Sans Medium"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 2, ["case", ["get", "major"], 11, 10], 6, ["case", ["get", "major"], 13, 12]],
         "text-variable-anchor": ["left", "right", "top", "bottom"],
@@ -370,6 +374,9 @@ export class PersonMode {
     this.layersReady = true;
     const font = this.labelFont();
     if (font) m.setLayoutProperty("pp-stop-label", "text-font", font);
+    onLang(() => {
+      if (m.getLayer("pp-stop-label")) m.setLayoutProperty("pp-stop-label", "text-field", ["get", isEn() ? "label_en" : "label"]);
+    });
   }
 
   /** 都市名のラベルと同じ字体を使う（地図の字体の設定に合わせる） */
@@ -399,6 +406,7 @@ export class PersonMode {
         dark: darken(roleColor(s.role)),
         major: !!s.major || i === 0 || i === p.stops.length - 1,
         label: s.place,
+        label_en: s.place_en ?? s.place,
       },
       geometry: { type: "Point", coordinates: [wrapLon(s.at[0]), s.at[1]] },
     }));
@@ -512,7 +520,7 @@ export class PersonMode {
     el.style.setProperty("--rc", roleColor(s.role));
     el.classList.toggle("moving", moving);
     el.classList.toggle("dead", dead);
-    el.querySelector(".pm-tag")!.innerHTML = moving ? "" : `<b>${this.year}</b>${esc(s.place)}`;
+    el.querySelector(".pm-tag")!.innerHTML = moving ? "" : `<b>${this.year}</b>${esc(isEn() ? (s.place_en ?? s.place) : s.place)}`;
   }
 
   // ---- 地図の寄せ方 ----

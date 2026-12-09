@@ -295,6 +295,8 @@ def build_rivers() -> list[dict]:
             ja = next((RIVER_JA[k] for k in keys if k in RIVER_JA), "")
             if not ja and src == "eu":
                 ja = s(getattr(r, "name_ja", ""))
+            # Natural Earth の名前が形と合わないもの（形に合わせて直す）
+            ja = {"ヴァルダル川": "トレスカ川", "ウグラ川": "トロトゥシュ川"}.get(ja, ja)
             name_en = s(r.name_en) or s(r.name)
             sr = float(r.scalerank)
             minz = default_river_minz(sr)

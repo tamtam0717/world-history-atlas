@@ -510,6 +510,11 @@ export function modernName(iso: string): string {
   return MODERN_NAMES[iso] ?? "係争地";
 }
 
+/** 英語表記モードの現代の国名（MODERN_NAMES_EN の先頭） */
+export function modernNameEn(iso: string): string {
+  return MODERN_NAMES_EN[iso]?.[0] ?? (iso in MODERN_NAMES ? MODERN_NAMES[iso] : "Disputed");
+}
+
 /** 隣り合う国が同じ色にならないよう、隣接関係から貪欲に色を割り当てる */
 export const MODERN_PALETTE = ["#f2d7a6", "#c9dcb4", "#b9d3e6", "#e8bfc4", "#d8c8e6", "#efe3a8", "#bfe0d8"];
 

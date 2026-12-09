@@ -50,6 +50,9 @@ export interface PanelHistory {
 }
 
 /** 植民地のカードに出す内容（main.ts が地図の colonyInfo と植民地データから組み立てる） */
+/** カードの見出しの下に小さく出す英語名（地図の英語表記と同じもの。なければ出さない） */
+const enLine = (en: string | null | undefined) => (en ? `<div class="name-en" lang="en">${esc(en)}</div>` : "");
+
 export interface ColonyCard {
   parent: string;
   key: string;
@@ -598,7 +601,7 @@ export class Panel {
     // その年の出来事・国境の変化はカードには出さない（右パネルの一覧で、この国に関係するものが先頭に並ぶ）
 
     const head = `<span class="swatch big" style="background:${esc(p.color ?? "#ccc")}"></span>
-        <div><h2>${esc(this.idx.polityName(p, year))}</h2>
+        <div><h2>${esc(this.idx.polityName(p, year))}</h2>${enLine(this.idx.polityNameEn(p, year))}
         <div class="meta">${[
           this.idx.kindAt(p, year),
           overlord ? `${overlord.partial ? "一部が" : ""}${this.link(overlord.id, year)}に所属` : "",
@@ -651,7 +654,7 @@ export class Panel {
     const d = c.data;
     const span = d && (d.from != null || d.to != null) ? `<span class="col-span">${d.from != null ? yl(d.from) : ""}–${d.to != null ? yl(d.to) : ""}</span>` : "";
     const head = `<span class="swatch big colony-swatch" style="--pc:${esc(color)}" aria-hidden="true"></span>
-        <div><h2>${esc(c.name)}</h2>
+        <div><h2>${esc(c.name)}</h2>${enLine(this.idx.atlas.en?.labels[c.name])}
         <div class="meta">${esc(c.kind)}${span ? ` ・ ${span}` : ""}</div>
         <div class="meta col-parent">本国：<a href="#" class="plink" data-polity="${esc(c.parent)}" title="${esc(this.idx.polityName(parent, year))}"><span class="swatch" style="background:${esc(color)}"></span>${esc(this.idx.shortName(parent, year))}</a></div></div>
         ${d ? imageSlot(wikiRefs(d.source), "emblem", c.name) : ""}`;
