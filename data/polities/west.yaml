@@ -5,6 +5,7 @@
 - id: france
   frame: {to: 1452}   # 封建王国の外枠（中に王領と大諸侯）。1453 年以降の overlord: france（保護国など）は帯
   name: フランス王国
+  en: France
   home_iso: [FRA, MCO, {iso: DEU, to: 1814}, {iso: BEL, to: 1814}, {iso: LUX, to: 1814}, {iso: NLD, to: 1814}, {iso: ITA, to: 1814}, {iso: VAT, to: 1814}, {iso: CHE, to: 1814}, {iso: ESP, from: 1812, to: 1814}]   # 本国（革命・ナポレオン期の併合地を含む）。アルジェリア・インドシナなどは含めない
   names:
     - {to: 1327, name: フランス王国（カペー朝）}
@@ -16,7 +17,7 @@
     - {from: 1848, to: 1851, name: フランス共和国（第二共和政）, kind: 共和国}
     - {from: 1852, to: 1869, name: フランス帝国（第二帝政）, kind: 帝国}
     - {from: 1870, to: 1939, name: フランス共和国（第三共和政）, kind: 共和国}
-    - {from: 1940, to: 1943, name: 自由フランス（フランス国民委員会→フランス国民解放委員会）, short: 自由フランス, kind: 亡命政府・抵抗組織}
+    - {from: 1940, to: 1943, name: 自由フランス（フランス国民委員会→フランス国民解放委員会）, short: 自由フランス, kind: 亡命政府・抵抗組織, en: Free France}
     - {from: 1944, to: 1945, name: フランス共和国臨時政府, kind: 共和国（臨時政府）}
     - {from: 1946, to: 1957, name: フランス共和国（第四共和政）, kind: 共和国}
     - {from: 1958, name: フランス共和国（第五共和政）, kind: 共和国}
@@ -269,10 +270,11 @@
 
 - id: lorraine
   name: ロレーヌ公国
+  en: Lorraine
   short: ロレーヌ
   names:
-    - {to: 958, name: "ロートリンゲン公国", short: "ロートリンゲン"}
-    - {to: 1047, name: 上ロートリンゲン公国, short: 上ロートリンゲン}   # 959 年にロートリンゲンが上下に分かれる。1048 年からアルザス家（ロレーヌ家）
+    - {to: 958, name: "ロートリンゲン公国", short: "ロートリンゲン", en: Lotharingia}
+    - {to: 1047, name: 上ロートリンゲン公国, short: 上ロートリンゲン, en: Upper Lorraine}   # 959 年にロートリンゲンが上下に分かれる。1048 年からアルザス家（ロレーヌ家）
   color: "#b8d8a8"
   kind: 公国
   rulers:
@@ -349,6 +351,7 @@
 
 - id: strasbourg
   name: 帝国自由都市ストラスブール（シュトラスブルク）
+  en: Strasbourg
   short: ストラスブール
   color: "#e7c4a3"
   kind: 帝国自由都市
@@ -363,6 +366,7 @@
 
 - id: monaco
   name: モナコ公国
+  en: Monaco
   short: モナコ
   color: "#e8a0a0"
   kind: 公国
@@ -423,6 +427,7 @@
 
 - id: andorra
   name: アンドラ
+  en: Andorra
   color: "#d7a9cc"
   kind: 共同公国
   note: フランス王（もとフォワ伯の権利を継承）とスペインのウルジェル司教が共同の君主（共同大公）。革命期のフランスは1793年に共同君主の地位を放棄し、1806年にナポレオンが復活させた。
@@ -443,6 +448,7 @@
 
 - id: corsica
   name: コルシカ独立政府（パオリ政権）
+  en: Corsica
   short: コルシカ
   color: "#b5d8cf"
   kind: 共和国
@@ -462,6 +468,7 @@
 # ---------------------------------------------------------------- イベリア半島
 - id: spain
   name: スペイン王国
+  en: Spain
   home_iso: [ESP, {iso: BEL, to: 1713}, {iso: LUX, to: 1713}, {iso: NLD, to: 1713}, {iso: DEU, to: 1713}, {iso: ITA, to: 1713}, {iso: FRA, to: 1678}]   # 本国（ユトレヒト条約までのヨーロッパの領土を含む）。フィリピン・北アフリカは含めない
   names:
     - {from: 1873, to: 1873, name: スペイン共和国（第一共和政）, kind: 共和国}
@@ -574,6 +581,7 @@
 
 - id: portugal
   name: ポルトガル王国
+  en: Portugal
   home_iso: [PRT]   # 本国（マデイラ・アゾレスを含む）。ゴア・マカオ・ティモールは含めない
   names:
     - {to: 1138, name: ポルトゥカーレ伯領, short: ポルトガル, kind: 伯領（レオン王の臣下）}
@@ -728,13 +736,14 @@
 # ---------------------------------------------------------------- ブリテン諸島
 - id: britain
   name: イングランド王国
+  en: Britain
   home_iso: [GBR, {iso: IRL, to: 1921}]   # 本国（潮流の spread が既定で光らせる範囲。docs/movements-format.md）。インド・マルタなどの植民地は含めない
   names:
-    - {to: 926, name: "ウェセックス王国", short: "ウェセックス", kind: "王国（七王国の一つ）"}
-    - {to: 1065, name: イングランド王国（アングロ＝サクソン）, short: イングランド}
-    - {from: 1066, to: 1648, name: イングランド王国, short: イングランド}
-    - {from: 1649, to: 1659, name: イングランド共和国（コモンウェルス）, short: イングランド, kind: 共和国}
-    - {from: 1660, to: 1706, name: イングランド王国, short: イングランド}
+    - {to: 926, name: "ウェセックス王国", short: "ウェセックス", kind: "王国（七王国の一つ）", en: Wessex}
+    - {to: 1065, name: イングランド王国（アングロ＝サクソン）, short: イングランド, en: England}
+    - {from: 1066, to: 1648, name: イングランド王国, short: イングランド, en: England}
+    - {from: 1649, to: 1659, name: イングランド共和国（コモンウェルス）, short: イングランド, kind: 共和国, en: England}
+    - {from: 1660, to: 1706, name: イングランド王国, short: イングランド, en: England}
     - {from: 1707, to: 1800, name: グレートブリテン王国}
     - {from: 1801, to: 1926, name: グレートブリテン及びアイルランド連合王国}
     - {from: 1927, name: グレートブリテン及び北アイルランド連合王国}
@@ -930,11 +939,12 @@
 
 - id: scotland
   name: スコットランド王国
+  en: Scotland
   short: スコットランド
   color: "#c7b5e3"
   kind: 王国
   names:
-    - {to: 899, name: "アルバ王国（スコット人とピクト人の王国）", short: "アルバ"}
+    - {to: 899, name: "アルバ王国（スコット人とピクト人の王国）", short: "アルバ", en: Alba}
   rulers:
     - {name: "ケネス1世（ケネス・マカルピン）", title: "ピクト人とスコット人の王", from: 843, to: 858, source: "https://ja.wikipedia.org/wiki/ケネス1世_(スコットランド王)"}
     - {name: "ドナルド1世", title: "アルバ王", from: 858, to: 862, source: "https://ja.wikipedia.org/wiki/ドナルド1世_(スコットランド王)"}
@@ -1017,6 +1027,7 @@
 
 - id: ireland
   name: アイルランド王国
+  en: Ireland
   names:
     - {to: 1540, name: アイルランド卿領（イングランド王の領主権）, short: アイルランド, kind: 卿領（イングランド王がアイルランド卿を兼ねる）}
     - {from: 1922, to: 1936, name: アイルランド自由国, kind: 自治領（イギリス連邦）}
@@ -1127,8 +1138,9 @@
 # ---------------------------------------------------------------- 北アフリカ
 - id: morocco
   name: モロッコ
+  en: Morocco
   names:
-    - {to: 1548, name: サアド朝（モロッコ南部）, short: サアド朝}
+    - {to: 1548, name: サアド朝（モロッコ南部）, short: サアド朝, en: Saadi}
     - {from: 1549, to: 1602, name: モロッコ（サアド朝）}
     - {from: 1603, to: 1667, name: モロッコ（サアド朝末期・分裂期）}
     - {from: 1668, to: 1956, name: モロッコ（アラウィー朝）}
@@ -1218,6 +1230,7 @@
 
 - id: algiers
   name: アルジェ（アルジェリア）
+  en: Algiers
   short: アルジェ
   color: "#cfdc9a"
   kind: 太守領（オスマン帝国の摂政領）
@@ -1268,6 +1281,7 @@
 
 - id: tunis
   name: チュニス（チュニジア）
+  en: Tunis
   short: チュニス
   color: "#ebb2a3"
   kind: ベイ領（オスマン帝国の摂政領）
@@ -1328,6 +1342,7 @@
 
 - id: tripoli
   name: トリポリ（リビア）
+  en: Tripoli
   short: トリポリ
   color: "#dccaa8"
   kind: 摂政領（オスマン帝国）
@@ -1357,6 +1372,7 @@
 
 - id: egypt
   name: エジプト（ムハンマド・アリー朝）
+  en: Egypt
   names:
     - {from: 1867, to: 1913, name: エジプト（ヘディーヴ国）, kind: 副王国（オスマン帝国のヘディーヴ領）}
     - {from: 1914, to: 1921, name: エジプト・スルタン国, kind: スルタン国（イギリスの保護国）}
@@ -1433,6 +1449,7 @@
 # ---------------------------------------------------------------- 1815–1914 に加えた政体
 - id: carlists
   name: カルリスタ（ドン・カルロス派）
+  en: Carlists
   short: カルリスタ
   color: "#c9a77c"
   kind: 王位請求者の勢力
@@ -1453,6 +1470,7 @@
 
 - id: abd_al_qadir
   name: アブド＝アルカーディルの政権
+  en: Abd al-Qadir
   short: アブド＝アルカーディル
   color: "#a9cf98"
   kind: アミール国
@@ -1469,6 +1487,7 @@
 
 - id: constantine
   name: コンスタンティーヌのベイ領
+  en: Constantine
   short: コンスタンティーヌ
   color: "#d9c48c"
   kind: ベイ領
@@ -1483,6 +1502,7 @@
 
 - id: senussi
   name: サヌーシー教団
+  en: Senussi
   short: サヌーシー
   color: "#c6d6a6"
   kind: 宗教教団（教団国家）
@@ -1511,6 +1531,7 @@
 # ================================================================ 1914–2025 に加えた政体
 - id: vichy_france
   name: フランス国（ヴィシー政府）
+  en: Vichy France
   short: ヴィシー政府
   color: "#b9c4d6"
   kind: 国家（ドイツへの協力体制）
@@ -1529,6 +1550,7 @@
 
 - id: nationalist_spain
   name: スペイン（反乱軍・ナショナリスト側）
+  en: Nationalists
   short: フランコ側
   color: "#bdb877"
   kind: 軍事政権（内戦の反乱軍側）
@@ -1544,6 +1566,7 @@
 
 - id: usa
   name: アメリカ合衆国
+  en: United States
   home_iso: [USA]   # 本国（本土・アラスカ・ハワイ）。フィリピン・占領地は含めない
   names:
     - {from: 1776, to: 1788, name: アメリカ合衆国（連合会議）, short: アメリカ, kind: 国家連合（連合規約、1781年発効）}
@@ -1640,6 +1663,7 @@
 
 - id: tangier_zone
   name: タンジール国際管理地域
+  en: Tangier
   short: タンジール
   color: "#d6d0c2"
   kind: 国際管理地域
@@ -1657,6 +1681,7 @@
 
 - id: rif_republic
   name: リーフ共和国
+  en: Rif
   short: リーフ
   color: "#b7d19a"
   kind: 共和国（部族連合）
@@ -1670,6 +1695,7 @@
 
 - id: tripolitania_republic
   name: トリポリタニア共和国
+  en: Tripolitania
   short: トリポリタニア
   color: "#cfdba6"
   kind: 共和国
@@ -1681,6 +1707,7 @@
 
 - id: libya
   name: リビア
+  en: Libya
   names:
     - {from: 1951, to: 1968, name: リビア連合王国（1963年からリビア王国）, kind: 王国}
     - {from: 1969, to: 1976, name: リビア・アラブ共和国, kind: 共和国（軍事政権）}
@@ -1715,6 +1742,7 @@
 
 - id: libya_east
   name: リビア東部の勢力（代表議会・リビア国民軍）
+  en: Eastern Libya
   short: リビア東部政府
   color: "#cdb48a"
   kind: 対立政府
@@ -1730,6 +1758,7 @@
 
 - id: algeria
   name: アルジェリア民主人民共和国
+  en: Algeria
   short: アルジェリア
   color: "#c3dba0"
   kind: 共和国
@@ -1758,6 +1787,7 @@
 
 - id: tunisia
   name: チュニジア共和国
+  en: Tunisia
   names:
     - {to: 1956, name: チュニジア王国, kind: 王国}
   short: チュニジア
@@ -1786,6 +1816,7 @@
 
 - id: mauritania
   name: モーリタニア・イスラーム共和国
+  en: Mauritania
   short: モーリタニア
   color: "#bcd5cf"
   kind: 共和国
@@ -1810,6 +1841,7 @@
 
 - id: mali
   name: マリ共和国
+  en: Mali
   short: マリ
   color: "#e2c08f"
   kind: 共和国
@@ -1835,9 +1867,10 @@
 
 - id: azawad
   name: アザワド（北部マリの反政府勢力の支配地）
+  en: Azawad
   names:
-    - {to: 2012, name: 北部マリ（アザワド独立宣言後、イスラーム武装勢力の支配地）, short: 北部マリ（武装勢力）, kind: 反政府勢力の支配地域}
-    - {from: 2013, name: アザワド運動調整機構（CMA）の支配地, short: CMA（キダル）, kind: 反政府勢力の支配地域}
+    - {to: 2012, name: 北部マリ（アザワド独立宣言後、イスラーム武装勢力の支配地）, short: 北部マリ（武装勢力）, kind: 反政府勢力の支配地域, en: Northern Mali (militants)}
+    - {from: 2013, name: アザワド運動調整機構（CMA）の支配地, short: CMA（キダル）, kind: 反政府勢力の支配地域, en: CMA (Kidal)}
   short: アザワド
   color: "#d4c2a4"
   kind: 反政府勢力の支配地域
@@ -1853,6 +1886,7 @@
 # ================================================================ 1453–1647 に加えた政体
 - id: castile
   name: カスティリャ王国
+  en: Castile
   names:
     - {to: 1034, name: カスティリャ伯領, kind: 伯領}
   short: カスティリャ
@@ -1913,6 +1947,7 @@
 
 - id: aragon
   name: アラゴン連合王国
+  en: Aragon
   names:
     - {to: 1136, name: アラゴン王国, kind: 王国}
   short: アラゴン
@@ -1963,11 +1998,12 @@
 
 - id: navarre
   name: ナバラ王国
+  en: Navarre
   short: ナバラ
   color: "#dbb3e9"
   kind: 王国
   names:
-    - {to: 999, name: "パンプローナ王国（ナバラ）", short: "パンプローナ"}
+    - {to: 999, name: "パンプローナ王国（ナバラ）", short: "パンプローナ", en: Pamplona}
   rulers:
     - {name: "イニゴ・アリスタ", title: "パンプローナ王", from: 824, to: 851, source: "https://en.wikipedia.org/wiki/%C3%8D%C3%B1igo_Arista"}
     - {name: "ガルシア・イニゲス", title: "パンプローナ王", from: 851, to: 882, source: "https://en.wikipedia.org/wiki/Garc%C3%ADa_%C3%8D%C3%B1iguez_of_Pamplona"}
@@ -2027,6 +2063,7 @@
 
 - id: bearn
   name: ベアルン（フォワ家）
+  en: Béarn
   short: ベアルン
   color: "#d8afb0"
   kind: 子爵領（主権を主張）
@@ -2042,6 +2079,7 @@
 
 - id: granada
   name: グラナダ王国（ナスル朝）
+  en: Granada
   short: グラナダ
   color: "#a9d6c3"
   kind: 王国（アミール国）
@@ -2081,6 +2119,7 @@
 
 - id: burgundy
   name: ブルゴーニュ公国
+  en: Burgundy
   short: ブルゴーニュ
   color: "#d9c6f2"
   kind: 公国
@@ -2127,6 +2166,7 @@
 
 - id: brittany
   name: ブルターニュ公国
+  en: Brittany
   short: ブルターニュ
   color: "#dfd3a2"
   kind: 公国
@@ -2185,6 +2225,7 @@
 
 - id: sedan
   name: スダン公国
+  en: Sedan
   short: スダン
   color: "#c9b8d8"
   kind: 公国
@@ -2197,6 +2238,7 @@
 
 - id: provence
   name: プロヴァンス伯領
+  en: Provence
   short: プロヴァンス
   color: "#fec5a8"
   kind: 伯領
@@ -2232,9 +2274,10 @@
 
 - id: wattasid
   name: ワッタース朝
+  en: Wattasids
   names:
-    - {to: 1419, name: マリーン朝, short: マリーン朝, kind: スルタン国}
-    - {to: 1471, name: マリーン朝（ワッタース家の宰相が実権）, short: マリーン朝}
+    - {to: 1419, name: マリーン朝, short: マリーン朝, kind: スルタン国, en: Marinids}
+    - {to: 1471, name: マリーン朝（ワッタース家の宰相が実権）, short: マリーン朝, en: Marinids}
   short: ワッタース朝
   color: "#d5a59c"
   kind: スルタン国
@@ -2276,6 +2319,7 @@
 
 - id: hafsid
   name: ハフス朝
+  en: Hafsids
   short: ハフス朝
   color: "#d9b6d3"
   kind: スルタン国
@@ -2314,6 +2358,7 @@
 
 - id: zayyanid
   name: ザイヤーン朝（トレムセン王国）
+  en: Zayyanids
   short: ザイヤーン朝
   color: "#b9d3df"
   kind: スルタン国
@@ -2349,6 +2394,7 @@
 
 - id: kuku
   name: クク王国（カビリー）
+  en: Kuku
   short: クク
   color: "#b6b194"
   kind: 王国
@@ -2363,6 +2409,7 @@
 # ---------------------------------------------------------------- フランス王国の大諸侯
 - id: other_france
   name: フランス王国のその他の諸侯
+  en: Lords
   short: 諸侯
   color: "#b2dbec"
   kind: 諸侯領の集まり（フランス王の封臣）
@@ -2375,6 +2422,7 @@
 
 - id: normandy
   name: ノルマンディー公国
+  en: Normandy
   short: ノルマンディー
   color: "#e8875a"
   kind: 公国（フランス王の封臣）
@@ -2402,6 +2450,7 @@
 
 - id: aquitaine
   name: アキテーヌ公国
+  en: Aquitaine
   short: アキテーヌ
   color: "#bfdcc5"
   kind: 公国（フランス王の封臣）
@@ -2433,6 +2482,7 @@
 
 - id: gascony
   name: ガスコーニュ公国
+  en: Gascony
   short: ガスコーニュ
   color: "#d8b890"
   kind: 公国
@@ -2448,6 +2498,7 @@
 
 - id: anjou
   name: アンジュー伯領
+  en: Anjou
   short: アンジュー
   color: "#d98cc8"
   kind: 伯領（フランス王の封臣）
@@ -2469,6 +2520,7 @@
 
 - id: maine
   name: メーヌ伯領
+  en: Maine
   short: メーヌ
   color: "#b6a6d8"
   kind: 伯領（フランス王の封臣）
@@ -2480,6 +2532,7 @@
 
 - id: blois
   name: ブロワ伯領
+  en: Blois
   short: ブロワ
   color: "#6ec2b8"
   kind: 伯領（フランス王の封臣）
@@ -2496,6 +2549,7 @@
 
 - id: champagne
   name: シャンパーニュ伯領
+  en: Champagne
   short: シャンパーニュ
   color: "#e9a98a"
   kind: 伯領（フランス王の封臣）
@@ -2523,6 +2577,7 @@
 
 - id: toulouse
   name: トゥールーズ伯領
+  en: Toulouse
   short: トゥールーズ
   color: "#f2d36e"
   kind: 伯領（フランス王の封臣）
@@ -2552,6 +2607,7 @@
 
 - id: burgundy_county
   name: ブルゴーニュ伯領（フランシュ＝コンテ）
+  en: County of Burgundy
   short: ブルゴーニュ伯領
   color: "#5fbc9c"
   kind: 伯領（帝国諸侯）
@@ -2568,6 +2624,7 @@
 
 - id: dauphine
   name: ドーフィネ（ヴィエノワ伯領）
+  en: Dauphiné
   short: ドーフィネ
   color: "#9fd9b6"
   kind: 伯領（帝国諸侯）
@@ -2583,6 +2640,7 @@
 
 - id: bar
   name: バール伯領
+  en: Bar
   short: バール
   color: "#b090c8"
   kind: 伯領（帝国諸侯。1301年からムーズ川の西はフランス王の封土）
@@ -2600,11 +2658,12 @@
 # ---------------------------------------------------------------- イベリア半島
 - id: leon
   name: レオン王国
+  en: León
   short: レオン
   color: "#e5a0b4"
   kind: 王国
   names:
-    - {to: 909, name: "アストゥリアス王国", short: "アストゥリアス"}
+    - {to: 909, name: "アストゥリアス王国", short: "アストゥリアス", en: Asturias}
   rulers:
     - {name: "ペラーヨ", title: "アストゥリアス王", from: 718, to: 737, note: "コバドンガの戦いでイスラーム軍を破った（レコンキスタの始まりとされる）。", source: "https://ja.wikipedia.org/wiki/ペラーヨ"}
     - {name: "ファフィラ", title: "アストゥリアス王", from: 737, to: 739, source: "https://en.wikipedia.org/wiki/Favila_of_Asturias"}
@@ -2645,6 +2704,7 @@
 
 - id: barcelona
   name: バルセロナ伯領（カタルーニャの諸伯領）
+  en: Barcelona
   short: バルセロナ
   color: "#faa696"
   kind: 伯領
@@ -2667,6 +2727,7 @@
 
 - id: cordoba_caliphate
   name: 後ウマイヤ朝（コルドバのカリフ国）
+  en: Caliphate of Córdoba
   short: 後ウマイヤ朝
   color: "#9fd49a"
   kind: カリフ国
@@ -2700,6 +2761,7 @@
 
 - id: taifa_toledo
   name: トレド王国（タイファ）
+  en: Toledo
   short: トレド
   color: "#c0a8e4"
   kind: タイファ（ムスリムの小王国）
@@ -2711,6 +2773,7 @@
 
 - id: taifa_zaragoza
   name: サラゴサ王国（タイファ）
+  en: Zaragoza
   short: サラゴサ
   color: "#88c4d4"
   kind: タイファ（ムスリムの小王国）
@@ -2723,6 +2786,7 @@
 
 - id: taifa_seville
   name: セビーリャ王国（タイファ）
+  en: Seville
   short: セビーリャ
   color: "#d9e48f"
   kind: タイファ（ムスリムの小王国）
@@ -2734,6 +2798,7 @@
 
 - id: taifa_badajoz
   name: バダホス王国（タイファ）
+  en: Badajoz
   short: バダホス
   color: "#a3cbe4"
   kind: タイファ（ムスリムの小王国）
@@ -2745,6 +2810,7 @@
 
 - id: taifa_granada
   name: グラナダ王国（ズィール家のタイファ）
+  en: Granada
   short: グラナダ
   color: "#e9c6dd"
   kind: タイファ（ムスリムの小王国）
@@ -2756,6 +2822,7 @@
 
 - id: taifa_valencia
   name: バレンシア王国（タイファ）
+  en: Valencia
   short: バレンシア
   color: "#f2d29e"
   kind: タイファ（ムスリムの小王国）
@@ -2765,6 +2832,7 @@
 
 - id: taifa_denia
   name: デニア王国（タイファ）
+  en: Dénia
   short: デニア
   color: "#a9e0d4"
   kind: タイファ（ムスリムの小王国）
@@ -2775,6 +2843,7 @@
 
 - id: taifa_almeria
   name: アルメリア王国（タイファ）
+  en: Almería
   short: アルメリア
   color: "#aee1b0"
   kind: タイファ（ムスリムの小王国）
@@ -2784,6 +2853,7 @@
 
 - id: taifa_cordoba
   name: コルドバ（ジャフワル家のタイファ）
+  en: Córdoba
   short: コルドバ
   color: "#f0a0a0"
   kind: タイファ（名家の合議による共和政）
@@ -2791,6 +2861,7 @@
 
 - id: minor_taifas
   name: その他のタイファ
+  en: Taifas
   short: タイファ
   color: "#adad88"
   kind: タイファ（ムスリムの小王国）
@@ -2802,6 +2873,7 @@
 
 - id: cid_valencia
   name: バレンシア（エル・シッドの支配）
+  en: El Cid
   short: エル・シッド
   color: "#c9a0a0"
   kind: 領主国
@@ -2812,6 +2884,7 @@
 
 - id: almoravid
   name: ムラービト朝
+  en: Almoravids
   short: ムラービト朝
   color: "#b88a60"
   kind: 王朝（ベルベル人のスンナ派の国家）
@@ -2834,6 +2907,7 @@
 
 - id: almohad
   name: ムワッヒド朝
+  en: Almohads
   short: ムワッヒド朝
   color: "#78b0a0"
   kind: 王朝（カリフ国）
@@ -2868,6 +2942,7 @@
 
 - id: mardanish
   name: ムルシア・バレンシア王国（イブン・マルダニーシュ）
+  en: Ibn Mardanish
   short: イブン・マルダニーシュ
   color: "#e7aaa4"
   kind: タイファ（ムスリムの王国）
@@ -2877,6 +2952,7 @@
 
 - id: ibn_hud
   name: フード家のアル＝アンダルス（イブン・フード）
+  en: Ibn Hud
   short: イブン・フード
   color: "#b9c4e8"
   kind: 王国（アッバース朝のカリフを認める）
@@ -2887,6 +2963,7 @@
 
 - id: banu_ghaniya
   name: ガーニヤ家（ムラービト朝の残党）
+  en: Banu Ghaniya
   short: ガーニヤ家
   color: "#c9b89a"
   kind: 王朝
@@ -2900,6 +2977,7 @@
 
 - id: majorca
   name: マヨルカ王国
+  en: Majorca
   short: マヨルカ
   color: "#35b9db"
   kind: 王国（1279年からアラゴン王の封臣）
@@ -2912,6 +2990,7 @@
 # ---------------------------------------------------------------- 北アフリカ
 - id: zirid
   name: ズィール朝
+  en: Zirids
   short: ズィール朝
   color: "#e8d29a"
   kind: 王朝（ファーティマ朝の総督、1049年から独立）
@@ -2938,6 +3017,7 @@
 
 - id: hammadid
   name: ハンマード朝
+  en: Hammadids
   short: ハンマード朝
   color: "#a8c878"
   kind: 王朝
@@ -2954,6 +3034,7 @@
 
 - id: zenata
   name: ゼナータ系の諸侯（マグラーワ族など）
+  en: Zenata lords
   short: ゼナータ諸侯
   color: "#d0a8a0"
   kind: 部族の首長国の集まり
@@ -2968,6 +3049,7 @@
 
 - id: barghawata
   name: バルガワータ
+  en: Barghawata
   short: バルガワータ
   color: "#b7a7cc"
   kind: 部族連合の国家
@@ -2983,6 +3065,7 @@
 
 - id: banu_khazrun
   name: ハズルーン家（トリポリ）
+  en: Banu Khazrun
   short: ハズルーン家
   color: "#c7a2a0"
   kind: 首長国
@@ -2991,6 +3074,7 @@
 
 - id: banu_khattab
   name: ハッターブ家（ザウィーラ）
+  en: Banu Khattab
   short: ハッターブ家
   color: "#c8b48a"
   kind: 首長国（イバード派）
@@ -3004,6 +3088,7 @@
 # ---------------------------------------------------------------- ブリテン諸島
 - id: strathclyde
   name: ストラスクライド王国（カンブリア）
+  en: Strathclyde
   short: ストラスクライド
   color: "#a6d6cc"
   kind: 王国（ブリトン人）
@@ -3016,6 +3101,7 @@
 
 - id: galloway
   name: ギャロウェイ（領主国）
+  en: Galloway
   short: ギャロウェイ
   color: "#d6cf9e"
   kind: 領主国
@@ -3028,6 +3114,7 @@
 
 - id: isles_kingdom
   name: 諸島王国（マン島と諸島）
+  en: Kingdom of the Isles
   short: 諸島王国
   color: "#a4c4e6"
   kind: 王国（ノルウェー系ゲール人。1098年からノルウェー王の宗主権）
@@ -3042,11 +3129,12 @@
 
 - id: gwynedd
   name: グウィネズ公国
+  en: Gwynedd
   short: グウィネズ
   color: "#97cf9a"
   kind: 王国（公国）
   names:
-    - {from: 1267, name: ウェールズ大公国（グウィネズ）, short: ウェールズ}
+    - {from: 1267, name: ウェールズ大公国（グウィネズ）, short: ウェールズ, en: Wales}
   rulers:
     - {name: "マエルグン", title: "グウィネズ王", from: 520, to: 547, note: "在位年は推定。", source: "https://en.wikipedia.org/wiki/Maelgwn_Gwynedd"}
     - {name: "カドワロン", title: "グウィネズ王", from: 625, to: 634, note: "マーシアのペンダと結んでノーサンブリア王エドウィンを倒した（633）。", source: "https://en.wikipedia.org/wiki/Cadwallon_ap_Cadfan"}
@@ -3072,6 +3160,7 @@
 
 - id: powys
   name: ポウィス王国
+  en: Powys
   short: ポウィス
   color: "#d7e2a0"
   kind: 王国
@@ -3089,6 +3178,7 @@
 
 - id: deheubarth
   name: デハイバース王国
+  en: Deheubarth
   short: デハイバース
   color: "#e9c49c"
   kind: 王国
@@ -3102,6 +3192,7 @@
 
 - id: morgannwg
   name: モルガヌーグ王国（グラモーガン）
+  en: Morgannwg
   short: モルガヌーグ
   color: "#b9c9ea"
   kind: 王国
@@ -3112,6 +3203,7 @@
 
 - id: connacht
   name: コナハト王国
+  en: Connacht
   short: コナハト
   color: "#d6b5e2"
   kind: 王国
@@ -3125,6 +3217,7 @@
 
 - id: munster_ireland
   name: マンスター王国
+  en: Munster
   short: マンスター
   color: "#ebc77e"
   kind: 王国
@@ -3138,6 +3231,7 @@
 
 - id: leinster
   name: レンスター王国
+  en: Leinster
   short: レンスター
   color: "#a7c8ea"
   kind: 王国
@@ -3150,6 +3244,7 @@
 
 - id: mide
   name: ミデ王国（南イー・ネール）
+  en: Meath
   short: ミデ
   color: "#f0b3a0"
   kind: 王国
@@ -3162,6 +3257,7 @@
 
 - id: ailech
   name: アイレフ王国（北イー・ネール）
+  en: Ailech
   short: アイレフ
   color: "#b3dfbe"
   kind: 王国
@@ -3174,6 +3270,7 @@
 
 - id: ulaid
   name: ウラド王国（東アルスター）
+  en: Ulaid
   short: ウラド
   color: "#e1d29c"
   kind: 王国
@@ -3183,6 +3280,7 @@
 
 - id: dublin_norse
   name: ダブリン王国（ヴァイキング）
+  en: Dublin
   short: ダブリン
   color: "#d0a0b8"
   kind: 王国（ノルウェー系ゲール人）
@@ -3200,6 +3298,7 @@
 # ---------------------------------------------------------------- 北大西洋
 - id: iceland_commonwealth
   name: アイスランド自由国
+  en: Iceland
   short: アイスランド
   names:
     - {to: 929, name: アイスランド（ノルウェー人の植民地）, kind: 植民地（入植した首長たち）}
@@ -3216,6 +3315,7 @@
 
 - id: norse_greenland
   name: グリーンランドのノルウェー人入植地
+  en: Greenland settlements
   short: グリーンランド入植地
   color: "#c4d6e8"
   kind: 入植地（首長たちの集会）
@@ -3228,6 +3328,7 @@
 # ---------------------------------------------------------------- 476–999（担当 A1）
 - id: frankish_kingdom
   name: フランク王国
+  en: Frankish Kingdom
   names:
     - {to: 750, name: フランク王国（メロヴィング朝）}
     - {from: 751, to: 799, name: フランク王国（カロリング朝）}
@@ -3262,6 +3363,7 @@
 - id: west_francia
   frame: {from: 888}   # 諸侯が自立した後の王国の外枠（中に王領と諸侯）
   name: 西フランク王国
+  en: West Francia
   short: 西フランク
   color: "#9db7e0"
   kind: 王国
@@ -3286,6 +3388,7 @@
 
 - id: robertians
   name: ロベール家の領地（フランク人の公）
+  en: Robertians
   short: ロベール家
   color: "#e6c862"
   kind: 侯領（ネウストリア辺境伯・フランク人の公）
@@ -3300,6 +3403,7 @@
 
 - id: soissons_domain
   name: ソワソン管区（シアグリウスの王国）
+  en: Domain of Soissons
   short: ソワソン管区
   color: "#eab9c2"
   kind: ローマの軍管区
@@ -3311,6 +3415,7 @@
 
 - id: visigoths
   name: 西ゴート王国
+  en: Visigoths
   short: 西ゴート
   color: "#eaa678"
   kind: 王国
@@ -3346,6 +3451,7 @@
 
 - id: suebi
   name: スエヴィ王国
+  en: Suebi
   short: スエヴィ
   color: "#9fd0b1"
   kind: 王国
@@ -3360,6 +3466,7 @@
 
 - id: burgundians
   name: ブルグンド王国
+  en: Burgundians
   short: ブルグンド
   color: "#c7a2d8"
   kind: 王国
@@ -3373,6 +3480,7 @@
 
 - id: vandal_kingdom
   name: ヴァンダル王国
+  en: Vandals
   short: ヴァンダル
   color: "#c9b06a"
   kind: 王国
@@ -3390,6 +3498,7 @@
 
 - id: berbers
   name: ベルベル人の諸勢力
+  en: Berbers
   short: ベルベル人
   color: "#dfd4af"
   kind: 部族・小王国の集まり
@@ -3405,6 +3514,7 @@
 
 - id: vascones
   name: バスク人（ヴァスコン人）
+  en: Basques
   short: バスク人
   color: "#85b4b3"
   kind: 部族
@@ -3414,6 +3524,7 @@
 
 - id: provence_kingdom
   name: プロヴァンス王国（下ブルグント王国）
+  en: Kingdom of Provence
   short: プロヴァンス王国
   color: "#f2a77e"
   kind: 王国
@@ -3429,6 +3540,7 @@
 
 - id: fraxinetum
   name: フラクシネトゥム（イスラーム勢力の拠点）
+  en: Fraxinetum
   short: フラクシネトゥム
   color: "#9ccf8e"
   kind: 砦（アンダルスの戦士の集団）
@@ -3438,6 +3550,7 @@
 
 - id: loire_vikings
   name: ロワール川のヴァイキング（ブルターニュの占領）
+  en: Vikings
   short: ヴァイキング
   color: "#c8a1a5"
   kind: ヴァイキングの勢力
@@ -3447,6 +3560,7 @@
 
 - id: banu_qasi
   name: バヌー・カシー家（エブロ川流域）
+  en: Banu Qasi
   short: バヌー・カシー
   color: "#a99060"
   kind: 改宗した西ゴート系の家の領地
@@ -3459,6 +3573,7 @@
 
 - id: bobastro
   name: イブン・ハフスーンの反乱（ボバストロ）
+  en: Ibn Hafsun
   short: イブン・ハフスーン
   color: "#b9a3d3"
   kind: 反乱勢力
@@ -3471,6 +3586,7 @@
 
 - id: britons
   name: ブリトン人の諸王国
+  en: Britons
   short: ブリトン人
   color: "#c79cd7"
   kind: 小王国の集まり
@@ -3481,6 +3597,7 @@
 
 - id: anglo_saxons
   name: アングロ＝サクソン人の定住地
+  en: Anglo-Saxons
   short: アングロ＝サクソン
   color: "#f0c19d"
   kind: 部族（王国の形成前）
@@ -3490,6 +3607,7 @@
 
 - id: kent
   name: ケント王国
+  en: Kent
   short: ケント
   color: "#f5c66e"
   kind: 王国（七王国の一つ）
@@ -3501,6 +3619,7 @@
 
 - id: essex
   name: エセックス王国
+  en: Essex
   short: エセックス
   color: "#a8c1ea"
   kind: 王国（七王国の一つ）
@@ -3510,6 +3629,7 @@
 
 - id: sussex
   name: サセックス王国
+  en: Sussex
   short: サセックス
   color: "#c3dd9e"
   kind: 王国（七王国の一つ）
@@ -3519,6 +3639,7 @@
 
 - id: east_anglia
   name: イースト・アングリア王国
+  en: East Anglia
   short: イースト・アングリア
   color: "#dfb3e8"
   kind: 王国（七王国の一つ）
@@ -3531,6 +3652,7 @@
 
 - id: mercia
   name: マーシア王国
+  en: Mercia
   short: マーシア
   color: "#6fb7a8"
   kind: 王国（七王国の一つ）
@@ -3559,6 +3681,7 @@
 
 - id: northumbria
   name: ノーサンブリア王国
+  en: Northumbria
   names:
     - {to: 603, name: バーニシア王国とデイラ王国, short: ノーサンブリア}
   short: ノーサンブリア
@@ -3579,6 +3702,7 @@
 
 - id: lindsey
   name: リンジー王国
+  en: Lindsey
   short: リンジー
   color: "#c6e08a"
   kind: 王国
@@ -3588,6 +3712,7 @@
 
 - id: york_vikings
   name: ヨーク王国（ヴァイキング）
+  en: Kingdom of York
   short: ヨーク王国
   color: "#d3a3d1"
   kind: 王国（デーン人・ノルウェー人）
@@ -3604,6 +3729,7 @@
 
 - id: danelaw
   name: デーンロー（デーン人の諸王国）
+  en: Danelaw
   short: デーンロー
   color: "#96aae4"
   kind: デーン人の王国・軍団の地
@@ -3615,8 +3741,9 @@
 
 - id: dumnonia
   name: ドゥムノニア王国
+  en: Dumnonia
   names:
-    - {from: 710, name: コーンウォール王国, short: コーンウォール}
+    - {from: 710, name: コーンウォール王国, short: コーンウォール, en: Cornwall}
   short: ドゥムノニア
   color: "#9bcd8c"
   kind: 王国（ブリトン人）
@@ -3629,6 +3756,7 @@
 
 - id: picts
   name: ピクト人の王国
+  en: Picts
   short: ピクト人
   color: "#b2c99d"
   kind: 王国
@@ -3642,6 +3770,7 @@
 
 - id: dal_riata
   name: ダルリアダ王国
+  en: Dál Riata
   short: ダルリアダ
   color: "#f0a090"
   kind: 王国（ゲール人＝スコット人）
@@ -3653,6 +3782,7 @@
 
 - id: gododdin
   name: ゴドジン王国
+  en: Gododdin
   short: ゴドジン
   color: "#a8c8f0"
   kind: 王国（ブリトン人）
@@ -3662,6 +3792,7 @@
 
 - id: rheged
   name: レゲド王国
+  en: Rheged
   short: レゲド
   color: "#d095a5"
   kind: 王国（ブリトン人）
@@ -3673,6 +3804,7 @@
 
 - id: dyfed
   name: ダヴェド王国
+  en: Dyfed
   short: ダヴェド
   color: "#f0b878"
   kind: 王国（ウェールズ）
@@ -3682,6 +3814,7 @@
 
 - id: ceredigion
   name: ケレディギオン王国（セイシルウグ）
+  en: Ceredigion
   short: ケレディギオン
   color: "#e9a8c0"
   kind: 王国（ウェールズ）
@@ -3691,6 +3824,7 @@
 
 - id: garamantes
   name: ガラマンテス
+  en: Garamantes
   short: ガラマンテス
   color: "#d2b38a"
   kind: 王国
@@ -3700,6 +3834,7 @@
 
 - id: nekor
   name: ネコール王国
+  en: Nekor
   short: ネコール
   color: "#a7d3c1"
   kind: 王国（アミール国）
@@ -3711,6 +3846,7 @@
 
 - id: idrisid
   name: イドリース朝
+  en: Idrisids
   short: イドリース朝
   color: "#7fb8d8"
   kind: 王朝（シーア派系、カリフを認めない）
@@ -3727,6 +3863,7 @@
 
 - id: rustamid
   name: ルスタム朝
+  en: Rustamids
   short: ルスタム朝
   color: "#b98fd0"
   kind: イマーム国（イバード派）
@@ -3740,6 +3877,7 @@
 
 - id: midrarid
   name: ミドラール朝（シジルマサ）
+  en: Sijilmasa
   short: シジルマサ
   color: "#c983c8"
   kind: 王朝（スフリー派）
@@ -3749,6 +3887,7 @@
 
 - id: aghlabid
   name: アグラブ朝
+  en: Aghlabids
   short: アグラブ朝
   color: "#a8c3e6"
   kind: 王朝（アッバース朝の地方政権）
