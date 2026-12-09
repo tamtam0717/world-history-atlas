@@ -1,6 +1,9 @@
-# 地図の副ラベル（地域の timeline の label:）の英語表記。英語表記モード（E キー）で使う。
-# labels のキーは label の1行目、notes のキーは改行の後ろ。docs/data-format.md の「英語表記」。
-# 新しい label を書いたらここにも足す（npm run data が足りない数を出す）。
+# 地図の名前の英語表記の辞書（英語表記モード＝E キーで使う。docs/data-format.md の「英語表記」）。
+# labels：副ラベル（地域の timeline の label:）の1行目 → 英語。notes：label の改行の後ろ → 英語。
+# rivers・lakes：川・湖の日本語名（public/data/rivers.json・lakes.json の name）→ 英語。
+#   Natural Earth の name_en は文字化け・別の川の名前が多いので使わない。ウグラ川・ヴァルダル川は日本語名が形と合っていない
+#   （形はトロトゥシュ川・トレスカ川）ので、英語は形に合わせた。
+# 新しい label や川を足したらここにも足す（npm run data が足りない数を出す）。
 labels:
   ヌエバ・グラナダ（ペルー副王領）: New Granada (Viceroyalty of Peru)
   ヌエバ・グラナダ副王領: Viceroyalty of New Granada
@@ -2335,3 +2338,570 @@ labels:
 notes:
   ザカフカース連邦の一部（1936年まで）: part of the Transcaucasian SFSR until 1936
   "（アゼルバイジャン共和国）": "(Azerbaijan Republic)"
+rivers:
+  アムール川（黒竜江）: Amur
+  ドナウ川: Danube
+  ティグリス川: Tigris
+  ドニエプル川: Dnieper
+  ドン川: Don
+  エルベ川: Elbe
+  ユーフラテス川: Euphrates
+  ガンジス川: Ganges
+  黄河: Yellow River
+  インダス川: Indus
+  エーヤワディー川: Irrawaddy
+  レナ川: Lena
+  ロワール川: Loire
+  コンゴ川: Congo
+  アマゾン川: Amazon
+  メコン川: Mekong
+  ミシシッピ川: Mississippi
+  ミズーリ川: Missouri
+  ニジェール川: Niger
+  オビ川: Ob
+  オーデル川: Oder
+  ライン川: Rhine
+  ナイル川: Nile
+  セーヌ川: Seine
+  長江: Yangtze
+  ウカヤリ川: Ucayali
+  ヴィスワ川: Vistula
+  ヴォルガ川: Volga
+  白ナイル川: White Nile
+  エニセイ川: Yenisei
+  アンガラ川: Angara
+  ブラマプトラ川: Brahmaputra
+  イルティシュ川: Irtysh
+  マッケンジー川: Mackenzie
+  パラナ川: Paraná
+  セレンゲ川: Selenga
+  セントローレンス川: St. Lawrence
+  青ナイル川: Blue Nile
+  アム川: Amu Darya
+  コロンビア川: Columbia
+  ダーリング川: Darling
+  ドニエストル川: Dniester
+  ドウロ川: Douro
+  エブロ川: Ebro
+  アルグン川: Argun
+  ガロンヌ川: Garonne
+  ハイラル川: Hailar
+  カマ川: Kama
+  カサイ川: Kasai
+  クラ川: Kura
+  マース川: Meuse
+  マデイラ川: Madeira
+  マリー川: Murray
+  ネグロ川: Río Negro
+  ネマン川: Neman
+  オハイオ川: Ohio
+  オカ川: Oka
+  オリノコ川: Orinoco
+  ペチョラ川: Pechora
+  ポー川: Po
+  ローヌ川: Rhône
+  リオ・グランデ川: Rio Grande
+  サルウィン川: Salween
+  北ドヴィナ川: Northern Dvina
+  シャトル・アラブ川: Shatt al-Arab
+  シル川: Syr Darya
+  タホ川: Tagus
+  テムズ川: Thames
+  ティサ川: Tisza
+  ウバンギ川: Ubangi
+  ウラル川: Ural
+  ヴェーザー川: Weser
+  西江: Xi River
+  ユーコン川: Yukon
+  ザンベジ川: Zambezi
+  西ドヴィナ川: Western Dvina
+  アルダン川: Aldan
+  アラグアイア川: Araguaia
+  アーカンソー川: Arkansas
+  ベヌエ川: Benue
+  アイセル川: IJssel
+  コリマ川: Kolyma
+  レク川: Lek
+  マグダレナ川: Magdalena
+  ネーデルライン川: Nederrijn
+  ネルソン川: Nelson
+  オレンジ川: Orange
+  サスカチュワン川: Saskatchewan
+  スネーク川: Snake
+  スホナ川: Sukhona
+  サン・フランシスコ川: São Francisco
+  セネガル川: Senegal
+  トカンチンス川: Tocantins
+  ヴァール川: Vaal
+  ワール川: Waal
+  アラス川: Aras
+  ブーク川: Bug
+  コロラド川: Colorado
+  デスナ川: Desna
+  ドネツ川: Donets
+  ドラヴァ川: Drava
+  フレーザー川: Fraser
+  ゴーダーヴァリー川: Godavari
+  グアダルキビル川: Guadalquivir
+  グアディアナ川: Guadiana
+  インディギルカ川: Indigirka
+  ヨルダン川: Jordan
+  クズルウルマク川: Kızılırmak
+  クバン川: Kuban
+  マイン川: Main
+  マリツァ川: Maritsa
+  モーゼル川: Moselle
+  ネヴァ川: Neva
+  下ツングースカ川: Lower Tunguska
+  プリピャチ川: Pripyat
+  プルト川: Prut
+  サヴァ川: Sava
+  スヘルデ川: Scheldt
+  南ブーク川: Southern Bug
+  スエズ運河: Suez Canal
+  スヴィリ川: Svir
+  タパジョス川: Tapajós
+  テネシー川: Tennessee
+  テヴェレ川: Tiber
+  トボル川: Tobol
+  ヴォルホフ川: Volkhov
+  ヴォルタ川: Volta
+  ヴィチェグダ川: Vychegda
+  ヴァルタ川: Warta
+  シングー川: Xingu
+  アリエージュ川: Ariège
+  ダール川: Dalälven
+  フランツ運河: Franz Canal
+  グロンマ川: Glomma
+  イェータ川: Göta älv
+  イスマイリア運河: Ismailia Canal
+  ケミ川: Kemijoki
+  ムール川: Mur
+  ヴオクシ川: Vuoksi
+  アディジェ川: Adige
+  アルノ川: Arno
+  アトレク川: Atrek
+  ベレジナ川: Berezina
+  大メンデレス川: Büyük Menderes
+  ドルドーニュ川: Dordogne
+  ドリナ川: Drina
+  エムス川: Ems
+  イン川: Inn
+  ホピョル川: Khopyor
+  ナイセ川: Neisse
+  マルヌ川: Marne
+  メゼニ川: Mezen
+  ミンチョ川: Mincio
+  ミーニョ川: Minho
+  モラヴァ川: Morava
+  ムレシュ川: Mureș
+  ナレフ川: Narew
+  ナルヴァ川: Narva
+  ネッカー川: Neckar
+  オルト川: Olt
+  オネガ川: Onega
+  リオニ川: Rioni
+  ザーレ川: Saale
+  サカリヤ川: Sakarya
+  サン川: San
+  ソーヌ川: Saône
+  セヴァーン川: Severn
+  シャノン川: Shannon
+  シレト川: Siret
+  シュプレー川: Spree
+  テレク川: Terek
+  ティチーノ川: Ticino
+  トルネ川: Torne
+  トレント川: Trent
+  ストルマ川: Struma
+  ヴェリーカヤ川: Velikaya
+  ネリス川: Neris
+  ヴルタヴァ川（モルダウ川）: Vltava (Moldau)
+  西モラヴァ川: West Morava
+  サンカラ川: Záncara
+  カレドニア運河: Caledonian Canal
+  ドゥー川: Doubs
+  エスラ川: Esla
+  アリアクモン川: Haliacmon
+  カルヘ川: Karkheh
+  ネス川: Ness
+  セブ川: Sebou
+  オウル川: Oulu
+  スラ川: Sura
+  ヨンヌ川: Yonne
+  ベーラヤ川: Belaya
+  ボヤナ川: Bojana
+  ジェイハン川: Ceyhan
+  ドーラ・バルテア川: Dora Baltea
+  ドリン川: Drin
+  デュランス川: Durance
+  ムルーヤ川: Moulouya
+  ムスタ川: Msta
+  ムラト川: Murat
+  オファント川: Ofanto
+  ウム・エル・ルビア川: Oum Er-Rbia
+  キジル・ウズン川: Qezel Owzan
+  セフィード川: Sefid Rud
+  セグレ川: Segre
+  セイム川: Seym
+  シェクスナ川: Sheksna
+  タルン川: Tarn
+  ツナ川: Tsna
+  ヴィエンヌ川: Vienne
+  ヴャトカ川: Vyatka
+  アヘロオス川: Achelous
+  アドゥール川: Adour
+  エール川: Aire
+  アフリアン川: Akhurian
+  アラザニ川: Alazani
+  アラー川: Aller
+  アルタ川: Alta
+  アラゴン川: Aragón
+  オード川: Aude
+  バン川: Bann
+  ベルケル川: Berkel
+  ブズラ川: Bzura
+  カルデネール川: Cardener
+  シャラント川: Charente
+  チル川: Chir
+  クルーズ川: Creuse
+  ドゥルフェンツァ川: Drwęca
+  ドゥナイェツ川: Dunajec
+  ジスナ川: Dysna
+  エルゲン川: Ergene
+  ガウヤ川: Gauja
+  ゲティス川: Gediz
+  グレートウーズ川: Great Ouse
+  ギョクス川: Göksu
+  エナレス川: Henares
+  ヘルナッド川: Hornád
+  ホルィニ川: Horyn
+  フラズダン川: Hrazdan
+  クヴィート川: Hvítá
+  イー川: Iijoki
+  イレク川: Ilek
+  イローヴリャ川: Ilovlya
+  イーザル川: Isar
+  ヒロカ川: Jiloca
+  フカル川: Júcar
+  カリクス川: Kalix
+  カムチヤ川: Kamchiya
+  カースプリャ川: Kasplya
+  フラミ川: Khrami
+  クリャージマ川: Klyazma
+  コケマエンヨキ: Kokemäenjoki
+  キュミ川: Kymi
+  リュースナン川: Ljusnan
+  ロット川: Lot
+  ルガ川: Luga
+  メドヴェジツァ川: Medveditsa
+  ミハレス川: Mijares
+  モロガ川: Mologa
+  モンデゴ川: Mondego
+  ムーシャ川: Mūša
+  ナルセア川: Narcea
+  ネレトヴァ川: Neretva
+  メスタ川: Mesta
+  ノテッチ川: Noteć
+  ニサ・クウォツカ川: Nysa Kłodzka
+  オーリオ川: Oglio
+  オゴスタ川: Ogosta
+  パーツヨキ川: Paatsjoki
+  ピアーヴェ川: Piave
+  ピリツァ川: Pilica
+  ピニオス川: Pineios
+  ピーテ川: Pite
+  レーノ川: Reno
+  ラーバ川: Rába
+  ザール川: Saar
+  サクマラ川: Sakmara
+  サマーラ川: Samara
+  サムル川: Samur
+  ザウアー川: Sauer
+  セグラ川: Segura
+  セイハン川: Seyhan
+  チャガン川: Shagan
+  シメート川: Simeto
+  スキャゥルファンダフリョゥト: Skjálfandafljót
+  スノウ川: Snov
+  ソライア川: Sorraia
+  ソジ川: Sozh
+  シュア川: Suir
+  スラク川: Sulak
+  スヴィタヴァ: Svitava
+  スィニューハ川: Synyukha
+  タナロ川: Tanaro
+  タルタル川: Tartar
+  テイ川: Tay
+  ティミシュ川: Timiș
+  ティモック川: Timok
+  ティエタル川: Tiétar
+  トラウン川: Traun
+  ヴァルダル川: Treska
+  ウグラ川: Trotuș
+  トゥンジャ: Tundzha
+  ツイード川: Tweed
+  ヴァガ川: Vaga
+  ヴァシュカ川: Vashka
+  ベンタ河: Venta
+  ヴェトルガ川: Vetluga
+  ヴィレーヌ川: Vilaine
+  ビンデル川: Vindel
+  ヴォルトゥルノ川: Volturno
+  ヴォロネジ川: Voronezh
+  ヴイグ川: Vyg
+  ヴァーフ川: Váh
+  ヴァルトナープ川: Waldnaab
+  ヴィェプシュ川: Wieprz
+  ヤントラ川: Yantra
+  ザラ川: Zala
+  ピスエルガ川: Pisuerga
+  チョルフ川: Çoruh
+  アーレ川: Alle
+  アダーハ川: Adaja
+  アッダ川: Adda
+  アリエ川: Allier
+  アルク川: Arc
+  アルダ川: Arda
+  アルジェシュ川: Argeș
+  アッサ川: Assa
+  アヴェロン川: Aveyron
+  バロー川: Barrow
+  ベイスグ川: Beysug
+  黒エルスター川: Black Elster
+  ブランダ: Blanda
+  ボスナ川: Bosna
+  シェール川: Cher
+  シンカ川: Cinca
+  デヴォル川: Devoll
+  エンス川: Enns
+  ウール川: Eure
+  ファックス川: Faxälven
+  ヘニル川: Genil
+  グラン川: Glan
+  グダ川: Gwda
+  フロン川: Hron
+  イル川: Ill
+  イオリ川: Iori
+  イプチ川: Iput
+  ヤセリダ川: Yaselda
+  ジウ川: Jiu
+  キティネン川: Kitinen
+  ラトリカ川: Latorica
+  リマト川: Limmat
+  リュブリャニツァ川: Ljubljanica
+  ルーレ川: Lule
+  マヌィチ川: Manych
+  ナムセン川: Namsen
+  ニシャヴァ: Nišava
+  ニューメダルスラーゲン: Numedalslågen
+  エーガー川: Eger (Ohře)
+  オリ川: Or
+  オスコル川: Oskol
+  パンバク川: Pambak
+  プロニャ川: Pronya
+  プロスナ川: Prosna
+  ロイス川: Reuss
+  ローシ川: Ros
+  ルール川: Ruhr
+  サド川: Sado
+  サル川: Sal
+  ザルツァハ川: Salzach
+  サルト川: Sarthe
+  シェロニ川: Shelon
+  ソンム川: Somme
+  ストィル川: Styr
+  サーザヴァ: Sázava
+  トゥリア川: Turia
+  ウメ川: Ume
+  ヴァズーザ川: Vazuza
+  フェクト川: Vechte
+  ボイモン川: Vojmån
+  ヴォロタン川: Vorotan
+  ウクラ川: Wkra
+  ワイ川: Wye
+  ツヴィッカウアー・ムルデ川: Zwickau Mulde
+  ゼゼレ川: Zêzere
+  スハル川: Zújar
+  シュヴェントイ川: Šventoji
+lakes:
+  アルバート湖: Lake Albert
+  バイカル湖: Lake Baikal
+  バルハシ湖: Lake Balkhash
+  エリー湖: Lake Erie
+  グレートベア湖: Great Bear Lake
+  グレートスレーブ湖: Great Slave Lake
+  ヒューロン湖: Lake Huron
+  ラドガ湖: Lake Ladoga
+  マラウイ湖: Lake Malawi
+  マクレオド・ベイ: McLeod Bay
+  ミシガン湖: Lake Michigan
+  アラル海: Aral Sea
+  ヴィクトリア湖: Lake Victoria
+  オンタリオ湖: Lake Ontario
+  セントクレア湖: Lake St. Clair
+  スペリオル湖: Lake Superior
+  タンガニーカ湖: Lake Tanganyika
+  ウィニペグ湖: Lake Winnipeg
+  チャド湖: Lake Chad
+  エア湖北: Lake Eyre
+  グレートソルト湖: Great Salt Lake
+  メリン湖: Lagoa Mirim
+  ニカラグア湖: Lake Nicaragua
+  オキーチョビー湖: Lake Okeechobee
+  オネガ湖: Lake Onega
+  タナ湖: Lake Tana
+  ティティカカ湖: Lake Titicaca
+  ヴェーネルン湖: Vänern
+  アサバスカ湖: Lake Athabasca
+  ジョージア湾: Georgian Bay
+  アイセル湖: IJsselmeer
+  イシク湖: Issyk-Kul
+  マドレ湖: Laguna Madre
+  マニトバ湖: Lake Manitoba
+  ミスタシニ湖: Lake Mistassini
+  メーラレン湖: Mälaren
+  ニピゴン湖: Lake Nipigon
+  レーンディア湖: Reindeer Lake
+  サイマー湖: Saimaa
+  シヴァシュ湖: Syvash
+  ウィニペゴシス湖: Lake Winnipegosis
+  ウォラストン湖: Wollaston Lake
+  ウッズ湖: Lake of the Woods
+  ベイカー湖: Baker Lake
+  シャンプレーン湖: Lake Champlain
+  チャーチル湖: Churchill Lake
+  死海: Dead Sea
+  ドゥボーント湖: Dubawnt Lake
+  フローム湖: Lake Frome
+  ゲアドナー湖: Lake Gairdner
+  ヘネラル・カレーラ湖: Lake General Carrera
+  洪沢湖: Hongze Lake
+  イリアムナ湖: Iliamna Lake
+  ハンカ湖: Lake Khanka
+  フブスグル湖: Lake Khövsgöl
+  ディサポイントメント湖: Lake Disappointment
+  ジャンキウェ湖: Lake Llanquihue
+  マッカイ湖: Lake Mackay
+  マルトル湖: Lac La Martre
+  ミル湖: Lake Milh
+  ムウェル湖: Lake Mweru
+  ネチリング湖: Nettilling Lake
+  ノース海峡: North Channel
+  オナイダ湖: Oneida Lake
+  スレドニ・カイト湖: Lake Sredneye Kuyto
+  プスコフ湖: Lake Pskov
+  パイエンネ湖: Päijänne
+  青海湖: Qinghai Lake
+  サギノー湾: Saginaw Bay
+  ソルトン湖: Salton Sea
+  セントマリー川: St. Marys River
+  タホ湖: Lake Tahoe
+  トンレサップ湖: Tonlé Sap
+  トレンズ湖: Lake Torrens
+  トゥルカナ湖: Lake Turkana
+  ウヴス・ヌール: Uvs Lake
+  ヴィスワ潟: Vistula Lagoon
+  ホワイトフィッシュ・ベイ: Whitefish Bay
+  ウィネベーゴ湖: Lake Winnebago
+  ヤロトヴトロウェ湖: Lake Yarroto
+  レマン湖: Lake Geneva
+  イリメニ湖: Lake Ilmen
+  イナリ湖: Lake Inari
+  コフトゼロ湖: Lake Kovdozero
+  ネイ湖: Lough Neagh
+  オウル湖: Oulujärvi
+  ペイプス湖: Lake Peipus
+  ピエリネン湖: Pielinen
+  ペーヤルヴィ湖: Lake Pyaozero
+  サリカミシュ湖: Sarygamysh Lake
+  セゴゼロ湖: Lake Segozero
+  トポゼロ湖: Lake Topozero
+  トゥズ湖: Lake Tuz
+  ウルミア湖: Lake Urmia
+  ヴァン湖: Lake Van
+  ヴィゴゼロ湖: Lake Vygozero
+  ヴェッテルン湖: Vättern
+  バラトン湖: Lake Balaton
+  ベロエ湖: Lake Beloye
+  ボーデン湖: Lake Constance
+  エンゴゼロ: Lake Engozero
+  ハンマール湖: Hammar Lake
+  イェルマレン湖: Hjälmaren
+  クベンスコエ湖: Lake Kubenskoye
+  ピュハ湖: Pyhäjärvi
+  ガリラヤ湖: Sea of Galilee
+  セヴァン湖: Lake Sevan
+  ストゥール湖: Storsjön
+  ヴォルツ湖: Võrtsjärv
+  バルサケルムス湖: Barsakelmes
+  フェームンデン湖: Femunden
+  イマンドラ湖: Lake Imandra
+  ネス湖: Loch Ness
+  シュコダル湖: Lake Skadar
+  ストゥーラバ湖: Storavan
+  ウッド湖: Uddjaure
+  アウレスン湖: Aursunden
+  ベイシェヒル湖: Lake Beyşehir
+  コモ湖: Lake Como
+  ガルダ湖: Lake Garda
+  シリヤン: Siljan
+  トーネ湖: Torneträsk
+  ビリハウレ湖: Virihaure
+  オイェレン湖: Øyeren
+  アリン湖: Lough Allen
+  ボルメン湖: Bolmen
+  ダーグ湖: Lough Derg
+  グレートビター湖: Great Bitter Lake
+  ホーナバ湖: Hornavan
+  コロゼロ湖: Lake Kolozero
+  フォクセン湖: Foxen
+  ロッキー湖: Loch Lochy
+  ミューリッツ湖: Müritz
+  リー湖: Lough Ree
+  シュヴェリーン湖: Lake Schwerin
+  アッパー・アーン湖: Upper Lough Erne
+  オースネン湖: Åsnen
+  イク湖: Lake Aike
+  ブラッチャーノ湖: Lake Bracciano
+  イーシオル・ドビエ湖: Lake Dąbie
+  エーリディル湖: Lake Eğirdir
+  ラウエルス湖: Lauwersmeer
+  ランディ湖: Randijaure
+  レス湖: Røssvatnet
+  スノーサヴァトネット湖: Snåsavatnet
+  ストゥールマン湖: Storuman
+  ティーリフィヨレン: Tyrifjorden
+  アクシェヒル湖: Lake Akşehir
+  ボルセーナ湖: Lake Bolsena
+  キーム湖: Chiemsee
+  コリブ湖: Lough Corrib
+  ハザル湖: Lake Hazar
+  イゼーオ湖: Lake Iseo
+  クレマスタ湖: Lake Kremasta
+  ローモンド湖: Loch Lomond
+  ルツェルン湖: Lake Lucerne
+  マヌィチ・グジロ湖: Lake Manych-Gudilo
+  メース湖: Møsvatn
+  ヌーシャテル湖: Lake Neuchâtel
+  ノイジードル湖: Lake Neusiedl
+  カーディシーヤ湖: Lake Qadisiyah
+  シュタルンベルク湖: Lake Starnberg
+  トラジメーノ湖: Lake Trasimeno
+  トリホニダ湖: Lake Trichonida
+  チューリヒ湖: Lake Zurich
+  イズニク湖: Lake İznik
+  アマー湖: Ammersee
+  アッター湖: Attersee
+  ビール湖: Lake Biel
+  ドイラン湖: Lake Dojran
+  ドゥルークシェイ湖: Lake Drūkšiai
+  ホルニンダール湖: Hornindalsvatnet
+  キョイジェイズ湖: Lake Köyceğiz
+  ルガーノ湖: Lake Lugano
+  サルダ湖: Lake Salda
+  トゥーン湖: Lake Thun
+  ティン湖: Tinnsjå
+  ツーク湖: Lake Zug
+  ブルジェ湖: Lac du Bourget
+  アハタリ湖: Ähtärinjärvi
