@@ -22,6 +22,8 @@ export interface Named {
   short?: string;
   /** その時期の種別（省略時は政体の kind） */
   kind?: string;
+  /** その時期の英語表記（英語表記モード。docs/data-format.md の「英語表記」） */
+  en?: string;
 }
 
 export interface Ruler extends Sourced {
@@ -41,6 +43,8 @@ export interface Period extends Sourced, Illustrated {
 export interface Polity extends Sourced {
   id: string;
   name: string;
+  /** 英語表記（英語表記モードの地図ラベル。省略時は日本語） */
+  en?: string;
   names?: Named[];
   short?: string;
   color?: string;
@@ -191,6 +195,7 @@ export type PieceState = [number, number, number, number, number];
 
 export interface Sea {
   name: string;
+  en?: string;
   kind: "ocean" | "sea" | "gulf" | "strait";
   lon: number;
   lat: number;
@@ -204,6 +209,8 @@ export interface Milestone {
 export interface City extends Illustrated {
   id: string;
   name: string;
+  /** 英語表記（時期別の名前は names の en） */
+  en?: string;
   modern?: string;
   names?: Named[];
   lon: number;
@@ -358,6 +365,8 @@ export interface Atlas {
   /** 出来事の領土判定の範囲 [西, 南, 東, 北]（古い atlas.json にはない） */
   eventBoxes?: [number, number, number, number][];
   seas: Sea[];
+  /** 副ラベル・川・湖の英語表記の辞書（data/labels_en.yaml。古い atlas.json にはない） */
+  en?: { labels: Record<string, string>; notes: Record<string, string>; rivers: Record<string, string>; lakes: Record<string, string> };
   milestones: Milestone[];
   cities: City[];
   citiesModern: ModernCity[];
@@ -520,6 +529,32 @@ export class AtlasIndex {
     return n?.short ?? p.short ?? n?.name ?? p.name;
   }
 
+  /**
+   * 英語表記モードの地図ラベル。日本語のラベル（shortName）が空なら空。時期別の名前に en があればそれ、
+   * 時期別のラベルが政体の既定と違うのに en がなければ日本語のまま、それ以外は政体の en（なければ日本語）
+   */
+  shortNameEn(p: Polity, year: number): string {
+    const ja = this.shortName(p, year);
+    if (!ja) return "";
+    const n = this.nameEntry(p, year);
+    if (n?.en) return n.en;
+    if (ja !== (p.short ?? p.name)) return ja;
+    return p.en ?? ja;
+  }
+
+  /** 国のカードの英語名（時期別の en → 政体の en。なければ null） */
+  polityNameEn(p: Polity, year: number): string | null {
+    return this.nameEntry(p, year)?.en ?? p.en ?? null;
+  }
+
+  /** 副ラベル（label の1行目）・2行目の英語表記（辞書になければ日本語のまま） */
+  labelEn(ja: string): string {
+    return this.atlas.en?.labels[ja] ?? ja;
+  }
+  noteEn(ja: string): string {
+    return ja ? (this.atlas.en?.notes[ja] ?? ja) : "";
+  }
+
   kindAt(p: Polity, year: number): string | undefined {
     return this.nameEntry(p, year)?.kind ?? p.kind;
   }
@@ -603,6 +638,14 @@ export function cityName(c: City, year: number): string {
     if ((n.from ?? -Infinity) <= year && year <= (n.to ?? Infinity)) return n.name;
   }
   return c.name;
+}
+
+/** 都市の英語表記（時期別の名前に en がなければ日本語のまま） */
+export function cityNameEn(c: City, year: number): string {
+  for (const n of c.names ?? []) {
+    if ((n.from ?? -Infinity) <= year && year <= (n.to ?? Infinity)) return n.en ?? (n.name === c.name ? (c.en ?? c.name) : n.name);
+  }
+  return c.en ?? c.name;
 }
 
 /** 強さの曲線の、その年の値（点の間は線形補間、範囲外は 0） */
