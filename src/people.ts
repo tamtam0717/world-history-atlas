@@ -33,6 +33,8 @@ interface Stop {
   y0: number;
   y1: number;
   place: string;
+  /** 英語表記（英語表記モードの地図のラベル） */
+  place_en?: string;
   at: [number, number];
   text?: string;
   role: string;

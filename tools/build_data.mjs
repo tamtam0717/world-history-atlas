@@ -1009,6 +1009,51 @@ sea.save();
 // ---- 世界をめぐる流れ（data/flows、docs/flows-format.md） ----
 const flows = buildFlows({ dataDir: DATA, loadDir, cities, movementIds, warn });
 
+// ---- 英語表記（英語表記モード＝E キー。docs/data-format.md の「英語表記」） ----
+// 政体・都市・海は各データの en:、副ラベル・川・湖は data/labels_en.yaml の辞書。足りない数を種類ごとに出す（日本語で代わりに表示する）
+const labelsEn = readYaml("labels_en.yaml");
+const enDict = {
+  labels: labelsEn?.labels ?? {},
+  notes: labelsEn?.notes ?? {},
+  rivers: labelsEn?.rivers ?? {},
+  lakes: labelsEn?.lakes ?? {},
+};
+const enReport = [];
+{
+  const count = (name, total, missing) => enReport.push({ name, total, missing });
+  // 政体：政体の en、時期別の名前は地図ラベル（short ?? name）が政体の既定と違うものだけ en が要る
+  count("政体", polities.length, polities.filter((p) => !p.en).map((p) => p.id));
+  const eraNeed = [];
+  for (const p of polities) {
+    const def = p.short ?? p.name;
+    for (const n of p.names ?? []) if ((n.short ?? p.short ?? n.name) !== def && (n.short ?? p.short ?? n.name) && !n.en) eraNeed.push(`${p.id}:${n.short ?? n.name}`);
+  }
+  count("政体の時期別の名前", polities.reduce((s, p) => s + (p.names?.length ?? 0), 0), eraNeed);
+  count("都市", cities.length, cities.filter((c) => !c.en).map((c) => c.id));
+  const cityEra = [];
+  for (const c of cities) for (const n of c.names ?? []) if (n.name !== c.name && !n.en) cityEra.push(`${c.id}:${n.name}`);
+  count("都市の時期別の名前", cities.reduce((s, c) => s + (c.names?.length ?? 0), 0), cityEra);
+  count("海・海峡", seas.length, seas.filter((s) => !s.en).map((s) => s.name));
+  const labelFirst = new Set();
+  const labelNotes = new Set();
+  for (const r of regions)
+    for (const e of r.timeline ?? []) {
+      if (!e.label) continue;
+      const [a, ...b] = String(e.label).split("\n");
+      labelFirst.add(a);
+      const n = b.join(" ").trim();
+      if (n) labelNotes.add(n);
+    }
+  count("副ラベル（label）", labelFirst.size, [...labelFirst].filter((k) => !(k in enDict.labels)));
+  count("副ラベルの2行目", labelNotes.size, [...labelNotes].filter((k) => !(k in enDict.notes)));
+  for (const [kind, file] of [["rivers", "rivers.json"], ["lakes", "lakes.json"]]) {
+    const f = path.join(ROOT, "public", "data", file);
+    if (!fs.existsSync(f)) continue;
+    const names = new Set(JSON.parse(fs.readFileSync(f, "utf8")).features.map((x) => x.properties?.name).filter(Boolean));
+    count(kind === "rivers" ? "川" : "湖", names.size, [...names].filter((k) => !(k in enDict[kind])));
+  }
+}
+
 const atlas = {
   generated: new Date().toISOString(),
   range: meta.range,
@@ -1020,6 +1065,8 @@ const atlas = {
   events: events.map(strip),
   eventBoxes,
   seas,
+  // 副ラベル・川・湖の英語表記の辞書（data/labels_en.yaml）
+  en: enDict,
   milestones,
   cities,
   citiesModern,
@@ -1085,6 +1132,19 @@ console.log(
   `言語：地域 ${lang.allRegions.length}（変遷あり ${lang.tlRegions.length}） / ピース ${language.pieceTimelines.filter((t) => t.length > 0).length}/${pieces.length} にデータあり`,
 );
 console.log(`潮流：${movements.length} / 流れ：${flows.length} / 植民地：${colonies.length} / 〇〇史：${histories.length} / 人物：${people.full.length} / 戦役：${campaigns.full.length}`);
+{
+  // 英語表記の足りない数（人物の立ち寄り先・主な戦いは people.mjs・campaigns.mjs が出したものから数える）
+  const stops = people.full.flatMap((p) => p.stops);
+  enReport.push({ name: "人物の立ち寄り先", total: stops.length, missing: stops.filter((s) => s.place && !s.place_en).map((s) => s.place) });
+  const majors = campaigns.full.flatMap((c) => c.battles.filter((b) => b.major));
+  enReport.push({ name: "戦役の主な戦い", total: majors.length, missing: majors.filter((b) => !b.en).map((b) => b.name) });
+  const miss = enReport.filter((r) => r.missing.length);
+  console.log(
+    `英語表記：${miss.length ? "足りない " + miss.map((r) => `${r.name} ${r.missing.length}/${r.total}`).join("・") : "すべてあり"}` +
+      `（${enReport.map((r) => `${r.name} ${r.total}`).join("・")}）`,
+  );
+  for (const r of miss) console.log(`  英語表記のない${r.name}: ${r.missing.slice(0, 10).join(" ")}${r.missing.length > 10 ? " …" : ""}`);
+}
 for (const w of warnings) console.warn("警告: " + w);
 if (missingYears) {
   for (const y of missingYears) {

@@ -415,6 +415,11 @@ export function buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, event
     for (const n of c.names ?? []) if ((n.from == null || y >= n.from) && (n.to == null || y <= n.to)) return n.name;
     return c.name;
   };
+  // 英語表記（英語表記モード）。時期別の名前に en がなければ日本語のまま
+  const cityNameEn = (c, y) => {
+    for (const n of c.names ?? []) if ((n.from == null || y >= n.from) && (n.to == null || y <= n.to)) return n.en ?? n.name;
+    return c.en ?? c.name;
+  };
 
   const ids = new Set();
   const full = [];
@@ -465,11 +470,13 @@ export function buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, event
       prevStart = y0;
       let at = s.at;
       let place = s.place;
+      let placeEn = s.place_en;
       if (s.city) {
         const c = cityById.get(s.city);
         if (!c) warn(`${w}: city "${s.city}" が cities.yaml にありません`);
         else {
           at ??= [c.lon, c.lat];
+          if (place == null) placeEn ??= cityNameEn(c, y0);
           place ??= cityName(c, y0);
         }
       }
@@ -490,6 +497,7 @@ export function buildPeople({ ROOT, DATA, loadDir, warn, cities, polities, event
         y0,
         y1,
         place: String(place ?? ""),
+        ...(placeEn ? { place_en: String(placeEn) } : {}),
         at: round2(at),
         ...(s.text ? { text: String(s.text) } : {}),
         role,

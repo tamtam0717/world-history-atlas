@@ -72,6 +72,8 @@ interface Battle {
   t1: number;
   prec: Prec;
   name: string;
+  /** 英語表記（英語表記モードの地図のラベル。主な戦いだけ） */
+  en?: string;
   place: string;
   at: [number, number];
   kind: string;
