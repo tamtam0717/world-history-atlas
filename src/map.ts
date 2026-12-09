@@ -9,8 +9,9 @@ import polylabel from "polylabel";
 import { feature, merge, neighbors } from "topojson-client";
 import type { GeometryCollection, MultiPolygon, Polygon, Topology } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry, MultiLineString, MultiPolygon as GeoMultiPolygon } from "geojson";
-import { AtlasIndex, cityCapitalOf, cityName, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type Polity, type ReligionEntry, type TimelineEntry } from "./data";
-import { assignColors, MODERN_NAMES, modernName } from "./modern";
+import { AtlasIndex, cityCapitalOf, cityName, cityNameEn, cityPop, curveAt, fallbackColor, type DistKey, type Movement, type Polity, type ReligionEntry, type TimelineEntry } from "./data";
+import { assignColors, MODERN_NAMES, modernName, modernNameEn } from "./modern";
+import { isEn, onLang } from "./lang";
 import { Colonies, labelName, type ColonyRef } from "./colonies";
 import { ArcLines, FastMesh } from "./mesh";
 import { FlowLayer } from "./flows";
@@ -33,6 +34,9 @@ interface SubUnit {
   name: string;
   /** 2行目（「フランスの保護下」など） */
   note: string;
+  /** 英語表記（英語表記モード。なければ日本語） */
+  nameEn: string;
+  noteEn: string;
   pieces: number[];
 }
 
@@ -84,6 +88,33 @@ const EUROPE: [[number, number], [number, number]] = [
 const EMPTY: FeatureCollection = { type: "FeatureCollection", features: [] };
 const FONT = ["Noto Sans Medium"];
 const FONT_REGULAR = ["Noto Sans Regular"];
+const FONT_ITALIC = ["Noto Sans Italic"];
+/**
+ * 英語表記モードで変えるレイアウト（日本語のときの値はレイヤーを作った後に読んで覚えておく）。
+ * 国名は欧文の歴史地図にならって大文字で字間を少し空け、長い名前は折り返す。水の名前は斜体
+ */
+const EN_LAYOUT: Record<string, Record<string, unknown>> = {
+  labels: { "text-field": ["get", "en"], "text-transform": "uppercase", "text-letter-spacing": 0.1, "text-max-width": 9 },
+  "modern-labels": { "text-field": ["get", "en"], "text-transform": "uppercase", "text-letter-spacing": 0.1, "text-max-width": 9 },
+  "pending-labels": { "text-field": ["get", "en"], "text-transform": "uppercase", "text-letter-spacing": 0.08, "text-max-width": 9 },
+  sublabels: {
+    "text-field": [
+      "case",
+      ["==", ["get", "note_en"], ""],
+      ["get", "en"],
+      ["format", ["get", "en"], {}, "\n", {}, ["get", "note_en"], { "font-scale": 0.72 }],
+    ],
+    "text-letter-spacing": 0.02,
+    "text-max-width": 10,
+  },
+  "cities-label": { "text-field": ["get", "en"] },
+  "modern-cities-label": { "text-field": ["get", "en"] },
+  seas: { "text-field": ["coalesce", ["get", "en"], ["get", "name"]], "text-font": FONT_ITALIC, "text-letter-spacing": 0.12, "text-max-width": 8 },
+  "rivers-label": { "text-field": ["coalesce", ["get", "en"], ["get", "name"]], "text-font": FONT_ITALIC, "text-letter-spacing": 0.04 },
+  "lakes-label": { "text-field": ["coalesce", ["get", "en"], ["get", "name"]], "text-font": FONT_ITALIC, "text-letter-spacing": 0.04 },
+};
+/** 英語表記モードで、filter の minz（文字が塊に収まる拡大率）を英語の文字列の幅で見積もった mze に置き換えるレイヤー */
+const MZE_LAYERS = new Set(["labels", "modern-labels", "pending-labels", "sublabels"]);
 const LOCAL_FONT = '"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", "Meiryo", sans-serif';
 /**
  * 帝国・王国の枠として描く上位政体か（データの polities の frame。それ以外の overlord は宗主権として、宗主国の色の帯で描く）。
@@ -96,7 +127,7 @@ function isFrame(p: Polity, year: number): boolean {
   return (f.from == null || year >= f.from) && (f.to == null || year <= f.to);
 }
 
-/** 地域へのジャンプ（W・E・NA・SA・AF・AS・OC） */
+/** 地域へのジャンプ（W・NA・SA・AF・AS・OC、C の短押しでめぐる） */
 export type MapRegion = "world" | "europe" | "na" | "sa" | "af" | "as" | "oc";
 
 /** 地図の主題（塗り分けの種類）。分布（宗教・言語）を足すときは DistKey にも足す */
@@ -294,6 +325,8 @@ export class AtlasMap {
       this.map.on("load", () => {
         this.setup();
         this.setupZoomFilters();
+        if (isEn()) this.applyLang();
+        onLang(() => this.applyLang());
         this.updateMinZoom();
         this.map.on("resize", () => this.updateMinZoom());
         this.loaded = true;
@@ -898,7 +931,11 @@ export class AtlasMap {
       if (z === this.lastFilterZoom) return;
       this.lastFilterZoom = z;
       this.lastFilterAt = performance.now();
-      for (const [id, f] of this.zoomFilters) this.map.setFilter(id, this.zoomSub(f) as never);
+      for (const [id, f] of this.zoomFilters) this.map.setFilter(id, this.zoomSub(f, id) as never);
+    };
+    this.applyZoomFilters = () => {
+      this.lastFilterZoom = NaN;
+      apply();
     };
     // filter を変えるたびに、そのソースのタイルが作り直される。拡大・縮小の最中は間を空けて（最後の分は必ず）置き換える
     const FILTER_GAP = 150;
@@ -913,11 +950,38 @@ export class AtlasMap {
   }
   private filterTimer = 0;
   private lastFilterAt = -Infinity;
-  /** filter の ["zoom"] を、いま置き換えに使っている拡大率に */
-  private zoomSub(x: unknown): unknown {
+  private applyZoomFilters = () => {};
+  /** filter の ["zoom"] を、いま置き換えに使っている拡大率に（英語表記モードの国名などは minz を mze に） */
+  private zoomSub(x: unknown, id = ""): unknown {
     const z = Number.isNaN(this.lastFilterZoom) ? Math.round(this.map.getZoom() * 10) / 10 : this.lastFilterZoom;
-    const sub = (x: unknown): unknown => (Array.isArray(x) ? (x.length === 1 && x[0] === "zoom" ? z : x.map(sub)) : x);
+    const mze = isEn() && MZE_LAYERS.has(id);
+    const sub = (x: unknown): unknown =>
+      Array.isArray(x)
+        ? x.length === 1 && x[0] === "zoom"
+          ? z
+          : mze && x.length === 2 && x[0] === "get" && x[1] === "minz"
+            ? ["get", "mze"]
+            : x.map(sub)
+        : x;
     return sub(x);
+  }
+
+  /** 日本語のときのレイアウトの値（EN_LAYOUT のもの）。レイヤーを作った後に覚える */
+  private jaLayout = new Map<string, Record<string, unknown>>();
+  /** 地図の表記の言語を反映する（レイアウトと filter だけを替え、データは送り直さない） */
+  private applyLang() {
+    const en = isEn();
+    for (const [id, props] of Object.entries(EN_LAYOUT)) {
+      if (!this.map.getLayer(id)) continue;
+      let ja = this.jaLayout.get(id);
+      if (!ja) {
+        ja = {};
+        for (const k of Object.keys(props)) ja[k] = this.map.getLayoutProperty(id, k as never);
+        this.jaLayout.set(id, ja);
+      }
+      for (const [k, v] of Object.entries(en ? props : ja)) this.map.setLayoutProperty(id, k as never, v as never);
+    }
+    this.applyZoomFilters();
   }
   /**
    * 川の filter（運河は開通年から）。年は「その年までに開通した運河のうち最も新しい年」にまとめ、運河の開通をまたがない限り
@@ -930,7 +994,7 @@ export class AtlasMap {
     for (const [id, extra] of [["rivers", 0], ["rivers-label", 1.2]] as const) {
       const f = this.riverFilter(eff, extra);
       this.zoomFilters.set(id, f);
-      this.map.setFilter(id, this.zoomSub(f) as never);
+      this.map.setFilter(id, this.zoomSub(f, id) as never);
     }
   }
 
@@ -1013,6 +1077,7 @@ export class AtlasMap {
     const labels: Feature[] = [];
     for (const [owner, list] of polys) {
       const name = idx.shortName(polities[owner], year);
+      const en = idx.shortNameEn(polities[owner], year);
       let big = list[0];
       for (const p of list) if (p.area > big.area) big = p;
       const cap = capitals.get(owner);
@@ -1023,7 +1088,7 @@ export class AtlasMap {
       }
       for (const p of home === big ? [big] : [home, big]) {
         const l = polyLabelOf(p.m, p.k);
-        if (l) labels.push(labelFeature(name, l));
+        if (l) labels.push(labelFeature(name, l, { en }));
       }
     }
     this.setData("labels", { type: "FeatureCollection", features: labels });
@@ -1032,7 +1097,10 @@ export class AtlasMap {
     const sublabels: Feature[] = [];
     subs.forEach((u) => {
       const l = this.merged(`sub${u.owner}|${u.name}`, u.pieces).label;
-      if (l) sublabels.push(labelFeature(u.name, l, { note: u.note, scale: 0.9, chars: Math.max([...u.name].length, [...u.note].length * 0.72) }));
+      if (l)
+        sublabels.push(
+          labelFeature(u.name, l, { note: u.note, scale: 0.9, chars: Math.max([...u.name].length, [...u.note].length * 0.72), en: u.nameEn, noteEn: u.noteEn }),
+        );
     });
     this.setData("sublabels", { type: "FeatureCollection", features: sublabels });
     const subKey = "sub" + hashInts(subOf) + hashInts(this.ownerOf);
@@ -1170,7 +1238,8 @@ export class AtlasMap {
         let u = explicit.get(k);
         if (!u) {
           const [name, ...rest] = e.label.split("\n");
-          explicit.set(k, (u = { owner, name, note: rest.join(" ").trim(), pieces: [] }));
+          const note = rest.join(" ").trim();
+          explicit.set(k, (u = { owner, name, note, nameEn: idx.labelEn(name), noteEn: idx.noteEn(note), pieces: [] }));
         }
         u.pieces.push(i);
         continue;
@@ -1210,10 +1279,19 @@ export class AtlasMap {
       const kind: Kind =
         g.occ * 2 > len ? "occ" : kd.mandate > kd.prot && kd.mandate >= kd.colony ? "mandate" : kd.colony > kd.prot ? "colony" : "prot";
       const word: Record<Kind, string> = { prot: "の保護下", mandate: "の委任統治", colony: "の植民地", occ: "の占領下" };
+      const ownerEn = idx.shortNameEn(polities[g.owner], year);
+      const wordEn: Record<Kind, string> = {
+        prot: `protectorate of ${ownerEn}`,
+        mandate: `mandate of ${ownerEn}`,
+        colony: `colony of ${ownerEn}`,
+        occ: `occupied by ${ownerEn}`,
+      };
       out.push({
         owner: g.owner,
         name: idx.shortName(polities[g.pred], year),
         note: `${ownerShort}${word[kind]}`,
+        nameEn: idx.shortNameEn(polities[g.pred], year),
+        noteEn: wordEn[kind],
         pieces: g.pieces,
       });
     }
@@ -1764,7 +1842,7 @@ export class AtlasMap {
     const features: Feature[] = [];
     for (const c of this.idx.atlas.cities ?? []) {
       if ((c.founded && year < c.founded) || (c.until && year > c.until)) continue;
-      features.push(cityFeature(cityName(c, year), c.lon, c.lat, cityPop(c, year), !!cityCapitalOf(c, year)));
+      features.push(cityFeature(cityName(c, year), cityNameEn(c, year), c.lon, c.lat, cityPop(c, year), !!cityCapitalOf(c, year)));
     }
     declutterCities(features);
     return { type: "FeatureCollection", features };
@@ -1774,7 +1852,7 @@ export class AtlasMap {
     // 現代の都市は人口が桁違いに多いので、表示の段階をそろえるために縮めて扱う
     return {
       type: "FeatureCollection",
-      features: (this.idx.atlas.citiesModern ?? []).map((c) => cityFeature(c.name, c.lon, c.lat, c.pop / 8, c.capital)),
+      features: (this.idx.atlas.citiesModern ?? []).map((c) => cityFeature(c.name, c.en ?? c.name, c.lon, c.lat, c.pop / 8, c.capital)),
     };
   }
 
@@ -1786,7 +1864,7 @@ export class AtlasMap {
         const [size, minz, rank] = style[s.kind] ?? style.sea;
         return {
           type: "Feature",
-          properties: { name: s.name, s: size, minz, rank },
+          properties: { name: s.name, ...(s.en ? { en: s.en } : {}), s: size, minz, rank },
           geometry: { type: "Point", coordinates: [s.lon, s.lat] },
         };
       }),
@@ -1853,7 +1931,7 @@ export class AtlasMap {
     const features: Feature[] = [];
     for (const [iso, ps] of byIso) {
       const l = this.merged(`modern${iso}`, ps).label;
-      if (l) features.push(labelFeature(modernName(iso), l));
+      if (l) features.push(labelFeature(modernName(iso), l, { en: modernNameEn(iso) }));
     }
     return { type: "FeatureCollection", features };
   }
@@ -1879,7 +1957,7 @@ export class AtlasMap {
     const features: Feature[] = [];
     for (const [iso, ps] of byIso) {
       const l = this.merged(`pending${iso}`, ps).label;
-      if (l) features.push(labelFeature(modernName(iso), l, { scale: 0.85 }));
+      if (l) features.push(labelFeature(modernName(iso), l, { scale: 0.85, en: modernNameEn(iso) }));
     }
     return { type: "FeatureCollection", features };
   }
@@ -2450,6 +2528,18 @@ export class AtlasMap {
         .then((r) => (r.ok ? (r.json() as Promise<FeatureCollection>) : null))
         .catch(() => null);
     const [rivers, lakes] = await Promise.all([get("rivers.json"), get("lakes.json")]);
+    // 英語表記（data/labels_en.yaml の辞書。Natural Earth の name_en は文字化け・別の川の名前があるので使わない）
+    const dict = this.idx.atlas.en;
+    for (const [fc, d] of [
+      [rivers, dict?.rivers],
+      [lakes, dict?.lakes],
+    ] as const) {
+      if (!fc || !d) continue;
+      for (const f of fc.features) {
+        const n = f.properties?.name;
+        if (n && d[n]) f.properties!.en = d[n];
+      }
+    }
     if (lakes) this.setData("lakes", lakes);
     if (rivers) {
       this.canalYears = [...new Set(rivers.features.map((f) => f.properties?.from).filter((y): y is number => typeof y === "number"))];
@@ -2585,27 +2675,61 @@ function escapeRe(s: string) {
  * 国名ラベル。面積から文字の大きさ（s）と、文字が塊に収まる拡大率（minz）を決める。
  * opt.scale で文字を小さめに（副ラベル）、opt.chars で幅の見積もりに使う文字数を変える
  */
-function labelFeature(name: string, l: NonNullable<Merged["label"]>, opt: { note?: string; scale?: number; chars?: number } = {}): Feature {
+function labelFeature(
+  name: string,
+  l: NonNullable<Merged["label"]>,
+  opt: { note?: string; scale?: number; chars?: number; en?: string; noteEn?: string } = {},
+): Feature {
   const side = Math.sqrt(l.area); // km
   const s = Math.max(0.85, Math.min(1.8, side / 400)) * (opt.scale ?? 1);
   const chars = Math.max(2, opt.chars ?? [...name].length);
   // 拡大率 z で 1px ≒ 40075·cos(緯度) / (512·2^z) km。文字列の幅（px）≒ 文字数 × 13·s
   const kmPx = (40075 * Math.cos((l.lat * Math.PI) / 180)) / 512;
   const minz = Math.log2((chars * 15 * s * 1.0 * kmPx) / side);
+  // 英語表記：日本語の1文字（字間込み）を 1 とした幅で見積もる。国名は大文字（1文字 ≒ 0.62）、副ラベルは小文字（≒ 0.5）で、
+  // EN_LAYOUT の text-max-width で折り返す。英語がなければ日本語の見積もりのまま
+  const en = opt.en || name;
+  const noteEn = opt.note ? opt.noteEn || opt.note : "";
+  let mze = minz;
+  if (en !== name || noteEn !== (opt.note ?? "")) {
+    const sub = opt.note !== undefined;
+    const w = Math.max(latinWidth(en, sub ? 0.5 : 0.62, sub ? 8.7 : 6.9), latinWidth(noteEn, 0.5 * 0.72, 8.7));
+    mze = Math.log2((Math.max(2, w) * 15 * s * kmPx) / side);
+  }
   return {
     type: "Feature",
-    properties: { name, note: opt.note ?? "", s, minz: Math.max(0, minz), rank: -l.area },
+    properties: { name, note: opt.note ?? "", en, note_en: noteEn, s, minz: Math.max(0, minz), mze: Math.max(0, mze), rank: -l.area },
     geometry: { type: "Point", coordinates: [l.lon, l.lat] },
   };
 }
 
-function cityFeature(name: string, lon: number, lat: number, pop: number, capital: boolean): Feature {
+/**
+ * 欧文の文字列の幅（日本語の1文字分を 1 とした単位）。per は1文字の幅、wrap は折り返す幅（同じ単位）。
+ * 日本語が混じれば（辞書にない名前）その字は 1 として数える。折り返しは単語ごとに詰め、最も長い行の幅を返す
+ */
+function latinWidth(text: string, per: number, wrap: number): number {
+  if (!text) return 0;
+  const w = (s: string) => [...s].reduce((a, ch) => a + (ch.charCodeAt(0) > 0x2fff ? 1 : per), 0);
+  let line = 0;
+  let max = 0;
+  for (const word of text.split(/\s+/)) {
+    const ww = w(word);
+    if (line && line + per + ww > wrap) {
+      max = Math.max(max, line);
+      line = ww;
+    } else line = line ? line + per + ww : ww;
+  }
+  return Math.max(max, line);
+}
+
+function cityFeature(name: string, en: string, lon: number, lat: number, pop: number, capital: boolean): Feature {
   const minz = pop >= 300000 ? 2.6 : pop >= 120000 ? 3.6 : pop >= 50000 ? 4.6 : pop >= 20000 ? 5.4 : 6.2;
   const r = pop >= 300000 ? 4.5 : pop >= 120000 ? 3.6 : pop >= 50000 ? 3 : 2.4;
   return {
     type: "Feature",
     properties: {
       name,
+      en,
       capital,
       pop,
       // 大きな国の首都は早めに出す。小さな領邦の首都は、人口なりの拡大率より少し早めに出す程度にする

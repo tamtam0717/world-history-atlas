@@ -3,6 +3,9 @@
 // 2文字のもの（NA・SA・AF・AS・OC）は、先頭の文字（N・S・A・O）が単独では何もしないので、待たずに確定できる。
 // 先頭の文字を押してから 1 秒以内に次の文字を押すと 2 文字のショートカットになり、
 // それ以外のキーを押したときは先頭の文字を忘れて、そのキー本来の動作をする（例：A → C は C の動作）。
+//
+// C は短く押すと地域を順にめぐり（ヨーロッパ → 北米 → 南米 → アフリカ → アジア → オセアニア）、
+// 押し続けると押している間だけ現代の国境に切り替える（C_HOLD_MS より長く押したら押し続けとみなす）。
 
 import type { DistKey } from "./data";
 import type { AtlasMap, MapRegion } from "./map";
@@ -20,6 +23,10 @@ export interface ShortcutActions {
   togglePlay(): void;
   startYearInput(digit: string): void;
   toggleModern(): void;
+  /** C を押し続けている間だけ現代の国境と切り替える（on：押し始め、false：離した） */
+  holdModern(on: boolean): void;
+  /** 地図の英語表記を切り替える（E キー） */
+  toggleLang(): void;
   /**
    * 地図の種類を切り替える（P：政治へ、R・L：宗教・言語と政治を切り替え）。revert：長押しを離したので元に戻す。
    * 表示が変わらなかったとき（政治の表示中に P など）は false を返す（長押しを離しても戻さない）
@@ -48,6 +55,19 @@ const PREFIX_HINT: Record<string, string> = {
   O: "O … C でオセアニア",
 };
 const COMBO_MS = 1000;
+/** C の短押しで順にめぐる地域 */
+const C_CYCLE: [MapRegion, string][] = [
+  ["europe", "ヨーロッパ"],
+  ["na", "北米"],
+  ["sa", "南米"],
+  ["af", "アフリカ"],
+  ["as", "アジア"],
+  ["oc", "オセアニア"],
+];
+/** これより長く押したら C は「押している間だけ現代の国境」 */
+const C_HOLD_MS = 280;
+/** 前の短押しからこれだけ空いたら、めぐりをヨーロッパからやり直す */
+const C_CYCLE_RESET_MS = 8000;
 
 const ARROWS: Record<string, [number, number]> = {
   ArrowLeft: [-1, 0],
@@ -94,6 +114,41 @@ export function setupShortcuts(a: ShortcutActions) {
   let pendingAt = 0;
   const clearPending = () => {
     pending = "";
+  };
+
+  // ---- C：短押しで地域めぐり、押し続けで現代の国境 ----
+  let cDown = false;
+  let cHolding = false;
+  let cTimer = 0;
+  let cycleIdx = -1;
+  let cycleAt = -Infinity;
+  const cPress = () => {
+    if (cDown) return;
+    cDown = true;
+    cHolding = false;
+    clearTimeout(cTimer);
+    cTimer = window.setTimeout(() => {
+      if (!cDown) return;
+      cHolding = true;
+      a.holdModern(true);
+    }, C_HOLD_MS);
+  };
+  const cRelease = (tap: boolean) => {
+    if (!cDown) return;
+    cDown = false;
+    clearTimeout(cTimer);
+    if (cHolding) {
+      cHolding = false;
+      a.holdModern(false);
+      return;
+    }
+    if (!tap) return;
+    const now = performance.now();
+    cycleIdx = now - cycleAt > C_CYCLE_RESET_MS ? 0 : (cycleIdx + 1) % C_CYCLE.length;
+    cycleAt = now;
+    const [region, name] = C_CYCLE[cycleIdx];
+    a.map.flyToRegion(region);
+    toast(`${name}（C で次：${C_CYCLE[(cycleIdx + 1) % C_CYCLE.length][1]}）`, 2200);
   };
 
   // ---- 矢印キーでのパン（一押しで画面の 1/4、Shift で 1/2。押しっぱなしで連続移動） ----
@@ -259,7 +314,7 @@ export function setupShortcuts(a: ShortcutActions) {
       }
     }
     pending = "";
-    if (repeat) return l === "B" || l in LAYER_KEYS; // 押しっぱなしの繰り返しは無視（B・P・R・L は押している間の表示なので既定動作だけ止める）
+    if (repeat) return l === "B" || l === "C" || l in LAYER_KEYS; // 押しっぱなしの繰り返しは無視（B・P・R・L は押している間の表示なので既定動作だけ止める）
     if (PREFIXES.has(l)) {
       pending = l;
       pendingAt = now;
@@ -271,7 +326,10 @@ export function setupShortcuts(a: ShortcutActions) {
         a.map.flyToRegion("world");
         return true;
       case "E":
-        a.map.flyToRegion("europe");
+        a.toggleLang();
+        return true;
+      case "C":
+        cPress();
         return true;
       case "F":
         a.search.open();
@@ -312,7 +370,6 @@ export function setupShortcuts(a: ShortcutActions) {
       case "U":
         a.copyUrl();
         return true;
-      // C は main.ts で扱う（押している間だけ現代の国境）
     }
     return false;
   }
@@ -325,11 +382,13 @@ export function setupShortcuts(a: ShortcutActions) {
     // Mac では Command を押している間、他のキーの keyup が来ないことがあるので念のため
     if (e.key === "Meta" || e.key === "Alt" || e.key === "Control") stopPan();
     if (e.code === "KeyB" || e.key === "b" || e.key === "B") endCompare();
+    if (e.code === "KeyC" || e.key === "c" || e.key === "C") cRelease(true);
     for (const l of Object.keys(LAYER_KEYS)) if (e.code === `Key${l}` || e.key.toUpperCase() === l) endLayerHold(l);
   });
   window.addEventListener("blur", () => {
     stopPan();
     endCompare();
+    cRelease(false);
     for (const l of Object.keys(LAYER_KEYS)) endLayerHold(l);
     clearPending();
   });

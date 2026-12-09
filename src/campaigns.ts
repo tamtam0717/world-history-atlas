@@ -20,6 +20,7 @@ import * as maplibregl from "maplibre-gl";
 import type { AtlasIndex, CampaignIndex } from "./data";
 import type { AtlasMap } from "./map";
 import { escY, type Panel } from "./panel";
+import { isEn, onLang } from "./lang";
 import "./campaigns.css";
 
 interface Side {
@@ -72,6 +73,8 @@ interface Battle {
   t1: number;
   prec: Prec;
   name: string;
+  /** 英語表記（英語表記モードの地図のラベル。主な戦いだけ） */
+  en?: string;
   place: string;
   at: [number, number];
   kind: string;
@@ -508,7 +511,8 @@ export class CampaignMode {
       source: SRC.battles,
       filter: ["<=", ["get", "t0"], -1e9],
       layout: {
-        "text-field": ["get", "label"],
+        // 英語表記モードでは label_en（src/lang.ts）
+        "text-field": ["get", isEn() ? "label_en" : "label"],
         "text-font": ["Noto Sans Medium"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 3, ["case", ["get", "major"], 11.5, 10], 7, ["case", ["get", "major"], 14, 12]],
         "text-variable-anchor": ["top", "bottom", "left", "right"],
@@ -521,6 +525,9 @@ export class CampaignMode {
     });
     const f = this.ml.getLayer("cities-label") ? this.ml.getLayoutProperty("cities-label", "text-font") : null;
     if (Array.isArray(f)) m.setLayoutProperty("cmp-battle-label", "text-font", f);
+    onLang(() => {
+      if (m.getLayer("cmp-battle-label")) m.setLayoutProperty("cmp-battle-label", "text-field", ["get", isEn() ? "label_en" : "label"]);
+    });
     // 利用者が地図を動かしたら、その段階の間は自動で寄せない
     m.on("movestart", (e: { originalEvent?: Event }) => {
       if (e.originalEvent && this.c) this.userMovedPhase = this.phaseIdx;
@@ -560,6 +567,7 @@ export class CampaignMode {
           t0: b.t0,
           major: !!b.major,
           label: b.major ? b.name : "",
+          label_en: b.major ? (b.en ?? b.name) : "",
           rad: loss ? clamp(3 + Math.sqrt(loss) / 22, 4, 13) : kindRad,
           fill: b.kind === "crossing" || b.kind === "treaty" || b.kind === "event" ? "#fffdf7" : "#5b1d14",
           ring: win ?? "#8a7a66",
