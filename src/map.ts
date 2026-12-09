@@ -2375,10 +2375,7 @@ export class AtlasMap {
     const flowText = this.flows.hoverText(point);
     this.map.getCanvas().style.cursor = flowText ? "pointer" : "";
     if (flowText) {
-      this.tooltip.textContent = flowText;
-      this.tooltip.style.display = "block";
-      this.tooltip.style.left = `${point.x + 14}px`;
-      this.tooltip.style.top = `${point.y + 14}px`;
+      this.showTooltip(flowText, point);
       return;
     }
     const f = this.map.queryRenderedFeatures(point, { layers: [isDist(this.layer) ? "rel-fill" : this.modernOn ? "modern-fill" : "fill"] })[0];
@@ -2411,10 +2408,25 @@ export class AtlasMap {
       this.tooltip.style.display = "none";
       return;
     }
-    this.tooltip.textContent = text;
-    this.tooltip.style.display = "block";
-    this.tooltip.style.left = `${point.x + 14}px`;
-    this.tooltip.style.top = `${point.y + 14}px`;
+    this.showTooltip(text, point);
+  }
+
+  /** 説明を出す。地図の端からはみ出すときは、カーソルの左や上へ回す（長い行は折り返す） */
+  private showTooltip(text: string, point: maplibregl.Point) {
+    const t = this.tooltip;
+    const box = this.map.getContainer();
+    const W = box.clientWidth, H = box.clientHeight, pad = 8, off = 14;
+    t.style.maxWidth = `${Math.max(160, Math.min(420, W - pad * 2))}px`;
+    t.textContent = text;
+    t.style.display = "block";
+    t.style.left = "0px";
+    t.style.top = "0px";
+    const w = t.offsetWidth, h = t.offsetHeight;
+    let x = point.x + off, y = point.y + off;
+    if (x + w > W - pad) x = point.x - off - w;
+    if (y + h > H - pad) y = point.y - off - h;
+    t.style.left = `${Math.max(pad, Math.min(x, W - pad - w))}px`;
+    t.style.top = `${Math.max(pad, Math.min(y, H - pad - h))}px`;
   }
 
   private religionHoverText(i: number): string {
