@@ -2674,14 +2674,14 @@ function labelFeature(
   // 拡大率 z で 1px ≒ 40075·cos(緯度) / (512·2^z) km。文字列の幅（px）≒ 文字数 × 13·s
   const kmPx = (40075 * Math.cos((l.lat * Math.PI) / 180)) / 512;
   const minz = Math.log2((chars * 15 * s * 1.0 * kmPx) / side);
-  // 英語表記：日本語の1文字（字間込み）を 1 とした幅で見積もる。国名は大文字（1文字 ≒ 0.63）、副ラベルは小文字（≒ 0.47）で、
+  // 英語表記：日本語の1文字（字間込み）を 1 とした幅で見積もる。国名は大文字（1文字 ≒ 0.62）、副ラベルは小文字（≒ 0.5）で、
   // EN_LAYOUT の text-max-width で折り返す。英語がなければ日本語の見積もりのまま
   const en = opt.en || name;
   const noteEn = opt.note ? opt.noteEn || opt.note : "";
   let mze = minz;
   if (en !== name || noteEn !== (opt.note ?? "")) {
     const sub = opt.note !== undefined;
-    const w = Math.max(latinWidth(en, sub ? 0.47 : 0.63, sub ? 7.7 : 6.9), latinWidth(noteEn, 0.47 * 0.72, 7.7));
+    const w = Math.max(latinWidth(en, sub ? 0.5 : 0.62, sub ? 8.7 : 6.9), latinWidth(noteEn, 0.5 * 0.72, 8.7));
     mze = Math.log2((Math.max(2, w) * 15 * s * kmPx) / side);
   }
   return {
